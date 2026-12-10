@@ -2,7 +2,7 @@
 
 ## Title
 
-**Smooth Lorentzian Geometry and Focusing**
+**Singularity Theorems I: C∞ Lorentzian Geometry and Focusing**
 
 ## Slug
 

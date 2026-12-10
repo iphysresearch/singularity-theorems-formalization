@@ -1,4 +1,6 @@
-# Smooth Lorentzian Geometry and Focusing
+# Singularity Theorems I: C∞ Lorentzian Geometry and Focusing
+
+Part I of the Singularity Theorems series develops analytic focusing foundations and the smooth Lorentzian layer. The current seven uploaded items are one scalar definition and six scalar theorems. Their own written regularity hypotheses are authoritative; the full geometric-node transfer is not complete.
 
 Transfer status (2026-12-11): one scalar expansion definition and six theorem nodes are public. All six theorem proof submissions are ACCEPTED and their nodes are Proved: derivative negativity, finite-interval budget focusing, classical focusing, the first zero with a transverse derivative bound, the scalar Raychaudhuri equivalence, and budget-forced expansion divergence. Returned proof bytes match their uploaded SHA256 values. Other inventory nodes remain pending transfer. The Project container remains a Draft; the GitHub source mirror is awaiting authenticated push.
 

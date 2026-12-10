@@ -110,8 +110,8 @@ def proposals(client, records):
         if not page["proposals"] or offset >= page["total"]:
             break
     for slug, name, filename in (
-        ("cinf-focusing", "Smooth Lorentzian Geometry and Focusing", "CINF_PUBLIC_DESCRIPTION.md"),
-        ("c2-causal-geometry", "$C^2$ Actual Causal Geometry and Hawking–Penrose Interfaces", "C2_PUBLIC_DESCRIPTION.md"),
+        ("cinf-focusing", "Singularity Theorems I: C∞ Lorentzian Geometry and Focusing", "CINF_PUBLIC_DESCRIPTION.md"),
+        ("c2-causal-geometry", "Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces", "C2_PUBLIC_DESCRIPTION.md"),
     ):
         state_path = records / (slug + ".json")
         state = json.loads(state_path.read_text()) if state_path.exists() else {}

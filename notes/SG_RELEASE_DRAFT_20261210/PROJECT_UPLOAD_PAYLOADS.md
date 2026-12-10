@@ -1,6 +1,6 @@
 # Project upload status (2026-12-11)
 
-## Smooth Lorentzian Geometry and Focusing
+## Singularity Theorems I: C∞ Lorentzian Geometry and Focusing
 
 - Project proposal: https://prove2.me/mission-proposals/8fbb11a7-cf7c-4367-a069-a153bd6228d1
 - Container: **Draft**, requested public visibility; not launched.
@@ -8,7 +8,7 @@
 - Source view: 20 entry modules, 228 dependency modules, 3123 source-spanned public theorem-kind constants (including accessors).
 - Exact type/hypothesis/dependency data: CINF_THEOREM_MANIFEST.tsv and CINF_DEPENDENCIES.json.
 
-## C² Actual Causal Geometry and Hawking–Penrose Interfaces
+## Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces
 
 - Project proposal: https://prove2.me/mission-proposals/3450cbfe-32ff-4344-839c-c60e7b56ffde
 - Container: **Draft**. Causal headline statements have not yet been transplanted or accepted on the platform.

@@ -1,4 +1,6 @@
-# C² Actual Causal Geometry and Hawking–Penrose Interfaces
+# Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces
+
+Part II of the Singularity Theorems series develops the C² causal layer, including the causal core and typed finite affine-endpoint interfaces. No headline item has yet been transplanted into this mission, so it is not ready for whole-mission confirmation or submission.
 
 Transfer status (2026-12-11): this container remains a Draft. Its actual causal-core and endpoint declarations have not yet been transplanted and accepted by the platform. The offline declaration-reachability plan is a source graph, not a server-verified graph. The six public scalar theorems in the smooth Project do not replace the actual C² headline dependencies.
 

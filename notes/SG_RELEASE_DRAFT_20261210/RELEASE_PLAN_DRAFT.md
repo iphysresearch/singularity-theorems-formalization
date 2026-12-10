@@ -6,8 +6,8 @@ Status (2026-12-11): metadata confirmed; production-root and semantic inventory 
 
 One repository with two visible Prove2Me Projects and one research archive.
 
-- `cinf-focusing` — Smooth Lorentzian Geometry and Focusing
-- `c2-causal-geometry` — C² Actual Causal Geometry and Hawking–Penrose Interfaces
+- `cinf-focusing` — Singularity Theorems I: C∞ Lorentzian Geometry and Focusing
+- `c2-causal-geometry` — Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces
 - `research/` — P456/P457, prospective Einstein–matter bridges, historical logs, and open obligations
 
 Controls such as BounceWindow, G2, Brinkmann, PlaneWave, Gowdy, RadialWarp, FLRW, and Minkowski remain attached to the relevant Project as control collections. They are not presented as the main theorem.

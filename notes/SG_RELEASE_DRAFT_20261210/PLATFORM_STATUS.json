@@ -93,7 +93,7 @@
   "projects": [
     {
       "phase": "readback-passed",
-      "name": "Smooth Lorentzian Geometry and Focusing",
+      "name": "Singularity Theorems I: C∞ Lorentzian Geometry and Focusing",
       "payload_sha256": "8d963208b7ef866d4fc0c1fc4f297317e05b5a1e91bd16468f526062cd8b326d",
       "id": "8fbb11a7-cf7c-4367-a069-a153bd6228d1",
       "status": "Draft",
@@ -119,11 +119,12 @@
         "af856323-0ca2-4205-a39b-38a44fa8556b"
       ],
       "item_status": "one public definition and six public Proved theorem references; complete Project transfer and public launch pending",
-      "current_description_sha256": "2e96529c78629baaaf6720a7ca40fcc0cd0383d255515d63a451823916830599"
+      "current_description_sha256": "9d59ca730acb9ad2152db8c045cd182c57b13654e58cace799eb00030fa77053",
+      "confirmed_count": 0
     },
     {
       "phase": "readback-passed",
-      "name": "$C^2$ Actual Causal Geometry and Hawking–Penrose Interfaces",
+      "name": "Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces",
       "payload_sha256": "1a41c81b0a9bb6a3970c1be53e4e596f556d89796d8d2bffdb322eb5e80d324f",
       "id": "3450cbfe-32ff-4344-839c-c60e7b56ffde",
       "status": "Draft",
@@ -134,7 +135,8 @@
       "public_launch_completed": false,
       "goal_item_ids": [],
       "item_status": "C2 causal-core/endpoint transplant pending; no scalar-node substitution for headline dependencies",
-      "current_description_sha256": "b85f60a1995a6a3ef24f4c8d933e99a7580203e299b1a94f66e9f2218c3c333d"
+      "current_description_sha256": "7a1ab0af491e55dd89bae4d0b66e137971d7cca1715258170f4c9836fafdb4dc",
+      "confirmed_count": 0
     }
   ],
   "github_push_succeeded": false,

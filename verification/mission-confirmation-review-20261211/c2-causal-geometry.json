@@ -1,0 +1,37 @@
+{
+  "id": "3450cbfe-32ff-4344-839c-c60e7b56ffde",
+  "name": "Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces",
+  "description": "# Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces\n\nPart II of the Singularity Theorems series develops the C² causal layer, including the causal core and typed finite affine-endpoint interfaces. No headline item has yet been transplanted into this mission, so it is not ready for whole-mission confirmation or submission.\n\nTransfer status (2026-12-11): this container remains a Draft. Its actual causal-core and endpoint declarations have not yet been transplanted and accepted by the platform. The offline declaration-reachability plan is a source graph, not a server-verified graph. The six public scalar theorems in the smooth Project do not replace the actual C² headline dependencies.\n\nThis Project organizes C² Lorentzian causal geometry in Lean, from local normal and focal geometry to global causal contradiction and finite affine-endpoint statements. Its modules study normalized null directions over embedded carriers, compactness and uniform expansion estimates, focal and post-focal constructions, future and past trapped sets, and the development of near-maximal curves into a single maximal affine geodesic. The actual parameter domain is retained throughout these interfaces.\n\nThe causal-core declaration establishes the absence of compact causal disconnection under chronology and the stated all-maximal-causal-geodesic conjugacy hypothesis. The associated future and past trapped-set branches use their separately defined causal predicates. These hypotheses are part of the theorem; the result does not assert that an arbitrary spacetime satisfies them.\n\nThe Ricci endpoint declaration is formulated for a connected, four-dimensional spacetime satisfying chronology, its defined Ricci-convergence condition, causal genericity, and one of three typed initial alternatives. Those alternatives are an embedded future-trapped surface, a past-cone Jacobi/expansion reconvergence predicate testing the prescribed null initial vectors, or an embedded compact spacelike hypersurface. Its conclusion exhibits a maximal causal geodesic with an actual parameter domain and a finite upper or lower affine endpoint that is not attained in that domain. The all-ray Jacobi/expansion cone predicate must be distinguished from any additional equivalence with an informal geometric reconvergence condition.\n\nEvery theorem retains its own curve class, time orientation, regularity, carrier, chart, and same-spacetime requirements. A noncompact Cauchy surface is not inserted as a general premise of this Project's causal core. Geometric entrance conditions and independent control witnesses are recorded separately; neither an independent witness nor a local focusing estimate is silently substituted for the full global hypotheses. The Project does not assert unrestricted Hawking–Penrose applicability, an Einstein–matter existence theorem, arbitrary Einstein initial data, a maximal globally hyperbolic development, or strong or weak cosmic censorship.\n\nThis is release candidate 0.1.0 of the planned repository singularity-theorems-formalization, owned by iphysresearch. The repository is not yet published. The environment is pinned to Lean 4.33.1 and Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474. The frozen baseline is 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7. The theorem/dependency manifests and exact Lean types specify the release boundary. The independent isolated release validation of export commit 71bfd054da07a745863f0e1afdb08415dc7d9966 has passed all 22 steps, including the cold production build and full-root fresh kernel replay. Subsequent metadata-only snapshots retain all 820 production source bytes; the fresh receipt stays bound to the original export commit. Complete C² platform transplantation, server proof acceptance, and public artifact checks remain separate gates.\n\nHe Wang is the sole author of this formalization. Affiliation: International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: https://orcid.org/0000-0002-1353-391X. Contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences.\n\nProject-owned source code, scripts, manifests, verification records, repository documentation, and historical manuscript Markdown/plain-text sources are licensed under Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software candidate contains no PDF. A future PDF deposit will use a separate linked CC BY 4.0 publication/supplement record. Third-party dependencies and reference materials retain their original licenses.\n\n\nSource verification: isolated cold build of all 820 production modules, full-root standard-axiom audit, and the actual entire-root/full-dependency fresh kernel replay passed for publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966. Later metadata-only publication commits retain all 820 production files byte-for-byte. This does not certify untransplanted platform nodes or constitute public Project launch, a final release tag, or a Zenodo DOI.\n",
+  "mission_type": "Textbook",
+  "fields": [
+    {
+      "id": "7d463ec3-5469-48c2-8c10-6ee07e62d0f4",
+      "slug": "differential-geometry",
+      "name": "Differential Geometry"
+    },
+    {
+      "id": "fd39a6e9-e60e-4330-b517-c96a86a572c5",
+      "slug": "mathematical-physics",
+      "name": "Mathematical Physics"
+    }
+  ],
+  "env": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "visibility": "public",
+  "status": "Draft",
+  "reviews": [],
+  "release_pending": false,
+  "release_requested_at": null,
+  "mission_id": null,
+  "campaign_id": null,
+  "campaign": null,
+  "goal_item_ids": [],
+  "item_order": [],
+  "submitted_at": null,
+  "created_at": "2026-12-10T17:12:13.506957+00:00",
+  "updated_at": "2026-12-10T19:02:55.024727+00:00",
+  "items": [],
+  "viewer_role": "owner",
+  "item_count": 0,
+  "confirmed_count": 0,
+  "last_confirmed_at": null
+}

@@ -2,7 +2,7 @@
 
 ## Title
 
-**C² Actual Causal Geometry and Hawking–Penrose Interfaces**
+**Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces**
 
 ## Slug
 

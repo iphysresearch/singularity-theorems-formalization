@@ -1,0 +1,34 @@
+{
+  "review_scope": "Current live reference items only; not the whole source library or a global singularity theorem",
+  "series_titles": [
+    "Singularity Theorems I: C∞ Lorentzian Geometry and Focusing",
+    "Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces"
+  ],
+  "missions": [
+    {
+      "id": "8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+      "name": "Singularity Theorems I: C∞ Lorentzian Geometry and Focusing",
+      "status": "Draft",
+      "items": 7,
+      "theorems_proved": 6,
+      "definitions": 1,
+      "all_confirm_recommendation": "yes, limited to the current seven scalar items",
+      "confirmed_count": 0
+    },
+    {
+      "id": "3450cbfe-32ff-4344-839c-c60e7b56ffde",
+      "name": "Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces",
+      "status": "Draft",
+      "items": 0,
+      "goals": 0,
+      "all_confirm_recommendation": "not ready; actual causal headline nodes untransplanted",
+      "confirmed_count": 0
+    }
+  ],
+  "item_payloads_and_goals_unchanged_by_rename": true,
+  "all_confirm_clicked": false,
+  "submit_clicked": false,
+  "lean_rebuild_required": false,
+  "reason_no_rebuild": "Only mission names/descriptions and mirrored metadata changed; all formal statements and proof sources unchanged",
+  "independent_review_sha256": "85062d7eacb80e1b59fd8ddec8e97c8776f77aa421d2b5511ce41a75a41979c9"
+}
