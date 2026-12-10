@@ -1,0 +1,4 @@
+$ python3 -I release/publish_20261211/tools/release_isolated_verify_support.py iso python3 -I scripts/sg_abv_source_scan.py 
+# started 2026-12-11T01:45:54+08:00
+ABV-SOURCE-SCAN: 820 production/audit files, 0 findings; explicit autoImplicit=false allowed; negative fixtures excluded
+# exit=0 expected=0 finished 2026-12-11T01:45:57+08:00

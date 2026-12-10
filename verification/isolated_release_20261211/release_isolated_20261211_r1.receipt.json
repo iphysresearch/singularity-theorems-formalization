@@ -1,0 +1,354 @@
+{
+  "schema": "SINGULARITY_THEOREMS_FORMALIZATION_RELEASE_ISOLATED_V1",
+  "pass": true,
+  "release_candidate_commit": "71bfd054da07a745863f0e1afdb08415dc7d9966",
+  "development_source_commit": "071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7",
+  "date": "2026-12-11",
+  "started": "2026-12-11T01:22:49+08:00",
+  "finished": "2026-12-11T02:34:59+08:00",
+  "verification_scope": "new independent physical clone, cold production build, entire imported root/dependency fresh kernel replay, fullroot axioms, production lexical gate, source/dependency/toolchain/object pre/post identities",
+  "not_claimed": [
+    "final public release tag",
+    "Zenodo deposition",
+    "new mathematical theorem or stronger hypotheses",
+    "reexecution of all historical semantic negative controls"
+  ],
+  "tracked_export_files": 2115,
+  "production_modules": 820,
+  "cold_build": {
+    "rc": 0,
+    "jobs": 9526,
+    "project_modules_actually_built": 820,
+    "mathlib_rebuilt": 0,
+    "elapsed_seconds": 1205,
+    "existing_linter_warning_lines": 420
+  },
+  "kernel_fresh": {
+    "ordinal": 17,
+    "name": "iso_leanchecker_fresh",
+    "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py iso lake env leanchecker --fresh SingularityLab",
+    "rc": 0,
+    "started": "2026-12-11T01:49:00+08:00",
+    "finished": "2026-12-11T02:32:46+08:00",
+    "elapsed_seconds": 2626
+  },
+  "actual_root_dependencies": {
+    "modules": 11833,
+    "object_parts": 56705,
+    "own_source_modules": 820
+  },
+  "fullroot_axioms": {
+    "actual_global_log_sha256": "5404a0346c8db17d44d1f8c76a4f824c78ae8f648f223ea4e017d4d2518ba9d9",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "constants": 16860,
+    "public": 12999
+  },
+  "declaration_inventory": {
+    "declarations": 13120,
+    "declarations_sha256": "a7cdc53f86ea03f55ddd1d61aa3968bb17878e4a447b5009512236a679944077",
+    "imports_sha256": "5a785cb5fe5210b8bd3bf7b72ecd4635de9c95a9daef232c703b52d6cda26097",
+    "modules": 820,
+    "standard_axioms_only": true,
+    "types_and_spans_match_accepted_original_inventory": true
+  },
+  "package_copy": {
+    "packages": 9,
+    "physical_copy": true,
+    "shared_source_inodes": [],
+    "immutable_entries": 52993
+  },
+  "source_scan": {
+    "production_files": 820,
+    "findings": 0
+  },
+  "pre_post_equalities": [
+    {
+      "scope": "export_and_iso_sources",
+      "pre": "sources_pre.sha256",
+      "post": "sources_end.sha256",
+      "equal": true,
+      "sha256": "aa7193f955bd556870620fface23565327a38d260564ce064c46e42133ea940d"
+    },
+    {
+      "scope": "iso_sources",
+      "pre": "iso_sources_pre.sha256",
+      "post": "iso_sources_end.sha256",
+      "equal": true,
+      "sha256": "aa7193f955bd556870620fface23565327a38d260564ce064c46e42133ea940d"
+    },
+    {
+      "scope": "original_sources",
+      "pre": "original_sources_pre.sha256",
+      "post": "original_sources_post.sha256",
+      "equal": true,
+      "sha256": "3277c2b7e3cdc8054138b60a7ef086c424d7ce838a75a3cec63ac8a28f2aeabe"
+    },
+    {
+      "scope": "validation_controls",
+      "pre": "controls_pre.sha256",
+      "post": "controls_post.sha256",
+      "equal": true,
+      "sha256": "4641e8271af625818252d3855c5074c74b8da1eec713fb6ae847eabf7fc07cf4"
+    },
+    {
+      "scope": "original_entire_dependency_tree",
+      "pre": "dependencies_source_full.tsv",
+      "post": "dependencies_source_full_post.tsv",
+      "equal": true,
+      "sha256": "42e6e6d3c23e95dcf49bea34a6a70a1051e64e5b3dc8140e8266a0c41db651dd"
+    },
+    {
+      "scope": "copied_dependency_immutable_objects",
+      "pre": "dependencies_immutable_pre.tsv",
+      "post": "dependencies_iso_post.tsv",
+      "equal": true,
+      "sha256": "b881c73a2ae55d222a04867d0e391260ee4ed6b096ee688e91e9ba39c259015a"
+    },
+    {
+      "scope": "original_dependency_immutable_objects",
+      "pre": "dependencies_immutable_pre.tsv",
+      "post": "dependencies_source_post.tsv",
+      "equal": true,
+      "sha256": "b881c73a2ae55d222a04867d0e391260ee4ed6b096ee688e91e9ba39c259015a"
+    },
+    {
+      "scope": "actual_root_dag_object_bindings",
+      "pre": "ROOT_DEPENDENCIES_PRE.json",
+      "post": "ROOT_DEPENDENCIES_POST.json",
+      "equal": true,
+      "sha256": "e49d564a3f31f898dec3c472a327ac94d5816d74a7b34a9c16217fed8262ba91"
+    },
+    {
+      "scope": "project_proof_objects",
+      "pre": "project_objects_pre_fresh.tsv",
+      "post": "project_objects_post_fresh.tsv",
+      "equal": true,
+      "sha256": "4e535625689d2d9d01f52fd5670baccdf06c1e0e791a06ce1fd2cc9e98a608ba"
+    },
+    {
+      "scope": "entire_toolchain_tree",
+      "pre": "toolchain_tree_pre.tsv",
+      "post": "toolchain_tree_post.tsv",
+      "equal": true,
+      "sha256": "4dd1a49f94dcb12481d1e28ea89029581ced039d5c0f33dd8523414d8dce6d9c"
+    }
+  ],
+  "all_steps": [
+    {
+      "ordinal": 1,
+      "name": "source_binding_pre",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py bind_pre",
+      "rc": 0,
+      "started": "2026-12-11T01:22:49+08:00",
+      "finished": "2026-12-11T01:22:50+08:00",
+      "elapsed_seconds": 1
+    },
+    {
+      "ordinal": 2,
+      "name": "toolchain_pre",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py toolchain pre",
+      "rc": 0,
+      "started": "2026-12-11T01:22:50+08:00",
+      "finished": "2026-12-11T01:22:59+08:00",
+      "elapsed_seconds": 9
+    },
+    {
+      "ordinal": 3,
+      "name": "iso_clone",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py clone",
+      "rc": 0,
+      "started": "2026-12-11T01:22:59+08:00",
+      "finished": "2026-12-11T01:23:00+08:00",
+      "elapsed_seconds": 1
+    },
+    {
+      "ordinal": 4,
+      "name": "iso_packages",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py packages",
+      "rc": 0,
+      "started": "2026-12-11T01:23:00+08:00",
+      "finished": "2026-12-11T01:25:36+08:00",
+      "elapsed_seconds": 156
+    },
+    {
+      "ordinal": 5,
+      "name": "iso_binding_pre",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py binding iso_sources_pre.sha256",
+      "rc": 0,
+      "started": "2026-12-11T01:25:36+08:00",
+      "finished": "2026-12-11T01:25:36+08:00",
+      "elapsed_seconds": 0
+    },
+    {
+      "ordinal": 6,
+      "name": "iso_nobuild_mathlib",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py iso lake build --no-build Mathlib",
+      "rc": 0,
+      "started": "2026-12-11T01:25:36+08:00",
+      "finished": "2026-12-11T01:25:45+08:00",
+      "elapsed_seconds": 9
+    },
+    {
+      "ordinal": 7,
+      "name": "iso_cold_state",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py cold",
+      "rc": 0,
+      "started": "2026-12-11T01:25:45+08:00",
+      "finished": "2026-12-11T01:25:45+08:00",
+      "elapsed_seconds": 0
+    },
+    {
+      "ordinal": 8,
+      "name": "iso_lake_build",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py iso lake build SingularityLab",
+      "rc": 0,
+      "started": "2026-12-11T01:25:45+08:00",
+      "finished": "2026-12-11T01:45:50+08:00",
+      "elapsed_seconds": 1205
+    },
+    {
+      "ordinal": 9,
+      "name": "iso_build_facts",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py build_facts",
+      "rc": 0,
+      "started": "2026-12-11T01:45:50+08:00",
+      "finished": "2026-12-11T01:45:54+08:00",
+      "elapsed_seconds": 4
+    },
+    {
+      "ordinal": 10,
+      "name": "iso_lexical_scan",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py iso python3 -I scripts/sg_abv_source_scan.py",
+      "rc": 0,
+      "started": "2026-12-11T01:45:54+08:00",
+      "finished": "2026-12-11T01:45:57+08:00",
+      "elapsed_seconds": 3
+    },
+    {
+      "ordinal": 11,
+      "name": "iso_extended_root_dependencies",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py iso lake env lean -DautoImplicit=false audit/TidalExtendedRootDependencies.lean",
+      "rc": 0,
+      "started": "2026-12-11T01:45:57+08:00",
+      "finished": "2026-12-11T01:46:12+08:00",
+      "elapsed_seconds": 15
+    },
+    {
+      "ordinal": 12,
+      "name": "iso_extended_root_dependencies_facts",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py root_dependencies_facts",
+      "rc": 0,
+      "started": "2026-12-11T01:46:12+08:00",
+      "finished": "2026-12-11T01:46:51+08:00",
+      "elapsed_seconds": 39
+    },
+    {
+      "ordinal": 13,
+      "name": "iso_global_audit",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py iso lake env lean -DautoImplicit=false audit/SingularityLabAudit.lean",
+      "rc": 0,
+      "started": "2026-12-11T01:46:51+08:00",
+      "finished": "2026-12-11T01:47:51+08:00",
+      "elapsed_seconds": 60
+    },
+    {
+      "ordinal": 14,
+      "name": "iso_global_audit_facts",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py global_audit_facts",
+      "rc": 0,
+      "started": "2026-12-11T01:47:51+08:00",
+      "finished": "2026-12-11T01:47:52+08:00",
+      "elapsed_seconds": 1
+    },
+    {
+      "ordinal": 15,
+      "name": "iso_inventory",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py iso lake env lean -DautoImplicit=false --root=/home/disk/lean-work/Prove2Me-SingularityLab/.lake/release-final-isolated-20261211_r1 /home/disk/lean-work/Prove2Me-SingularityLab/.lake/release-final-isolated-20261211_r1/tools/ExtractReleaseInventory.lean",
+      "rc": 0,
+      "started": "2026-12-11T01:47:52+08:00",
+      "finished": "2026-12-11T01:49:00+08:00",
+      "elapsed_seconds": 68
+    },
+    {
+      "ordinal": 16,
+      "name": "iso_inventory_facts",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py inventory_facts",
+      "rc": 0,
+      "started": "2026-12-11T01:49:00+08:00",
+      "finished": "2026-12-11T01:49:00+08:00",
+      "elapsed_seconds": 0
+    },
+    {
+      "ordinal": 17,
+      "name": "iso_leanchecker_fresh",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py iso lake env leanchecker --fresh SingularityLab",
+      "rc": 0,
+      "started": "2026-12-11T01:49:00+08:00",
+      "finished": "2026-12-11T02:32:46+08:00",
+      "elapsed_seconds": 2626
+    },
+    {
+      "ordinal": 18,
+      "name": "iso_tree_clean",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py tree_clean",
+      "rc": 0,
+      "started": "2026-12-11T02:32:46+08:00",
+      "finished": "2026-12-11T02:32:47+08:00",
+      "elapsed_seconds": 1
+    },
+    {
+      "ordinal": 19,
+      "name": "source_binding_end",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py source_end",
+      "rc": 0,
+      "started": "2026-12-11T02:32:47+08:00",
+      "finished": "2026-12-11T02:32:47+08:00",
+      "elapsed_seconds": 0
+    },
+    {
+      "ordinal": 20,
+      "name": "iso_binding_end",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py binding iso_sources_end.sha256",
+      "rc": 0,
+      "started": "2026-12-11T02:32:47+08:00",
+      "finished": "2026-12-11T02:32:48+08:00",
+      "elapsed_seconds": 1
+    },
+    {
+      "ordinal": 21,
+      "name": "dependencies_end",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py dependencies_end",
+      "rc": 0,
+      "started": "2026-12-11T02:32:48+08:00",
+      "finished": "2026-12-11T02:34:51+08:00",
+      "elapsed_seconds": 123
+    },
+    {
+      "ordinal": 22,
+      "name": "toolchain_end",
+      "command": "python3 -I release/publish_20261211/tools/release_isolated_verify_support.py toolchain post",
+      "rc": 0,
+      "started": "2026-12-11T02:34:51+08:00",
+      "finished": "2026-12-11T02:34:59+08:00",
+      "elapsed_seconds": 8
+    }
+  ],
+  "structural_integrity": {
+    "pass": true,
+    "step_count": 22,
+    "report_sha256": "a4448737b7a63cdb0713e8086a6a4ab709f06495d4f24b92929c1099304b097c"
+  },
+  "evidence": {
+    "run_directory": "logs/release_isolated_20261211_r1",
+    "exclusive_runner": "logs/release_isolated_20261211_r1.runner.sh",
+    "support_tool": "release/publish_20261211/tools/release_isolated_verify_support.py",
+    "final_verdict_sha256": "b96239af419281593bc401f48b8a64239c3d16f36e7f1bf2681518d4ba7832fe",
+    "exit_codes_sha256": "7752ef379c0ec77feecf7e1d361d7573c2da566cddb04a55c6d268a93e33d6f4",
+    "step_manifest_sha256": "2789ddc8ccefc1ccce1804c7179c1429d4df3220f8a4af44c85236776f323ee3",
+    "source_manifest_sha256": "aa7193f955bd556870620fface23565327a38d260564ce064c46e42133ea940d"
+  }
+}

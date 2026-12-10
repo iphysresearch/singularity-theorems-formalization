@@ -8,13 +8,13 @@ Frozen baseline	071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7
 
 - [x] Bind all 820 production source files byte-for-byte to the exact frozen source commit and manifest hashes
 - [x] Generate CINF/C2 theorem manifests from Lean environment metadata, including actual types, dependencies, axioms and source hashes
-- [ ] Compile every project entry module with `lake env lean -DautoImplicit=false`
-- [ ] Build the root `SingularityLab` from a clean release worktree
+- [x] Compile C∞20/C²25 exact entry modules with `lake env lean -DautoImplicit=false` (expanded-entry receipt)
+- [x] Cold-build the root `SingularityLab` in the independent clone of export 71bfd (820 own modules, 9,526 jobs)
 - [x] Generate both entry import closures from actual Lean module metadata; shared dependencies are explicit
 - [x] Audit all 13,120 exported declaration constants: only `propext`, `Classical.choice`, and `Quot.sound` occur
-- [ ] Scan project sources and audit files for `sorry`, `admit`, new `axiom`, `native_decide`, `unsafe`, `extern`, and `implemented_by`
-- [ ] Run `lake env leanchecker --fresh SingularityLab` on the clean combined release
-- [ ] Check archive extraction and SHA256 manifest
+- [x] Scan all 820 production modules: zero findings; historical negative audit fixtures remain separately identified
+- [x] Run actual `lake env leanchecker --fresh SingularityLab` over the entire original 71bfd root/dependency closure (real rc0)
+- [x] Check original frozen export SHA256 coverage; metadata-amended archive gets its own extraction/hash receipt
 
 ## Metadata checks
 
@@ -49,3 +49,7 @@ Two Prove2Me proposal containers now exist with status Draft and requested visib
 - [ ] Add accepted nodes to the C∞ proposal, set its goal and milestones
 - [ ] Finish the C² declaration transplant and its own server verification
 - [ ] Human self-audit and submit complete proposal items for platform review
+
+## Isolated verification binding
+
+All 22 exclusive validation steps passed for original export commit `71bfd054da07a745863f0e1afdb08415dc7d9966`; the cold build built 820 project modules, MathlibBuilt0, and the full-root `--fresh` returned real rc0. The portable receipt is `verification/isolated_release_20261211/release_isolated_20261211_r1.receipt.json` in the export. Later metadata-only commits preserve all 820 production source bytes and the Lean/Mathlib pins. This is not a claim that the old receipt replayed newly changed metadata/archive bytes. Platform progress remains the separate snapshot in PLATFORM_STATUS.json.

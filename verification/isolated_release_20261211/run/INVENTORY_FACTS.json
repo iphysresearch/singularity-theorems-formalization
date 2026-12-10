@@ -1,0 +1,8 @@
+{
+  "declarations": 13120,
+  "declarations_sha256": "a7cdc53f86ea03f55ddd1d61aa3968bb17878e4a447b5009512236a679944077",
+  "imports_sha256": "5a785cb5fe5210b8bd3bf7b72ecd4635de9c95a9daef232c703b52d6cda26097",
+  "modules": 820,
+  "standard_axioms_only": true,
+  "types_and_spans_match_accepted_original_inventory": true
+}

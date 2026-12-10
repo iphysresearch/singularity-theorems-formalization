@@ -56,7 +56,7 @@ The frozen 2026-11-26 full-root receipt is evidence for the frozen commit only. 
 
 ## Confirmed licenses
 
-Use Apache-2.0 for project-owned Lean source, scripts, theorem manifests, and repository documentation. Use CC BY 4.0 for author-owned papers and PDFs. Third-party works retain their original licenses and must be identified separately in the release file inventory.
+Project-owned source code, scripts, manifests, verification records, repository documentation, and historical manuscript Markdown/plain-text sources are licensed under Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software candidate contains no PDF. A future PDF deposit will use a separate linked CC BY 4.0 publication/supplement record. Third-party dependencies and reference materials retain their original licenses.
 
 ## External release order
 

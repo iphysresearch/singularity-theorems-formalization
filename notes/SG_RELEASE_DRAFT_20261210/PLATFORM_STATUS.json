@@ -1,0 +1,102 @@
+{
+  "production_source_commit": "071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7",
+  "publication_candidate_commit": "71bfd054da07a745863f0e1afdb08415dc7d9966",
+  "default_for_unlisted_declarations": "not-yet-transferred; local Lean inventory is not server acceptance",
+  "public_proved_nodes": [
+    {
+      "name": "SingularityLab.Scalar.deriv_neg_of_pos",
+      "theorem_id": "fad13857-29a8-54d1-87da-98703ec18b55",
+      "submission_id": "8895a5f1-3a11-494b-805e-d9b81fdb86ca",
+      "url": "https://prove2.me/theorems/fad13857-29a8-54d1-87da-98703ec18b55",
+      "readback": "Proved",
+      "solution_sha256": "1bfa56c7f433b783e687f5ba1fca2cf0e88d53bd3648f92f7f8ea657cc1ff854"
+    },
+    {
+      "name": "SingularityLab.Scalar.budget_focusing",
+      "theorem_id": "d372306d-9dc2-5122-8955-64a8cd85a233",
+      "submission_id": "358d7f25-b2d4-46d9-bc88-c3f226c27749",
+      "url": "https://prove2.me/theorems/d372306d-9dc2-5122-8955-64a8cd85a233",
+      "readback": "Proved",
+      "solution_sha256": "3bfd6879fa78b15179792ee78bec0548f0bb8db7caaa79440a8299ad9cbcc39d"
+    },
+    {
+      "name": "SingularityLab.Scalar.classical_focusing",
+      "theorem_id": "4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+      "submission_id": "d87faf67-6cb2-4601-b45c-93a6dc43be28",
+      "url": "https://prove2.me/theorems/4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+      "readback": "Proved",
+      "solution_sha256": "d0780914f01e7ea4784a38da2c62a5ebc9a07b508bcb1d9c000b8a167fc373fc"
+    }
+  ],
+  "proof_byte_readback": [
+    {
+      "theorem_name": "SingularityLab.Scalar.deriv_neg_of_pos",
+      "theorem_id": "fad13857-29a8-54d1-87da-98703ec18b55",
+      "submission_id": "8895a5f1-3a11-494b-805e-d9b81fdb86ca",
+      "status": "Proved",
+      "returned_proof_sha256": "1bfa56c7f433b783e687f5ba1fca2cf0e88d53bd3648f92f7f8ea657cc1ff854",
+      "exact_uploaded_bytes_match": true,
+      "source_mirror_pending": true
+    },
+    {
+      "theorem_name": "SingularityLab.Scalar.budget_focusing",
+      "theorem_id": "d372306d-9dc2-5122-8955-64a8cd85a233",
+      "submission_id": "358d7f25-b2d4-46d9-bc88-c3f226c27749",
+      "status": "Proved",
+      "returned_proof_sha256": "3bfd6879fa78b15179792ee78bec0548f0bb8db7caaa79440a8299ad9cbcc39d",
+      "exact_uploaded_bytes_match": true,
+      "source_mirror_pending": true
+    },
+    {
+      "theorem_name": "SingularityLab.Scalar.classical_focusing",
+      "theorem_id": "4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+      "submission_id": "d87faf67-6cb2-4601-b45c-93a6dc43be28",
+      "status": "Proved",
+      "returned_proof_sha256": "d0780914f01e7ea4784a38da2c62a5ebc9a07b508bcb1d9c000b8a167fc373fc",
+      "exact_uploaded_bytes_match": true,
+      "source_mirror_pending": true
+    }
+  ],
+  "projects": [
+    {
+      "phase": "readback-passed",
+      "name": "Smooth Lorentzian Geometry and Focusing",
+      "payload_sha256": "8d963208b7ef866d4fc0c1fc4f297317e05b5a1e91bd16468f526062cd8b326d",
+      "id": "8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+      "status": "Draft",
+      "visibility": "public",
+      "env": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "url": "https://prove2.me/mission-proposals/8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+      "item_count": 3,
+      "public_launch_completed": false,
+      "item_order": [
+        "0c185ad5-5627-4f13-8e16-7806d246802c",
+        "f40ddc74-91e5-4789-93c6-6b0a1d7ce9a2",
+        "ec41219a-1798-49ce-a6b1-50dda278a47b"
+      ],
+      "goal_item_ids": [
+        "f40ddc74-91e5-4789-93c6-6b0a1d7ce9a2",
+        "ec41219a-1798-49ce-a6b1-50dda278a47b"
+      ],
+      "item_status": "three public Proved theorem references; complete Project transfer and public launch pending",
+      "current_description_sha256": "da5896a2d938eda7d59e65c143df489a95ae1384f5ffa68ee4dd63e4fd848a14"
+    },
+    {
+      "phase": "readback-passed",
+      "name": "$C^2$ Actual Causal Geometry and Hawking–Penrose Interfaces",
+      "payload_sha256": "1a41c81b0a9bb6a3970c1be53e4e596f556d89796d8d2bffdb322eb5e80d324f",
+      "id": "3450cbfe-32ff-4344-839c-c60e7b56ffde",
+      "status": "Draft",
+      "visibility": "public",
+      "env": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "url": "https://prove2.me/mission-proposals/3450cbfe-32ff-4344-839c-c60e7b56ffde",
+      "item_count": 0,
+      "public_launch_completed": false,
+      "goal_item_ids": [],
+      "item_status": "C2 causal-core/endpoint transplant pending; no scalar-node substitution for headline dependencies",
+      "current_description_sha256": "8c2394dc15b430adca823d5a73a68bfa6032402eb990fd270b0828f281bc8b6e"
+    }
+  ],
+  "github_push_succeeded": false,
+  "zenodo_deposited": false
+}

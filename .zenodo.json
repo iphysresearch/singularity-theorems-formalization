@@ -21,7 +21,7 @@
     "causal geometry",
     "Hawking–Penrose"
   ],
-  "license": "Apache-2.0",
+  "license": "apache-2.0",
   "related_identifiers": [
     {
       "identifier": "https://github.com/iphysresearch/singularity-theorems-formalization",
@@ -29,9 +29,11 @@
       "resource_type": "software"
     }
   ],
-  "notes": "Release candidate metadata; publication date must be set to the actual publication date. Author: He Wang. Contact: hewang@ucas.ac.cn. Acknowledgment: The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Source code, scripts, theorem manifests, and project documentation use Apache-2.0. Author-owned papers and PDFs use CC BY 4.0; third-party works retain their original licenses. No Zenodo community is designated. Release-specific verification and deposition are pending.",
+  "notes": "Software release candidate 0.1.0; set publication_date to the actual publication date at deposition. Author: He Wang; contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Project-owned code, scripts, manifests, verification records, documentation, and historical Markdown/plain-text manuscript sources use Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software deposit contains no PDF. A future PDF will use a separate linked CC BY 4.0 publication/supplement record. Third-party works retain original rights. No Zenodo community is designated. Isolated cold-build/full-root-fresh validation passed for original export commit 71bfd054da07a745863f0e1afdb08415dc7d9966; later metadata-only snapshots retain identical 820 production source files without relabeling that receipt as a replay of changed archive bytes. External deposition and final publication remain pending.",
   "references": [
     "Lean 4.33.1",
-    "Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474"
-  ]
+    "Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474",
+    "S. W. Hawking and R. Penrose (1970), The singularities of gravitational collapse and cosmology, Proceedings of the Royal Society A 314, 529–548. DOI: 10.1098/rspa.1970.0021."
+  ],
+  "access_right": "open"
 }

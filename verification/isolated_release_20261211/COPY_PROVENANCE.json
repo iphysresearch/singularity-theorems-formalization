@@ -1,0 +1,176 @@
+{
+  "originalVerifiedCommit": "71bfd054da07a745863f0e1afdb08415dc7d9966",
+  "copiedFiles": [
+    {
+      "originalPath": "release/publish_20261211/receipts/release_isolated_20261211_r1.receipt.json",
+      "exportPath": "verification/isolated_release_20261211/release_isolated_20261211_r1.receipt.json",
+      "sha256": "f4090bbbf4e5cdc0cac6d3161be484183e8284633886e383be0474ed4b26067f"
+    },
+    {
+      "originalPath": "release/publish_20261211/receipts/ISOLATED_VALIDATION_REPORT_20261211.md",
+      "exportPath": "verification/isolated_release_20261211/ISOLATED_VALIDATION_REPORT_20261211.md",
+      "sha256": "157234045c3bbac1bbaedf11b31f9b809ee83e9c45ecd1ae4612a765f141261f"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/BINDING.json",
+      "exportPath": "verification/isolated_release_20261211/run/BINDING.json",
+      "sha256": "6a375d641117e48f76a4ae7fcb7012ebdb70c711986afd9916a239daa325554b"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/RUN_CONTRACT.json",
+      "exportPath": "verification/isolated_release_20261211/run/RUN_CONTRACT.json",
+      "sha256": "95ad1e6d335b5e1d823742bcbc3f277dd94f5d0997f31397a811b966ff6b56a6"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/RUN_INFO.txt",
+      "exportPath": "verification/isolated_release_20261211/run/RUN_INFO.txt",
+      "sha256": "964d1aef39fd43949c4dae48fca53c4d01c5c43957a4dd7a5c7d291ddc7c98a9"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/STARTED",
+      "exportPath": "verification/isolated_release_20261211/run/STARTED",
+      "sha256": "fdfbb2c785cbdedd90d244dcb8565926206e77de34093985114d7d2b8f7aa55d"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/FINISHED",
+      "exportPath": "verification/isolated_release_20261211/run/FINISHED",
+      "sha256": "970b39dabe13b9a2bbc99705f1f3d549693905259b653a08bc0c7f66002bc78e"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/EXIT_CODES.txt",
+      "exportPath": "verification/isolated_release_20261211/run/EXIT_CODES.txt",
+      "sha256": "7752ef379c0ec77feecf7e1d361d7573c2da566cddb04a55c6d268a93e33d6f4"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/STEP_MANIFEST.tsv",
+      "exportPath": "verification/isolated_release_20261211/run/STEP_MANIFEST.tsv",
+      "sha256": "2789ddc8ccefc1ccce1804c7179c1429d4df3220f8a4af44c85236776f323ee3"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/RUN_VERDICT.txt",
+      "exportPath": "verification/isolated_release_20261211/run/RUN_VERDICT.txt",
+      "sha256": "0408253ffc2919001ae706243888d90e736eab45480a4574474ce9c1ffc0cbc9"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/FINAL_VERDICT.txt",
+      "exportPath": "verification/isolated_release_20261211/run/FINAL_VERDICT.txt",
+      "sha256": "b96239af419281593bc401f48b8a64239c3d16f36e7f1bf2681518d4ba7832fe"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/CONTROL_PATHS.txt",
+      "exportPath": "verification/isolated_release_20261211/run/CONTROL_PATHS.txt",
+      "sha256": "caf11dd99d5d07f757f21555add56fada96c60eb1edf14b0782fe8d6f76b8bec"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/controls_pre.sha256",
+      "exportPath": "verification/isolated_release_20261211/run/controls_pre.sha256",
+      "sha256": "4641e8271af625818252d3855c5074c74b8da1eec713fb6ae847eabf7fc07cf4"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/controls_post.sha256",
+      "exportPath": "verification/isolated_release_20261211/run/controls_post.sha256",
+      "sha256": "4641e8271af625818252d3855c5074c74b8da1eec713fb6ae847eabf7fc07cf4"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/SOURCE_PATHS.txt",
+      "exportPath": "verification/isolated_release_20261211/run/SOURCE_PATHS.txt",
+      "sha256": "e77b73f02a28d9c1043e8579c80af367143fa4686c6a8e8a9bb39362799808bc"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/ORIGINAL_SOURCE_PATHS.txt",
+      "exportPath": "verification/isolated_release_20261211/run/ORIGINAL_SOURCE_PATHS.txt",
+      "sha256": "8ee879a27bf9e65bdd815b4f2c59e36d863eafe24ea6a26c338412ebf8d3e10f"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/sources_pre.sha256",
+      "exportPath": "verification/isolated_release_20261211/run/sources_pre.sha256",
+      "sha256": "aa7193f955bd556870620fface23565327a38d260564ce064c46e42133ea940d"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/sources_end.sha256",
+      "exportPath": "verification/isolated_release_20261211/run/sources_end.sha256",
+      "sha256": "aa7193f955bd556870620fface23565327a38d260564ce064c46e42133ea940d"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/original_sources_pre.sha256",
+      "exportPath": "verification/isolated_release_20261211/run/original_sources_pre.sha256",
+      "sha256": "3277c2b7e3cdc8054138b60a7ef086c424d7ce838a75a3cec63ac8a28f2aeabe"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/original_sources_post.sha256",
+      "exportPath": "verification/isolated_release_20261211/run/original_sources_post.sha256",
+      "sha256": "3277c2b7e3cdc8054138b60a7ef086c424d7ce838a75a3cec63ac8a28f2aeabe"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/TOOLCHAIN_PRE.json",
+      "exportPath": "verification/isolated_release_20261211/run/TOOLCHAIN_PRE.json",
+      "sha256": "0fc7e1ca4a5cb8bbdcb3f82089988253f4902577983dc824e17319ffdc5efb37"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/TOOLCHAIN_POST.json",
+      "exportPath": "verification/isolated_release_20261211/run/TOOLCHAIN_POST.json",
+      "sha256": "0a89ba11d3e84eeff0674ae48e6a7c7ff7f1dccbd258fc0c9688dfc8f440fe04"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/PACKAGE_COPY.json",
+      "exportPath": "verification/isolated_release_20261211/run/PACKAGE_COPY.json",
+      "sha256": "25fcea9c84985c154d4aac43e5e8ed4d836f74957f74fd6f0aec9e457412019a"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/BUILD_FACTS.json",
+      "exportPath": "verification/isolated_release_20261211/run/BUILD_FACTS.json",
+      "sha256": "919d882d6acc6d4622802ed02139d8ceb5ef9439ce243e1cb97a5ff0c2ccec45"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/GLOBAL_AUDIT_FACTS.json",
+      "exportPath": "verification/isolated_release_20261211/run/GLOBAL_AUDIT_FACTS.json",
+      "sha256": "fcb2a0f4c4000629c7ae81a384df127213cc479eb7ca706d7d582ce842b4cc2f"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/INVENTORY_FACTS.json",
+      "exportPath": "verification/isolated_release_20261211/run/INVENTORY_FACTS.json",
+      "sha256": "de91d793a0020294f64eb89092a18262b4fb8c0e7822f7c26dfd7133fea7c734"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/INVENTORY_TOOL_SHA256",
+      "exportPath": "verification/isolated_release_20261211/run/INVENTORY_TOOL_SHA256",
+      "sha256": "78e82a38b4c2c5140ac6eeee93ccf4f532ff2014c2fa4188cfea49d00a3f2e10"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/iso_leanchecker_fresh.log",
+      "exportPath": "verification/isolated_release_20261211/run/iso_leanchecker_fresh.log",
+      "sha256": "5993c3594d8a36f0f3e297b5976b28b327306da3c2af380063f1c1dbc0867547"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/iso_lexical_scan.log",
+      "exportPath": "verification/isolated_release_20261211/run/iso_lexical_scan.log",
+      "sha256": "ec9854420d78410be8102a918be7e58995a07f6ebf7a992c0ae094440724907d"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/iso_global_audit_facts.log",
+      "exportPath": "verification/isolated_release_20261211/run/iso_global_audit_facts.log",
+      "sha256": "4f5eac1a4f3e0e2ea90b182d5d37e0f50732356d22c539d7b15c0a15d1c8612a"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1/iso_extended_root_dependencies_facts.log",
+      "exportPath": "verification/isolated_release_20261211/run/iso_extended_root_dependencies_facts.log",
+      "sha256": "26899ea3a2f72f889d5484cde083884f442bb8a6f5606c3d49a09095ce3a194c"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1.integrity.json",
+      "exportPath": "verification/isolated_release_20261211/release_isolated_20261211_r1.integrity.json",
+      "sha256": "a4448737b7a63cdb0713e8086a6a4ab709f06495d4f24b92929c1099304b097c"
+    },
+    {
+      "originalPath": "logs/release_isolated_20261211_r1.runner.sh",
+      "exportPath": "verification/isolated_release_20261211/controls/release_isolated_20261211_r1.runner.sh",
+      "sha256": "a53077be588d9e633592eb67cee9d1af07e0518582791ae13df87a9babd18fbd"
+    },
+    {
+      "originalPath": "release/publish_20261211/tools/release_isolated_verify_support.py",
+      "exportPath": "verification/isolated_release_20261211/controls/release_isolated_verify_support.py",
+      "sha256": "d01db046ec36107e7288625e0fb6cb82e103fc7e34b1782c85d61769055a137c"
+    }
+  ],
+  "scope": "Selected portable evidence; no original record rewritten; bulky raw dependency/object inventories and full build/global-audit logs remain in original exclusive run directory."
+}

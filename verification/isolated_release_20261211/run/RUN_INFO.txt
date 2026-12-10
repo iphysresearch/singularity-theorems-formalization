@@ -1,0 +1,4 @@
+run_id=20261210T172249Z-1896782-release_isolated_20261211_r1
+wrapper_pid=1896782
+release_commit=71bfd054da07a745863f0e1afdb08415dc7d9966
+isolated=/home/disk/lean-work/Prove2Me-SingularityLab/.lake/release-final-isolated-20261211_r1

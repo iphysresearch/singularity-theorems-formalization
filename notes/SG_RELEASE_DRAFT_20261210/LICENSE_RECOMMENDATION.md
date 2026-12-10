@@ -1,7 +1,7 @@
 # Confirmed license policy
 
-The user selected Apache-2.0 for project-owned Lean source, scripts, theorem manifests, and repository documentation. The release candidate is `0.1.0`; its validation remains separate from this license choice.
+Project-owned source code, scripts, manifests, verification records, repository documentation, and historical manuscript Markdown/plain-text sources are licensed under Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software candidate contains no PDF. A future PDF deposit will use a separate linked CC BY 4.0 publication/supplement record. Third-party dependencies and reference materials retain their original licenses.
 
-Author-owned Chinese and English papers and PDFs use CC BY 4.0. Third-party publications, quotations, figures, and dependency files retain their original licenses; their presence in an appendix does not change their license. The release file inventory must identify these exceptions. The software author is He Wang.
+The user selected Apache-2.0 for code/documentation and CC BY 4.0 for PDFs. A historical manuscript saved as Markdown or plain text remains Apache-2.0 documentation. No third-party paper is relicensed. The software author is He Wang.
 
-The Zenodo software record uses Apache-2.0 as its record license, with the PDF license stated in its description/notes and the file inventory. The final deposit must preserve both license texts.
+The Zenodo software record uses provider license ID `apache-2.0`, while citation files use SPDX identifier `Apache-2.0`. It contains no differently licensed PDF; a future author-owned PDF uses a separate linked CC BY 4.0 record.

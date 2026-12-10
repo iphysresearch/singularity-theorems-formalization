@@ -1,0 +1,59 @@
+{
+  "checkedAtUtc": "2026-12-10T18:45:29.308633+00:00",
+  "parentVerifiedCommit": "71bfd054da07a745863f0e1afdb08415dc7d9966",
+  "production820ByteIdentical": true,
+  "leanLakePinsByteIdentical": true,
+  "protectedOriginalInputsUnchanged": 827,
+  "originalVControlsUnchanged": [
+    "scripts/sg08r_harness.sh",
+    "scripts/sg_tidal_extended_final_support.py",
+    "notes/SG_RELEASE_DRAFT_20261210/ExtractReleaseInventory.lean",
+    "release/publish_20261211/tools/release_isolated_verify_support.py",
+    "logs/release_isolated_20261211_r1.runner.sh"
+  ],
+  "secretFindings": [],
+  "excludedArtifactFindings": [],
+  "pdfCount": 0,
+  "standardApacheFullTextMatches": true,
+  "ccByLegalTextUnchanged": true,
+  "zenodoOpenAndProviderApache2": true,
+  "cffOfficialSchemaValidation": [
+    {
+      "path": "/home/disk/lean-work/Prove2Me-SingularityLab/CITATION.cff",
+      "sha256": "95248a8ea2d7e091bff21a965e33fe6e90730f1ba0d24f79b23d77cc16b40b54",
+      "exitCode": 0,
+      "output": "Citation metadata are valid according to schema version 1.2.0."
+    },
+    {
+      "path": "/home/disk/lean-work/Prove2Me-SingularityLab/release/publish_20261211/repository/CITATION.cff",
+      "sha256": "95248a8ea2d7e091bff21a965e33fe6e90730f1ba0d24f79b23d77cc16b40b54",
+      "exitCode": 0,
+      "output": "Citation metadata are valid according to schema version 1.2.0."
+    },
+    {
+      "path": "/home/disk/lean-work/Prove2Me-SingularityLab/notes/SG_RELEASE_DRAFT_20261210/CITATION_DRAFT.cff",
+      "sha256": "95248a8ea2d7e091bff21a965e33fe6e90730f1ba0d24f79b23d77cc16b40b54",
+      "exitCode": 0,
+      "output": "Citation metadata are valid according to schema version 1.2.0."
+    }
+  ],
+  "apiCalls": 0,
+  "leanProcessesStarted": 0,
+  "VScope": "Cold build and full-root fresh receipt continues to bind original71bfd. This check validates changed metadata/hashes; it does not claim a fresh replay of new archive bytes.",
+  "status": "metadata-component-checks-pass; final commit/archive checks are separate",
+  "metadataFileSha256": {
+    ".zenodo.json": "36ac5d3c1cccf9255853af47b73fabf5bbc7038a0d2c16cc96a8558f9c1376f4",
+    "CITATION.cff": "95248a8ea2d7e091bff21a965e33fe6e90730f1ba0d24f79b23d77cc16b40b54",
+    "LICENSING.md": "b9ae1e764257293fe0e6c474b9f8cf4cb34c4f2381c7f2c44a67080c20cadded",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "LICENSES/CC-BY-4.0.txt": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+    "SOURCE_BASELINE.md": "c7527785bfaff052d91c93c09d44b26692b633a5349973c758f26b46beea64b6"
+  },
+  "licenseIdentifierConvention": {
+    "citationSPDX": "Apache-2.0",
+    "zenodoProviderVocabulary": "apache-2.0",
+    "zenodoAccessRight": "open"
+  },
+  "isolatedVReceiptSha256": "f4090bbbf4e5cdc0cac6d3161be484183e8284633886e383be0474ed4b26067f",
+  "scopeNote": "Metadata, hashes, JSON/CFF, license wording, and sensitive-pattern filters only. No new Lean verification or external publication is asserted."
+}
