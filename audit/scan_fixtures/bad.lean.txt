@@ -1,0 +1,9 @@
+/- sorry inside /- nested -/ comment is fine -/
+-- admit in a line comment is fine
+def s : String := "sorry axiom \" admit"
+axiom unusedAuditAxiom : False
+set_option /- c -/ autoImplicit true in
+theorem t : True := by sorry
+set_option relaxedAutoImplicit
+  false
+#exit

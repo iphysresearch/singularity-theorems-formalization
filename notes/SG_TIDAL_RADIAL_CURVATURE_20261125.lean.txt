@@ -1,0 +1,193 @@
+/-
+UNCOMPILED RESEARCH DRAFT. NOT IMPORTED, NOT A LEAN RECEIPT.
+Targets the actual metric/connection of RadialWarp. Root must compile and
+repair elaboration/tactics after Stage10 Connection is actually accepted.
+No axiom/sorry/provider is used; proof bodies below are candidate proofs.
+-/
+import SingularityLab.Geometry.RadialWarpConnection
+import Mathlib.LinearAlgebra.Trace
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+namespace SingularityLab.Geometry.RadialWarp
+open Set Filter Topology ContinuousLinearMap
+open Minkowski (E4)
+
+noncomputable def warpSecond (a : ℝ → ℝ) (z : E4) : ℝ :=
+  deriv (deriv a) (cosmicTime z)
+noncomputable def acceleration (a : ℝ → ℝ) (z : E4) : ℝ :=
+  warpSecond a z / warpValue a z
+noncomputable def hubbleDerivative (a : ℝ → ℝ) (z : E4) : ℝ :=
+  acceleration a z - hubble a z ^ 2
+
+/-- Scalar derivatives of the already defined actual u and q. -/
+noncomputable def du (z Z V : E4) : ℝ :=
+  angularQ z Z V - radialU z Z * radialU z V
+noncomputable def dq (z Z V W : E4) : ℝ :=
+  -2 * radialU z Z * angularQ z V W -
+    radialU z V * angularQ z Z W - radialU z W * angularQ z Z V
+
+/-- Explicit derivative of the actual coordinate expression Gam.
+The last vector term differentiates the moving radial vector X itself. -/
+noncomputable def connectionDerivative (a : ℝ → ℝ) (z Z V W : E4) : E4 :=
+  (hubbleDerivative a z * radialU z Z) •
+      (radialU z V • W + radialU z W • V) +
+  (hubble a z - 1) • (du z Z V • W + du z Z W • V) +
+  (-2 * hubbleDerivative a z * radialU z Z * radialU z V * radialU z W +
+    (1 - 2 * hubble a z) * (du z Z V * radialU z W + radialU z V * du z Z W) +
+    (warpPrime a z ^ 2 + warpValue a z * warpSecond a z) *
+      radialU z Z * angularQ z V W +
+    (1 + warpValue a z * warpPrime a z) * dq z Z V W) • z +
+  ((1 - 2 * hubble a z) * radialU z V * radialU z W +
+    (1 + warpValue a z * warpPrime a z) * angularQ z V W) • Z
+
+theorem warpPrime_hasDerivAt_line {a : ℝ → ℝ}
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) {z : E4} (hz : z ∈ domain) (Z : E4) :
+    HasDerivAt (fun s : ℝ => warpPrime a (z + s • Z))
+      (warpSecond a z * radialU z Z) 0 := by
+  have h := ((PlaneWave.differentiable_deriv_q ha)
+    (cosmicTime (z + (0 : ℝ) • Z))).hasDerivAt
+  unfold warpPrime warpSecond
+  convert h.comp 0 (cosmicTime_hasDerivAt_line hz Z) using 1 <;>
+    first | rfl | simp
+
+theorem hubble_hasDerivAt_line {a : ℝ → ℝ}
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hpos : ∀ t, 0 < a t)
+    {z : E4} (hz : z ∈ domain) (Z : E4) :
+    HasDerivAt (fun s : ℝ => hubble a (z + s • Z))
+      (hubbleDerivative a z * radialU z Z) 0 := by
+  have ha0 : warpValue a z ≠ 0 := (hpos (cosmicTime z)).ne'
+  have h := (warpPrime_hasDerivAt_line ha hz Z).div
+    (warpValue_hasDerivAt_line ha hz Z) (by simpa using ha0)
+  unfold hubble
+  convert h using 1 <;> first | rfl | (simp only [hubbleDerivative, acceleration, hubble];
+    field_simp [ha0]; ring)
+
+theorem Gam_hasDerivAt_line {a : ℝ → ℝ}
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hpos : ∀ t, 0 < a t)
+    {z : E4} (hz : z ∈ domain) (Z V W : E4) :
+    HasDerivAt (fun s : ℝ => Gam a (z + s • Z) V W)
+      (connectionDerivative a z Z V W) 0 := by
+  have hH := hubble_hasDerivAt_line ha hpos hz Z
+  have hU (Y : E4) := radialU_hasDerivAt_line hz Z Y
+  have hQ := angularQ_hasDerivAt_line hz Z V W
+  have hA := warpValue_hasDerivAt_line ha hz Z
+  have hP := warpPrime_hasDerivAt_line ha hz Z
+  have hX : HasDerivAt (fun s : ℝ => z + s • Z) Z 0 := by
+    simpa using ((hasDerivAt_id (0 : ℝ)).smul_const Z).const_add z
+  have h1 := ((hH.sub_const 1).smul
+    (((hU V).smul_const W).add ((hU W).smul_const V)))
+  have h2 := (((((hasDerivAt_const (0 : ℝ) (1 : ℝ)).sub
+    (hH.const_mul 2)).mul (hU V)).mul (hU W)).add
+    (((hasDerivAt_const (0 : ℝ) (1 : ℝ)).add (hA.mul hP)).mul hQ)).smul hX
+  convert h1.add h2 using 1 <;>
+    first | rfl | (ext i; simp [Gam, connectionDerivative, du, dq]; ring)
+
+/-- Transfer only through the actual open domain. No global Γ=Gam assertion. -/
+theorem fderiv_Γ_apply {a : ℝ → ℝ}
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hpos : ∀ t, 0 < a t)
+    {z : E4} (hz : z ∈ domain) (Z V W : E4) :
+    fderiv ℝ (metric a ha hpos).Γ z Z V W = connectionDerivative a z Z V W := by
+  have hΓ := (metric a ha hpos).differentiableAt_Γ hz
+  have hd : DifferentiableAt ℝ (fun y => (metric a ha hpos).Γ y V W) z :=
+    (hΓ.clm_apply (differentiableAt_const V)).clm_apply (differentiableAt_const W)
+  have hcont : ContinuousAt (fun s : ℝ => z + s • Z) 0 :=
+    (continuous_const.add (continuous_id.smul continuous_const)).continuousAt
+  have hU : (fun s : ℝ => z + s • Z) ⁻¹' domain ∈ 𝓝 (0 : ℝ) :=
+    hcont.preimage_mem_nhds (by simpa using isOpen_domain.mem_nhds hz)
+  have he : (fun s : ℝ => (metric a ha hpos).Γ (z + s • Z) V W)
+      =ᶠ[𝓝 (0 : ℝ)] (fun s => Gam a (z + s • Z) V W) := by
+    filter_upwards [hU] with s hs
+    exact Γ_eq ha hpos hs V W
+  have hline := (Gam_hasDerivAt_line ha hpos hz Z V W).congr_of_eventuallyEq he
+  rw [← fderiv_apply₂ hΓ V W Z]
+  exact PlaneWave.fderiv_eq_of_line hd hline
+
+/-- Compact ambient formula for the actual R(V,W)Z in the frozen convention. -/
+noncomputable def ambientRiem (a : ℝ → ℝ) (z V W Z : E4) : E4 :=
+  ((1 + warpPrime a z ^ 2) * angularQ z W Z -
+    acceleration a z * radialU z W * radialU z Z) • V -
+  ((1 + warpPrime a z ^ 2) * angularQ z V Z -
+    acceleration a z * radialU z V * radialU z Z) • W +
+  (warpValue a z * warpSecond a z - (1 + warpPrime a z ^ 2)) *
+    (radialU z V * angularQ z W Z - radialU z W * angularQ z V Z) • z
+
+/-- Two useful contractions before expanding nested ΓΓ. -/
+theorem radialU_Gam (a : ℝ → ℝ) {z : E4} (hz : z ∈ domain) (V W : E4) :
+    radialU z (Gam a z V W) = -radialU z V * radialU z W +
+      (1 + warpValue a z * warpPrime a z) * angularQ z V W := by
+  have hR : radiusSquare z ≠ 0 := ne_of_gt hz
+  simp [Gam, radialU, angularQ, edot, radiusSquare, Fin.sum_univ_four]
+  field_simp [hR]
+  ring
+
+theorem angularQ_Gam (a : ℝ → ℝ) {z : E4} (hz : z ∈ domain) (V W Z : E4) :
+    angularQ z (Gam a z V W) Z = (hubble a z - 1) *
+      (radialU z V * angularQ z W Z + radialU z W * angularQ z V Z) := by
+  have hR : radiusSquare z ≠ 0 := ne_of_gt hz
+  simp [Gam, radialU, angularQ, edot, radiusSquare, Fin.sum_univ_four]
+  field_simp [hR]
+  ring
+
+/-- Candidate finite coordinate proof. Expansion order may need tuning in Lean;
+use u/q linearity first if the completely expanded ring normal form is too large. -/
+theorem riem_eq {a : ℝ → ℝ}
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hpos : ∀ t, 0 < a t)
+    {z : E4} (hz : z ∈ domain) (V W Z : E4) :
+    (metric a ha hpos).riem z V W Z = ambientRiem a z V W Z := by
+  have hR : radiusSquare z ≠ 0 := ne_of_gt hz
+  have ha0 : warpValue a z ≠ 0 := (hpos (cosmicTime z)).ne'
+  simp only [LorentzMetric.riem, fderiv_Γ_apply ha hpos hz, Γ_eq ha hpos hz]
+  ext i
+  simp [ambientRiem, connectionDerivative, Gam, du, dq, hubbleDerivative,
+    acceleration, hubble, radialU, angularQ, edot, radiusSquare,
+    Fin.sum_univ_four, PlaneWave.line_apply]
+  field_simp [hR, ha0]
+  ring
+
+/-- Actual bounded linear forms, for the rank-one trace path. -/
+noncomputable def radialUForm (z : E4) : E4 →L[ℝ] ℝ :=
+  (radiusSquare z)⁻¹ • euclideanForm z
+noncomputable def angularRightForm (z W : E4) : E4 →L[ℝ] ℝ :=
+  (radiusSquare z)⁻¹ • euclideanForm W - radialU z W • radialUForm z
+
+theorem radialUForm_apply (z V : E4) : radialUForm z V = radialU z V := by
+  simp [radialUForm, euclideanForm_apply, radialU, div_eq_mul_inv, mul_comm]
+theorem angularRightForm_apply (z W V : E4) :
+    angularRightForm z W V = angularQ z V W := by
+  simp [angularRightForm, radialUForm_apply, euclideanForm_apply, angularQ,
+    edot_symm W V, div_eq_mul_inv]
+  ring
+
+noncomputable def ricciOpFormula (a : ℝ → ℝ) (z W Z : E4) : E4 →ₗ[ℝ] E4 :=
+  ((1 + warpPrime a z ^ 2) * angularQ z W Z -
+    acceleration a z * radialU z W * radialU z Z) • LinearMap.id -
+  (((1 + warpPrime a z ^ 2) • (angularRightForm z Z).toLinearMap -
+    (acceleration a z * radialU z Z) • (radialUForm z).toLinearMap).smulRight W) +
+  (warpValue a z * warpSecond a z - (1 + warpPrime a z ^ 2)) •
+    ((angularQ z W Z • (radialUForm z).toLinearMap -
+      radialU z W • (angularRightForm z Z).toLinearMap).smulRight z)
+
+theorem riemOp_eq {a : ℝ → ℝ}
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hpos : ∀ t, 0 < a t)
+    {z : E4} (hz : z ∈ domain) (W Z : E4) :
+    (metric a ha hpos).riemOp z W Z = ricciOpFormula a z W Z := by
+  ext V i
+  simp [LorentzMetric.riemOp_apply, riem_eq ha hpos hz, ricciOpFormula,
+    ambientRiem, radialUForm_apply, angularRightForm_apply, LinearMap.smulRight_apply]
+  ring
+
+/-- Full actual Ricci contraction; no signature weights and no supplied Ricci. -/
+theorem ricci_eq {a : ℝ → ℝ}
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hpos : ∀ t, 0 < a t)
+    {z : E4} (hz : z ∈ domain) (W Z : E4) :
+    (metric a ha hpos).ricci z W Z =
+      (warpValue a z * warpSecond a z + 2 * (1 + warpPrime a z ^ 2)) * angularQ z W Z -
+        3 * acceleration a z * radialU z W * radialU z Z := by
+  rw [LorentzMetric.ricci, riemOp_eq ha hpos hz]
+  simp [ricciOpFormula, map_add, map_sub, map_smul, LinearMap.trace_id,
+    Minkowski.finrank_E4, LinearMap.trace_smulRight,
+    radialUForm_apply, angularRightForm_apply, radialU_self hz, angularQ_radial hz]
+  ring
+
+end SingularityLab.Geometry.RadialWarp

@@ -1,0 +1,125 @@
+import SingularityLab.Geometry.RadialWarpTimelikeFrame
+import SingularityLab.Geometry.RadialWarpQuadraticRicciAll
+
+/-!
+NOTCOMPILED, 2026-11-25. Candidate RadialWarpTimelikeScreenTidal.
+Actual paired curvature of the first two fields of the actual full3 frame.
+No invariant-screen-plane or receiving-curvature hypothesis is imposed on Tube.
+-/
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+namespace SingularityLab.Geometry.RadialWarp
+open Set Filter Topology
+open Minkowski (E4)
+
+noncomputable def circleBareScreenTidal (a : ℝ → ℝ) (t α β : ℝ) : ℝ :=
+  (1 + deriv a t ^ 2) * β ^ 2 - (deriv (deriv a) t / a t) * α ^ 2
+
+noncomputable def circleScreenTidalFormula (a : ℝ → ℝ)
+    (Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ) (t α β : ℝ) : Matrix (Fin 2) (Fin 2) ℝ :=
+  fun i j => circleBareScreenTidal a t α β * (if i = j then 1 else 0) +
+    (1 / 2 : ℝ) * ((Q t i j + Q t j i) * ((Real.sqrt 2)⁻¹ * (α + a t * β)) ^ 2 +
+      (L t i j + L t j i) * ((Real.sqrt 2)⁻¹ * (α - a t * β)) ^ 2)
+
+theorem nullPointScreen_riem_circleVector (a : ℝ → ℝ) (ha : ContDiff ℝ (⊤ : ℕ∞) a)
+    (hp : ∀ t, 0 < a t) (t θ α β : ℝ) (i : Fin 2) :
+    (metric a ha hp).riem (nullCirclePoint t θ) (nullPointScreen a t i)
+      (nullCircleVector t θ α β) (nullCircleVector t θ α β) =
+      circleBareScreenTidal a t α β • nullPointScreen a t i := by
+  rw [riem_eq ha hp (nullCirclePoint_mem_domain t θ)]
+  simp only [ambientRiem, nullPointScreen_u, nullPointScreen_q_circleVector,
+    nullCircleVector_radialU, nullCircleVector_angularQ, zero_mul, mul_zero,
+    sub_zero, zero_smul, add_zero, warpPrime, acceleration, warpSecond,
+    warpValue, nullCirclePoint_cosmicTime]
+  ext j
+  simp only [circleBareScreenTidal, Pi.smul_apply, smul_eq_mul]
+  ring
+
+-- A mixed screen pairing of the actual Rm difference, not a plane-invariance assertion.
+theorem quadraticMetric_Rm_screen_cross {a : ℝ → ℝ}
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hp : ∀ t, 0 < a t)
+    {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+    (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j))
+    (N : LorentzMetric E4) (t θ : ℝ) (hN : nullCirclePoint t θ ∈ N.U)
+    (hform : N.g =ᶠ[𝓝 (nullCirclePoint t θ)] quadraticMetricField a Q L)
+    (v : E4) (i j : Fin 2) :
+    N.Rm (nullCirclePoint t θ) (nullPointScreen a t j) v v (nullPointScreen a t i) -
+      (metric a ha hp).Rm (nullCirclePoint t θ) (nullPointScreen a t j) v v
+        (nullPointScreen a t i) =
+      (1 / 2 : ℝ) * ((Q t i j + Q t j i) * (doubleNullPlus a (nullCirclePoint t θ) v) ^ 2 +
+        (L t i j + L t j i) * (doubleNullMinus a (nullCirclePoint t θ) v) ^ 2) := by
+  rw [quadraticMetric_Rm_vv ha hp hQ hL N t θ hN hform]
+  simp only [doubleNullPlus_nullPointScreen, doubleNullMinus_nullPointScreen,
+    zero_mul, mul_zero, neg_zero, zero_add, add_zero, sub_zero]
+  rw [quadraticHessianAt_screen ha hQ t θ (hp t).ne',
+    quadraticHessianAt_screen ha hL t θ (hp t).ne']
+  ring
+
+end SingularityLab.Geometry.RadialWarp
+
+namespace SingularityLab.Geometry.RadialWarp.Tube
+open Set Filter Topology
+open Minkowski (E4)
+variable {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hp : ∀ t, 0 < a t)
+variable {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+  (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+  (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j))
+
+theorem metric_screen_circleVector (t θ α β : ℝ) (i j : Fin 2) :
+    (metric a ha hp Q L hQ hL).g (nullCirclePoint t θ) (nullPointScreen a t i)
+      ((metric a ha hp Q L hQ hL).riem (nullCirclePoint t θ) (nullPointScreen a t j)
+        (nullCircleVector t θ α β) (nullCircleVector t θ α β)) =
+      circleScreenTidalFormula a Q L t α β i j := by
+  have hdelta := quadraticMetric_Rm_screen_cross ha hp hQ hL
+    (metric a ha hp Q L hQ hL) t θ (nullCirclePoint_mem_domain t θ)
+    (metric_axis_germ ha hp hQ hL t θ) (nullCircleVector t θ α β) i j
+  have hbase : (RadialWarp.metric a ha hp).Rm (nullCirclePoint t θ)
+      (nullPointScreen a t j) (nullCircleVector t θ α β) (nullCircleVector t θ α β)
+      (nullPointScreen a t i) = circleBareScreenTidal a t α β * (if i = j then 1 else 0) := by
+    unfold LorentzMetric.Rm
+    rw [nullPointScreen_riem_circleVector]
+    change g a (nullCirclePoint t θ)
+      (circleBareScreenTidal a t α β • nullPointScreen a t j) (nullPointScreen a t i) = _
+    simp only [map_smul, _root_.smul_apply, smul_eq_mul]
+    rw [nullPointScreen_g a t θ (hp t).ne' j i]
+    by_cases hij : i = j
+    · subst j
+      simp
+    · simp [hij, Ne.symm hij]
+  have htop : (metric a ha hp Q L hQ hL).g (nullCirclePoint t θ) (nullPointScreen a t i)
+      ((metric a ha hp Q L hQ hL).riem (nullCirclePoint t θ) (nullPointScreen a t j)
+        (nullCircleVector t θ α β) (nullCircleVector t θ α β)) =
+      (metric a ha hp Q L hQ hL).Rm (nullCirclePoint t θ) (nullPointScreen a t j)
+        (nullCircleVector t θ α β) (nullCircleVector t θ α β) (nullPointScreen a t i) :=
+    (metric a ha hp Q L hQ hL).symm (nullCirclePoint_mem_domain t θ) _ _
+  rw [doubleNullPlus_nullCircleVector, doubleNullMinus_nullCircleVector] at hdelta
+  rw [htop]
+  unfold circleScreenTidalFormula
+  linear_combination hdelta + hbase
+
+-- This selects entries of the genuine 3×3 tidalA; no separate 2-plane Riem is defined.
+theorem completeTimelikeCircle_tidalA_first_two
+    (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2) (p s : ℝ) (i j : Fin 2) :
+    (spacetime ha (nullWarpPositive hlower) hQ hL).tidalA
+      (completeTimelikeCircle ha hlower hupper p hQ hL)
+      (timelikeCircleFrame a p ha hlower hupper) s i.castSucc j.castSucc =
+      circleScreenTidalFormula a Q L (timelikeTime a p ha hlower hupper s)
+        (timelikeTimeSpeed a p ha hlower hupper s)
+        (timelikeAngleSpeed a p ha hlower hupper s) i j := by
+  simp only [LorentzSpacetime.tidalA, LorentzSpacetime.gA, LorentzSpacetime.riemA,
+    spacetime, OpenMetric.spacetime_met, OpenMetric.chartAt_apply, completeTimelikeCircle_val,
+    completeTimelikeCircle_vel, timelikeCircleFrame_first_two]
+  exact metric_screen_circleVector ha (nullWarpPositive hlower) hQ hL _ _ _ _ i j
+
+theorem c2_completeTimelikeCircle_tidalA_first_two
+    (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2) (p s : ℝ) (i j : Fin 2) :
+    (spacetime ha (nullWarpPositive hlower) hQ hL).toC2.tidalA
+      (completeTimelikeCircle ha hlower hupper p hQ hL)
+      (timelikeCircleFrame a p ha hlower hupper) s i.castSucc j.castSucc =
+      circleScreenTidalFormula a Q L (timelikeTime a p ha hlower hupper s)
+        (timelikeTimeSpeed a p ha hlower hupper s)
+        (timelikeAngleSpeed a p ha hlower hupper s) i j :=
+  completeTimelikeCircle_tidalA_first_two ha hQ hL hlower hupper p s i j
+
+end SingularityLab.Geometry.RadialWarp.Tube

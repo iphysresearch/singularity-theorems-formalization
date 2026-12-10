@@ -1,0 +1,22 @@
+name = "SingularityLab"
+version = "0.1.0"
+keywords = []
+
+defaultTargets = ["SingularityLab"]
+
+# Package options are top-level keys (the Lake shipped with Lean v4.33.1, `Lake 5.0.0-src+819816b`,
+# does not read a `[package]` table).
+# `leanOptions` reaches `lake build` and the language server.
+leanOptions = { autoImplicit = false }
+moreLeanArgs = ["-DautoImplicit=false"]
+moreServerArgs = ["-DautoImplicit=false"]
+
+[[lean_lib]]
+name = "SingularityLab"
+
+# Dependency lock: identical full revision to Atlas main line
+# (/home/disk/lean-work/Prove2Me-AtlasV and /home/disk/lean-work/Prove2Me-Kerr, read-only checked 2026-10-28).
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"

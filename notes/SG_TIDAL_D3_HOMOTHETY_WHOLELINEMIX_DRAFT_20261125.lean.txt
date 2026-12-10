@@ -1,0 +1,164 @@
+-- D3 notes-only complete proof attempts, NOT COMPILED.
+-- Intended module: SingularityLab.Geometry.SpacetimeHomothetyWholeLineMix.
+-- This proof uses each old scalar OR matrix branch separately. It does not
+-- assert that the chosen G2 radius has a stronger all-matrix certificate.
+import SingularityLab.Geometry.SpacetimeHomothetyAlong
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+noncomputable section
+namespace SingularityLab.Geometry.LorentzSpacetime
+open Set Filter Topology ContinuousLinearMap Matrix MatrixODE G3WholeLine
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
+variable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]
+  [ChartedSpace E X]
+  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]
+  [Fact (Module.finrank ℝ E=4)]
+variable (S : LorentzSpacetime E X) {λ : ℝ} (hλ : 0<λ)
+
+/-- Only the two actual fields are transferred from the old unit curve.
+The full THREE-normal frame on the new unit curve is reconstructed downstream
+by complete_unit_timelike_preserving_two, with its actual parallel-IVP proof. -/
+theorem homothety_square_twoScreen_of_timelikeFrame
+    {γ : ℝ → X} {f : Fin 3 → ℝ → E}
+    (hF : S.toC2.IsTimelikeFrameAlong (fun t => γ (λ*t)) f univ) :
+    ∃ e : Fin 2 → ℝ → E,
+      (∀ i,(S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2.
+        IsParallelAlong γ (e i) univ) ∧
+      (∀ i,(S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2.
+        gA γ (vel γ) (e i) 0=0) ∧
+      (∀ i j,(S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2.
+        gA γ (e i) (e j) 0=if i=j then 1 else 0) ∧
+      (S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2.tidalA
+        (fun s => γ (λ*s+0)) (fun i s => e i (λ*s+0)) =
+        timelikeScreenTwoTidal S.toC2 (fun t => γ (λ*t)) f := by
+  let e : Fin 2 → ℝ → E := fun i s => λ⁻¹ • f i.castSucc (λ⁻¹*s)
+  have hback : (fun s => (fun t => γ (λ*t)) (λ⁻¹*s+0))=γ := by
+    funext s
+    congr 1
+    field_simp [hλ.ne']
+  have hpar : ∀ i,S.toC2.IsParallelAlong γ (e i) univ := by
+    intro i
+    have hh := (hF.parallel i.castSucc).comp_affine' hF.geod λ⁻¹ 0
+    rw [hback] at hh
+    have hs := hh.smul λ⁻¹
+    simpa only [preimage_univ,add_zero,e] using hs
+  refine ⟨e,?_,?_,?_,?_⟩
+  · intro i
+    exact (homothety_c2ParallelAlong_iff S (sq_pos_of_pos hλ) (inv_pos.mpr hλ)
+      γ (e i) univ).mpr (hpar i)
+  · intro i
+    have hh := hF.perp 0 (mem_univ 0) i.castSucc
+    have hp : S.toC2.gA γ (vel γ) (fun s => f i.castSucc s) 0=0 := by
+      simp only [LorentzSpacetimeC2.gA,LorentzSpacetimeC2.vel_comp_affine_local,
+        mul_zero,zero_add,map_smul,smul_apply,smul_eq_mul] at hh ⊢
+      exact (mul_eq_zero.mp hh).resolve_left hλ.ne'
+    rw [homothety_c2gA]
+    simp only [LorentzSpacetimeC2.gA,e,mul_zero,map_smul,smul_apply,smul_eq_mul]
+    have hp' := hp
+    simp only [LorentzSpacetimeC2.gA] at hp'
+    rw [hp']
+    ring
+  · intro i j
+    have hh := hF.orthonormal 0 (mem_univ 0) i.castSucc j.castSucc
+    rw [homothety_c2gA]
+    simp only [LorentzSpacetimeC2.gA,e,mul_zero,map_smul,smul_apply,smul_eq_mul]
+    simp only [LorentzSpacetimeC2.gA,mul_zero] at hh
+    rw [hh]
+    simp only [Fin.castSucc_inj]
+    split_ifs <;> field_simp [hλ.ne']
+  · have he : (fun i s => e i (λ*s+0))=
+        (fun i s => λ⁻¹ • f i.castSucc s) := by
+      funext i s
+      dsimp [e]
+      congr 2
+      field_simp [hλ.ne']
+    rw [he]
+    have hh := funext (homothety_square_tidalA S hλ
+      (fun t => γ (λ*t)) (fun i : Fin 2 => f i.castSucc))
+    simpa only [add_zero,timelikeScreenTwoTidal,Matrix.of_apply,
+      LorentzSpacetimeC2.tidalA] using hh
+
+theorem homothety_square_NegSixTimelike {γ : ℝ → X} {χ : ℝ → ℝ} {ω : ℝ}
+    (hG : (S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2.
+      IsSpacetimeGeodesic γ univ)
+    (hunit : (S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2.
+      gA γ (vel γ) (vel γ) 0 = -1)
+    (hN : NegSixTimelike S.toC2 χ ω (fun t => γ (λ*t))) :
+    NegSixTimelike
+      (S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2 χ ω γ := by
+  obtain ⟨f,a,b,hF,hab,v,hv⟩ := hN
+  obtain ⟨e,hpar,hperp,hee,hK⟩ := homothety_square_twoScreen_of_timelikeFrame S hλ hF
+  have hhat : v ⬝ᵥ (tidalSixMatrix
+      ((S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2.tidalA
+        (fun s => γ (λ*s+0)) (fun i s => e i (λ*s+0))) χ a b ω *ᵥ v)<0 := by
+    rw [hK]
+    exact hv
+  exact G2FrameCompletion.original_unit_timelike_NegSix_of_normalized_two
+    hG hunit hpar hperp hee χ hλ hab ω v hhat
+
+/-- The parameter is fixed before ALL actual test curves. No compactness,
+tail interchange, sample-line approximation or stronger matrix-only N occurs. -/
+theorem homothety_square_WholeLineMix {χ : ℝ → ℝ} {ω : ℝ}
+    (hmix : WholeLineMix S.toC2 χ ω) :
+    WholeLineMix
+      (S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2 χ ω := by
+  constructor
+  · intro γ hG hT hunit
+    let γ₀ : ℝ → X := fun t => γ (λ*t)
+    have hGold : S.toC2.IsSpacetimeGeodesic γ univ :=
+      (homothety_c2Geodesic_iff S (sq_pos_of_pos hλ) (inv_pos.mpr hλ) γ univ).mp hG
+    have hG₀ : S.toC2.IsSpacetimeGeodesic γ₀ univ := by
+      simpa only [γ₀,add_zero,preimage_univ] using hGold.comp_affine' hλ.ne' 0
+    have hT₀ : ∀ t,S.toC2.C2TimelikeAt (γ₀ t) (vel γ₀ t) := by
+      intro t
+      have ht := (homothety_c2TimelikeAt_iff S (sq_pos_of_pos hλ) (inv_pos.mpr hλ)
+        (γ (λ*t)) (vel γ (λ*t))).mp (hT (λ*t))
+      change S.TCone (γ (λ*t)) (vel γ (λ*t)) at ht
+      change S.TCone (γ₀ t) (vel γ₀ t)
+      simpa only [γ₀,LorentzSpacetimeC2.vel_comp_affine_local,add_zero] using
+        (LorentzSpacetime.TCone.smul S hλ ht)
+    have hunit₀ : ∀ t,S.toC2.gA γ₀ (vel γ₀) (vel γ₀) t=-1 := by
+      intro t
+      have hh := hunit (λ*t)
+      rw [homothety_c2gA] at hh
+      simpa only [γ₀,LorentzSpacetimeC2.gA,LorentzSpacetimeC2.vel_comp_affine_local,
+        add_zero,map_smul,smul_apply,smul_eq_mul,pow_two,mul_assoc] using hh
+    rcases hmix.1 γ₀ hG₀ hT₀ hunit₀ with hav | hN
+    · left
+      have hback : (fun s => γ₀ (λ⁻¹*s+0))=γ := by
+        funext s
+        dsimp [γ₀]
+        congr 1
+        field_simp [hλ.ne']
+      have hrho : (S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2.ricA γ =
+          (fun s => (λ⁻¹)^2*S.toC2.ricA γ₀ (λ⁻¹*s+0)) := by
+        funext s
+        rw [homothety_c2ricA]
+        have hh := S.toC2.ricA_comp_affine γ₀ λ⁻¹ 0 s
+        rw [hback] at hh
+        exact hh
+      rw [hrho]
+      exact hav.comp_affine (inv_ne_zero hλ.ne') 0
+    · right
+      exact homothety_square_NegSixTimelike S hλ hG (hunit 0) hN
+  · intro γ hG hC hnull
+    have hGold : S.toC2.IsSpacetimeGeodesic γ univ :=
+      (homothety_c2Geodesic_iff S (sq_pos_of_pos hλ) (inv_pos.mpr hλ) γ univ).mp hG
+    have hCold : ∀ t,S.toC2.C2ConeAt (γ t) (vel γ t) := fun t =>
+      (homothety_c2ConeAt_iff S (sq_pos_of_pos hλ) (inv_pos.mpr hλ) (γ t) (vel γ t)).mp (hC t)
+    have hnullold : ∀ t,S.toC2.gA γ (vel γ) (vel γ) t=0 := by
+      intro t
+      have hh := hnull t
+      rw [homothety_c2gA] at hh
+      exact (mul_eq_zero.mp hh).resolve_left (sq_pos_of_pos hλ).ne'
+    rcases hmix.2 γ hGold hCold hnullold with hav | hN
+    · left
+      have he : (S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2.ricA γ =
+          S.toC2.ricA γ := funext (homothety_c2ricA S (sq_pos_of_pos hλ) (inv_pos.mpr hλ) γ)
+      rw [he]
+      exact hav
+    · right
+      exact homothety_square_NegSixNull S hλ hN
+
+end SingularityLab.Geometry.LorentzSpacetime

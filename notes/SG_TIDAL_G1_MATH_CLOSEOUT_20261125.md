@@ -1,0 +1,13 @@
+# G1 数学链阶段回执（2026-11-25）
+
+**MATHEMATICAL_CHAIN_COVERED_PENDING_COMBINED_FINAL_V。** 原ABV COMPLETE保持。新总goal仍ACTIVE：G2/G3与新最终V OPEN，未执行最终隔离干净构建/全依赖fresh，不将旧ABV fresh借作新验证。
+
+逐项原G1义务→公开Lean全名/实际类型的独立映射见 `logs/tidal_g1g3_stage34_independent_snapshot_20261125.json`，SHA `bc2d05d3a971f984a331b44744fc1b1ed9084dbc466c7a9f1d6255bef6917b49`；复核报告 `logs/tidal_g1g3_stage34_independent_review_20261125.md` SHA `59a9b56096e099e7f8461f7fc6f961039628eef065f256c84165780cd6ca1d33`。当期累计1494实际type/axiom清单 `logs/tidal_stage34_public_declarations_20261125.json` SHA `8690e2c3a5bc4157c0bcadbc2f89d6750833403697987f83b5a141de7a49644f`。两个旧SG核心point_source/tidal_null使用实际源码签名/SHA及根传递调用另列，未冒称1494打印清单包含它们。
+
+数学覆盖：实际4维C²仿射null曲线/quotient screen、实际Riemann→symmetricK/trK=Ric与Jacobi符号；预定cutoff+三谐波六积分矩阵及实际index/quadratic、负矩阵→真实非切向Jacobi/共轭；实际完整平面波中心线的finite-pulse L1负Ric、全部parallel-unit固定方向×全部smooth compact f的Q非负、具体预定六空间负c与实际conj；periodic平均−3/80/finitecutoff负界及平行null nongeneric；实际屏幕代表/parallel frame/任意非零affine参数/时间反射一致性。具体plane-wave三性质在同一S/同线，nongeneric意味着它不能充G2。
+
+仿射完整链由Stage32真实最大域、Stage33实际covDA/parallel/fullframe/K/Ric/时间方向和Stage34真实原积分signed/positive scaling、χ反射/wholeprime/R=Hω⊗I2/负尺度window翻序与|α| congruence、actual-D新共轭消费者组成。Stage34另有Good实际同NL的reflection max/future/negativeM/actualconj无外provider证书及另一合法fullframe消费者，未推出全局N或端点。
+
+原G1没有要求更完整的bundle拓扑包装；该项未证明亦不伪称已证明。任意退化χ/ω不保证试探空间总为6维；指定实例真实rank6已证。periodic profile不冒L1，L1只用于finitepulse实际曲线。全部其他条件、hypothesis及Lean命令/退出码见Stage1–34记录，当前Stage34 final三run真rc0/integrityPASS，999项manifest `5e71cab7331abaffe96fd48abf399d2ef1cfc868ba2b00dd3ffc6fe1871594a3`，1494公理仅propext/Classical.choice/Quot.sound，207only-root消费者通过。源码提交点由同阶段checkpoint/post readback绑定。
+
+后续：冻结已覆盖G1源码与公共API，推进G2实际同S两族/连通/ALL N、G3旧蕴含及三支对偶有限未取到端点；全数学闭合后同一最终源码提交新isolated clean/fullfresh/import/传递依赖/公理审计。Borde原文仍UNKNOWN，r5公开archive也失败，不借二手量词闭合文献表。

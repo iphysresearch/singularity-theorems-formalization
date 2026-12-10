@@ -1,0 +1,52 @@
+import SingularityLab
+
+set_option autoImplicit false
+
+open SingularityLab.Geometry SingularityLab.Geometry.LorentzSpacetimeC2
+
+#check c2ExpansionTrace_congruence
+#check LorentzMetricC2.surfaceExpansionRead_transform
+#check LorentzMetricC2.surfaceGramRead_standard_nondegenerate_of_positive
+#check SG32Spec.surfaceExpansionRead_standard_eq_nullExpansion
+#check LorentzSpacetimeC2.surfaceExpansionRead_transport_same_carrier
+#check c2DirectionSphereTotalSpace_t2Space
+#check C2EmbeddedFutureTrappedSurface.exists_finite_regular_normal_cover
+#check C2EmbeddedFutureTrappedSurface.continuous_fixedScaleExpansion
+#check C2EmbeddedFutureTrappedSurface.exists_uniform_fixedScaleExpansion_margin
+#check C2EmbeddedFutureTrappedSurface.uniform_fixedScale_focal_or_finite_end
+#check C2EmbeddedFutureTrappedSurface.uniform_fixedScale_focal_of_complete
+#check BounceWindow.integralClockHomeo_symm_hasDerivAt
+#check BounceWindow.circleCoordAcceleration_eq_neg_Γ
+#check BounceWindow.completeFamilies_same_spacetime
+#check BounceWindow.completeTimelikeCircle_ricci_zero
+#check LorentzMetric.generic_of_causal_ricci_ne_zero
+#check BounceWindow.energyMomentumSquared_const
+#check BounceWindow.ricci_energyMomentum_eq
+#check BounceWindow.exists_genericAt_of_causal_geodesic
+#check BounceWindow.spacetime_causalGeneric
+#check BounceWindow.rTL_density_lower
+#check BounceWindow.momentum_coefficient_pos
+#check BounceWindow.hasDerivAt_rational_compensator
+
+-- These proved components coexist on the same actual smooth connected spacetime.
+-- Trapping, universal TL averages, H/New and the general goal witness remain open.
+example : P07PlusSpec.P07PlusNonemptyTimelike BounceWindow.spacetime ∧
+    P07PlusSpec.P07PlusNonemptyNull BounceWindow.spacetime ∧
+    BounceWindow.spacetime.IsChronological ∧ BounceWindow.spacetime.CausalGeneric ∧
+    P07PlusSpec.P07PlusNegativeRicciOnTestLine BounceWindow.spacetime :=
+  ⟨BounceWindow.completeTimelikeFamily_nonempty, BounceWindow.completeNullFamily_nonempty,
+    BounceWindow.spacetime_isChronological, BounceWindow.spacetime_causalGeneric,
+    BounceWindow.negativeRicciOnCompleteTimelikeTest⟩
+
+#print axioms LorentzMetricC2.surfaceExpansionRead_transform
+#print axioms LorentzSpacetimeC2.surfaceExpansionRead_transport_same_carrier
+#print axioms C2EmbeddedFutureTrappedSurface.continuous_fixedScaleExpansion
+#print axioms C2EmbeddedFutureTrappedSurface.exists_uniform_fixedScaleExpansion_margin
+#print axioms C2EmbeddedFutureTrappedSurface.uniform_fixedScale_focal_or_finite_end
+#print axioms C2EmbeddedFutureTrappedSurface.uniform_fixedScale_focal_of_complete
+#print axioms BounceWindow.integralClockHomeo_symm_hasDerivAt
+#print axioms BounceWindow.completeFamilies_same_spacetime
+#print axioms BounceWindow.completeTimelikeCircle_ricci_zero
+#print axioms BounceWindow.spacetime_causalGeneric
+#print axioms BounceWindow.rTL_density_lower
+#print axioms BounceWindow.hasDerivAt_rational_compensator

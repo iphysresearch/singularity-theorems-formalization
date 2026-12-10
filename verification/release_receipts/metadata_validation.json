@@ -1,0 +1,45 @@
+{
+  "status": "pass",
+  "validated_at_utc": "2026-12-10T17:01:22.756993+00:00",
+  "source_head": "071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7",
+  "scope": "CFF schema and metadata consistency only; not a Lean/source release verification, public-upload receipt, repository-existence check, DOI allocation, or Zenodo deposition/API-schema validation.",
+  "official_schema": {
+    "url": "https://raw.githubusercontent.com/citation-file-format/citation-file-format/1.2.0/schema.json",
+    "id": "https://citation-file-format.github.io/1.2.0/schema.json",
+    "sha256": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b",
+    "draft": "http://json-schema.org/draft-07/schema",
+    "schema_self_validation": "pass",
+    "document_errors": [],
+    "format_checker": true
+  },
+  "cffconvert": {
+    "version": "2.0.0",
+    "exit_code": 0,
+    "output": "Citation metadata are valid according to schema version 1.2.0.",
+    "bundled_schema_sha256": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b"
+  },
+  "isolated_environment": {
+    "directory": "/tmp/sg-cff-validation-iicq6zv2",
+    "method": "Downloaded pip.pyz and installed cffconvert and dependencies into a temporary --target directory; PYTHONPATH supplied only to validation subprocesses. No project or system Python environment packages were installed.",
+    "python_version": "Python 3.10.12",
+    "jsonschema_version": "3.2.0",
+    "yaml_version": "0.19.1"
+  },
+  "metadata_consistency_checks": {
+    "title_matches": true,
+    "version_matches": true,
+    "author_matches": true,
+    "orcid_matches": true,
+    "license_matches": true,
+    "target_repository_matches": true,
+    "no_unrelated_arxiv": true,
+    "no_community_or_contributor_role": true
+  },
+  "file_sha256": {
+    "notes/SG_RELEASE_DRAFT_20261210/CITATION_DRAFT.cff": "95248a8ea2d7e091bff21a965e33fe6e90730f1ba0d24f79b23d77cc16b40b54",
+    "notes/SG_RELEASE_DRAFT_20261210/ZENODO_METADATA_DRAFT.json": "199507afbdedcc34436e407602503d3c8225ddd6c8b14735a348b81d3ad3b212",
+    "notes/SG_RELEASE_DRAFT_20261210/CINF_PUBLIC_DESCRIPTION.md": "ade43a2ce240db30915ec59e2973db0d08654ee41aeb545c589d9886fd1eec12",
+    "notes/SG_RELEASE_DRAFT_20261210/C2_PUBLIC_DESCRIPTION.md": "2ec5d6cd2ea022db3e885649135da58388ce1e77b9c46c96fb92e22a3cec38a9"
+  },
+  "publication_state": "unpublished release candidate 0.1.0; draft publication date is 2026-12-11 and must be set to actual publication date"
+}

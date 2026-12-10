@@ -1,0 +1,2708 @@
+{
+  "project": "CINF",
+  "sourceCommit": "071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7",
+  "entries": [
+    "SingularityLab.Scalar.BudgetFocusing",
+    "SingularityLab.Scalar.ClassicalLimit",
+    "SingularityLab.Scalar.Example",
+    "SingularityLab.Scalar.ThetaBridge",
+    "SingularityLab.Geometry.Spacetime",
+    "SingularityLab.Geometry.GeodesicFlow",
+    "SingularityLab.Geometry.Jacobi",
+    "SingularityLab.Geometry.Frame",
+    "SingularityLab.Geometry.SG31Conj",
+    "SingularityLab.Geometry.SG31Budget",
+    "SingularityLab.Geometry.NullFocal",
+    "SingularityLab.Geometry.HyperFocal",
+    "SingularityLab.Geometry.LengthVariation",
+    "SingularityLab.Geometry.Minkowski",
+    "SingularityLab.Geometry.ClassicalHP",
+    "SingularityLab.Geometry.AverageHP",
+    "SingularityLab.Geometry.HalfLineHP",
+    "SingularityLab.Geometry.SurfaceBudgetHP",
+    "SingularityLab.Geometry.P07PlusGoalWitness",
+    "SingularityLab.Geometry.BounceWindowGoalWitness"
+  ],
+  "projectModules": [
+    {
+      "module": "SingularityLab.Analysis.C1Flow",
+      "path": "SingularityLab/Analysis/C1Flow.lean",
+      "sha256": "f08c0614baa40572d0a7ca6ae438f9c487cde61e4a6e8fc2b0045e3e73697f3b",
+      "bytes": 17027
+    },
+    {
+      "module": "SingularityLab.Analysis.C1FlowGronwall",
+      "path": "SingularityLab/Analysis/C1FlowGronwall.lean",
+      "sha256": "69659356f544b8e2cfe4669bf08ec8e5e1704f19a11c7acf2a0e0a240b8fc06b",
+      "bytes": 4560
+    },
+    {
+      "module": "SingularityLab.Analysis.C1FlowLocal",
+      "path": "SingularityLab/Analysis/C1FlowLocal.lean",
+      "sha256": "d69d2c109a83372ee1098c1ef947f4862ed157c608fd76974a373799897a183f",
+      "bytes": 6824
+    },
+    {
+      "module": "SingularityLab.Analysis.C1FlowVar",
+      "path": "SingularityLab/Analysis/C1FlowVar.lean",
+      "sha256": "3fd103033239b6a45fd6dea7e9cdf206821646ffadfd4404baeead0ff9932427",
+      "bytes": 14606
+    },
+    {
+      "module": "SingularityLab.Analysis.FlowSmooth",
+      "path": "SingularityLab/Analysis/FlowSmooth.lean",
+      "sha256": "71387bb27f4c2d4b72bf278cbeb215794d911c27b22161c36456abb6dc89fd8b",
+      "bytes": 24622
+    },
+    {
+      "module": "SingularityLab.Analysis.LinearODE",
+      "path": "SingularityLab/Analysis/LinearODE.lean",
+      "sha256": "eafe8041096792fe41e40120d1e891f6665e61383a83a3d8b22d6e0c79641efa",
+      "bytes": 10793
+    },
+    {
+      "module": "SingularityLab.Analysis.Nemytskii",
+      "path": "SingularityLab/Analysis/Nemytskii.lean",
+      "sha256": "7b43a52ae9924c08021a2e4066b313cabcf56ee54e2d170f06607b237c80c34e",
+      "bytes": 7862
+    },
+    {
+      "module": "SingularityLab.Analysis.ParamIntegral",
+      "path": "SingularityLab/Analysis/ParamIntegral.lean",
+      "sha256": "ab68a2f00b6c6a0e8c2049e09106de9e4daa4c2d438edd46be24954d1393bc6e",
+      "bytes": 7904
+    },
+    {
+      "module": "SingularityLab.Analysis.ParamIntegralS",
+      "path": "SingularityLab/Analysis/ParamIntegralS.lean",
+      "sha256": "0fb121a47a061ccd8cd6094ae3d46c51d3df8213cc7acda0ba2821d89a01d8f6",
+      "bytes": 2864
+    },
+    {
+      "module": "SingularityLab.Analysis.Partial",
+      "path": "SingularityLab/Analysis/Partial.lean",
+      "sha256": "d986d0307c58fba5d8d7a0f7de634d94284bb455b3acf533873875519bcb93cf",
+      "bytes": 4452
+    },
+    {
+      "module": "SingularityLab.Geometry.Along",
+      "path": "SingularityLab/Geometry/Along.lean",
+      "sha256": "b3016d23355c1999c00bbbfca05aea52a4e5ca227896b1f58179d5b2a7dea433",
+      "bytes": 22566
+    },
+    {
+      "module": "SingularityLab.Geometry.AlongFrame",
+      "path": "SingularityLab/Geometry/AlongFrame.lean",
+      "sha256": "9782190a82c45e78d55a827ea37f90f86687aeb9efb2cf64b62cb73fc4859000",
+      "bytes": 53307
+    },
+    {
+      "module": "SingularityLab.Geometry.AlongODE",
+      "path": "SingularityLab/Geometry/AlongODE.lean",
+      "sha256": "6cd2c8c39da0a36d594da7284abb721d5c3080d68d2cc5e3d82776d2753d1fe7",
+      "bytes": 46028
+    },
+    {
+      "module": "SingularityLab.Geometry.AverageConvergence",
+      "path": "SingularityLab/Geometry/AverageConvergence.lean",
+      "sha256": "84d3b0089d60ec07b0b2f0634f8e1acc933759be865a621af869a965719dbbe8",
+      "bytes": 9117
+    },
+    {
+      "module": "SingularityLab.Geometry.AverageHP",
+      "path": "SingularityLab/Geometry/AverageHP.lean",
+      "sha256": "cbea81cf2ad616b8cb13a906712c1d5021daba5a84170b8745cf3d4c6626254b",
+      "bytes": 8355
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowAnalytic",
+      "path": "SingularityLab/Geometry/BounceWindowAnalytic.lean",
+      "sha256": "e04482b90cf25ffced3061c68d2cee9e3f83f40cebe53bfcd0e6bf5e70af96dc",
+      "bytes": 13038
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowAverageBounds",
+      "path": "SingularityLab/Geometry/BounceWindowAverageBounds.lean",
+      "sha256": "0641f3292a69e27848fa059b7cd0a3afefc7dc69db54462ad31668f80605b9b0",
+      "bytes": 4157
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowAverageIntegral",
+      "path": "SingularityLab/Geometry/BounceWindowAverageIntegral.lean",
+      "sha256": "0f8470b61a6724e29227ac6733d5066b3d4b6cb2cc5e58479cfa1f27eb7a6738",
+      "bytes": 8560
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowChronology",
+      "path": "SingularityLab/Geometry/BounceWindowChronology.lean",
+      "sha256": "3097784d3a48940797414ef58817f347dd9a43505b5011bd63d4598f76c94389",
+      "bytes": 2817
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowCircleClocks",
+      "path": "SingularityLab/Geometry/BounceWindowCircleClocks.lean",
+      "sha256": "45c042f3d97ee03303d72308fb657fa553bb4c00e20062a1b007bb4ca1469d45",
+      "bytes": 4798
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowCircleKinematics",
+      "path": "SingularityLab/Geometry/BounceWindowCircleKinematics.lean",
+      "sha256": "bbd7ea879572a5dd111a0be28383ebbb7d21e828ddf6081578d2f54e8598da9d",
+      "bytes": 11000
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowCompleteCircles",
+      "path": "SingularityLab/Geometry/BounceWindowCompleteCircles.lean",
+      "sha256": "416b4ebf1ab51dbdaf8c3465fca507bc98792d495974a2f5e8b1a8bae960815e",
+      "bytes": 13377
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowConnection",
+      "path": "SingularityLab/Geometry/BounceWindowConnection.lean",
+      "sha256": "1da0bf4f1e2711e7d4683ef26e0abee318d67763411cd2e88a9770db308f1596",
+      "bytes": 5408
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowCurvature",
+      "path": "SingularityLab/Geometry/BounceWindowCurvature.lean",
+      "sha256": "9282d3b066f971a9aa2b44e748e4fe98e02f922cf6d90570305409598d19615d",
+      "bytes": 10309
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowGenericity",
+      "path": "SingularityLab/Geometry/BounceWindowGenericity.lean",
+      "sha256": "8934e6f978ccc39c4217dce806dec7a116d27180198135ec56259a4195d58415",
+      "bytes": 11388
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowGoalWitness",
+      "path": "SingularityLab/Geometry/BounceWindowGoalWitness.lean",
+      "sha256": "e2f232a5a8e8f1e31e1bf3a37d03734f5e83396fc4b1f600dbc2a4d5951c670c",
+      "bytes": 2017
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowHeight",
+      "path": "SingularityLab/Geometry/BounceWindowHeight.lean",
+      "sha256": "9c950766af36cb1948c829d585a934e7e79521fde10b6272113b821f2e9518a6",
+      "bytes": 9447
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowMomentum",
+      "path": "SingularityLab/Geometry/BounceWindowMomentum.lean",
+      "sha256": "6e35125fb9aff53995c638c2bd5605f92bfec428573f945a5e9714a3ad010299",
+      "bytes": 5482
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowSpacetime",
+      "path": "SingularityLab/Geometry/BounceWindowSpacetime.lean",
+      "sha256": "83e37a330a1da43302b42a441fc2c35d15a0b955489ea33d20a62ee9b3c91acb",
+      "bytes": 7841
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowTimelikeAverage",
+      "path": "SingularityLab/Geometry/BounceWindowTimelikeAverage.lean",
+      "sha256": "2007b22b7a5f4bd41c270e729f9ff232a8067badaeb412f4a30eb11a12e77bda",
+      "bytes": 7232
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowTrappedSphere",
+      "path": "SingularityLab/Geometry/BounceWindowTrappedSphere.lean",
+      "sha256": "9f91ae45b5e474597f2609b23a1cf4d6cc2d71b7c1abfb9c9eeaec731306ef00",
+      "bytes": 9707
+    },
+    {
+      "module": "SingularityLab.Geometry.BounceWindowTrappedTrace",
+      "path": "SingularityLab/Geometry/BounceWindowTrappedTrace.lean",
+      "sha256": "4b53de8e6639141d45400c08750f40df79001b9b4d937f7c75f6531714364c0c",
+      "bytes": 9412
+    },
+    {
+      "module": "SingularityLab.Geometry.C2Along",
+      "path": "SingularityLab/Geometry/C2Along.lean",
+      "sha256": "13fc76d67b29ed76b168461abdbd3a7b24ff98a3410f14303ac17466aa68cf4d",
+      "bytes": 32869
+    },
+    {
+      "module": "SingularityLab.Geometry.C2AlongDefs",
+      "path": "SingularityLab/Geometry/C2AlongDefs.lean",
+      "sha256": "8685dcb7b747417670e4f805bb2c1134f16b700be8613c280dc2d34a2fe46369",
+      "bytes": 6450
+    },
+    {
+      "module": "SingularityLab.Geometry.C2AlongFrame",
+      "path": "SingularityLab/Geometry/C2AlongFrame.lean",
+      "sha256": "929a6bd4f68402d88ba7428c367e1eac4f7edb3e41251f830df4ad164a7d1b4e",
+      "bytes": 19018
+    },
+    {
+      "module": "SingularityLab.Geometry.C2AlongLocal",
+      "path": "SingularityLab/Geometry/C2AlongLocal.lean",
+      "sha256": "87eb64c2d3fc6373fbdde4abd7b5eb2a2de91adfbe057458c448ba44cf935293",
+      "bytes": 20000
+    },
+    {
+      "module": "SingularityLab.Geometry.C2AlongMain",
+      "path": "SingularityLab/Geometry/C2AlongMain.lean",
+      "sha256": "fbc32376e4c9ae2fd232564bdc32e1099f19ba2bd7aad8c4b62a014189781d7f",
+      "bytes": 19439
+    },
+    {
+      "module": "SingularityLab.Geometry.C2CausalCone",
+      "path": "SingularityLab/Geometry/C2CausalCone.lean",
+      "sha256": "3875904a38e8e62c97fe8f194d2b395829c6dd3cbc23b53482f3a3e82c377132",
+      "bytes": 9866
+    },
+    {
+      "module": "SingularityLab.Geometry.C2CausalDefs",
+      "path": "SingularityLab/Geometry/C2CausalDefs.lean",
+      "sha256": "e4447cba4652f101c4cd3a24cd7f5f6615c9cac8648317dc136137836e64d1e4",
+      "bytes": 6932
+    },
+    {
+      "module": "SingularityLab.Geometry.C2CausalMain",
+      "path": "SingularityLab/Geometry/C2CausalMain.lean",
+      "sha256": "cefe59cbf92392378ce86209aa8e307a9015b303b56e3d087558c85ff2a449ab",
+      "bytes": 21363
+    },
+    {
+      "module": "SingularityLab.Geometry.C2CausalPW",
+      "path": "SingularityLab/Geometry/C2CausalPW.lean",
+      "sha256": "75c813f3bc14f6e4c9b62df08ef6dcf05952f10d28aa294d8cbb5ad01bb96d2c",
+      "bytes": 20509
+    },
+    {
+      "module": "SingularityLab.Geometry.C2CausalPiece",
+      "path": "SingularityLab/Geometry/C2CausalPiece.lean",
+      "sha256": "f1b73d45403cbc29d1beb665f313be38719a26855b208e732f4e38bb0aa377b9",
+      "bytes": 46297
+    },
+    {
+      "module": "SingularityLab.Geometry.C2CausalRadial",
+      "path": "SingularityLab/Geometry/C2CausalRadial.lean",
+      "sha256": "12e4e4267de1f00f81dabf96f05a0b0b02793b26f98f29da9c872de57ece9e17",
+      "bytes": 14185
+    },
+    {
+      "module": "SingularityLab.Geometry.C2Chart",
+      "path": "SingularityLab/Geometry/C2Chart.lean",
+      "sha256": "20a8bdec59ff192c813769ef7920f0af8bfc5da50d7404cdb1ea6114d0f14a08",
+      "bytes": 15366
+    },
+    {
+      "module": "SingularityLab.Geometry.C2ChartDefs",
+      "path": "SingularityLab/Geometry/C2ChartDefs.lean",
+      "sha256": "a9aec20182fc16f413ea6a4984e8b45b0d500b7deebfc8b042f1097877843aa5",
+      "bytes": 7171
+    },
+    {
+      "module": "SingularityLab.Geometry.C2CompactBase",
+      "path": "SingularityLab/Geometry/C2CompactBase.lean",
+      "sha256": "5af73e87e815325cbb8a9710270367573d89eeec27d10a02897a2a1cdf46608c",
+      "bytes": 8328
+    },
+    {
+      "module": "SingularityLab.Geometry.C2CompactFamily",
+      "path": "SingularityLab/Geometry/C2CompactFamily.lean",
+      "sha256": "88bd46316ad7150f30181afd6da37e2a055a52be79f55eee564984fab1624bca",
+      "bytes": 15070
+    },
+    {
+      "module": "SingularityLab.Geometry.C2CompactJacobi",
+      "path": "SingularityLab/Geometry/C2CompactJacobi.lean",
+      "sha256": "b6bfbaca2d89a1d4c3f2a8d6945b3f050ca43ab9d1c44d48f14cc7a26b4f3d0a",
+      "bytes": 20789
+    },
+    {
+      "module": "SingularityLab.Geometry.C2CompactProp",
+      "path": "SingularityLab/Geometry/C2CompactProp.lean",
+      "sha256": "90e6434bf979691862855847ca674253a899e5f9205f59f33bae035a45e34bc1",
+      "bytes": 20584
+    },
+    {
+      "module": "SingularityLab.Geometry.C2ConjAlong",
+      "path": "SingularityLab/Geometry/C2ConjAlong.lean",
+      "sha256": "6e60ec8424cb199755bccb9c788095a74fe50313cc4050397454690a029440e6",
+      "bytes": 10023
+    },
+    {
+      "module": "SingularityLab.Geometry.C2ConjDefs",
+      "path": "SingularityLab/Geometry/C2ConjDefs.lean",
+      "sha256": "2f2ae87c7f8c41c049276800d28c697044ee60c80afb79879403c0055bc131e7",
+      "bytes": 2733
+    },
+    {
+      "module": "SingularityLab.Geometry.C2ConjFree",
+      "path": "SingularityLab/Geometry/C2ConjFree.lean",
+      "sha256": "2e6a7437f2f7f2a48f6814ea2f19668bb016a15ac5c446656c404f92ac697e0a",
+      "bytes": 12592
+    },
+    {
+      "module": "SingularityLab.Geometry.C2ConjIndex",
+      "path": "SingularityLab/Geometry/C2ConjIndex.lean",
+      "sha256": "95686b47a470ffd7179713e946ed5a8694b4373211b15b3d0331c652385182b9",
+      "bytes": 13712
+    },
+    {
+      "module": "SingularityLab.Geometry.C2ConjMain",
+      "path": "SingularityLab/Geometry/C2ConjMain.lean",
+      "sha256": "e38de70b200a610bde11997979795870bcc40474ce1a20387d589644cd8b89b8",
+      "bytes": 9044
+    },
+    {
+      "module": "SingularityLab.Geometry.C2Curvature",
+      "path": "SingularityLab/Geometry/C2Curvature.lean",
+      "sha256": "1b6c8c15629137835e5c26209456297fe6f23ca0ef3fb3f2828349918199a63f",
+      "bytes": 5896
+    },
+    {
+      "module": "SingularityLab.Geometry.C2Defs",
+      "path": "SingularityLab/Geometry/C2Defs.lean",
+      "sha256": "ddade82725a958bc8de799161e138ad91bfa17c439b573528bbfd902ffac5d15",
+      "bytes": 4616
+    },
+    {
+      "module": "SingularityLab.Geometry.C2ExampleDefs",
+      "path": "SingularityLab/Geometry/C2ExampleDefs.lean",
+      "sha256": "d4b9443b01d782536fc6500c8673dbac68b9f29dbd49600cb9ec466341c53a38",
+      "bytes": 9174
+    },
+    {
+      "module": "SingularityLab.Geometry.C2ExpDefs",
+      "path": "SingularityLab/Geometry/C2ExpDefs.lean",
+      "sha256": "dd27c9d7bf8d5cdcc593af8c3800a6e48c7e77f90b9d2006c0328af5f088b01f",
+      "bytes": 2003
+    },
+    {
+      "module": "SingularityLab.Geometry.C2ExpDomain",
+      "path": "SingularityLab/Geometry/C2ExpDomain.lean",
+      "sha256": "3ee1aeb6238632482c50268e5fd10ca882af67c2f036208f7212874e4267b4fa",
+      "bytes": 17693
+    },
+    {
+      "module": "SingularityLab.Geometry.C2ExpLog",
+      "path": "SingularityLab/Geometry/C2ExpLog.lean",
+      "sha256": "4ed4fad5e9c7a3ac65e848030ab4bc15de978335b8bc7fb8e04269b02ce79b55",
+      "bytes": 14197
+    },
+    {
+      "module": "SingularityLab.Geometry.C2ExpRadial",
+      "path": "SingularityLab/Geometry/C2ExpRadial.lean",
+      "sha256": "2340a19426680a412727714fa1478311bc58f9d510caf62ffa0dd980d66dc910",
+      "bytes": 18602
+    },
+    {
+      "module": "SingularityLab.Geometry.C2FlowDefs",
+      "path": "SingularityLab/Geometry/C2FlowDefs.lean",
+      "sha256": "40bbe93dbdde7d4a758c1112f51d84bdf569bf538df740b3415d56625ea7cf10",
+      "bytes": 4469
+    },
+    {
+      "module": "SingularityLab.Geometry.C2Geodesic",
+      "path": "SingularityLab/Geometry/C2Geodesic.lean",
+      "sha256": "6e6045953516577cfde2c4c6d9fb70dbf42721694ab5a42c1d27f73a5ec3959f",
+      "bytes": 10950
+    },
+    {
+      "module": "SingularityLab.Geometry.C2HalfDefs",
+      "path": "SingularityLab/Geometry/C2HalfDefs.lean",
+      "sha256": "17545e510ffae0c19ea6a015338ecc9909e4c45a00f58c697dde1a9abab842cd",
+      "bytes": 6626
+    },
+    {
+      "module": "SingularityLab.Geometry.C2Metric",
+      "path": "SingularityLab/Geometry/C2Metric.lean",
+      "sha256": "79559dbed78e4d6b415c8d9a2a6c18047da4cc09062aa5b05b21e327ace747f1",
+      "bytes": 5641
+    },
+    {
+      "module": "SingularityLab.Geometry.C2NullCorr",
+      "path": "SingularityLab/Geometry/C2NullCorr.lean",
+      "sha256": "e69ba4b6ef97007a0c9f5da7ccbcdecf2c233888a8ff8a770e487f9cca7cd909",
+      "bytes": 21736
+    },
+    {
+      "module": "SingularityLab.Geometry.C2NullDefs",
+      "path": "SingularityLab/Geometry/C2NullDefs.lean",
+      "sha256": "20b6e130886f626e25464fa8d7d552dd14fba3fbbeb833023dcff04689729a7b",
+      "bytes": 5113
+    },
+    {
+      "module": "SingularityLab.Geometry.C2NullFamily",
+      "path": "SingularityLab/Geometry/C2NullFamily.lean",
+      "sha256": "98ec842796fe3781e447e2618c54fc1422fe5de51d876fa7d63d443ae629c891",
+      "bytes": 25077
+    },
+    {
+      "module": "SingularityLab.Geometry.C2NullPeano",
+      "path": "SingularityLab/Geometry/C2NullPeano.lean",
+      "sha256": "5c641334b8a93161da5904e0b7e67f28434a93fbabdf2a0418d1f4ed2562a200",
+      "bytes": 7773
+    },
+    {
+      "module": "SingularityLab.Geometry.C2NullScreen",
+      "path": "SingularityLab/Geometry/C2NullScreen.lean",
+      "sha256": "3f5f947b91596acc9b7c2be034160991b507d7293c7b6649c1710c8b40e94dd8",
+      "bytes": 11336
+    },
+    {
+      "module": "SingularityLab.Geometry.C2PhaseFlow",
+      "path": "SingularityLab/Geometry/C2PhaseFlow.lean",
+      "sha256": "3f3dc7de02a823002bdbd5e1aaa367de85c573be9e08866ccb4c7a0dd0bd78e3",
+      "bytes": 13790
+    },
+    {
+      "module": "SingularityLab.Geometry.C2PhaseSpacetime",
+      "path": "SingularityLab/Geometry/C2PhaseSpacetime.lean",
+      "sha256": "743328c7c194fed8e1081c55705e2625b51a5d7faccb476db3a89bb76ca61c14",
+      "bytes": 11079
+    },
+    {
+      "module": "SingularityLab.Geometry.C2PhaseVariation",
+      "path": "SingularityLab/Geometry/C2PhaseVariation.lean",
+      "sha256": "6a0e0d466d4587ddca0fcaf88bba6109995eea357fe30fdb0f5330c85c205de3",
+      "bytes": 7790
+    },
+    {
+      "module": "SingularityLab.Geometry.C2RadialBase",
+      "path": "SingularityLab/Geometry/C2RadialBase.lean",
+      "sha256": "81c8f37f7130a578153de987ddb6a0d0c514dd048966cc600604a7151c5af35c",
+      "bytes": 10425
+    },
+    {
+      "module": "SingularityLab.Geometry.C2RadialDefs",
+      "path": "SingularityLab/Geometry/C2RadialDefs.lean",
+      "sha256": "7c506d4a965d390c794cd090b8d812001bef6b5731dc7708ab2a28b674384778",
+      "bytes": 5779
+    },
+    {
+      "module": "SingularityLab.Geometry.C2RadialEnergy",
+      "path": "SingularityLab/Geometry/C2RadialEnergy.lean",
+      "sha256": "c480633500597a9eaa75094eb729701ce90281200312dc40f9964ae7372c9d09",
+      "bytes": 18049
+    },
+    {
+      "module": "SingularityLab.Geometry.C2RadialFamily",
+      "path": "SingularityLab/Geometry/C2RadialFamily.lean",
+      "sha256": "adab89e8317c4d942c38c40846dde3591b98984d9918046ceaa6ad00d9d0fab8",
+      "bytes": 11536
+    },
+    {
+      "module": "SingularityLab.Geometry.C2RadialJacobi",
+      "path": "SingularityLab/Geometry/C2RadialJacobi.lean",
+      "sha256": "d2a71bf992d1b7158675b107cc70e5c7741ad4c1464ff8d2c5c2b02ed1296423",
+      "bytes": 9403
+    },
+    {
+      "module": "SingularityLab.Geometry.C2RadialTime",
+      "path": "SingularityLab/Geometry/C2RadialTime.lean",
+      "sha256": "5ce36c2e86813163aec88822bcaed7c7f415cf02408bce3e66fc10ff029abadb",
+      "bytes": 20378
+    },
+    {
+      "module": "SingularityLab.Geometry.C2Spacetime",
+      "path": "SingularityLab/Geometry/C2Spacetime.lean",
+      "sha256": "a00bf53aaab8849ab2ce69f50f9f1e9dd502175405248c4d51a18df28f56a723",
+      "bytes": 29446
+    },
+    {
+      "module": "SingularityLab.Geometry.C2SpacetimeBridgeDefs",
+      "path": "SingularityLab/Geometry/C2SpacetimeBridgeDefs.lean",
+      "sha256": "cd57f5a57a033fa5d5c876684b33e88182c3456a462422269bc8c74bc2ec7d86",
+      "bytes": 1551
+    },
+    {
+      "module": "SingularityLab.Geometry.C2SpacetimeDefs",
+      "path": "SingularityLab/Geometry/C2SpacetimeDefs.lean",
+      "sha256": "a6db5813e5af4bb30a8c8d09c83be637d9df6141017a609a05daba3184f2bf1b",
+      "bytes": 6057
+    },
+    {
+      "module": "SingularityLab.Geometry.C2TwoChartDefs",
+      "path": "SingularityLab/Geometry/C2TwoChartDefs.lean",
+      "sha256": "bac05b87b83e80acfd4a0068299de5a2160539b5f5299712dc7bf1c79c3b2d23",
+      "bytes": 16616
+    },
+    {
+      "module": "SingularityLab.Geometry.C2TwoChartFieldDefs",
+      "path": "SingularityLab/Geometry/C2TwoChartFieldDefs.lean",
+      "sha256": "b6e4686d2c751bc3cc03c116a7e3a0be8176579574e42fbdeacbaca45637fa43",
+      "bytes": 3769
+    },
+    {
+      "module": "SingularityLab.Geometry.C2TwoChartFlowDefs",
+      "path": "SingularityLab/Geometry/C2TwoChartFlowDefs.lean",
+      "sha256": "b279f1fbcb514e0698e50cb9a1dc02d87a2ee1f053f56998d6c15d9de996f5c5",
+      "bytes": 2475
+    },
+    {
+      "module": "SingularityLab.Geometry.CauchyHorizon",
+      "path": "SingularityLab/Geometry/CauchyHorizon.lean",
+      "sha256": "3336f0c43f2197a6dcad963d92646173cc1a8725e424c248ceccec9b0cbaab8a",
+      "bytes": 28770
+    },
+    {
+      "module": "SingularityLab.Geometry.Causal",
+      "path": "SingularityLab/Geometry/Causal.lean",
+      "sha256": "77e40cf2666d4c282ecb6c9f94dae48a5029382530d6bdba96273297f84e8a68",
+      "bytes": 5220
+    },
+    {
+      "module": "SingularityLab.Geometry.CausalBridge",
+      "path": "SingularityLab/Geometry/CausalBridge.lean",
+      "sha256": "2120639049ca48d8edb13c2c50fe111ac4526e4ffacdbc0eb6880a4b7669804e",
+      "bytes": 8872
+    },
+    {
+      "module": "SingularityLab.Geometry.CausalCurve",
+      "path": "SingularityLab/Geometry/CausalCurve.lean",
+      "sha256": "3c9d1ff580ddaaf86e58d2469dd1b1d3b2029abe7d4f10ba10e50edaf6856a8b",
+      "bytes": 26718
+    },
+    {
+      "module": "SingularityLab.Geometry.CausalLine",
+      "path": "SingularityLab/Geometry/CausalLine.lean",
+      "sha256": "a1585ebb08bc012349cad8fe3d8bfc5d855549be6572355f478fb78502e12db9",
+      "bytes": 54940
+    },
+    {
+      "module": "SingularityLab.Geometry.CausalRay",
+      "path": "SingularityLab/Geometry/CausalRay.lean",
+      "sha256": "80cd18157f6dabda87e1e093763202949fb28fee000023d7c6a127e09ab27e59",
+      "bytes": 31378
+    },
+    {
+      "module": "SingularityLab.Geometry.CausalSets",
+      "path": "SingularityLab/Geometry/CausalSets.lean",
+      "sha256": "9509ef8f6f6feeea31694bb7083314ba689edc7503d687fceb62da8fc7410b12",
+      "bytes": 9187
+    },
+    {
+      "module": "SingularityLab.Geometry.ChartCausal",
+      "path": "SingularityLab/Geometry/ChartCausal.lean",
+      "sha256": "0f77450181e32f012973574c4e64858d934ba617e6b696fe65a35ab802a3eda6",
+      "bytes": 23872
+    },
+    {
+      "module": "SingularityLab.Geometry.ChartChange",
+      "path": "SingularityLab/Geometry/ChartChange.lean",
+      "sha256": "79168d0e9331012f15af44373eac5920c0124e89c42205005239163f1f89a3e1",
+      "bytes": 16061
+    },
+    {
+      "module": "SingularityLab.Geometry.ChartVariation",
+      "path": "SingularityLab/Geometry/ChartVariation.lean",
+      "sha256": "c92453b06db920a8c2ca71f1ab7dda7b66408865cc6773fb006082ef2219813a",
+      "bytes": 37570
+    },
+    {
+      "module": "SingularityLab.Geometry.ChronStrong",
+      "path": "SingularityLab/Geometry/ChronStrong.lean",
+      "sha256": "ce0ae1e0f279b853aa8e1220d7e8c68dc1a9b8ab37c494d3bbebf74f71fc6732",
+      "bytes": 46669
+    },
+    {
+      "module": "SingularityLab.Geometry.ClassicalFocusing",
+      "path": "SingularityLab/Geometry/ClassicalFocusing.lean",
+      "sha256": "63b914ae2d89c394b2a5b370e90460c603cdcee1a2b6ab3f5a6fb71f02f43b30",
+      "bytes": 31052
+    },
+    {
+      "module": "SingularityLab.Geometry.ClassicalHP",
+      "path": "SingularityLab/Geometry/ClassicalHP.lean",
+      "sha256": "674132abfdd4fe7f4159bf5ea97744a132ee19dd1c741cd00fbddecbb1dec5d3",
+      "bytes": 12036
+    },
+    {
+      "module": "SingularityLab.Geometry.CompactHypersurface",
+      "path": "SingularityLab/Geometry/CompactHypersurface.lean",
+      "sha256": "54ab45b61425b3dcc8a7ee63c8fbe3b5832f1b373c6f5f36b6d332e9b7c597bc",
+      "bytes": 7937
+    },
+    {
+      "module": "SingularityLab.Geometry.Completeness",
+      "path": "SingularityLab/Geometry/Completeness.lean",
+      "sha256": "0bdec8a15d12b315fd37cc4268bfdf6b7ac1f246dbe1bb52d086d8cb2c0d1997",
+      "bytes": 5251
+    },
+    {
+      "module": "SingularityLab.Geometry.Conjugate",
+      "path": "SingularityLab/Geometry/Conjugate.lean",
+      "sha256": "ee72f2508479f042710615eaa7d0261773d5d3d6b7d047951dd4827198fcba5f",
+      "bytes": 10368
+    },
+    {
+      "module": "SingularityLab.Geometry.ConjugateNonMax",
+      "path": "SingularityLab/Geometry/ConjugateNonMax.lean",
+      "sha256": "d54d2ea4dfad6d2fd1855999aebc4d498bc4c5e28aea4ee19c91199f45a92616",
+      "bytes": 35673
+    },
+    {
+      "module": "SingularityLab.Geometry.ConjugateNull",
+      "path": "SingularityLab/Geometry/ConjugateNull.lean",
+      "sha256": "4b7d6f625c35baf0b3ff4c4e145dba5f0f6e0ab3cf06d69a116e6ef31e94a2c0",
+      "bytes": 9821
+    },
+    {
+      "module": "SingularityLab.Geometry.CosmicFlrwMetric",
+      "path": "SingularityLab/Geometry/CosmicFlrwMetric.lean",
+      "sha256": "2695e186c00cdf391d0eb40a8def8b689cffa09c90c89c8b48f992510e688d89",
+      "bytes": 7283
+    },
+    {
+      "module": "SingularityLab.Geometry.Curvature",
+      "path": "SingularityLab/Geometry/Curvature.lean",
+      "sha256": "f16f8335a7178d422fddc94cbbf07af92bab228a937fe21321e8e1e7af3e10ab",
+      "bytes": 10121
+    },
+    {
+      "module": "SingularityLab.Geometry.Curve",
+      "path": "SingularityLab/Geometry/Curve.lean",
+      "sha256": "3177878485de881647ba9d7f5641c06873dcc488c8bada84e95c31da155a834a",
+      "bytes": 17537
+    },
+    {
+      "module": "SingularityLab.Geometry.EinsteinTrace",
+      "path": "SingularityLab/Geometry/EinsteinTrace.lean",
+      "sha256": "aa30c244abf473b9367117afdf8aeebf8b8883844447f7ad3998e007dc6f19c6",
+      "bytes": 11800
+    },
+    {
+      "module": "SingularityLab.Geometry.EnergyVariation",
+      "path": "SingularityLab/Geometry/EnergyVariation.lean",
+      "sha256": "ba2388b59ae75681dd29ebb6fc9e29face4b9a6dbf5dbef131d1c79eabf4aa62",
+      "bytes": 19125
+    },
+    {
+      "module": "SingularityLab.Geometry.ExpMap",
+      "path": "SingularityLab/Geometry/ExpMap.lean",
+      "sha256": "d28deeae6bf1b9626c1149c6e153047cc5086d79acdbd077e21c50909fbbe2d3",
+      "bytes": 20762
+    },
+    {
+      "module": "SingularityLab.Geometry.FiniteBudgetHP",
+      "path": "SingularityLab/Geometry/FiniteBudgetHP.lean",
+      "sha256": "28e02e36f11b8d45a65f47ef3bc9dca8c89259fdc08ad087303781bfbca58f30",
+      "bytes": 8469
+    },
+    {
+      "module": "SingularityLab.Geometry.FlrwCurvature",
+      "path": "SingularityLab/Geometry/FlrwCurvature.lean",
+      "sha256": "f7fc77bdec866d321f4b755a2b9a342d312ba5e9ccb458a925897cdeb8d8fd1d",
+      "bytes": 12917
+    },
+    {
+      "module": "SingularityLab.Geometry.FlrwMetric",
+      "path": "SingularityLab/Geometry/FlrwMetric.lean",
+      "sha256": "33c1a733d25dfd9d6f8b3c0ca45fbd30ee5e0731f2dc2be0ad58d1b85c0912c4",
+      "bytes": 8291
+    },
+    {
+      "module": "SingularityLab.Geometry.FlrwTrapped",
+      "path": "SingularityLab/Geometry/FlrwTrapped.lean",
+      "sha256": "c30b3b6943f2888ba1bfdf02c1791ea77cfc108372cd5646d8385138979f97ce",
+      "bytes": 28590
+    },
+    {
+      "module": "SingularityLab.Geometry.Focal",
+      "path": "SingularityLab/Geometry/Focal.lean",
+      "sha256": "edd547ba7dd18dcb0c52c83e72c26fb57f32465f0fd00cf12fb4e3ed3e67289f",
+      "bytes": 19608
+    },
+    {
+      "module": "SingularityLab.Geometry.FocalExit",
+      "path": "SingularityLab/Geometry/FocalExit.lean",
+      "sha256": "27f4313558839e73e25ea4b0bfae08538eccadc0ec21fd3da13d6556d6fe4221",
+      "bytes": 35963
+    },
+    {
+      "module": "SingularityLab.Geometry.Frame",
+      "path": "SingularityLab/Geometry/Frame.lean",
+      "sha256": "7688622ff0dd28172b3220af3868b6d75fa93d17b93c20190ab35ac3de6567c6",
+      "bytes": 19148
+    },
+    {
+      "module": "SingularityLab.Geometry.FrameExist",
+      "path": "SingularityLab/Geometry/FrameExist.lean",
+      "sha256": "2fc2b06d7a94b0c26560da05a9c27cf318d72a855898c29da73f35912ae5be95",
+      "bytes": 11798
+    },
+    {
+      "module": "SingularityLab.Geometry.FutureTrappedCurve",
+      "path": "SingularityLab/Geometry/FutureTrappedCurve.lean",
+      "sha256": "4a07e4ed6ee1dd59fa4ab082f9fd31dbda2c0328ddca7bf4f047fb9864ee7855",
+      "bytes": 11429
+    },
+    {
+      "module": "SingularityLab.Geometry.GeodesicCausal",
+      "path": "SingularityLab/Geometry/GeodesicCausal.lean",
+      "sha256": "614b0fbdc08f85aa12c6ab2a34e69bd55dc7a39c672121869ebc336d6fdf1ea1",
+      "bytes": 11721
+    },
+    {
+      "module": "SingularityLab.Geometry.GeodesicFamily",
+      "path": "SingularityLab/Geometry/GeodesicFamily.lean",
+      "sha256": "cb37e7e9612e991d950433653822f74281a90827bee6ac1a0618e64e6441e260",
+      "bytes": 30041
+    },
+    {
+      "module": "SingularityLab.Geometry.GeodesicFamilyP",
+      "path": "SingularityLab/Geometry/GeodesicFamilyP.lean",
+      "sha256": "086f8b5b9e61b4c603e23cac91aeb4c03f923fa8e9118802c4362c04a59d1099",
+      "bytes": 15641
+    },
+    {
+      "module": "SingularityLab.Geometry.GeodesicFlow",
+      "path": "SingularityLab/Geometry/GeodesicFlow.lean",
+      "sha256": "44e72dbbfc65771846b7fcbc42825e3787ae225660f85818ebcb10146cf13a27",
+      "bytes": 14277
+    },
+    {
+      "module": "SingularityLab.Geometry.GeodesicInext",
+      "path": "SingularityLab/Geometry/GeodesicInext.lean",
+      "sha256": "a8285875bb1c2192230a5aebf98acde3db1a8696973766930a51b86e291f0727",
+      "bytes": 15118
+    },
+    {
+      "module": "SingularityLab.Geometry.HalfLineHP",
+      "path": "SingularityLab/Geometry/HalfLineHP.lean",
+      "sha256": "72c486c41f99b5a2c9228b47b4ff744595af0496dbb4597e2449f1c98bbc195f",
+      "bytes": 20974
+    },
+    {
+      "module": "SingularityLab.Geometry.HawkingPenrose",
+      "path": "SingularityLab/Geometry/HawkingPenrose.lean",
+      "sha256": "a114e73052637f95088b390d0b0636824ee243f522eaf4a4fe9665ecd436d0a4",
+      "bytes": 7444
+    },
+    {
+      "module": "SingularityLab.Geometry.HorismosCompact",
+      "path": "SingularityLab/Geometry/HorismosCompact.lean",
+      "sha256": "a58891b2d417a8679be1fb02fefd2849c21a12e781a8c49ec6a4e816768ba1a8",
+      "bytes": 4895
+    },
+    {
+      "module": "SingularityLab.Geometry.HyperFocal",
+      "path": "SingularityLab/Geometry/HyperFocal.lean",
+      "sha256": "8575238cd010ecd238a6eaf5b83e6d16586d9f930246e724ede2776f902bc168",
+      "bytes": 13689
+    },
+    {
+      "module": "SingularityLab.Geometry.HyperFocalAlong",
+      "path": "SingularityLab/Geometry/HyperFocalAlong.lean",
+      "sha256": "b5a18d98ddbce838aaff55741fe461b4bbae6d6214f595ab52c5e2476de33eb3",
+      "bytes": 31993
+    },
+    {
+      "module": "SingularityLab.Geometry.IndexForm",
+      "path": "SingularityLab/Geometry/IndexForm.lean",
+      "sha256": "9e803084977eb6de0a0d03d4f75a1d72f31220d8952e7f46602670d0fe385a60",
+      "bytes": 8728
+    },
+    {
+      "module": "SingularityLab.Geometry.IndexFormExtra",
+      "path": "SingularityLab/Geometry/IndexFormExtra.lean",
+      "sha256": "030968f61a811e2ffe236f796470913c5b7cba842ebd3a792dc253ac036ed1b7",
+      "bytes": 19271
+    },
+    {
+      "module": "SingularityLab.Geometry.Jacobi",
+      "path": "SingularityLab/Geometry/Jacobi.lean",
+      "sha256": "9f2240ce1172ff89983f204f18b3d9520130755c5e3060ebfb3776fc429d91a3",
+      "bytes": 18912
+    },
+    {
+      "module": "SingularityLab.Geometry.LengthVariation",
+      "path": "SingularityLab/Geometry/LengthVariation.lean",
+      "sha256": "3b7d1772433f7255161012b1c58c408456ad759eb4a0672af7dd31eaca0d548e",
+      "bytes": 22047
+    },
+    {
+      "module": "SingularityLab.Geometry.LeviCivita",
+      "path": "SingularityLab/Geometry/LeviCivita.lean",
+      "sha256": "a3c419851ebfaadb26345ea68985a4d2d7becc02fd503a330cb47f5564a79369",
+      "bytes": 7756
+    },
+    {
+      "module": "SingularityLab.Geometry.LocalCausal",
+      "path": "SingularityLab/Geometry/LocalCausal.lean",
+      "sha256": "300cdcd37cd2ff18e0b7ee975a5efdedfd2118ab809d7dcd8de05000d3098eb9",
+      "bytes": 82460
+    },
+    {
+      "module": "SingularityLab.Geometry.LocalCausalChart",
+      "path": "SingularityLab/Geometry/LocalCausalChart.lean",
+      "sha256": "2be83a10a958de8a54019f8040c3fc9d63ca5c135f12a2e15a78263bf50c8ffa",
+      "bytes": 18680
+    },
+    {
+      "module": "SingularityLab.Geometry.LocalNormal",
+      "path": "SingularityLab/Geometry/LocalNormal.lean",
+      "sha256": "7589dcf2430c76241f60be702ab148f087c05bd34f1e2942cc5e73a1bc9ee04b",
+      "bytes": 22416
+    },
+    {
+      "module": "SingularityLab.Geometry.Lorentz",
+      "path": "SingularityLab/Geometry/Lorentz.lean",
+      "sha256": "7a0debb48dd52b7b1e938c7cb860c7b688671f5e48f815b673f4e32092a51f48",
+      "bytes": 9263
+    },
+    {
+      "module": "SingularityLab.Geometry.LorentzFrameAlg",
+      "path": "SingularityLab/Geometry/LorentzFrameAlg.lean",
+      "sha256": "07dd535e9d5299e30ab7f998e3e071ec014d835d9175f3b1422de2c533007132",
+      "bytes": 11059
+    },
+    {
+      "module": "SingularityLab.Geometry.MatterBudgetHP",
+      "path": "SingularityLab/Geometry/MatterBudgetHP.lean",
+      "sha256": "6d71d3a103a041f1837553890579a8befe7f2e3e5bed582accfcbe4b0ad394fd",
+      "bytes": 18142
+    },
+    {
+      "module": "SingularityLab.Geometry.MatterControls",
+      "path": "SingularityLab/Geometry/MatterControls.lean",
+      "sha256": "b4abcc47650c72b1bcb71ded331f97249477c9aca474f5644b20ea61d932b1af",
+      "bytes": 24774
+    },
+    {
+      "module": "SingularityLab.Geometry.MatterConvergence",
+      "path": "SingularityLab/Geometry/MatterConvergence.lean",
+      "sha256": "5f1a51502495653e50be7994fea1a3673145e0bf4e6b2ed4c8080afcf489daad",
+      "bytes": 11146
+    },
+    {
+      "module": "SingularityLab.Geometry.MatterKinetic",
+      "path": "SingularityLab/Geometry/MatterKinetic.lean",
+      "sha256": "612153f112aea23927d2fd2dc6a8f79825285e5d451adb10ad285057fb9aef74",
+      "bytes": 5461
+    },
+    {
+      "module": "SingularityLab.Geometry.MaxGeodesic",
+      "path": "SingularityLab/Geometry/MaxGeodesic.lean",
+      "sha256": "0b695973f30670810afaa48c2335d21812b67baa655b73965af9417809f2eba6",
+      "bytes": 38406
+    },
+    {
+      "module": "SingularityLab.Geometry.Minkowski",
+      "path": "SingularityLab/Geometry/Minkowski.lean",
+      "sha256": "dd17fae8ff417a57978b227557d130b40e11620442b35e9d3d8d211dc2908750",
+      "bytes": 28321
+    },
+    {
+      "module": "SingularityLab.Geometry.NonMaximal",
+      "path": "SingularityLab/Geometry/NonMaximal.lean",
+      "sha256": "80bb7aeb27e01b2501b6a31de3a6fde078a191bee765ab5be9ba6c16951318c2",
+      "bytes": 19762
+    },
+    {
+      "module": "SingularityLab.Geometry.NullFocal",
+      "path": "SingularityLab/Geometry/NullFocal.lean",
+      "sha256": "0ffcfcfe1539f69756cc436fe78d51895a4ab5e3b148e52869ffa5fdd9a260ed",
+      "bytes": 33526
+    },
+    {
+      "module": "SingularityLab.Geometry.NullGenerator",
+      "path": "SingularityLab/Geometry/NullGenerator.lean",
+      "sha256": "4717034a716cb30c815abd70f35db512aea9ece49cdcebf42a6a0d156d2ecd60",
+      "bytes": 7037
+    },
+    {
+      "module": "SingularityLab.Geometry.NullHalfAverage",
+      "path": "SingularityLab/Geometry/NullHalfAverage.lean",
+      "sha256": "a09395e6c36d0b13dd2688a41daef496b7ce941508a218d323d0b0b97dee4302",
+      "bytes": 22826
+    },
+    {
+      "module": "SingularityLab.Geometry.NullNonMax",
+      "path": "SingularityLab/Geometry/NullNonMax.lean",
+      "sha256": "3f7df916399b036cb904dadf05f3b2f0c043cba7378e3b9b8c3b8fdc7d87f067",
+      "bytes": 36244
+    },
+    {
+      "module": "SingularityLab.Geometry.NullNormalPair",
+      "path": "SingularityLab/Geometry/NullNormalPair.lean",
+      "sha256": "e38314839b54d09a4674ce0a921e30d6a4f694781ca0449361fc9ed2b6a5e9ad",
+      "bytes": 30777
+    },
+    {
+      "module": "SingularityLab.Geometry.NullPlateauBudget",
+      "path": "SingularityLab/Geometry/NullPlateauBudget.lean",
+      "sha256": "4ce4d677948eb7ba32aacf9cad2fafb7e4f2f18b2ce3d51870f6154792a646de",
+      "bytes": 14190
+    },
+    {
+      "module": "SingularityLab.Geometry.NullSurface",
+      "path": "SingularityLab/Geometry/NullSurface.lean",
+      "sha256": "a660fa5ed311c8d303199f98b0357522e5f15b1c0ceede575ea4dce4a704bcf6",
+      "bytes": 9877
+    },
+    {
+      "module": "SingularityLab.Geometry.P07PlusGoalWitness",
+      "path": "SingularityLab/Geometry/P07PlusGoalWitness.lean",
+      "sha256": "2da5ebf323d0e153ad62c04faf8e8f0069795e49f2212ee4d62cfb80adcbe9e9",
+      "bytes": 4302
+    },
+    {
+      "module": "SingularityLab.Geometry.P07PlusNCCElimination",
+      "path": "SingularityLab/Geometry/P07PlusNCCElimination.lean",
+      "sha256": "22dff65ea9033187a56b69db152d9b092679b10b75bd3647031281690a206652",
+      "bytes": 2365
+    },
+    {
+      "module": "SingularityLab.Geometry.P07PlusSpec",
+      "path": "SingularityLab/Geometry/P07PlusSpec.lean",
+      "sha256": "b26d46d1bdff89e241c6686f33a14dbcdf65b7508ed4aafe61fae4f0156c474e",
+      "bytes": 6633
+    },
+    {
+      "module": "SingularityLab.Geometry.PlaneWaveAverage",
+      "path": "SingularityLab/Geometry/PlaneWaveAverage.lean",
+      "sha256": "596f1109ff5f48668fdfe81281bb553f1285032a4bfdba429f702e3d50882448",
+      "bytes": 3866
+    },
+    {
+      "module": "SingularityLab.Geometry.PlaneWaveControls",
+      "path": "SingularityLab/Geometry/PlaneWaveControls.lean",
+      "sha256": "339743adf190574568ad36ef0f7aa9e154a09aa6dcc15e559709b206b4071ea7",
+      "bytes": 18210
+    },
+    {
+      "module": "SingularityLab.Geometry.PlaneWaveCurvature",
+      "path": "SingularityLab/Geometry/PlaneWaveCurvature.lean",
+      "sha256": "2d30e7826acfee15ef01cb99b780b010c3b17ac3e96b6f4eacb14b2676d37fe6",
+      "bytes": 14130
+    },
+    {
+      "module": "SingularityLab.Geometry.PlaneWaveGeodesic",
+      "path": "SingularityLab/Geometry/PlaneWaveGeodesic.lean",
+      "sha256": "221b5a2bcc95375396882b7b1ac920d3e4a89673c38cbfce1637bda0b7e020f6",
+      "bytes": 7296
+    },
+    {
+      "module": "SingularityLab.Geometry.PlaneWaveMetric",
+      "path": "SingularityLab/Geometry/PlaneWaveMetric.lean",
+      "sha256": "99d7bec360c7389fcaa57fd75ee78959385be1d0f165f977396df1cea23e0944",
+      "bytes": 8594
+    },
+    {
+      "module": "SingularityLab.Geometry.PointBudgetControls",
+      "path": "SingularityLab/Geometry/PointBudgetControls.lean",
+      "sha256": "21474de5577a77012908d67ff106d8ee1f3c25d42cf0f85065b701abf982f040",
+      "bytes": 17090
+    },
+    {
+      "module": "SingularityLab.Geometry.PointPlateauBudget",
+      "path": "SingularityLab/Geometry/PointPlateauBudget.lean",
+      "sha256": "af7cb6e862b46e7b19d92205143ce86711a60fd738681952ead0bc5f87332063",
+      "bytes": 10677
+    },
+    {
+      "module": "SingularityLab.Geometry.PointSourceBudgetAlong",
+      "path": "SingularityLab/Geometry/PointSourceBudgetAlong.lean",
+      "sha256": "79fa701428baaf5bec5a420fe6aa9601e911026539f7ab03447ee3d69abd4024",
+      "bytes": 5546
+    },
+    {
+      "module": "SingularityLab.Geometry.QuasiLimit",
+      "path": "SingularityLab/Geometry/QuasiLimit.lean",
+      "sha256": "cebde4bca4290be58c1194ed19f2aff7c5f975938768a696a8bb4ef14e511af5",
+      "bytes": 15978
+    },
+    {
+      "module": "SingularityLab.Geometry.Raychaudhuri",
+      "path": "SingularityLab/Geometry/Raychaudhuri.lean",
+      "sha256": "6bc74d19253b6ab2a5efd537dafd9e97ed07f5b65641c01f3a4c62f19b969c30",
+      "bytes": 19561
+    },
+    {
+      "module": "SingularityLab.Geometry.ReconvergingCone",
+      "path": "SingularityLab/Geometry/ReconvergingCone.lean",
+      "sha256": "6ea1496bf75299ca1eca837247c6757195b3a46612d0475cfd60bf18f1f6e191",
+      "bytes": 16246
+    },
+    {
+      "module": "SingularityLab.Geometry.Reparam",
+      "path": "SingularityLab/Geometry/Reparam.lean",
+      "sha256": "44e789ef806c4c3baa861e33117a98179dc1ee4d2566784d3998c65019dbf34b",
+      "bytes": 3672
+    },
+    {
+      "module": "SingularityLab.Geometry.SG22Spec",
+      "path": "SingularityLab/Geometry/SG22Spec.lean",
+      "sha256": "05bbbc66376ae9044c94046e8aff32dbd67b1b38d8d6d1448024e45a04e90062",
+      "bytes": 22555
+    },
+    {
+      "module": "SingularityLab.Geometry.SG23Spec",
+      "path": "SingularityLab/Geometry/SG23Spec.lean",
+      "sha256": "4e26aff444952e792d9c30c8b49e9e799387fbbe485e4468047a6051cad3f073",
+      "bytes": 11191
+    },
+    {
+      "module": "SingularityLab.Geometry.SG24Spec",
+      "path": "SingularityLab/Geometry/SG24Spec.lean",
+      "sha256": "45a4f4d248a8e3b07631d464ae2a0746e66146ef4c024f56b0c2fefa4e0a7b43",
+      "bytes": 13724
+    },
+    {
+      "module": "SingularityLab.Geometry.SG25Spec",
+      "path": "SingularityLab/Geometry/SG25Spec.lean",
+      "sha256": "62f15a4156c9876c7eee261e8cc771360f72121c095db43802fbe6e97461dd02",
+      "bytes": 18328
+    },
+    {
+      "module": "SingularityLab.Geometry.SG26Spec",
+      "path": "SingularityLab/Geometry/SG26Spec.lean",
+      "sha256": "a9ea75cb551298d04fd003ed62202d7b97c218790f023d697069312cead88e1f",
+      "bytes": 12543
+    },
+    {
+      "module": "SingularityLab.Geometry.SG27CtlSpec",
+      "path": "SingularityLab/Geometry/SG27CtlSpec.lean",
+      "sha256": "6ce50a8301d5995d7dcdee1cccc09f1573e6c4110549b1b4110cec35d7f3884f",
+      "bytes": 11148
+    },
+    {
+      "module": "SingularityLab.Geometry.SG27Spec",
+      "path": "SingularityLab/Geometry/SG27Spec.lean",
+      "sha256": "c5dfd04f0fa874eb56b84d1e3c68e28b16c581397e8ce3d5b6b566064d906682",
+      "bytes": 14320
+    },
+    {
+      "module": "SingularityLab.Geometry.SG28Corner",
+      "path": "SingularityLab/Geometry/SG28Corner.lean",
+      "sha256": "abda20348641514cd5e42918e63c996327efe45276baa50cbf1e3024dc50c66f",
+      "bytes": 11590
+    },
+    {
+      "module": "SingularityLab.Geometry.SG28CtlSpec",
+      "path": "SingularityLab/Geometry/SG28CtlSpec.lean",
+      "sha256": "8c3ae471db536dbb8ac03bb464cb3865cba97fe46eaea3fbeadcf1404b4c4ba0",
+      "bytes": 14281
+    },
+    {
+      "module": "SingularityLab.Geometry.SG28Radial",
+      "path": "SingularityLab/Geometry/SG28Radial.lean",
+      "sha256": "eb538c1a18460f79b3aba430fadc8c2e030b3b02bb7c117d58cff50ba5019e0d",
+      "bytes": 7965
+    },
+    {
+      "module": "SingularityLab.Geometry.SG28Root",
+      "path": "SingularityLab/Geometry/SG28Root.lean",
+      "sha256": "611319c5baebe79cc6bb7f510e605e401b697654a4a5a96c6e76a8a02270dd17",
+      "bytes": 2531
+    },
+    {
+      "module": "SingularityLab.Geometry.SG28Sat",
+      "path": "SingularityLab/Geometry/SG28Sat.lean",
+      "sha256": "b0391ad7836ecf9df1f66418a91963ca9c2c684b228fed29ad490535a01ecd7f",
+      "bytes": 17647
+    },
+    {
+      "module": "SingularityLab.Geometry.SG28Shrink",
+      "path": "SingularityLab/Geometry/SG28Shrink.lean",
+      "sha256": "672b561b45f060a51b3c3f4ee4ff26c7e1cebec7dc8c6a6d95310f1208a6d542",
+      "bytes": 7745
+    },
+    {
+      "module": "SingularityLab.Geometry.SG28Spec",
+      "path": "SingularityLab/Geometry/SG28Spec.lean",
+      "sha256": "535f0697ec543ac2d54f631c8ef034adb7ed8c5f2327c1dab4bbccaa0ec5fe58",
+      "bytes": 11864
+    },
+    {
+      "module": "SingularityLab.Geometry.SG28Splice",
+      "path": "SingularityLab/Geometry/SG28Splice.lean",
+      "sha256": "1fae37139c1fb20507e8b853a69d9ec7c329feb3e94756f3ea92b08a121336bf",
+      "bytes": 3200
+    },
+    {
+      "module": "SingularityLab.Geometry.SG28Strict",
+      "path": "SingularityLab/Geometry/SG28Strict.lean",
+      "sha256": "97bacae6257a49d4cbe526dad1bb331593ad464122fca0c93135616c0928e8e7",
+      "bytes": 14785
+    },
+    {
+      "module": "SingularityLab.Geometry.SG29CtlSpec",
+      "path": "SingularityLab/Geometry/SG29CtlSpec.lean",
+      "sha256": "09d3db21f8fe6da5e6803e8b2713317c1df01d3360f6b3617f3888492098c0c3",
+      "bytes": 13211
+    },
+    {
+      "module": "SingularityLab.Geometry.SG29MainRoot",
+      "path": "SingularityLab/Geometry/SG29MainRoot.lean",
+      "sha256": "38236db1b86ca06c2e1bd881121be5bb2cb0d4ba7a4c0c90656e6938748abe5a",
+      "bytes": 1271
+    },
+    {
+      "module": "SingularityLab.Geometry.SG29Proportional",
+      "path": "SingularityLab/Geometry/SG29Proportional.lean",
+      "sha256": "1e8c17226c4c681d55b9dcac3e7f15c922cd8f090984adfc345d3d9a2fb42829",
+      "bytes": 2402
+    },
+    {
+      "module": "SingularityLab.Geometry.SG29RSpec",
+      "path": "SingularityLab/Geometry/SG29RSpec.lean",
+      "sha256": "0375158bb604f666082dc85c8627e36cb02a2bca69a5856fe880d5d6ed07c6c0",
+      "bytes": 3703
+    },
+    {
+      "module": "SingularityLab.Geometry.SG29Reparam",
+      "path": "SingularityLab/Geometry/SG29Reparam.lean",
+      "sha256": "f195685901918c30314b403a0c1f136aa8c802aab4bdd6cbdf6b98810fd71ad7",
+      "bytes": 12526
+    },
+    {
+      "module": "SingularityLab.Geometry.SG29Rigidity",
+      "path": "SingularityLab/Geometry/SG29Rigidity.lean",
+      "sha256": "e28e7c472ed792c8ec7718b76e36d203a01d92967d762d5a4a7a2b57a1da80b0",
+      "bytes": 9511
+    },
+    {
+      "module": "SingularityLab.Geometry.SG29Spec",
+      "path": "SingularityLab/Geometry/SG29Spec.lean",
+      "sha256": "9c38af0d021ce81d3d85816e1ee966fd3e59c7aba6bbe08b6576675e1faa5fa7",
+      "bytes": 11422
+    },
+    {
+      "module": "SingularityLab.Geometry.SG29Surgery",
+      "path": "SingularityLab/Geometry/SG29Surgery.lean",
+      "sha256": "7e71871d7831650a4f5e7768a68e5738f6192deec128c74aacad907581cf41ae",
+      "bytes": 17823
+    },
+    {
+      "module": "SingularityLab.Geometry.SG30Scale",
+      "path": "SingularityLab/Geometry/SG30Scale.lean",
+      "sha256": "ce8f2aa77de28e0daaffa95bdca2b6bcda69617fa182060609a91694b4dea15f",
+      "bytes": 6189
+    },
+    {
+      "module": "SingularityLab.Geometry.SG30Spec",
+      "path": "SingularityLab/Geometry/SG30Spec.lean",
+      "sha256": "829c515527148a0a933bf582cdc31daf39252145a82ba76c8bcc3e568e4e34e2",
+      "bytes": 10072
+    },
+    {
+      "module": "SingularityLab.Geometry.SG31Budget",
+      "path": "SingularityLab/Geometry/SG31Budget.lean",
+      "sha256": "9554a7b7b679236fafccc2a190e622adbd985ae6d21e78fddedffd78003127c5",
+      "bytes": 21529
+    },
+    {
+      "module": "SingularityLab.Geometry.SG31Conj",
+      "path": "SingularityLab/Geometry/SG31Conj.lean",
+      "sha256": "4624d257d763cf62dad4157c2c5aeb4cfc1011fd14d7c63fc46a182ca61917a3",
+      "bytes": 10021
+    },
+    {
+      "module": "SingularityLab.Geometry.SG31Generic",
+      "path": "SingularityLab/Geometry/SG31Generic.lean",
+      "sha256": "b222773925c2ada6ff4d0ac3f8b57cd5afb2220a274eb8a781c938597693e488",
+      "bytes": 13837
+    },
+    {
+      "module": "SingularityLab.Geometry.SG31Spec",
+      "path": "SingularityLab/Geometry/SG31Spec.lean",
+      "sha256": "f89aa6bed00b66baaca837be8d4cdf3aa1766572f944f1278a7389ac6321f61e",
+      "bytes": 16652
+    },
+    {
+      "module": "SingularityLab.Geometry.ScalarConvergence",
+      "path": "SingularityLab/Geometry/ScalarConvergence.lean",
+      "sha256": "30fbbec76c8deaa518ad9f3c2f13618283a1b3b0e12b7a4b5d2ed53ff7d9e58f",
+      "bytes": 10021
+    },
+    {
+      "module": "SingularityLab.Geometry.ScalarDifferential",
+      "path": "SingularityLab/Geometry/ScalarDifferential.lean",
+      "sha256": "159071cb43eaaa9a7496f69da1b1b0d79fcaf2fd2dd9797655a11f9a0b796ee4",
+      "bytes": 6830
+    },
+    {
+      "module": "SingularityLab.Geometry.ScalarStress",
+      "path": "SingularityLab/Geometry/ScalarStress.lean",
+      "sha256": "6ac6b4e937542e41ae20b22c1634833ea54f9191f913715432e3e06bd1f1463c",
+      "bytes": 9107
+    },
+    {
+      "module": "SingularityLab.Geometry.SecondVariation",
+      "path": "SingularityLab/Geometry/SecondVariation.lean",
+      "sha256": "2f34054dd22fde0cdbee006cf9d6f213515dd290c496468a3fbd01e31bd8dce1",
+      "bytes": 13034
+    },
+    {
+      "module": "SingularityLab.Geometry.SpacelikeLocal",
+      "path": "SingularityLab/Geometry/SpacelikeLocal.lean",
+      "sha256": "19310b91a0dc0e7db6ff4c856dc8298824c0566fe6cdd12a206bd62a3377fd79",
+      "bytes": 27618
+    },
+    {
+      "module": "SingularityLab.Geometry.SpacelikePatch",
+      "path": "SingularityLab/Geometry/SpacelikePatch.lean",
+      "sha256": "ecd8f75d412abc547891b2ee1b96760a1da7fb726d9a42d9a4666c8109fa50d9",
+      "bytes": 7984
+    },
+    {
+      "module": "SingularityLab.Geometry.Spacetime",
+      "path": "SingularityLab/Geometry/Spacetime.lean",
+      "sha256": "4b27b502c56d72c711658b9b78bfb0361d5564050e152677bc3cce63592acace",
+      "bytes": 16185
+    },
+    {
+      "module": "SingularityLab.Geometry.StressTensor",
+      "path": "SingularityLab/Geometry/StressTensor.lean",
+      "sha256": "7879b01314bd9e7fb66ce21951846b8657343cd8e048e78db4a44325e470da7e",
+      "bytes": 11656
+    },
+    {
+      "module": "SingularityLab.Geometry.StrongCausal",
+      "path": "SingularityLab/Geometry/StrongCausal.lean",
+      "sha256": "4fb96c1637162eaf9ea8090b1e3042cf52553f73ba2087219c77e0e6e6fce5a7",
+      "bytes": 12014
+    },
+    {
+      "module": "SingularityLab.Geometry.SurfaceBudgetHP",
+      "path": "SingularityLab/Geometry/SurfaceBudgetHP.lean",
+      "sha256": "e83477f07501b57e4386009ff4a983a1ea222d47c3e7ff3d66a54418bff8e364",
+      "bytes": 12577
+    },
+    {
+      "module": "SingularityLab.Geometry.SurfaceFocal",
+      "path": "SingularityLab/Geometry/SurfaceFocal.lean",
+      "sha256": "fe8e81ac885c76c0b2fe30306947f48313bf398124259621fc0c5441273b4da2",
+      "bytes": 18141
+    },
+    {
+      "module": "SingularityLab.Geometry.TrappedReduce",
+      "path": "SingularityLab/Geometry/TrappedReduce.lean",
+      "sha256": "5594fcf3c540015799d940a8ea1d30c9512c5c6ce934af81a543bd74b025f11d",
+      "bytes": 7892
+    },
+    {
+      "module": "SingularityLab.Geometry.TrappedSurface",
+      "path": "SingularityLab/Geometry/TrappedSurface.lean",
+      "sha256": "955ae48dc3b1c8dc609ef4d053fb50d813cb6fb83f138fb6941ab163f7526317",
+      "bytes": 32428
+    },
+    {
+      "module": "SingularityLab.MatrixODE.Amplitude",
+      "path": "SingularityLab/MatrixODE/Amplitude.lean",
+      "sha256": "f6d9e9662a4e3a94338d88582bd343f54db95de748a88a5bc1413295b4a9f064",
+      "bytes": 9882
+    },
+    {
+      "module": "SingularityLab.MatrixODE.AverageControls",
+      "path": "SingularityLab/MatrixODE/AverageControls.lean",
+      "sha256": "7e43b931bc6d70a17e5408efb8c5f0135791dc5691bf139594fe342664edf32a",
+      "bytes": 10645
+    },
+    {
+      "module": "SingularityLab.MatrixODE.AverageIntegral",
+      "path": "SingularityLab/MatrixODE/AverageIntegral.lean",
+      "sha256": "1f2f598fc18a61191252a3f7347c122641400e7666c877f70c682564d6f6cc42",
+      "bytes": 1899
+    },
+    {
+      "module": "SingularityLab.MatrixODE.AverageIntegralLimit",
+      "path": "SingularityLab/MatrixODE/AverageIntegralLimit.lean",
+      "sha256": "038a03229206867e04bfda98d21ce37cf4d1b5923ea68fd808478d50ca0fa66b",
+      "bytes": 10161
+    },
+    {
+      "module": "SingularityLab.MatrixODE.Calculus",
+      "path": "SingularityLab/MatrixODE/Calculus.lean",
+      "sha256": "aa135c871085025b54fda05d57eadd7af87b31a9fed35aaaf413882c4b9152a0",
+      "bytes": 7212
+    },
+    {
+      "module": "SingularityLab.MatrixODE.HalfLineAverage",
+      "path": "SingularityLab/MatrixODE/HalfLineAverage.lean",
+      "sha256": "bf0150055a00fdd75cd6c7eee89d8fdd553ae45f281e93603efb0631333f1154",
+      "bytes": 21380
+    },
+    {
+      "module": "SingularityLab.MatrixODE.HalfLineControls",
+      "path": "SingularityLab/MatrixODE/HalfLineControls.lean",
+      "sha256": "9f9966c43c5566f4f7831f9337547954fea9a8642936d4565a173149698be368",
+      "bytes": 12086
+    },
+    {
+      "module": "SingularityLab.MatrixODE.IndexForm",
+      "path": "SingularityLab/MatrixODE/IndexForm.lean",
+      "sha256": "0d253bc241bde71c489019e7b612b95ed3787f2fce2b4036ba9ebbdb561cb895",
+      "bytes": 16986
+    },
+    {
+      "module": "SingularityLab.MatrixODE.PlateauAverage",
+      "path": "SingularityLab/MatrixODE/PlateauAverage.lean",
+      "sha256": "85a1614921ff18f46da670bc61fb44f0028c5856772e72e86f7a4e450aed7b27",
+      "bytes": 19339
+    },
+    {
+      "module": "SingularityLab.MatrixODE.PlateauBudget",
+      "path": "SingularityLab/MatrixODE/PlateauBudget.lean",
+      "sha256": "3c4248e9f1ac5c47c516568a74e3e3a98b54c2776794fe40eb2dbebe093bed6c",
+      "bytes": 17393
+    },
+    {
+      "module": "SingularityLab.MatrixODE.PlateauBudgetControls",
+      "path": "SingularityLab/MatrixODE/PlateauBudgetControls.lean",
+      "sha256": "e0632d3cb97f86dbc54d43a4fe922207c9b7565e20de15d6ca771f43c3397e32",
+      "bytes": 16017
+    },
+    {
+      "module": "SingularityLab.MatrixODE.Riccati",
+      "path": "SingularityLab/MatrixODE/Riccati.lean",
+      "sha256": "0e0c9eb6f8e0d77ede681662bc4fabf0868701c6b6be076ce70a2dca5e455a09",
+      "bytes": 9532
+    },
+    {
+      "module": "SingularityLab.MatrixODE.TidalVanish",
+      "path": "SingularityLab/MatrixODE/TidalVanish.lean",
+      "sha256": "6ee7b60096e7c99f4f982796d3f0c745c7a8bf266d46349169ed456fc82e3106",
+      "bytes": 22852
+    },
+    {
+      "module": "SingularityLab.Scalar.BudgetFocusing",
+      "path": "SingularityLab/Scalar/BudgetFocusing.lean",
+      "sha256": "0836a2c0592be6ec2272fd6867c89fdd82c7470af6e6f43f4027adb9a7efba59",
+      "bytes": 15898
+    },
+    {
+      "module": "SingularityLab.Scalar.ClassicalLimit",
+      "path": "SingularityLab/Scalar/ClassicalLimit.lean",
+      "sha256": "b3075c5a0aa52ca7b478aaf824e9087ddebfcf56879740bbc7c9f3aacde73b0c",
+      "bytes": 3110
+    },
+    {
+      "module": "SingularityLab.Scalar.Example",
+      "path": "SingularityLab/Scalar/Example.lean",
+      "sha256": "dd73581ce6b5f53a3cdbd3ebafba8f25eaccb5e03c4854367a8dae5617a5cbff",
+      "bytes": 6269
+    },
+    {
+      "module": "SingularityLab.Scalar.LocalBudget",
+      "path": "SingularityLab/Scalar/LocalBudget.lean",
+      "sha256": "57108b45e97f4a77ea2644772d836c44b154ffac2490208945cbfc2e724c814c",
+      "bytes": 9037
+    },
+    {
+      "module": "SingularityLab.Scalar.ThetaBridge",
+      "path": "SingularityLab/Scalar/ThetaBridge.lean",
+      "sha256": "747b660125a6fe1e8f514f798a776dcdadaddecf8be9a1a897817638167c89b5",
+      "bytes": 8026
+    }
+  ],
+  "moduleImports": {
+    "SingularityLab.Analysis.C1Flow": [
+      "Init",
+      "Init",
+      "SingularityLab.Analysis.C1FlowVar"
+    ],
+    "SingularityLab.Analysis.C1FlowGronwall": [
+      "Init",
+      "Init",
+      "Mathlib"
+    ],
+    "SingularityLab.Analysis.C1FlowLocal": [
+      "Init",
+      "Init",
+      "SingularityLab.Analysis.C1FlowGronwall",
+      "SingularityLab.Analysis.LinearODE"
+    ],
+    "SingularityLab.Analysis.C1FlowVar": [
+      "Init",
+      "Init",
+      "SingularityLab.Analysis.C1FlowLocal"
+    ],
+    "SingularityLab.Analysis.FlowSmooth": [
+      "Init",
+      "Init",
+      "SingularityLab.Analysis.Nemytskii",
+      "SingularityLab.Analysis.LinearODE"
+    ],
+    "SingularityLab.Analysis.LinearODE": [
+      "Init",
+      "Init",
+      "Mathlib"
+    ],
+    "SingularityLab.Analysis.Nemytskii": [
+      "Init",
+      "Init",
+      "Mathlib"
+    ],
+    "SingularityLab.Analysis.ParamIntegral": [
+      "Init",
+      "Init",
+      "Mathlib"
+    ],
+    "SingularityLab.Analysis.ParamIntegralS": [
+      "Init",
+      "Init",
+      "Mathlib"
+    ],
+    "SingularityLab.Analysis.Partial": [
+      "Init",
+      "Init",
+      "Mathlib"
+    ],
+    "SingularityLab.Geometry.Along": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Spacetime"
+    ],
+    "SingularityLab.Geometry.AlongFrame": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.AlongODE",
+      "SingularityLab.Geometry.ConjugateNull"
+    ],
+    "SingularityLab.Geometry.AlongODE": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Along"
+    ],
+    "SingularityLab.Geometry.AverageConvergence": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Completeness",
+      "SingularityLab.Geometry.NullNormalPair",
+      "SingularityLab.MatrixODE.PlateauAverage"
+    ],
+    "SingularityLab.Geometry.AverageHP": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.ClassicalHP"
+    ],
+    "SingularityLab.Geometry.BounceWindowAnalytic": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.CosmicFlrwMetric"
+    ],
+    "SingularityLab.Geometry.BounceWindowAverageBounds": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowCircleClocks"
+    ],
+    "SingularityLab.Geometry.BounceWindowAverageIntegral": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowAverageBounds",
+      "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals"
+    ],
+    "SingularityLab.Geometry.BounceWindowChronology": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowSpacetime"
+    ],
+    "SingularityLab.Geometry.BounceWindowCircleClocks": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowSpacetime",
+      "Mathlib.Analysis.Calculus.Deriv.Inverse",
+      "Mathlib.Topology.Order.MonotoneContinuity",
+      "Mathlib.Order.Hom.Set"
+    ],
+    "SingularityLab.Geometry.BounceWindowCircleKinematics": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowCircleClocks",
+      "Mathlib.Analysis.SpecialFunctions.Sqrt"
+    ],
+    "SingularityLab.Geometry.BounceWindowCompleteCircles": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowCircleKinematics"
+    ],
+    "SingularityLab.Geometry.BounceWindowConnection": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowAnalytic"
+    ],
+    "SingularityLab.Geometry.BounceWindowCurvature": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowMomentum"
+    ],
+    "SingularityLab.Geometry.BounceWindowGenericity": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowSpacetime",
+      "SingularityLab.Geometry.LorentzFrameAlg"
+    ],
+    "SingularityLab.Geometry.BounceWindowGoalWitness": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowTrappedTrace",
+      "SingularityLab.Geometry.BounceWindowTimelikeAverage",
+      "SingularityLab.Geometry.BounceWindowChronology",
+      "SingularityLab.Geometry.BounceWindowGenericity",
+      "SingularityLab.Geometry.P07PlusGoalWitness"
+    ],
+    "SingularityLab.Geometry.BounceWindowHeight": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowMomentum"
+    ],
+    "SingularityLab.Geometry.BounceWindowMomentum": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowConnection"
+    ],
+    "SingularityLab.Geometry.BounceWindowSpacetime": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowCurvature",
+      "SingularityLab.Geometry.NullHalfAverage",
+      "SingularityLab.Geometry.P07PlusSpec"
+    ],
+    "SingularityLab.Geometry.BounceWindowTimelikeAverage": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowAverageIntegral",
+      "SingularityLab.Geometry.BounceWindowCompleteCircles",
+      "SingularityLab.Geometry.BounceWindowHeight",
+      "SingularityLab.MatrixODE.AverageIntegralLimit",
+      "Mathlib.MeasureTheory.Function.JacobianOneDim"
+    ],
+    "SingularityLab.Geometry.BounceWindowTrappedSphere": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowSpacetime",
+      "SingularityLab.Geometry.FlrwTrapped"
+    ],
+    "SingularityLab.Geometry.BounceWindowTrappedTrace": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.BounceWindowTrappedSphere"
+    ],
+    "SingularityLab.Geometry.C2Along": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2AlongLocal",
+      "SingularityLab.Geometry.C2Spacetime"
+    ],
+    "SingularityLab.Geometry.C2AlongDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2SpacetimeDefs"
+    ],
+    "SingularityLab.Geometry.C2AlongFrame": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2Along",
+      "SingularityLab.Geometry.LorentzFrameAlg",
+      "SingularityLab.MatrixODE.Riccati"
+    ],
+    "SingularityLab.Geometry.C2AlongLocal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2AlongDefs",
+      "SingularityLab.Geometry.C2Curvature",
+      "SingularityLab.Geometry.C2Geodesic",
+      "SingularityLab.Geometry.C2Chart",
+      "SingularityLab.Analysis.LinearODE",
+      "SingularityLab.Geometry.AlongODE"
+    ],
+    "SingularityLab.Geometry.C2AlongMain": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2AlongFrame"
+    ],
+    "SingularityLab.Geometry.C2CausalCone": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG27Spec",
+      "SingularityLab.Geometry.C2RadialTime"
+    ],
+    "SingularityLab.Geometry.C2CausalDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2ExpDefs",
+      "SingularityLab.Geometry.C2RadialDefs"
+    ],
+    "SingularityLab.Geometry.C2CausalMain": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2CausalPW",
+      "SingularityLab.Geometry.C2ExpRadial"
+    ],
+    "SingularityLab.Geometry.C2CausalPW": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2CausalPiece"
+    ],
+    "SingularityLab.Geometry.C2CausalPiece": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2CausalRadial"
+    ],
+    "SingularityLab.Geometry.C2CausalRadial": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2CausalCone"
+    ],
+    "SingularityLab.Geometry.C2Chart": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2ChartDefs",
+      "SingularityLab.Geometry.C2Curvature",
+      "SingularityLab.Geometry.C2Geodesic"
+    ],
+    "SingularityLab.Geometry.C2ChartDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2Metric"
+    ],
+    "SingularityLab.Geometry.C2CompactBase": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2PhaseSpacetime"
+    ],
+    "SingularityLab.Geometry.C2CompactFamily": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2CompactProp",
+      "SingularityLab.Geometry.SG22Spec"
+    ],
+    "SingularityLab.Geometry.C2CompactJacobi": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2CompactFamily",
+      "SingularityLab.Geometry.C2PhaseVariation"
+    ],
+    "SingularityLab.Geometry.C2CompactProp": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2CompactBase"
+    ],
+    "SingularityLab.Geometry.C2ConjAlong": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG24Spec",
+      "SingularityLab.Geometry.C2RadialTime"
+    ],
+    "SingularityLab.Geometry.C2ConjDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2RadialDefs"
+    ],
+    "SingularityLab.Geometry.C2ConjFree": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2ConjIndex"
+    ],
+    "SingularityLab.Geometry.C2ConjIndex": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2ConjAlong",
+      "SingularityLab.Geometry.LorentzFrameAlg"
+    ],
+    "SingularityLab.Geometry.C2ConjMain": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2ConjFree"
+    ],
+    "SingularityLab.Geometry.C2Curvature": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2Metric"
+    ],
+    "SingularityLab.Geometry.C2Defs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.LeviCivita"
+    ],
+    "SingularityLab.Geometry.C2ExampleDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2Defs"
+    ],
+    "SingularityLab.Geometry.C2ExpDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2CompactProp"
+    ],
+    "SingularityLab.Geometry.C2ExpDomain": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG26Spec",
+      "SingularityLab.Geometry.C2CompactJacobi",
+      "SingularityLab.Geometry.C2RadialBase"
+    ],
+    "SingularityLab.Geometry.C2ExpLog": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2ExpDomain"
+    ],
+    "SingularityLab.Geometry.C2ExpRadial": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2ExpLog",
+      "SingularityLab.Geometry.C2ConjAlong"
+    ],
+    "SingularityLab.Geometry.C2FlowDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2AlongDefs"
+    ],
+    "SingularityLab.Geometry.C2Geodesic": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2Metric"
+    ],
+    "SingularityLab.Geometry.C2HalfDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2SpacetimeDefs",
+      "SingularityLab.Geometry.C2ExampleDefs",
+      "SingularityLab.Geometry.Minkowski"
+    ],
+    "SingularityLab.Geometry.C2Metric": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2Defs"
+    ],
+    "SingularityLab.Geometry.C2NullCorr": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2NullPeano"
+    ],
+    "SingularityLab.Geometry.C2NullDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2ConjDefs"
+    ],
+    "SingularityLab.Geometry.C2NullFamily": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2NullDefs",
+      "SingularityLab.Geometry.SG25Spec",
+      "SingularityLab.Geometry.C2ConjIndex"
+    ],
+    "SingularityLab.Geometry.C2NullPeano": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2NullFamily"
+    ],
+    "SingularityLab.Geometry.C2NullScreen": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2NullCorr",
+      "SingularityLab.Geometry.C2ConjMain"
+    ],
+    "SingularityLab.Geometry.C2PhaseFlow": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2FlowDefs",
+      "SingularityLab.Geometry.C2AlongLocal",
+      "SingularityLab.Analysis.C1Flow"
+    ],
+    "SingularityLab.Geometry.C2PhaseSpacetime": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2PhaseFlow",
+      "SingularityLab.Geometry.C2Along"
+    ],
+    "SingularityLab.Geometry.C2PhaseVariation": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2PhaseSpacetime"
+    ],
+    "SingularityLab.Geometry.C2RadialBase": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2CompactJacobi",
+      "SingularityLab.Geometry.SG23Spec"
+    ],
+    "SingularityLab.Geometry.C2RadialDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2CompactProp"
+    ],
+    "SingularityLab.Geometry.C2RadialEnergy": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2RadialJacobi",
+      "SingularityLab.Analysis.ParamIntegralS"
+    ],
+    "SingularityLab.Geometry.C2RadialFamily": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2RadialBase"
+    ],
+    "SingularityLab.Geometry.C2RadialJacobi": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2RadialFamily"
+    ],
+    "SingularityLab.Geometry.C2RadialTime": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2RadialEnergy",
+      "SingularityLab.Analysis.ParamIntegral"
+    ],
+    "SingularityLab.Geometry.C2Spacetime": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2SpacetimeDefs",
+      "SingularityLab.Geometry.C2Chart",
+      "SingularityLab.Geometry.C2Geodesic",
+      "SingularityLab.Geometry.AlongODE"
+    ],
+    "SingularityLab.Geometry.C2SpacetimeBridgeDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2SpacetimeDefs"
+    ],
+    "SingularityLab.Geometry.C2SpacetimeDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Along",
+      "SingularityLab.Geometry.C2ChartDefs"
+    ],
+    "SingularityLab.Geometry.C2TwoChartDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2SpacetimeDefs",
+      "SingularityLab.Geometry.C2ExampleDefs"
+    ],
+    "SingularityLab.Geometry.C2TwoChartFieldDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2TwoChartDefs",
+      "SingularityLab.Geometry.C2AlongDefs"
+    ],
+    "SingularityLab.Geometry.C2TwoChartFlowDefs": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2TwoChartFieldDefs"
+    ],
+    "SingularityLab.Geometry.CauchyHorizon": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.QuasiLimit"
+    ],
+    "SingularityLab.Geometry.Causal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.LengthVariation"
+    ],
+    "SingularityLab.Geometry.CausalBridge": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.NullNonMax",
+      "SingularityLab.Geometry.ChartCausal"
+    ],
+    "SingularityLab.Geometry.CausalCurve": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Causal"
+    ],
+    "SingularityLab.Geometry.CausalLine": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.CauchyHorizon"
+    ],
+    "SingularityLab.Geometry.CausalRay": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.ChronStrong"
+    ],
+    "SingularityLab.Geometry.CausalSets": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.LocalCausalChart"
+    ],
+    "SingularityLab.Geometry.ChartCausal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.CausalCurve"
+    ],
+    "SingularityLab.Geometry.ChartChange": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.IndexForm"
+    ],
+    "SingularityLab.Geometry.ChartVariation": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.NullGenerator"
+    ],
+    "SingularityLab.Geometry.ChronStrong": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.MaxGeodesic"
+    ],
+    "SingularityLab.Geometry.ClassicalFocusing": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Completeness",
+      "SingularityLab.Geometry.NullFocal",
+      "SingularityLab.Geometry.HyperFocalAlong",
+      "SingularityLab.Geometry.AverageConvergence"
+    ],
+    "SingularityLab.Geometry.ClassicalHP": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.TrappedSurface"
+    ],
+    "SingularityLab.Geometry.CompactHypersurface": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SpacelikeLocal"
+    ],
+    "SingularityLab.Geometry.Completeness": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.HawkingPenrose"
+    ],
+    "SingularityLab.Geometry.Conjugate": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Raychaudhuri"
+    ],
+    "SingularityLab.Geometry.ConjugateNonMax": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.NonMaximal"
+    ],
+    "SingularityLab.Geometry.ConjugateNull": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Conjugate"
+    ],
+    "SingularityLab.Geometry.CosmicFlrwMetric": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.FlrwCurvature"
+    ],
+    "SingularityLab.Geometry.Curvature": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.LeviCivita"
+    ],
+    "SingularityLab.Geometry.Curve": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Curvature",
+      "SingularityLab.Analysis.LinearODE"
+    ],
+    "SingularityLab.Geometry.EinsteinTrace": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.ChartChange"
+    ],
+    "SingularityLab.Geometry.EnergyVariation": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.NullFocal"
+    ],
+    "SingularityLab.Geometry.ExpMap": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SecondVariation"
+    ],
+    "SingularityLab.Geometry.FiniteBudgetHP": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.PointPlateauBudget",
+      "SingularityLab.Geometry.SurfaceBudgetHP",
+      "SingularityLab.Geometry.CompactHypersurface"
+    ],
+    "SingularityLab.Geometry.FlrwCurvature": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.FlrwMetric"
+    ],
+    "SingularityLab.Geometry.FlrwMetric": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.PlaneWaveGeodesic",
+      "SingularityLab.Geometry.TrappedSurface"
+    ],
+    "SingularityLab.Geometry.FlrwTrapped": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.FlrwCurvature",
+      "SingularityLab.Geometry.NullNormalPair",
+      "SingularityLab.Geometry.ClassicalHP"
+    ],
+    "SingularityLab.Geometry.Focal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Conjugate"
+    ],
+    "SingularityLab.Geometry.FocalExit": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SurfaceFocal",
+      "SingularityLab.Geometry.NullFocal",
+      "SingularityLab.MatrixODE.TidalVanish"
+    ],
+    "SingularityLab.Geometry.Frame": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Jacobi",
+      "SingularityLab.MatrixODE.Riccati"
+    ],
+    "SingularityLab.Geometry.FrameExist": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Frame"
+    ],
+    "SingularityLab.Geometry.FutureTrappedCurve": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.CauchyHorizon"
+    ],
+    "SingularityLab.Geometry.GeodesicCausal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.CausalSets"
+    ],
+    "SingularityLab.Geometry.GeodesicFamily": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.NullNonMax"
+    ],
+    "SingularityLab.Geometry.GeodesicFamilyP": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.GeodesicFamily"
+    ],
+    "SingularityLab.Geometry.GeodesicFlow": [
+      "Init",
+      "Init",
+      "SingularityLab.Analysis.FlowSmooth",
+      "SingularityLab.Geometry.AlongFrame",
+      "SingularityLab.Geometry.Reparam"
+    ],
+    "SingularityLab.Geometry.GeodesicInext": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.ChronStrong"
+    ],
+    "SingularityLab.Geometry.HalfLineHP": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.AverageHP",
+      "SingularityLab.Geometry.NullHalfAverage"
+    ],
+    "SingularityLab.Geometry.HawkingPenrose": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.CausalLine",
+      "SingularityLab.Geometry.FutureTrappedCurve",
+      "SingularityLab.Geometry.GeodesicInext"
+    ],
+    "SingularityLab.Geometry.HorismosCompact": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.NullGenerator"
+    ],
+    "SingularityLab.Geometry.HyperFocal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.NullNormalPair"
+    ],
+    "SingularityLab.Geometry.HyperFocalAlong": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.HyperFocal"
+    ],
+    "SingularityLab.Geometry.IndexForm": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Focal",
+      "SingularityLab.MatrixODE.IndexForm"
+    ],
+    "SingularityLab.Geometry.IndexFormExtra": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.IndexForm",
+      "SingularityLab.Geometry.ConjugateNull"
+    ],
+    "SingularityLab.Geometry.Jacobi": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Curve",
+      "SingularityLab.Analysis.Partial"
+    ],
+    "SingularityLab.Geometry.LengthVariation": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.ExpMap",
+      "SingularityLab.Analysis.ParamIntegral"
+    ],
+    "SingularityLab.Geometry.LeviCivita": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Lorentz"
+    ],
+    "SingularityLab.Geometry.LocalCausal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.LocalNormal"
+    ],
+    "SingularityLab.Geometry.LocalCausalChart": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.LocalCausal"
+    ],
+    "SingularityLab.Geometry.LocalNormal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.CausalBridge"
+    ],
+    "SingularityLab.Geometry.Lorentz": [
+      "Init",
+      "Init",
+      "Mathlib"
+    ],
+    "SingularityLab.Geometry.LorentzFrameAlg": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2AlongLocal",
+      "SingularityLab.Geometry.Frame"
+    ],
+    "SingularityLab.Geometry.MatterBudgetHP": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.MatterConvergence",
+      "SingularityLab.Geometry.FiniteBudgetHP",
+      "SingularityLab.Geometry.TrappedSurface"
+    ],
+    "SingularityLab.Geometry.MatterControls": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.MatterBudgetHP",
+      "SingularityLab.Geometry.PointBudgetControls"
+    ],
+    "SingularityLab.Geometry.MatterConvergence": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.StressTensor",
+      "SingularityLab.Geometry.NullHalfAverage"
+    ],
+    "SingularityLab.Geometry.MatterKinetic": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.MatterControls",
+      "SingularityLab.Geometry.ClassicalFocusing",
+      "SingularityLab.Geometry.HalfLineHP"
+    ],
+    "SingularityLab.Geometry.MaxGeodesic": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.StrongCausal",
+      "SingularityLab.Geometry.GeodesicFamily"
+    ],
+    "SingularityLab.Geometry.Minkowski": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Raychaudhuri",
+      "SingularityLab.Geometry.FrameExist"
+    ],
+    "SingularityLab.Geometry.NonMaximal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Causal"
+    ],
+    "SingularityLab.Geometry.NullFocal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.NullSurface",
+      "SingularityLab.Geometry.IndexFormExtra"
+    ],
+    "SingularityLab.Geometry.NullGenerator": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.HawkingPenrose"
+    ],
+    "SingularityLab.Geometry.NullHalfAverage": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.ClassicalFocusing",
+      "SingularityLab.MatrixODE.HalfLineAverage"
+    ],
+    "SingularityLab.Geometry.NullNonMax": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.ConjugateNonMax"
+    ],
+    "SingularityLab.Geometry.NullNormalPair": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.EnergyVariation"
+    ],
+    "SingularityLab.Geometry.NullPlateauBudget": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.NullHalfAverage",
+      "SingularityLab.Geometry.TrappedSurface",
+      "SingularityLab.MatrixODE.PlateauBudget"
+    ],
+    "SingularityLab.Geometry.NullSurface": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.GeodesicFamily"
+    ],
+    "SingularityLab.Geometry.P07PlusGoalWitness": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.P07PlusNCCElimination"
+    ],
+    "SingularityLab.Geometry.P07PlusNCCElimination": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.P07PlusSpec",
+      "SingularityLab.Geometry.ScalarConvergence"
+    ],
+    "SingularityLab.Geometry.P07PlusSpec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.HalfLineHP",
+      "SingularityLab.Geometry.CosmicFlrwMetric",
+      "SingularityLab.Geometry.PlaneWaveMetric"
+    ],
+    "SingularityLab.Geometry.PlaneWaveAverage": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.PlaneWaveGeodesic",
+      "SingularityLab.Geometry.NullHalfAverage",
+      "SingularityLab.MatrixODE.HalfLineControls"
+    ],
+    "SingularityLab.Geometry.PlaneWaveControls": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.PlaneWaveAverage"
+    ],
+    "SingularityLab.Geometry.PlaneWaveCurvature": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.PlaneWaveMetric"
+    ],
+    "SingularityLab.Geometry.PlaneWaveGeodesic": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.PlaneWaveCurvature",
+      "SingularityLab.Geometry.AlongODE",
+      "SingularityLab.Geometry.CausalCurve"
+    ],
+    "SingularityLab.Geometry.PlaneWaveMetric": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Spacetime"
+    ],
+    "SingularityLab.Geometry.PointBudgetControls": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.PlaneWaveControls",
+      "SingularityLab.Geometry.PointSourceBudgetAlong",
+      "SingularityLab.MatrixODE.PlateauBudgetControls"
+    ],
+    "SingularityLab.Geometry.PointPlateauBudget": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.PointSourceBudgetAlong",
+      "SingularityLab.Geometry.SurfaceBudgetHP",
+      "SingularityLab.Geometry.HalfLineHP"
+    ],
+    "SingularityLab.Geometry.PointSourceBudgetAlong": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.NullHalfAverage",
+      "SingularityLab.Geometry.NullPlateauBudget"
+    ],
+    "SingularityLab.Geometry.QuasiLimit": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.CausalRay"
+    ],
+    "SingularityLab.Geometry.Raychaudhuri": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Frame",
+      "SingularityLab.MatrixODE.Amplitude",
+      "SingularityLab.Scalar.ThetaBridge"
+    ],
+    "SingularityLab.Geometry.ReconvergingCone": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.HorismosCompact",
+      "SingularityLab.Geometry.GeodesicFamilyP",
+      "SingularityLab.Geometry.ClassicalFocusing"
+    ],
+    "SingularityLab.Geometry.Reparam": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.Curve"
+    ],
+    "SingularityLab.Geometry.SG22Spec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2FlowDefs",
+      "SingularityLab.Geometry.C2TwoChartFlowDefs",
+      "SingularityLab.Geometry.C2HalfDefs"
+    ],
+    "SingularityLab.Geometry.SG23Spec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2RadialDefs"
+    ],
+    "SingularityLab.Geometry.SG24Spec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG23Spec",
+      "SingularityLab.Geometry.C2ConjDefs",
+      "SingularityLab.Geometry.C2SpacetimeBridgeDefs",
+      "SingularityLab.Geometry.AlongFrame"
+    ],
+    "SingularityLab.Geometry.SG25Spec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2NullDefs",
+      "SingularityLab.Geometry.SG23Spec"
+    ],
+    "SingularityLab.Geometry.SG26Spec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2ExpDefs",
+      "SingularityLab.Geometry.SG22Spec"
+    ],
+    "SingularityLab.Geometry.SG27CtlSpec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG27Spec",
+      "SingularityLab.Geometry.C2HalfDefs",
+      "SingularityLab.Geometry.C2TwoChartDefs"
+    ],
+    "SingularityLab.Geometry.SG27Spec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.C2CausalDefs",
+      "SingularityLab.Geometry.SG26Spec"
+    ],
+    "SingularityLab.Geometry.SG28Corner": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG28Sat",
+      "SingularityLab.Geometry.SG28Splice"
+    ],
+    "SingularityLab.Geometry.SG28CtlSpec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG28Root",
+      "SingularityLab.Geometry.SG27CtlSpec"
+    ],
+    "SingularityLab.Geometry.SG28Radial": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG28Strict"
+    ],
+    "SingularityLab.Geometry.SG28Root": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG28Shrink"
+    ],
+    "SingularityLab.Geometry.SG28Sat": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG28Spec",
+      "SingularityLab.Geometry.C2CausalMain"
+    ],
+    "SingularityLab.Geometry.SG28Shrink": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG28Radial"
+    ],
+    "SingularityLab.Geometry.SG28Spec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG27Spec"
+    ],
+    "SingularityLab.Geometry.SG28Splice": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG28Spec",
+      "SingularityLab.Geometry.C2CausalMain"
+    ],
+    "SingularityLab.Geometry.SG28Strict": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG28Corner",
+      "SingularityLab.Geometry.SG28Splice"
+    ],
+    "SingularityLab.Geometry.SG29CtlSpec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG29MainRoot",
+      "SingularityLab.Geometry.SG28CtlSpec"
+    ],
+    "SingularityLab.Geometry.SG29MainRoot": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG29Rigidity"
+    ],
+    "SingularityLab.Geometry.SG29Proportional": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG29Surgery"
+    ],
+    "SingularityLab.Geometry.SG29RSpec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG29MainRoot",
+      "SingularityLab.Geometry.SG29CtlSpec"
+    ],
+    "SingularityLab.Geometry.SG29Reparam": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG29Spec",
+      "SingularityLab.Geometry.C2ExpRadial"
+    ],
+    "SingularityLab.Geometry.SG29Rigidity": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG29Proportional",
+      "SingularityLab.Geometry.C2CompactBase"
+    ],
+    "SingularityLab.Geometry.SG29Spec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG28Root",
+      "SingularityLab.Geometry.C2CompactBase"
+    ],
+    "SingularityLab.Geometry.SG29Surgery": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG29Reparam",
+      "SingularityLab.Geometry.SG28Root"
+    ],
+    "SingularityLab.Geometry.SG30Scale": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG30Spec",
+      "SingularityLab.Geometry.SG29Reparam",
+      "SingularityLab.Geometry.C2Along"
+    ],
+    "SingularityLab.Geometry.SG30Spec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG29RSpec",
+      "SingularityLab.Geometry.SG24Spec",
+      "SingularityLab.Geometry.SG25Spec"
+    ],
+    "SingularityLab.Geometry.SG31Budget": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG31Conj",
+      "SingularityLab.Geometry.SG31Generic",
+      "SingularityLab.Geometry.C2AlongMain",
+      "SingularityLab.MatrixODE.Amplitude"
+    ],
+    "SingularityLab.Geometry.SG31Conj": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG31Spec",
+      "SingularityLab.Geometry.C2AlongFrame",
+      "SingularityLab.Geometry.C2NullScreen"
+    ],
+    "SingularityLab.Geometry.SG31Generic": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG31Spec",
+      "SingularityLab.Geometry.C2AlongFrame",
+      "SingularityLab.Geometry.SG30Scale"
+    ],
+    "SingularityLab.Geometry.SG31Spec": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SG30Spec",
+      "SingularityLab.MatrixODE.PlateauAverage"
+    ],
+    "SingularityLab.Geometry.ScalarConvergence": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.ScalarStress",
+      "SingularityLab.Geometry.MatterConvergence",
+      "SingularityLab.Geometry.HalfLineHP",
+      "SingularityLab.Geometry.MatterBudgetHP"
+    ],
+    "SingularityLab.Geometry.ScalarDifferential": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.MatterKinetic"
+    ],
+    "SingularityLab.Geometry.ScalarStress": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.ScalarDifferential",
+      "SingularityLab.Geometry.StressTensor"
+    ],
+    "SingularityLab.Geometry.SecondVariation": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.GeodesicFlow"
+    ],
+    "SingularityLab.Geometry.SpacelikeLocal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.SpacelikePatch",
+      "SingularityLab.Geometry.TrappedReduce"
+    ],
+    "SingularityLab.Geometry.SpacelikePatch": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.FocalExit"
+    ],
+    "SingularityLab.Geometry.Spacetime": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.ChartChange",
+      "SingularityLab.Geometry.Minkowski"
+    ],
+    "SingularityLab.Geometry.StressTensor": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.EinsteinTrace",
+      "SingularityLab.Geometry.Spacetime",
+      "SingularityLab.Geometry.Along"
+    ],
+    "SingularityLab.Geometry.StrongCausal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.GeodesicCausal"
+    ],
+    "SingularityLab.Geometry.SurfaceBudgetHP": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.NullPlateauBudget",
+      "SingularityLab.Geometry.HalfLineHP"
+    ],
+    "SingularityLab.Geometry.SurfaceFocal": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.ChartVariation",
+      "Mathlib.Analysis.SpecialFunctions.SmoothTransition"
+    ],
+    "SingularityLab.Geometry.TrappedReduce": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.HawkingPenrose"
+    ],
+    "SingularityLab.Geometry.TrappedSurface": [
+      "Init",
+      "Init",
+      "SingularityLab.Geometry.CompactHypersurface",
+      "SingularityLab.Geometry.ReconvergingCone"
+    ],
+    "SingularityLab.MatrixODE.Amplitude": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.Riccati",
+      "SingularityLab.Scalar.LocalBudget"
+    ],
+    "SingularityLab.MatrixODE.AverageControls": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.PlateauAverage"
+    ],
+    "SingularityLab.MatrixODE.AverageIntegral": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.HalfLineAverage"
+    ],
+    "SingularityLab.MatrixODE.AverageIntegralLimit": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.AverageIntegral"
+    ],
+    "SingularityLab.MatrixODE.Calculus": [
+      "Init",
+      "Init",
+      "Mathlib"
+    ],
+    "SingularityLab.MatrixODE.HalfLineAverage": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.PlateauAverage"
+    ],
+    "SingularityLab.MatrixODE.HalfLineControls": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.HalfLineAverage",
+      "SingularityLab.MatrixODE.AverageControls"
+    ],
+    "SingularityLab.MatrixODE.IndexForm": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.Amplitude"
+    ],
+    "SingularityLab.MatrixODE.PlateauAverage": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.TidalVanish"
+    ],
+    "SingularityLab.MatrixODE.PlateauBudget": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.HalfLineAverage"
+    ],
+    "SingularityLab.MatrixODE.PlateauBudgetControls": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.PlateauBudget",
+      "SingularityLab.MatrixODE.AverageControls"
+    ],
+    "SingularityLab.MatrixODE.Riccati": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.Calculus"
+    ],
+    "SingularityLab.MatrixODE.TidalVanish": [
+      "Init",
+      "Init",
+      "SingularityLab.MatrixODE.IndexForm",
+      "Mathlib.Analysis.SpecialFunctions.SmoothTransition"
+    ],
+    "SingularityLab.Scalar.BudgetFocusing": [
+      "Init",
+      "Init",
+      "Mathlib"
+    ],
+    "SingularityLab.Scalar.ClassicalLimit": [
+      "Init",
+      "Init",
+      "SingularityLab.Scalar.BudgetFocusing"
+    ],
+    "SingularityLab.Scalar.Example": [
+      "Init",
+      "Init",
+      "SingularityLab.Scalar.ClassicalLimit"
+    ],
+    "SingularityLab.Scalar.LocalBudget": [
+      "Init",
+      "Init",
+      "SingularityLab.Scalar.BudgetFocusing"
+    ],
+    "SingularityLab.Scalar.ThetaBridge": [
+      "Init",
+      "Init",
+      "SingularityLab.Scalar.BudgetFocusing"
+    ]
+  },
+  "externalDirectImports": [
+    "Init",
+    "Mathlib",
+    "Mathlib.Analysis.Calculus.Deriv.Inverse",
+    "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+    "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+    "Mathlib.Analysis.SpecialFunctions.Sqrt",
+    "Mathlib.MeasureTheory.Function.JacobianOneDim",
+    "Mathlib.Order.Hom.Set",
+    "Mathlib.Topology.Order.MonotoneContinuity"
+  ],
+  "note": "Overlapping thematic source views. Imported C2 modules do not change a theorem's stated regularity. Types and assumptions are authoritative."
+}

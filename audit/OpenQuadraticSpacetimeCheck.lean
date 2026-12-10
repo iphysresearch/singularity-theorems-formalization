@@ -1,0 +1,2122 @@
+import SingularityLab
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+set_option pp.fullNames true
+#check @SingularityLab.MatrixODE.finiteTestField
+#print axioms SingularityLab.MatrixODE.finiteTestField
+#check @SingularityLab.MatrixODE.tidalPair
+#print axioms SingularityLab.MatrixODE.tidalPair
+#check @SingularityLab.MatrixODE.finiteTidalMatrix
+#print axioms SingularityLab.MatrixODE.finiteTidalMatrix
+#check @SingularityLab.MatrixODE.tidalPair_symm
+#print axioms SingularityLab.MatrixODE.tidalPair_symm
+#check @SingularityLab.MatrixODE.finiteTidalMatrix_symm
+#print axioms SingularityLab.MatrixODE.finiteTidalMatrix_symm
+#check @SingularityLab.MatrixODE.finiteTestField_deriv
+#print axioms SingularityLab.MatrixODE.finiteTestField_deriv
+#check @SingularityLab.MatrixODE.finiteTestField_zero
+#print axioms SingularityLab.MatrixODE.finiteTestField_zero
+#check @SingularityLab.MatrixODE.finiteTestField_density
+#print axioms SingularityLab.MatrixODE.finiteTestField_density
+#check @SingularityLab.MatrixODE.tidalPair_continuousOn
+#print axioms SingularityLab.MatrixODE.tidalPair_continuousOn
+#check @SingularityLab.MatrixODE.finiteTidalMatrix_quadratic
+#print axioms SingularityLab.MatrixODE.finiteTidalMatrix_quadratic
+#check @SingularityLab.MatrixODE.TidalSix
+#print axioms SingularityLab.MatrixODE.TidalSix
+#check @SingularityLab.MatrixODE.tidalSix_card
+#print axioms SingularityLab.MatrixODE.tidalSix_card
+#check @SingularityLab.MatrixODE.tidalHarmonic
+#print axioms SingularityLab.MatrixODE.tidalHarmonic
+#check @SingularityLab.MatrixODE.tidalHarmonicPrime
+#print axioms SingularityLab.MatrixODE.tidalHarmonicPrime
+#check @SingularityLab.MatrixODE.tidalHarmonic_hasDerivAt
+#print axioms SingularityLab.MatrixODE.tidalHarmonic_hasDerivAt
+#check @SingularityLab.MatrixODE.tidalHarmonic_contDiff
+#print axioms SingularityLab.MatrixODE.tidalHarmonic_contDiff
+#check @SingularityLab.MatrixODE.tidalUnitParameter
+#print axioms SingularityLab.MatrixODE.tidalUnitParameter
+#check @SingularityLab.MatrixODE.tidalEndpointCutoff
+#print axioms SingularityLab.MatrixODE.tidalEndpointCutoff
+#check @SingularityLab.MatrixODE.tidalEndpointCutoff_contDiff
+#print axioms SingularityLab.MatrixODE.tidalEndpointCutoff_contDiff
+#check @SingularityLab.MatrixODE.tidalEndpointCutoff_zero
+#print axioms SingularityLab.MatrixODE.tidalEndpointCutoff_zero
+#check @SingularityLab.MatrixODE.tidalEndpointCutoff_one
+#print axioms SingularityLab.MatrixODE.tidalEndpointCutoff_one
+#check @SingularityLab.MatrixODE.tidalEndpointCutoff_bounds
+#print axioms SingularityLab.MatrixODE.tidalEndpointCutoff_bounds
+#check @SingularityLab.MatrixODE.tidalEndpointCutoff_plateau
+#print axioms SingularityLab.MatrixODE.tidalEndpointCutoff_plateau
+#check @SingularityLab.MatrixODE.tidalEndpointCutoff_nonzero
+#print axioms SingularityLab.MatrixODE.tidalEndpointCutoff_nonzero
+#check @SingularityLab.MatrixODE.tidalSixBasis
+#print axioms SingularityLab.MatrixODE.tidalSixBasis
+#check @SingularityLab.MatrixODE.tidalSixBasisPrime
+#print axioms SingularityLab.MatrixODE.tidalSixBasisPrime
+#check @SingularityLab.MatrixODE.tidalSixBasis_hasDerivAt
+#print axioms SingularityLab.MatrixODE.tidalSixBasis_hasDerivAt
+#check @SingularityLab.MatrixODE.tidalSixBasis_contDiff
+#print axioms SingularityLab.MatrixODE.tidalSixBasis_contDiff
+#check @SingularityLab.MatrixODE.tidalSixBasis_left
+#print axioms SingularityLab.MatrixODE.tidalSixBasis_left
+#check @SingularityLab.MatrixODE.tidalSixBasis_right
+#print axioms SingularityLab.MatrixODE.tidalSixBasis_right
+#check @SingularityLab.MatrixODE.tidalSixBasisPrime_continuous
+#print axioms SingularityLab.MatrixODE.tidalSixBasisPrime_continuous
+#check @SingularityLab.MatrixODE.tidalSixMatrix
+#print axioms SingularityLab.MatrixODE.tidalSixMatrix
+#check @SingularityLab.MatrixODE.tidalSixMatrix_symm
+#print axioms SingularityLab.MatrixODE.tidalSixMatrix_symm
+#check @SingularityLab.MatrixODE.tidalSixMatrix_quadratic
+#print axioms SingularityLab.MatrixODE.tidalSixMatrix_quadratic
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2_null_conjugate_of_finiteTidalMatrix_neg
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2_null_conjugate_of_finiteTidalMatrix_neg
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2_null_pair_of_finiteTidalMatrix_neg
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2_null_pair_of_finiteTidalMatrix_neg
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2_null_pair_of_tidalSixMatrix_neg
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2_null_pair_of_tidalSixMatrix_neg
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2_null_pair_of_prescribedTidalSixMatrix_neg
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2_null_pair_of_prescribedTidalSixMatrix_neg
+#check @SingularityLab.MatrixODE.rotatingD
+#print axioms SingularityLab.MatrixODE.rotatingD
+#check @SingularityLab.MatrixODE.rotatingK
+#print axioms SingularityLab.MatrixODE.rotatingK
+#check @SingularityLab.MatrixODE.rotatingTrial
+#print axioms SingularityLab.MatrixODE.rotatingTrial
+#check @SingularityLab.MatrixODE.rotatingTrialPrime
+#print axioms SingularityLab.MatrixODE.rotatingTrialPrime
+#check @SingularityLab.MatrixODE.rotatingD_symm
+#print axioms SingularityLab.MatrixODE.rotatingD_symm
+#check @SingularityLab.MatrixODE.rotatingK_symm
+#print axioms SingularityLab.MatrixODE.rotatingK_symm
+#check @SingularityLab.MatrixODE.rotatingD_sq
+#print axioms SingularityLab.MatrixODE.rotatingD_sq
+#check @SingularityLab.MatrixODE.rotatingK_trace
+#print axioms SingularityLab.MatrixODE.rotatingK_trace
+#check @SingularityLab.MatrixODE.rotatingTrial_hasDerivAt
+#print axioms SingularityLab.MatrixODE.rotatingTrial_hasDerivAt
+#check @SingularityLab.MatrixODE.rotatingTrial_density
+#print axioms SingularityLab.MatrixODE.rotatingTrial_density
+#check @SingularityLab.MatrixODE.rotatingPrimitive
+#print axioms SingularityLab.MatrixODE.rotatingPrimitive
+#check @SingularityLab.MatrixODE.rotatingPrimitive_hasDerivAt
+#print axioms SingularityLab.MatrixODE.rotatingPrimitive_hasDerivAt
+#check @SingularityLab.MatrixODE.rotatingTrial_index
+#print axioms SingularityLab.MatrixODE.rotatingTrial_index
+#check @SingularityLab.MatrixODE.rotatingTrial_whole_periods
+#print axioms SingularityLab.MatrixODE.rotatingTrial_whole_periods
+#check @SingularityLab.MatrixODE.rotatingTrial_period_average
+#print axioms SingularityLab.MatrixODE.rotatingTrial_period_average
+#check @SingularityLab.MatrixODE.rotatingSupersolution
+#print axioms SingularityLab.MatrixODE.rotatingSupersolution
+#check @SingularityLab.MatrixODE.rotatingSupersolutionPrime
+#print axioms SingularityLab.MatrixODE.rotatingSupersolutionPrime
+#check @SingularityLab.MatrixODE.rotatingSupersolutionSecond
+#print axioms SingularityLab.MatrixODE.rotatingSupersolutionSecond
+#check @SingularityLab.MatrixODE.rotatingSupersolution_hasDerivAt
+#print axioms SingularityLab.MatrixODE.rotatingSupersolution_hasDerivAt
+#check @SingularityLab.MatrixODE.rotatingSupersolutionPrime_hasDerivAt
+#print axioms SingularityLab.MatrixODE.rotatingSupersolutionPrime_hasDerivAt
+#check @SingularityLab.MatrixODE.rotatingSupersolution_bounds
+#print axioms SingularityLab.MatrixODE.rotatingSupersolution_bounds
+#check @SingularityLab.MatrixODE.rotatingSupersolution_pos
+#print axioms SingularityLab.MatrixODE.rotatingSupersolution_pos
+#check @SingularityLab.MatrixODE.rotatingResidual
+#print axioms SingularityLab.MatrixODE.rotatingResidual
+#check @SingularityLab.MatrixODE.rotatingResidual_formula
+#print axioms SingularityLab.MatrixODE.rotatingResidual_formula
+#check @SingularityLab.MatrixODE.rotatingResidual_lower
+#print axioms SingularityLab.MatrixODE.rotatingResidual_lower
+#check @SingularityLab.MatrixODE.rotatingResidual_ratio_lower
+#print axioms SingularityLab.MatrixODE.rotatingResidual_ratio_lower
+#check @SingularityLab.Geometry.c2ScreenLift
+#print axioms SingularityLab.Geometry.c2ScreenLift
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_covDA
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_covDA
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_pairing
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_pairing
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_tidal
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_tidal
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_indexDensity
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_indexDensity
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_indexForm
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_indexForm
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2_tidalSixMatrix_physical_index
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2_tidalSixMatrix_physical_index
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2_tidalA_add_tangent
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2_tidalA_add_tangent
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2_tidalSixMatrix_add_tangent
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2_tidalSixMatrix_add_tangent
+#check @SingularityLab.MatrixODE.scalarPiconeFlux
+#print axioms SingularityLab.MatrixODE.scalarPiconeFlux
+#check @SingularityLab.MatrixODE.scalarPiconeFluxPrime
+#print axioms SingularityLab.MatrixODE.scalarPiconeFluxPrime
+#check @SingularityLab.MatrixODE.scalarPiconeFlux_hasDerivAt
+#print axioms SingularityLab.MatrixODE.scalarPiconeFlux_hasDerivAt
+#check @SingularityLab.MatrixODE.scalarPicone_identity
+#print axioms SingularityLab.MatrixODE.scalarPicone_identity
+#check @SingularityLab.MatrixODE.scalar_index_coercive
+#print axioms SingularityLab.MatrixODE.scalar_index_coercive
+#check @SingularityLab.MatrixODE.rotatingFixedPotential
+#print axioms SingularityLab.MatrixODE.rotatingFixedPotential
+#check @SingularityLab.MatrixODE.rotatingUnitVector
+#print axioms SingularityLab.MatrixODE.rotatingUnitVector
+#check @SingularityLab.MatrixODE.rotatingUnitVector_unit
+#print axioms SingularityLab.MatrixODE.rotatingUnitVector_unit
+#check @SingularityLab.MatrixODE.rotatingFixedPotential_eq
+#print axioms SingularityLab.MatrixODE.rotatingFixedPotential_eq
+#check @SingularityLab.MatrixODE.rotatingUnitVector_exhausts
+#print axioms SingularityLab.MatrixODE.rotatingUnitVector_exhausts
+#check @SingularityLab.MatrixODE.rotatingFixedPhase_coercive
+#print axioms SingularityLab.MatrixODE.rotatingFixedPhase_coercive
+#check @SingularityLab.MatrixODE.rotatingFixedUnit_coercive
+#print axioms SingularityLab.MatrixODE.rotatingFixedUnit_coercive
+#check @SingularityLab.MatrixODE.rotatingFixedUnit_nonneg
+#print axioms SingularityLab.MatrixODE.rotatingFixedUnit_nonneg
+#check @SingularityLab.MatrixODE.rotatingFixedUnit_fullLine_coercive
+#print axioms SingularityLab.MatrixODE.rotatingFixedUnit_fullLine_coercive
+#check @SingularityLab.MatrixODE.rotatingFixedUnit_fullLine_nonneg
+#print axioms SingularityLab.MatrixODE.rotatingFixedUnit_fullLine_nonneg
+#check @SingularityLab.MatrixODE.rotatingFixedUnit_integrable
+#print axioms SingularityLab.MatrixODE.rotatingFixedUnit_integrable
+#check @SingularityLab.MatrixODE.rotatingFixedUnit_fullLine_pos
+#print axioms SingularityLab.MatrixODE.rotatingFixedUnit_fullLine_pos
+#check @SingularityLab.MatrixODE.tidalStepDensity
+#print axioms SingularityLab.MatrixODE.tidalStepDensity
+#check @SingularityLab.MatrixODE.tidalStepDensity_contDiff
+#print axioms SingularityLab.MatrixODE.tidalStepDensity_contDiff
+#check @SingularityLab.MatrixODE.tidalStepDensity_bounds
+#print axioms SingularityLab.MatrixODE.tidalStepDensity_bounds
+#check @SingularityLab.MatrixODE.tidalStepDensity_plateau
+#print axioms SingularityLab.MatrixODE.tidalStepDensity_plateau
+#check @SingularityLab.MatrixODE.tidalStepDensity_zero_of_nonpos
+#print axioms SingularityLab.MatrixODE.tidalStepDensity_zero_of_nonpos
+#check @SingularityLab.MatrixODE.tidalStepDensity_zero_of_one_le
+#print axioms SingularityLab.MatrixODE.tidalStepDensity_zero_of_one_le
+#check @SingularityLab.MatrixODE.tidalStepMass
+#print axioms SingularityLab.MatrixODE.tidalStepMass
+#check @SingularityLab.MatrixODE.tidalStepMass_lower
+#print axioms SingularityLab.MatrixODE.tidalStepMass_lower
+#check @SingularityLab.MatrixODE.tidalStepMass_pos
+#print axioms SingularityLab.MatrixODE.tidalStepMass_pos
+#check @SingularityLab.MatrixODE.tidalBoundedStep
+#print axioms SingularityLab.MatrixODE.tidalBoundedStep
+#check @SingularityLab.MatrixODE.tidalBoundedStep_hasDerivAt
+#print axioms SingularityLab.MatrixODE.tidalBoundedStep_hasDerivAt
+#check @SingularityLab.MatrixODE.tidalBoundedStep_contDiff
+#print axioms SingularityLab.MatrixODE.tidalBoundedStep_contDiff
+#check @SingularityLab.MatrixODE.tidalBoundedStep_zero_of_nonpos
+#print axioms SingularityLab.MatrixODE.tidalBoundedStep_zero_of_nonpos
+#check @SingularityLab.MatrixODE.tidalBoundedStep_one_of_one_le
+#print axioms SingularityLab.MatrixODE.tidalBoundedStep_one_of_one_le
+#check @SingularityLab.MatrixODE.tidalBoundedStep_bounds
+#print axioms SingularityLab.MatrixODE.tidalBoundedStep_bounds
+#check @SingularityLab.MatrixODE.tidalBoundedStep_deriv_bounds
+#print axioms SingularityLab.MatrixODE.tidalBoundedStep_deriv_bounds
+#check @SingularityLab.MatrixODE.tidalBoundedStep_deriv_zero_of_outside
+#print axioms SingularityLab.MatrixODE.tidalBoundedStep_deriv_zero_of_outside
+#check @SingularityLab.MatrixODE.tidalRampCutoff
+#print axioms SingularityLab.MatrixODE.tidalRampCutoff
+#check @SingularityLab.MatrixODE.tidalRampCutoffPrime
+#print axioms SingularityLab.MatrixODE.tidalRampCutoffPrime
+#check @SingularityLab.MatrixODE.tidalRampCutoff_contDiff
+#print axioms SingularityLab.MatrixODE.tidalRampCutoff_contDiff
+#check @SingularityLab.MatrixODE.tidalRampCutoff_hasDerivAt
+#print axioms SingularityLab.MatrixODE.tidalRampCutoff_hasDerivAt
+#check @SingularityLab.MatrixODE.tidalRampCutoff_bounds
+#print axioms SingularityLab.MatrixODE.tidalRampCutoff_bounds
+#check @SingularityLab.MatrixODE.tidalRampCutoff_plateau
+#print axioms SingularityLab.MatrixODE.tidalRampCutoff_plateau
+#check @SingularityLab.MatrixODE.tidalRampCutoff_zero_left
+#print axioms SingularityLab.MatrixODE.tidalRampCutoff_zero_left
+#check @SingularityLab.MatrixODE.tidalRampCutoff_zero_right
+#print axioms SingularityLab.MatrixODE.tidalRampCutoff_zero_right
+#check @SingularityLab.MatrixODE.tidalRampCutoff_deriv_plateau
+#print axioms SingularityLab.MatrixODE.tidalRampCutoff_deriv_plateau
+#check @SingularityLab.MatrixODE.tidalRampCutoff_deriv_bound
+#print axioms SingularityLab.MatrixODE.tidalRampCutoff_deriv_bound
+#check @SingularityLab.MatrixODE.tidalRampCutoff_hasCompactSupport
+#print axioms SingularityLab.MatrixODE.tidalRampCutoff_hasCompactSupport
+#check @SingularityLab.MatrixODE.tidalUnitRampCutoff
+#print axioms SingularityLab.MatrixODE.tidalUnitRampCutoff
+#check @SingularityLab.MatrixODE.tidalUnitRampCutoff_contDiff
+#print axioms SingularityLab.MatrixODE.tidalUnitRampCutoff_contDiff
+#check @SingularityLab.MatrixODE.tidalUnitRampCutoff_zero
+#print axioms SingularityLab.MatrixODE.tidalUnitRampCutoff_zero
+#check @SingularityLab.MatrixODE.tidalUnitRampCutoff_one
+#print axioms SingularityLab.MatrixODE.tidalUnitRampCutoff_one
+#check @SingularityLab.MatrixODE.tidalUnitRampCutoff_affine
+#print axioms SingularityLab.MatrixODE.tidalUnitRampCutoff_affine
+#check @SingularityLab.MatrixODE.rotatingCutoffTrial
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrial
+#check @SingularityLab.MatrixODE.rotatingCutoffTrialPrime
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrialPrime
+#check @SingularityLab.MatrixODE.rotatingCutoffTrial_hasDerivAt
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrial_hasDerivAt
+#check @SingularityLab.MatrixODE.rotatingCutoffTrial_contDiff
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrial_contDiff
+#check @SingularityLab.MatrixODE.rotatingCutoffTrialPrime_continuous
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrialPrime_continuous
+#check @SingularityLab.MatrixODE.rotatingCutoff_density
+#print axioms SingularityLab.MatrixODE.rotatingCutoff_density
+#check @SingularityLab.MatrixODE.rotatingCutoff_density_bound
+#print axioms SingularityLab.MatrixODE.rotatingCutoff_density_bound
+#check @SingularityLab.MatrixODE.rotatingCutoffTrial_density_bound
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrial_density_bound
+#check @SingularityLab.MatrixODE.rotatingCutoffTrial_core
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrial_core
+#check @SingularityLab.MatrixODE.rotatingCutoffTrial_index_upper
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrial_index_upper
+#check @SingularityLab.MatrixODE.rotatingCutoffTrial_index_margin
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrial_index_margin
+#check @SingularityLab.MatrixODE.rotatingCutoffTrial_index_neg
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrial_index_neg
+#check @SingularityLab.MatrixODE.rotatingCutoffTrial_zero_left
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrial_zero_left
+#check @SingularityLab.MatrixODE.rotatingCutoffTrial_zero_right
+#print axioms SingularityLab.MatrixODE.rotatingCutoffTrial_zero_right
+#check @SingularityLab.MatrixODE.rotatingSixCoefficients
+#print axioms SingularityLab.MatrixODE.rotatingSixCoefficients
+#check @SingularityLab.MatrixODE.rotatingSixCoefficients_ne_zero
+#print axioms SingularityLab.MatrixODE.rotatingSixCoefficients_ne_zero
+#check @SingularityLab.MatrixODE.tidalSix_expansion
+#print axioms SingularityLab.MatrixODE.tidalSix_expansion
+#check @SingularityLab.MatrixODE.rotatingSixTrial_eq
+#print axioms SingularityLab.MatrixODE.rotatingSixTrial_eq
+#check @SingularityLab.MatrixODE.rotatingSixTrialPrime_eq
+#print axioms SingularityLab.MatrixODE.rotatingSixTrialPrime_eq
+#check @SingularityLab.MatrixODE.rotatingSixMatrix_negative
+#print axioms SingularityLab.MatrixODE.rotatingSixMatrix_negative
+#check @SingularityLab.MatrixODE.rotatingSixTests
+#print axioms SingularityLab.MatrixODE.rotatingSixTests
+#check @SingularityLab.MatrixODE.rotatingSixTests_coefficients_eq_zero
+#print axioms SingularityLab.MatrixODE.rotatingSixTests_coefficients_eq_zero
+#check @SingularityLab.MatrixODE.rotatingSixTests_linearIndependent
+#print axioms SingularityLab.MatrixODE.rotatingSixTests_linearIndependent
+#check @SingularityLab.MatrixODE.rotatingSixTests_finrank
+#print axioms SingularityLab.MatrixODE.rotatingSixTests_finrank
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2_null_pair_of_rotatingTidal_segment
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2_null_pair_of_rotatingTidal_segment
+#check @SingularityLab.MatrixODE.tidalPartitionProfile
+#print axioms SingularityLab.MatrixODE.tidalPartitionProfile
+#check @SingularityLab.MatrixODE.tidalPartitionProfile_symm
+#print axioms SingularityLab.MatrixODE.tidalPartitionProfile_symm
+#check @SingularityLab.MatrixODE.tidalPartition_density
+#print axioms SingularityLab.MatrixODE.tidalPartition_density
+#check @SingularityLab.MatrixODE.tidalPartition_fixed_density
+#print axioms SingularityLab.MatrixODE.tidalPartition_fixed_density
+#check @SingularityLab.MatrixODE.rotatingPulseAngle
+#print axioms SingularityLab.MatrixODE.rotatingPulseAngle
+#check @SingularityLab.MatrixODE.rotatingPulseA
+#print axioms SingularityLab.MatrixODE.rotatingPulseA
+#check @SingularityLab.MatrixODE.rotatingPulseB
+#print axioms SingularityLab.MatrixODE.rotatingPulseB
+#check @SingularityLab.MatrixODE.rotatingPulseK
+#print axioms SingularityLab.MatrixODE.rotatingPulseK
+#check @SingularityLab.MatrixODE.rotatingPulseAngle_contDiff
+#print axioms SingularityLab.MatrixODE.rotatingPulseAngle_contDiff
+#check @SingularityLab.MatrixODE.rotatingPulseA_contDiff
+#print axioms SingularityLab.MatrixODE.rotatingPulseA_contDiff
+#check @SingularityLab.MatrixODE.rotatingPulseB_contDiff
+#print axioms SingularityLab.MatrixODE.rotatingPulseB_contDiff
+#check @SingularityLab.MatrixODE.rotatingPulseA_deriv
+#print axioms SingularityLab.MatrixODE.rotatingPulseA_deriv
+#check @SingularityLab.MatrixODE.rotatingPulseB_deriv
+#print axioms SingularityLab.MatrixODE.rotatingPulseB_deriv
+#check @SingularityLab.MatrixODE.rotatingPulse_partition
+#print axioms SingularityLab.MatrixODE.rotatingPulse_partition
+#check @SingularityLab.MatrixODE.rotatingPulse_partition_deriv
+#print axioms SingularityLab.MatrixODE.rotatingPulse_partition_deriv
+#check @SingularityLab.MatrixODE.rotatingPulse_deriv_squares
+#print axioms SingularityLab.MatrixODE.rotatingPulse_deriv_squares
+#check @SingularityLab.MatrixODE.rotatingPulseAngle_plateau
+#print axioms SingularityLab.MatrixODE.rotatingPulseAngle_plateau
+#check @SingularityLab.MatrixODE.rotatingPulseAngle_deriv_plateau
+#print axioms SingularityLab.MatrixODE.rotatingPulseAngle_deriv_plateau
+#check @SingularityLab.MatrixODE.rotatingPulseK_plateau
+#print axioms SingularityLab.MatrixODE.rotatingPulseK_plateau
+#check @SingularityLab.MatrixODE.rotatingPulseA_zero_outside
+#print axioms SingularityLab.MatrixODE.rotatingPulseA_zero_outside
+#check @SingularityLab.MatrixODE.rotatingPulseA_hasCompactSupport
+#print axioms SingularityLab.MatrixODE.rotatingPulseA_hasCompactSupport
+#check @SingularityLab.MatrixODE.rotatingPulseB_deriv_hasCompactSupport
+#print axioms SingularityLab.MatrixODE.rotatingPulseB_deriv_hasCompactSupport
+#check @SingularityLab.MatrixODE.rotatingPulseK_symm
+#print axioms SingularityLab.MatrixODE.rotatingPulseK_symm
+#check @SingularityLab.MatrixODE.rotatingPulseK_contDiff
+#print axioms SingularityLab.MatrixODE.rotatingPulseK_contDiff
+#check @SingularityLab.MatrixODE.rotatingPulseK_trace
+#print axioms SingularityLab.MatrixODE.rotatingPulseK_trace
+#check @SingularityLab.MatrixODE.rotatingPulseK_continuous
+#print axioms SingularityLab.MatrixODE.rotatingPulseK_continuous
+#check @SingularityLab.MatrixODE.rotatingPulseK_hasCompactSupport
+#print axioms SingularityLab.MatrixODE.rotatingPulseK_hasCompactSupport
+#check @SingularityLab.MatrixODE.rotatingPulse_trace_hasCompactSupport
+#print axioms SingularityLab.MatrixODE.rotatingPulse_trace_hasCompactSupport
+#check @SingularityLab.MatrixODE.rotatingPulse_trace_integrable
+#print axioms SingularityLab.MatrixODE.rotatingPulse_trace_integrable
+#check @SingularityLab.MatrixODE.rotatingPulse_trace_nonpos
+#print axioms SingularityLab.MatrixODE.rotatingPulse_trace_nonpos
+#check @SingularityLab.MatrixODE.rotatingPulse_trace_total_neg
+#print axioms SingularityLab.MatrixODE.rotatingPulse_trace_total_neg
+#check @SingularityLab.MatrixODE.rotatingPulseSixMatrix_negative
+#print axioms SingularityLab.MatrixODE.rotatingPulseSixMatrix_negative
+#check @SingularityLab.MatrixODE.tidalFixedIndex_integrable
+#print axioms SingularityLab.MatrixODE.tidalFixedIndex_integrable
+#check @SingularityLab.MatrixODE.rotatingPulse_fixed_density
+#print axioms SingularityLab.MatrixODE.rotatingPulse_fixed_density
+#check @SingularityLab.MatrixODE.rotatingPulse_fixed_integrable
+#print axioms SingularityLab.MatrixODE.rotatingPulse_fixed_integrable
+#check @SingularityLab.MatrixODE.rotatingPulse_fixed_fullLine_identity
+#print axioms SingularityLab.MatrixODE.rotatingPulse_fixed_fullLine_identity
+#check @SingularityLab.MatrixODE.rotatingPulse_fixed_fullLine_nonneg
+#print axioms SingularityLab.MatrixODE.rotatingPulse_fixed_fullLine_nonneg
+#check @SingularityLab.MatrixODE.rotatingFinitePulse_separation
+#print axioms SingularityLab.MatrixODE.rotatingFinitePulse_separation
+#check @SingularityLab.Geometry.BrinkmannWave.g
+#print axioms SingularityLab.Geometry.BrinkmannWave.g
+#check @SingularityLab.Geometry.BrinkmannWave.tau
+#print axioms SingularityLab.Geometry.BrinkmannWave.tau
+#check @SingularityLab.Geometry.BrinkmannWave.g_apply
+#print axioms SingularityLab.Geometry.BrinkmannWave.g_apply
+#check @SingularityLab.Geometry.BrinkmannWave.g_eq_reference
+#print axioms SingularityLab.Geometry.BrinkmannWave.g_eq_reference
+#check @SingularityLab.Geometry.BrinkmannWave.isLorentzian_g
+#print axioms SingularityLab.Geometry.BrinkmannWave.isLorentzian_g
+#check @SingularityLab.Geometry.BrinkmannWave.g_tau_tau
+#print axioms SingularityLab.Geometry.BrinkmannWave.g_tau_tau
+#check @SingularityLab.Geometry.BrinkmannWave.contDiff_g
+#print axioms SingularityLab.Geometry.BrinkmannWave.contDiff_g
+#check @SingularityLab.Geometry.BrinkmannWave.contDiff_tau
+#print axioms SingularityLab.Geometry.BrinkmannWave.contDiff_tau
+#check @SingularityLab.Geometry.BrinkmannWave.metric
+#print axioms SingularityLab.Geometry.BrinkmannWave.metric
+#check @SingularityLab.Geometry.BrinkmannWave.spacetime
+#print axioms SingularityLab.Geometry.BrinkmannWave.spacetime
+#check @SingularityLab.Geometry.BrinkmannWave.transverse
+#print axioms SingularityLab.Geometry.BrinkmannWave.transverse
+#check @SingularityLab.Geometry.BrinkmannWave.height
+#print axioms SingularityLab.Geometry.BrinkmannWave.height
+#check @SingularityLab.Geometry.BrinkmannWave.height_eq_quad
+#print axioms SingularityLab.Geometry.BrinkmannWave.height_eq_quad
+#check @SingularityLab.Geometry.BrinkmannWave.height_contDiff
+#print axioms SingularityLab.Geometry.BrinkmannWave.height_contDiff
+#check @SingularityLab.Geometry.BrinkmannWave.anisotropicSpacetime
+#print axioms SingularityLab.Geometry.BrinkmannWave.anisotropicSpacetime
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulseSpacetime
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulseSpacetime
+#check @SingularityLab.Geometry.BrinkmannWave.anisotropicMetric
+#print axioms SingularityLab.Geometry.BrinkmannWave.anisotropicMetric
+#check @SingularityLab.Geometry.BrinkmannWave.Hu
+#print axioms SingularityLab.Geometry.BrinkmannWave.Hu
+#check @SingularityLab.Geometry.BrinkmannWave.Hx
+#print axioms SingularityLab.Geometry.BrinkmannWave.Hx
+#check @SingularityLab.Geometry.BrinkmannWave.Hy
+#print axioms SingularityLab.Geometry.BrinkmannWave.Hy
+#check @SingularityLab.Geometry.BrinkmannWave.dH
+#print axioms SingularityLab.Geometry.BrinkmannWave.dH
+#check @SingularityLab.Geometry.BrinkmannWave.height_hasDerivAt_line
+#print axioms SingularityLab.Geometry.BrinkmannWave.height_hasDerivAt_line
+#check @SingularityLab.Geometry.BrinkmannWave.fderiv_g_apply
+#print axioms SingularityLab.Geometry.BrinkmannWave.fderiv_g_apply
+#check @SingularityLab.Geometry.BrinkmannWave.Gam
+#print axioms SingularityLab.Geometry.BrinkmannWave.Gam
+#check @SingularityLab.Geometry.BrinkmannWave.g_Γ_eq
+#print axioms SingularityLab.Geometry.BrinkmannWave.g_Γ_eq
+#check @SingularityLab.Geometry.BrinkmannWave.Γ_apply_zero
+#print axioms SingularityLab.Geometry.BrinkmannWave.Γ_apply_zero
+#check @SingularityLab.Geometry.BrinkmannWave.Γ_eq
+#print axioms SingularityLab.Geometry.BrinkmannWave.Γ_eq
+#check @SingularityLab.Geometry.BrinkmannWave.Γ_ev_one
+#print axioms SingularityLab.Geometry.BrinkmannWave.Γ_ev_one
+#check @SingularityLab.Geometry.BrinkmannWave.Γ_axis
+#print axioms SingularityLab.Geometry.BrinkmannWave.Γ_axis
+#check @SingularityLab.Geometry.BrinkmannWave.dHx
+#print axioms SingularityLab.Geometry.BrinkmannWave.dHx
+#check @SingularityLab.Geometry.BrinkmannWave.dHy
+#print axioms SingularityLab.Geometry.BrinkmannWave.dHy
+#check @SingularityLab.Geometry.BrinkmannWave.Hx_hasDerivAt_line
+#print axioms SingularityLab.Geometry.BrinkmannWave.Hx_hasDerivAt_line
+#check @SingularityLab.Geometry.BrinkmannWave.Hy_hasDerivAt_line
+#print axioms SingularityLab.Geometry.BrinkmannWave.Hy_hasDerivAt_line
+#check @SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_coord_of_line
+#print axioms SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_coord_of_line
+#check @SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_zero_coord
+#print axioms SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_zero_coord
+#check @SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_two_coord
+#print axioms SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_two_coord
+#check @SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_three_coord
+#print axioms SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_three_coord
+#check @SingularityLab.Geometry.BrinkmannWave.Γ_ev_one_left
+#print axioms SingularityLab.Geometry.BrinkmannWave.Γ_ev_one_left
+#check @SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_slot_ev_one
+#print axioms SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_slot_ev_one
+#check @SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_ev_one
+#print axioms SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_ev_one
+#check @SingularityLab.Geometry.BrinkmannWave.riem_zero_coord
+#print axioms SingularityLab.Geometry.BrinkmannWave.riem_zero_coord
+#check @SingularityLab.Geometry.BrinkmannWave.riem_ev_one_left
+#print axioms SingularityLab.Geometry.BrinkmannWave.riem_ev_one_left
+#check @SingularityLab.Geometry.BrinkmannWave.riem_two_coord
+#print axioms SingularityLab.Geometry.BrinkmannWave.riem_two_coord
+#check @SingularityLab.Geometry.BrinkmannWave.riem_three_coord
+#print axioms SingularityLab.Geometry.BrinkmannWave.riem_three_coord
+#check @SingularityLab.Geometry.BrinkmannWave.ricci_eq
+#print axioms SingularityLab.Geometry.BrinkmannWave.ricci_eq
+#check @SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_last_ev_one
+#print axioms SingularityLab.Geometry.BrinkmannWave.fderiv_Γ_last_ev_one
+#check @SingularityLab.Geometry.BrinkmannWave.riem_ev_one_right
+#print axioms SingularityLab.Geometry.BrinkmannWave.riem_ev_one_right
+#check @SingularityLab.Geometry.BrinkmannWave.screenVector
+#print axioms SingularityLab.Geometry.BrinkmannWave.screenVector
+#check @SingularityLab.Geometry.BrinkmannWave.screenCurvature
+#print axioms SingularityLab.Geometry.BrinkmannWave.screenCurvature
+#check @SingularityLab.Geometry.BrinkmannWave.screenCurvature_eq_symm
+#print axioms SingularityLab.Geometry.BrinkmannWave.screenCurvature_eq_symm
+#check @SingularityLab.Geometry.BrinkmannWave.screenCurvature_eq_of_symm
+#print axioms SingularityLab.Geometry.BrinkmannWave.screenCurvature_eq_of_symm
+#check @SingularityLab.Geometry.BrinkmannWave.spacetime_metric
+#print axioms SingularityLab.Geometry.BrinkmannWave.spacetime_metric
+#check @SingularityLab.Geometry.BrinkmannWave.spacetime_met
+#print axioms SingularityLab.Geometry.BrinkmannWave.spacetime_met
+#check @SingularityLab.Geometry.BrinkmannWave.timeAt_eq
+#print axioms SingularityLab.Geometry.BrinkmannWave.timeAt_eq
+#check @SingularityLab.Geometry.BrinkmannWave.met_g_apply
+#print axioms SingularityLab.Geometry.BrinkmannWave.met_g_apply
+#check @SingularityLab.Geometry.BrinkmannWave.gA_eq
+#print axioms SingularityLab.Geometry.BrinkmannWave.gA_eq
+#check @SingularityLab.Geometry.BrinkmannWave.ricA_eq
+#print axioms SingularityLab.Geometry.BrinkmannWave.ricA_eq
+#check @SingularityLab.Geometry.BrinkmannWave.rep_refl
+#print axioms SingularityLab.Geometry.BrinkmannWave.rep_refl
+#check @SingularityLab.Geometry.BrinkmannWave.covDA_eq
+#print axioms SingularityLab.Geometry.BrinkmannWave.covDA_eq
+#check @SingularityLab.Geometry.BrinkmannWave.isSpacetimeGeodesic_of_isGeodesic
+#print axioms SingularityLab.Geometry.BrinkmannWave.isSpacetimeGeodesic_of_isGeodesic
+#check @SingularityLab.Geometry.BrinkmannWave.axisCurve
+#print axioms SingularityLab.Geometry.BrinkmannWave.axisCurve
+#check @SingularityLab.Geometry.BrinkmannWave.vLine
+#print axioms SingularityLab.Geometry.BrinkmannWave.vLine
+#check @SingularityLab.Geometry.BrinkmannWave.axisScreen
+#print axioms SingularityLab.Geometry.BrinkmannWave.axisScreen
+#check @SingularityLab.Geometry.BrinkmannWave.axisCurve_hasDerivAt
+#print axioms SingularityLab.Geometry.BrinkmannWave.axisCurve_hasDerivAt
+#check @SingularityLab.Geometry.BrinkmannWave.axisCurve_deriv
+#print axioms SingularityLab.Geometry.BrinkmannWave.axisCurve_deriv
+#check @SingularityLab.Geometry.BrinkmannWave.axisCurve_vel
+#print axioms SingularityLab.Geometry.BrinkmannWave.axisCurve_vel
+#check @SingularityLab.Geometry.BrinkmannWave.vLine_hasDerivAt
+#print axioms SingularityLab.Geometry.BrinkmannWave.vLine_hasDerivAt
+#check @SingularityLab.Geometry.BrinkmannWave.vLine_deriv
+#print axioms SingularityLab.Geometry.BrinkmannWave.vLine_deriv
+#check @SingularityLab.Geometry.BrinkmannWave.vLine_vel
+#print axioms SingularityLab.Geometry.BrinkmannWave.vLine_vel
+#check @SingularityLab.Geometry.BrinkmannWave.isGeodesic_axisCurve
+#print axioms SingularityLab.Geometry.BrinkmannWave.isGeodesic_axisCurve
+#check @SingularityLab.Geometry.BrinkmannWave.isMaximal_axisCurve
+#print axioms SingularityLab.Geometry.BrinkmannWave.isMaximal_axisCurve
+#check @SingularityLab.Geometry.BrinkmannWave.isGeodesic_vLine
+#print axioms SingularityLab.Geometry.BrinkmannWave.isGeodesic_vLine
+#check @SingularityLab.Geometry.BrinkmannWave.isMaximal_vLine
+#print axioms SingularityLab.Geometry.BrinkmannWave.isMaximal_vLine
+#check @SingularityLab.Geometry.BrinkmannWave.height_axis
+#print axioms SingularityLab.Geometry.BrinkmannWave.height_axis
+#check @SingularityLab.Geometry.BrinkmannWave.axis_future_null
+#print axioms SingularityLab.Geometry.BrinkmannWave.axis_future_null
+#check @SingularityLab.Geometry.BrinkmannWave.vLine_future_null
+#print axioms SingularityLab.Geometry.BrinkmannWave.vLine_future_null
+#check @SingularityLab.Geometry.BrinkmannWave.axis_parallel_const
+#print axioms SingularityLab.Geometry.BrinkmannWave.axis_parallel_const
+#check @SingularityLab.Geometry.BrinkmannWave.axis_nullFrame
+#print axioms SingularityLab.Geometry.BrinkmannWave.axis_nullFrame
+#check @SingularityLab.Geometry.BrinkmannWave.axis_tidalA
+#print axioms SingularityLab.Geometry.BrinkmannWave.axis_tidalA
+#check @SingularityLab.Geometry.BrinkmannWave.axis_ricA
+#print axioms SingularityLab.Geometry.BrinkmannWave.axis_ricA
+#check @SingularityLab.Geometry.BrinkmannWave.tidalForm_ev_one
+#print axioms SingularityLab.Geometry.BrinkmannWave.tidalForm_ev_one
+#check @SingularityLab.Geometry.BrinkmannWave.genTensor_ev_one
+#print axioms SingularityLab.Geometry.BrinkmannWave.genTensor_ev_one
+#check @SingularityLab.Geometry.BrinkmannWave.not_isGenericAt_ev_one
+#print axioms SingularityLab.Geometry.BrinkmannWave.not_isGenericAt_ev_one
+#check @SingularityLab.Geometry.BrinkmannWave.vLine_not_generic
+#print axioms SingularityLab.Geometry.BrinkmannWave.vLine_not_generic
+#check @SingularityLab.Geometry.BrinkmannWave.not_causalGeneric
+#print axioms SingularityLab.Geometry.BrinkmannWave.not_causalGeneric
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_not_causalGeneric
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_not_causalGeneric
+#check @SingularityLab.Geometry.BrinkmannWave.c2_axis_nullFrame
+#print axioms SingularityLab.Geometry.BrinkmannWave.c2_axis_nullFrame
+#check @SingularityLab.Geometry.BrinkmannWave.c2_axis_tidalA
+#print axioms SingularityLab.Geometry.BrinkmannWave.c2_axis_tidalA
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_ricA
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_ricA
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_ricci_integrable
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_ricci_integrable
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_ricci_total_neg
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_ricci_total_neg
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_tidalA
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_tidalA
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_negativeMatrix
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_negativeMatrix
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_conjugate
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_conjugate
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_fixed_density
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_fixed_density
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_fixed_fullLine
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_fixed_fullLine
+#check @SingularityLab.Geometry.BrinkmannWave.axis_parallel_eq_const
+#print axioms SingularityLab.Geometry.BrinkmannWave.axis_parallel_eq_const
+#check @SingularityLab.Geometry.BrinkmannWave.axis_indexDensity_const
+#print axioms SingularityLab.Geometry.BrinkmannWave.axis_indexDensity_const
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_all_parallel_fixed_nonneg
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_axis_all_parallel_fixed_nonneg
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingProfile_components_contDiff
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingProfile_components_contDiff
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingProfileSpacetime
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingProfileSpacetime
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingProfile_axis_tidalA
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingProfile_axis_tidalA
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingProfile_axis_ricA
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingProfile_axis_ricA
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingProfile_axis_conjugate
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingProfile_axis_conjugate
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingProfile_physical_whole_periods
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingProfile_physical_whole_periods
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingProfile_physical_period_average
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingProfile_physical_period_average
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_parallel_unit_normal_nonempty
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_parallel_unit_normal_nonempty
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_actual_negative_index
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_actual_negative_index
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_actual_null_control
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_actual_null_control
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_alongDiffAt
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_alongDiffAt
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_perp
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_perp
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_gauge_covDA
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_gauge_covDA
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_indexDensity_gauge
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_indexDensity_gauge
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_indexForm_gauge
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_indexForm_gauge
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_gauge_zero
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_gauge_zero
+#check @SingularityLab.Geometry.c2ScreenLiftMap
+#print axioms SingularityLab.Geometry.c2ScreenLiftMap
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_component
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_component
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_injective
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_injective
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_linearIndependent
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_linearIndependent
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenRepresentative_covDA
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenRepresentative_covDA
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenRepresentative_perp
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenRepresentative_perp
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenRepresentative_orthonormal
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenRepresentative_orthonormal
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_representative_eq
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_representative_eq
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_representative_indexForm
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_representative_indexForm
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2_tidalSixMatrix_physical_representative_index
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2_tidalSixMatrix_physical_representative_index
+#check @SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_representative_zero
+#print axioms SingularityLab.Geometry.LorentzSpacetimeC2.c2ScreenLift_representative_zero
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_physicalSixTests
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_physicalSixTests
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_physicalSixTests_linearIndependent
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_physicalSixTests_linearIndependent
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_physicalSixTests_finrank
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_physicalSixTests_finrank
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_representativeSixTests
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_representativeSixTests
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_representativeSixTests_linearIndependent
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_representativeSixTests_linearIndependent
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_representativeSixTests_finrank
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_representativeSixTests_finrank
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_representative_negative_index
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_representative_negative_index
+#check @SingularityLab.Geometry.BrinkmannWave.rotatingPulse_representative_trial_endpoints
+#print axioms SingularityLab.Geometry.BrinkmannWave.rotatingPulse_representative_trial_endpoints
+#check @SingularityLab.Geometry.RadialWarp.edot
+#print axioms SingularityLab.Geometry.RadialWarp.edot
+#check @SingularityLab.Geometry.RadialWarp.radiusSquare
+#print axioms SingularityLab.Geometry.RadialWarp.radiusSquare
+#check @SingularityLab.Geometry.RadialWarp.domain
+#print axioms SingularityLab.Geometry.RadialWarp.domain
+#check @SingularityLab.Geometry.RadialWarp.cosmicTime
+#print axioms SingularityLab.Geometry.RadialWarp.cosmicTime
+#check @SingularityLab.Geometry.RadialWarp.edot_self
+#print axioms SingularityLab.Geometry.RadialWarp.edot_self
+#check @SingularityLab.Geometry.RadialWarp.edot_symm
+#print axioms SingularityLab.Geometry.RadialWarp.edot_symm
+#check @SingularityLab.Geometry.RadialWarp.radiusSquare_nonneg
+#print axioms SingularityLab.Geometry.RadialWarp.radiusSquare_nonneg
+#check @SingularityLab.Geometry.RadialWarp.radiusSquare_eq_zero_iff
+#print axioms SingularityLab.Geometry.RadialWarp.radiusSquare_eq_zero_iff
+#check @SingularityLab.Geometry.RadialWarp.radiusSquare_pos_of_ne_zero
+#print axioms SingularityLab.Geometry.RadialWarp.radiusSquare_pos_of_ne_zero
+#check @SingularityLab.Geometry.RadialWarp.mem_domain_iff_ne_zero
+#print axioms SingularityLab.Geometry.RadialWarp.mem_domain_iff_ne_zero
+#check @SingularityLab.Geometry.RadialWarp.radiusSquare_contDiff
+#print axioms SingularityLab.Geometry.RadialWarp.radiusSquare_contDiff
+#check @SingularityLab.Geometry.RadialWarp.isOpen_domain
+#print axioms SingularityLab.Geometry.RadialWarp.isOpen_domain
+#check @SingularityLab.Geometry.RadialWarp.cosmicTime_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.cosmicTime_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.euclideanForm
+#print axioms SingularityLab.Geometry.RadialWarp.euclideanForm
+#check @SingularityLab.Geometry.RadialWarp.radialForm
+#print axioms SingularityLab.Geometry.RadialWarp.radialForm
+#check @SingularityLab.Geometry.RadialWarp.euclideanForm_apply
+#print axioms SingularityLab.Geometry.RadialWarp.euclideanForm_apply
+#check @SingularityLab.Geometry.RadialWarp.radialForm_apply
+#print axioms SingularityLab.Geometry.RadialWarp.radialForm_apply
+#check @SingularityLab.Geometry.RadialWarp.radialForm_contDiff
+#print axioms SingularityLab.Geometry.RadialWarp.radialForm_contDiff
+#check @SingularityLab.Geometry.RadialWarp.spatialCoefficient
+#print axioms SingularityLab.Geometry.RadialWarp.spatialCoefficient
+#check @SingularityLab.Geometry.RadialWarp.radialCoefficient
+#print axioms SingularityLab.Geometry.RadialWarp.radialCoefficient
+#check @SingularityLab.Geometry.RadialWarp.g
+#print axioms SingularityLab.Geometry.RadialWarp.g
+#check @SingularityLab.Geometry.RadialWarp.timeVector
+#print axioms SingularityLab.Geometry.RadialWarp.timeVector
+#check @SingularityLab.Geometry.RadialWarp.g_apply
+#print axioms SingularityLab.Geometry.RadialWarp.g_apply
+#check @SingularityLab.Geometry.RadialWarp.g_symm
+#print axioms SingularityLab.Geometry.RadialWarp.g_symm
+#check @SingularityLab.Geometry.RadialWarp.g_radial_left
+#print axioms SingularityLab.Geometry.RadialWarp.g_radial_left
+#check @SingularityLab.Geometry.RadialWarp.g_time_time
+#print axioms SingularityLab.Geometry.RadialWarp.g_time_time
+#check @SingularityLab.Geometry.RadialWarp.g_pos_of_perp_radial
+#print axioms SingularityLab.Geometry.RadialWarp.g_pos_of_perp_radial
+#check @SingularityLab.Geometry.RadialWarp.isLorentzian_g
+#print axioms SingularityLab.Geometry.RadialWarp.isLorentzian_g
+#check @SingularityLab.Geometry.RadialWarp.spatialCoefficient_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.spatialCoefficient_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.radialCoefficient_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.radialCoefficient_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.g_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.g_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.metric
+#print axioms SingularityLab.Geometry.RadialWarp.metric
+#check @SingularityLab.Geometry.RadialWarp.Carrier
+#print axioms SingularityLab.Geometry.RadialWarp.Carrier
+#check @SingularityLab.Geometry.RadialWarp.carrierCoe
+#print axioms SingularityLab.Geometry.RadialWarp.carrierCoe
+#check @SingularityLab.Geometry.RadialWarp.carrierTopology
+#print axioms SingularityLab.Geometry.RadialWarp.carrierTopology
+#check @SingularityLab.Geometry.RadialWarp.carrierT2
+#print axioms SingularityLab.Geometry.RadialWarp.carrierT2
+#check @SingularityLab.Geometry.RadialWarp.carrierSecondCountable
+#print axioms SingularityLab.Geometry.RadialWarp.carrierSecondCountable
+#check @SingularityLab.Geometry.RadialWarp.ev0_mem_domain
+#print axioms SingularityLab.Geometry.RadialWarp.ev0_mem_domain
+#check @SingularityLab.Geometry.RadialWarp.point
+#print axioms SingularityLab.Geometry.RadialWarp.point
+#check @SingularityLab.Geometry.RadialWarp.carrierNonempty
+#print axioms SingularityLab.Geometry.RadialWarp.carrierNonempty
+#check @SingularityLab.Geometry.RadialWarp.domain_eq_compl_zero
+#print axioms SingularityLab.Geometry.RadialWarp.domain_eq_compl_zero
+#check @SingularityLab.Geometry.RadialWarp.isPathConnected_domain
+#print axioms SingularityLab.Geometry.RadialWarp.isPathConnected_domain
+#check @SingularityLab.Geometry.RadialWarp.carrierPathConnected
+#print axioms SingularityLab.Geometry.RadialWarp.carrierPathConnected
+#check @SingularityLab.Geometry.RadialWarp.val_isOpenEmbedding
+#print axioms SingularityLab.Geometry.RadialWarp.val_isOpenEmbedding
+#check @SingularityLab.Geometry.RadialWarp.chart
+#print axioms SingularityLab.Geometry.RadialWarp.chart
+#check @SingularityLab.Geometry.RadialWarp.chart_apply
+#print axioms SingularityLab.Geometry.RadialWarp.chart_apply
+#check @SingularityLab.Geometry.RadialWarp.chart_source
+#print axioms SingularityLab.Geometry.RadialWarp.chart_source
+#check @SingularityLab.Geometry.RadialWarp.chart_target
+#print axioms SingularityLab.Geometry.RadialWarp.chart_target
+#check @SingularityLab.Geometry.RadialWarp.carrierChartedSpace
+#print axioms SingularityLab.Geometry.RadialWarp.carrierChartedSpace
+#check @SingularityLab.Geometry.RadialWarp.carrierHasGroupoid
+#print axioms SingularityLab.Geometry.RadialWarp.carrierHasGroupoid
+#check @SingularityLab.Geometry.RadialWarp.chart_mem_atlas
+#print axioms SingularityLab.Geometry.RadialWarp.chart_mem_atlas
+#check @SingularityLab.Geometry.RadialWarp.atlas_eq
+#print axioms SingularityLab.Geometry.RadialWarp.atlas_eq
+#check @SingularityLab.Geometry.RadialWarp.chartAt_eq
+#print axioms SingularityLab.Geometry.RadialWarp.chartAt_eq
+#check @SingularityLab.Geometry.RadialWarp.chartAt_apply
+#print axioms SingularityLab.Geometry.RadialWarp.chartAt_apply
+#check @SingularityLab.Geometry.RadialWarp.self_source
+#print axioms SingularityLab.Geometry.RadialWarp.self_source
+#check @SingularityLab.Geometry.RadialWarp.self_apply
+#print axioms SingularityLab.Geometry.RadialWarp.self_apply
+#check @SingularityLab.Geometry.RadialWarp.self_fderiv
+#print axioms SingularityLab.Geometry.RadialWarp.self_fderiv
+#check @SingularityLab.Geometry.RadialWarp.spacetime
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime
+#check @SingularityLab.Geometry.RadialWarp.spacetime_g
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_g
+#check @SingularityLab.Geometry.RadialWarp.spacetime_timeAt
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_timeAt
+#check @SingularityLab.Geometry.RadialWarp.collarCutoff
+#print axioms SingularityLab.Geometry.RadialWarp.collarCutoff
+#check @SingularityLab.Geometry.RadialWarp.collarWarpSquare
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarpSquare
+#check @SingularityLab.Geometry.RadialWarp.collarWarp
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp
+#check @SingularityLab.Geometry.RadialWarp.collarCutoff_contDiff
+#print axioms SingularityLab.Geometry.RadialWarp.collarCutoff_contDiff
+#check @SingularityLab.Geometry.RadialWarp.collarCutoff_bounds
+#print axioms SingularityLab.Geometry.RadialWarp.collarCutoff_bounds
+#check @SingularityLab.Geometry.RadialWarp.collarCutoff_one
+#print axioms SingularityLab.Geometry.RadialWarp.collarCutoff_one
+#check @SingularityLab.Geometry.RadialWarp.collarCutoff_zero
+#print axioms SingularityLab.Geometry.RadialWarp.collarCutoff_zero
+#check @SingularityLab.Geometry.RadialWarp.collarWarpSquare_lower
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarpSquare_lower
+#check @SingularityLab.Geometry.RadialWarp.collarWarpSquare_upper
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarpSquare_upper
+#check @SingularityLab.Geometry.RadialWarp.collarWarpSquare_contDiff
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarpSquare_contDiff
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_contDiff
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_contDiff
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_bounds
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_bounds
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_pos
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_pos
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_collar
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_collar
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_flat
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_flat
+#check @SingularityLab.Geometry.RadialWarp.collarMetric
+#print axioms SingularityLab.Geometry.RadialWarp.collarMetric
+#check @SingularityLab.Geometry.RadialWarp.collarSpacetime
+#print axioms SingularityLab.Geometry.RadialWarp.collarSpacetime
+#check @SingularityLab.Geometry.RadialWarp.collarSpacetime_g_time_time
+#print axioms SingularityLab.Geometry.RadialWarp.collarSpacetime_g_time_time
+#check @SingularityLab.Geometry.RadialWarp.unitSliceCoords
+#print axioms SingularityLab.Geometry.RadialWarp.unitSliceCoords
+#check @SingularityLab.Geometry.RadialWarp.unitSlice
+#print axioms SingularityLab.Geometry.RadialWarp.unitSlice
+#check @SingularityLab.Geometry.RadialWarp.radiusSquare_ev
+#print axioms SingularityLab.Geometry.RadialWarp.radiusSquare_ev
+#check @SingularityLab.Geometry.RadialWarp.unitSliceCoords_subset_domain
+#print axioms SingularityLab.Geometry.RadialWarp.unitSliceCoords_subset_domain
+#check @SingularityLab.Geometry.RadialWarp.unitSliceCoords_isClosed
+#print axioms SingularityLab.Geometry.RadialWarp.unitSliceCoords_isClosed
+#check @SingularityLab.Geometry.RadialWarp.unitSliceCoords_norm_le
+#print axioms SingularityLab.Geometry.RadialWarp.unitSliceCoords_norm_le
+#check @SingularityLab.Geometry.RadialWarp.unitSliceCoords_isCompact
+#print axioms SingularityLab.Geometry.RadialWarp.unitSliceCoords_isCompact
+#check @SingularityLab.Geometry.RadialWarp.unitSlice_image
+#print axioms SingularityLab.Geometry.RadialWarp.unitSlice_image
+#check @SingularityLab.Geometry.RadialWarp.unitSlice_isCompact
+#print axioms SingularityLab.Geometry.RadialWarp.unitSlice_isCompact
+#check @SingularityLab.Geometry.RadialWarp.unitSlice_isClosed
+#print axioms SingularityLab.Geometry.RadialWarp.unitSlice_isClosed
+#check @SingularityLab.Geometry.RadialWarp.unitSlice_nonempty
+#print axioms SingularityLab.Geometry.RadialWarp.unitSlice_nonempty
+#check @SingularityLab.Geometry.RadialWarp.unitSlice_cosmicTime
+#print axioms SingularityLab.Geometry.RadialWarp.unitSlice_cosmicTime
+#check @SingularityLab.Geometry.RadialWarp.unitSlice_spacelike_plane
+#print axioms SingularityLab.Geometry.RadialWarp.unitSlice_spacelike_plane
+#check @SingularityLab.Geometry.RadialWarp.radialU
+#print axioms SingularityLab.Geometry.RadialWarp.radialU
+#check @SingularityLab.Geometry.RadialWarp.angularQ
+#print axioms SingularityLab.Geometry.RadialWarp.angularQ
+#check @SingularityLab.Geometry.RadialWarp.warpValue
+#print axioms SingularityLab.Geometry.RadialWarp.warpValue
+#check @SingularityLab.Geometry.RadialWarp.warpPrime
+#print axioms SingularityLab.Geometry.RadialWarp.warpPrime
+#check @SingularityLab.Geometry.RadialWarp.hubble
+#print axioms SingularityLab.Geometry.RadialWarp.hubble
+#check @SingularityLab.Geometry.RadialWarp.angularQ_symm
+#print axioms SingularityLab.Geometry.RadialWarp.angularQ_symm
+#check @SingularityLab.Geometry.RadialWarp.radialU_self
+#print axioms SingularityLab.Geometry.RadialWarp.radialU_self
+#check @SingularityLab.Geometry.RadialWarp.angularQ_radial
+#print axioms SingularityLab.Geometry.RadialWarp.angularQ_radial
+#check @SingularityLab.Geometry.RadialWarp.g_eq_radial_angular
+#print axioms SingularityLab.Geometry.RadialWarp.g_eq_radial_angular
+#check @SingularityLab.Geometry.RadialWarp.edot_line_left
+#print axioms SingularityLab.Geometry.RadialWarp.edot_line_left
+#check @SingularityLab.Geometry.RadialWarp.radiusSquare_line
+#print axioms SingularityLab.Geometry.RadialWarp.radiusSquare_line
+#check @SingularityLab.Geometry.RadialWarp.edot_hasDerivAt_line
+#print axioms SingularityLab.Geometry.RadialWarp.edot_hasDerivAt_line
+#check @SingularityLab.Geometry.RadialWarp.radiusSquare_hasDerivAt_line
+#print axioms SingularityLab.Geometry.RadialWarp.radiusSquare_hasDerivAt_line
+#check @SingularityLab.Geometry.RadialWarp.fderiv_radiusSquare
+#print axioms SingularityLab.Geometry.RadialWarp.fderiv_radiusSquare
+#check @SingularityLab.Geometry.RadialWarp.cosmicTime_hasDerivAt_line
+#print axioms SingularityLab.Geometry.RadialWarp.cosmicTime_hasDerivAt_line
+#check @SingularityLab.Geometry.RadialWarp.fderiv_cosmicTime
+#print axioms SingularityLab.Geometry.RadialWarp.fderiv_cosmicTime
+#check @SingularityLab.Geometry.RadialWarp.warpValue_hasDerivAt_line
+#print axioms SingularityLab.Geometry.RadialWarp.warpValue_hasDerivAt_line
+#check @SingularityLab.Geometry.RadialWarp.fderiv_warpValue
+#print axioms SingularityLab.Geometry.RadialWarp.fderiv_warpValue
+#check @SingularityLab.Geometry.RadialWarp.radialFormDerivative
+#print axioms SingularityLab.Geometry.RadialWarp.radialFormDerivative
+#check @SingularityLab.Geometry.RadialWarp.radialFormDerivative_apply
+#print axioms SingularityLab.Geometry.RadialWarp.radialFormDerivative_apply
+#check @SingularityLab.Geometry.RadialWarp.radialForm_hasDerivAt_line
+#print axioms SingularityLab.Geometry.RadialWarp.radialForm_hasDerivAt_line
+#check @SingularityLab.Geometry.RadialWarp.fderiv_radialForm
+#print axioms SingularityLab.Geometry.RadialWarp.fderiv_radialForm
+#check @SingularityLab.Geometry.RadialWarp.radialU_hasDerivAt_line
+#print axioms SingularityLab.Geometry.RadialWarp.radialU_hasDerivAt_line
+#check @SingularityLab.Geometry.RadialWarp.angularQ_hasDerivAt_line
+#print axioms SingularityLab.Geometry.RadialWarp.angularQ_hasDerivAt_line
+#check @SingularityLab.Geometry.RadialWarp.metricDerivative
+#print axioms SingularityLab.Geometry.RadialWarp.metricDerivative
+#check @SingularityLab.Geometry.RadialWarp.g_apply_hasDerivAt_line
+#print axioms SingularityLab.Geometry.RadialWarp.g_apply_hasDerivAt_line
+#check @SingularityLab.Geometry.RadialWarp.fderiv_g_apply
+#print axioms SingularityLab.Geometry.RadialWarp.fderiv_g_apply
+#check @SingularityLab.Geometry.RadialWarp.Gam
+#print axioms SingularityLab.Geometry.RadialWarp.Gam
+#check @SingularityLab.Geometry.RadialWarp.g_Gam_pair
+#print axioms SingularityLab.Geometry.RadialWarp.g_Gam_pair
+#check @SingularityLab.Geometry.RadialWarp.Γ_eq
+#print axioms SingularityLab.Geometry.RadialWarp.Γ_eq
+#check @SingularityLab.Geometry.RadialWarp.Γ_radial_self
+#print axioms SingularityLab.Geometry.RadialWarp.Γ_radial_self
+#check @SingularityLab.Geometry.RadialWarp.radiusSquare_smul
+#print axioms SingularityLab.Geometry.RadialWarp.radiusSquare_smul
+#check @SingularityLab.Geometry.RadialWarp.radialCurveCoords
+#print axioms SingularityLab.Geometry.RadialWarp.radialCurveCoords
+#check @SingularityLab.Geometry.RadialWarp.radialCurveCoords_mem_domain
+#print axioms SingularityLab.Geometry.RadialWarp.radialCurveCoords_mem_domain
+#check @SingularityLab.Geometry.RadialWarp.radialCurve
+#print axioms SingularityLab.Geometry.RadialWarp.radialCurve
+#check @SingularityLab.Geometry.RadialWarp.radialCurve_val
+#print axioms SingularityLab.Geometry.RadialWarp.radialCurve_val
+#check @SingularityLab.Geometry.RadialWarp.radialCurve_zero
+#print axioms SingularityLab.Geometry.RadialWarp.radialCurve_zero
+#check @SingularityLab.Geometry.RadialWarp.radialCurveCoords_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.radialCurveCoords_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.radialCurveCoords_deriv
+#print axioms SingularityLab.Geometry.RadialWarp.radialCurveCoords_deriv
+#check @SingularityLab.Geometry.RadialWarp.spacetime_metric
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_metric
+#check @SingularityLab.Geometry.RadialWarp.spacetime_met
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_met
+#check @SingularityLab.Geometry.RadialWarp.spacetime_geodesic_iff
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_geodesic_iff
+#check @SingularityLab.Geometry.RadialWarp.spacetime_vel
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_vel
+#check @SingularityLab.Geometry.RadialWarp.isGeodesic_radialCurveCoords
+#print axioms SingularityLab.Geometry.RadialWarp.isGeodesic_radialCurveCoords
+#check @SingularityLab.Geometry.RadialWarp.isSpacetimeGeodesic_radialCurve
+#print axioms SingularityLab.Geometry.RadialWarp.isSpacetimeGeodesic_radialCurve
+#check @SingularityLab.Geometry.RadialWarp.isMaximal_radialCurve
+#print axioms SingularityLab.Geometry.RadialWarp.isMaximal_radialCurve
+#check @SingularityLab.Geometry.RadialWarp.radialCurve_vel
+#print axioms SingularityLab.Geometry.RadialWarp.radialCurve_vel
+#check @SingularityLab.Geometry.RadialWarp.radialCurve_unit
+#print axioms SingularityLab.Geometry.RadialWarp.radialCurve_unit
+#check @SingularityLab.Geometry.RadialWarp.radialCurve_tCone
+#print axioms SingularityLab.Geometry.RadialWarp.radialCurve_tCone
+#check @SingularityLab.Geometry.RadialWarp.completeTimelikeLine_radialCurve
+#print axioms SingularityLab.Geometry.RadialWarp.completeTimelikeLine_radialCurve
+#check @SingularityLab.Geometry.RadialWarp.spacetime_nonemptyTimelike
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_nonemptyTimelike
+#check @SingularityLab.Geometry.RadialWarp.timeClock
+#print axioms SingularityLab.Geometry.RadialWarp.timeClock
+#check @SingularityLab.Geometry.RadialWarp.cosmicTime_hasDerivAt_comp
+#print axioms SingularityLab.Geometry.RadialWarp.cosmicTime_hasDerivAt_comp
+#check @SingularityLab.Geometry.RadialWarp.spacetime_isFutureVec_iff
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_isFutureVec_iff
+#check @SingularityLab.Geometry.RadialWarp.timeClock_lt_of_piece
+#print axioms SingularityLab.Geometry.RadialWarp.timeClock_lt_of_piece
+#check @SingularityLab.Geometry.RadialWarp.timeClock_lt_of_causalCurve
+#print axioms SingularityLab.Geometry.RadialWarp.timeClock_lt_of_causalCurve
+#check @SingularityLab.Geometry.RadialWarp.spacetime_chron_time_lt
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_chron_time_lt
+#check @SingularityLab.Geometry.RadialWarp.spacetime_isChronological
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_isChronological
+#check @SingularityLab.Geometry.RadialWarp.warpSecond
+#print axioms SingularityLab.Geometry.RadialWarp.warpSecond
+#check @SingularityLab.Geometry.RadialWarp.acceleration
+#print axioms SingularityLab.Geometry.RadialWarp.acceleration
+#check @SingularityLab.Geometry.RadialWarp.hubbleDerivative
+#print axioms SingularityLab.Geometry.RadialWarp.hubbleDerivative
+#check @SingularityLab.Geometry.RadialWarp.du
+#print axioms SingularityLab.Geometry.RadialWarp.du
+#check @SingularityLab.Geometry.RadialWarp.dq
+#print axioms SingularityLab.Geometry.RadialWarp.dq
+#check @SingularityLab.Geometry.RadialWarp.connectionDerivative
+#print axioms SingularityLab.Geometry.RadialWarp.connectionDerivative
+#check @SingularityLab.Geometry.RadialWarp.warpPrime_hasDerivAt_line
+#print axioms SingularityLab.Geometry.RadialWarp.warpPrime_hasDerivAt_line
+#check @SingularityLab.Geometry.RadialWarp.hubble_hasDerivAt_line
+#print axioms SingularityLab.Geometry.RadialWarp.hubble_hasDerivAt_line
+#check @SingularityLab.Geometry.RadialWarp.Gam_hasDerivAt_line
+#print axioms SingularityLab.Geometry.RadialWarp.Gam_hasDerivAt_line
+#check @SingularityLab.Geometry.RadialWarp.fderiv_Γ_apply
+#print axioms SingularityLab.Geometry.RadialWarp.fderiv_Γ_apply
+#check @SingularityLab.Geometry.RadialWarp.radialUForm
+#print axioms SingularityLab.Geometry.RadialWarp.radialUForm
+#check @SingularityLab.Geometry.RadialWarp.angularRightForm
+#print axioms SingularityLab.Geometry.RadialWarp.angularRightForm
+#check @SingularityLab.Geometry.RadialWarp.radialUForm_apply
+#print axioms SingularityLab.Geometry.RadialWarp.radialUForm_apply
+#check @SingularityLab.Geometry.RadialWarp.angularRightForm_apply
+#print axioms SingularityLab.Geometry.RadialWarp.angularRightForm_apply
+#check @SingularityLab.Geometry.RadialWarp.ambientRiem
+#print axioms SingularityLab.Geometry.RadialWarp.ambientRiem
+#check @SingularityLab.Geometry.RadialWarp.radialU_Gam
+#print axioms SingularityLab.Geometry.RadialWarp.radialU_Gam
+#check @SingularityLab.Geometry.RadialWarp.angularQ_Gam
+#print axioms SingularityLab.Geometry.RadialWarp.angularQ_Gam
+#check @SingularityLab.Geometry.RadialWarp.Gam_nested
+#print axioms SingularityLab.Geometry.RadialWarp.Gam_nested
+#check @SingularityLab.Geometry.RadialWarp.riem_eq
+#print axioms SingularityLab.Geometry.RadialWarp.riem_eq
+#check @SingularityLab.Geometry.RadialWarp.ricciOpFormula
+#print axioms SingularityLab.Geometry.RadialWarp.ricciOpFormula
+#check @SingularityLab.Geometry.RadialWarp.riemOp_eq
+#print axioms SingularityLab.Geometry.RadialWarp.riemOp_eq
+#check @SingularityLab.Geometry.RadialWarp.ricci_eq
+#print axioms SingularityLab.Geometry.RadialWarp.ricci_eq
+#check @SingularityLab.Geometry.RadialWarp.riem_radial_radial
+#print axioms SingularityLab.Geometry.RadialWarp.riem_radial_radial
+#check @SingularityLab.Geometry.RadialWarp.ricci_radial_radial
+#print axioms SingularityLab.Geometry.RadialWarp.ricci_radial_radial
+#check @SingularityLab.Geometry.RadialWarp.spacetime_ricci
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_ricci
+#check @SingularityLab.Geometry.RadialWarp.spacetime_ricci_eq
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_ricci_eq
+#check @SingularityLab.Geometry.RadialWarp.spacetime_ricA_radialCurve
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_ricA_radialCurve
+#check @SingularityLab.Geometry.RadialWarp.c2_radialCurve_isMaximal
+#print axioms SingularityLab.Geometry.RadialWarp.c2_radialCurve_isMaximal
+#check @SingularityLab.Geometry.RadialWarp.c2_radialCurve_unit
+#print axioms SingularityLab.Geometry.RadialWarp.c2_radialCurve_unit
+#check @SingularityLab.Geometry.RadialWarp.c2_ricA_radialCurve
+#print axioms SingularityLab.Geometry.RadialWarp.c2_ricA_radialCurve
+#check @SingularityLab.Geometry.RadialWarp.collarCore
+#print axioms SingularityLab.Geometry.RadialWarp.collarCore
+#check @SingularityLab.Geometry.RadialWarp.collarCore_pos
+#print axioms SingularityLab.Geometry.RadialWarp.collarCore_pos
+#check @SingularityLab.Geometry.RadialWarp.collarCore_zero
+#print axioms SingularityLab.Geometry.RadialWarp.collarCore_zero
+#check @SingularityLab.Geometry.RadialWarp.collarCore_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.collarCore_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.collarCore_deriv
+#print axioms SingularityLab.Geometry.RadialWarp.collarCore_deriv
+#check @SingularityLab.Geometry.RadialWarp.collarCore_deriv_hasDerivAt_zero
+#print axioms SingularityLab.Geometry.RadialWarp.collarCore_deriv_hasDerivAt_zero
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_eventually_core
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_eventually_core
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_zero
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_zero
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_hasDerivAt_zero
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_hasDerivAt_zero
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_deriv_zero
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_deriv_zero
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_deriv_hasDerivAt_zero
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_deriv_hasDerivAt_zero
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_second_zero
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_second_zero
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_unitSlice_jets
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_unitSlice_jets
+#check @SingularityLab.Geometry.RadialWarp.collarMetric_ricci_unitSlice
+#print axioms SingularityLab.Geometry.RadialWarp.collarMetric_ricci_unitSlice
+#check @SingularityLab.Geometry.RadialWarp.collarMetric_g_unitSlice
+#print axioms SingularityLab.Geometry.RadialWarp.collarMetric_g_unitSlice
+#check @SingularityLab.Geometry.RadialWarp.collarMetric_ricci_unitSlice_bound
+#print axioms SingularityLab.Geometry.RadialWarp.collarMetric_ricci_unitSlice_bound
+#check @SingularityLab.Geometry.RadialWarp.collarSpacetime_ricci_unitSlice_bound
+#print axioms SingularityLab.Geometry.RadialWarp.collarSpacetime_ricci_unitSlice_bound
+#check @SingularityLab.Geometry.RadialWarp.nullClockDensity
+#print axioms SingularityLab.Geometry.RadialWarp.nullClockDensity
+#check @SingularityLab.Geometry.RadialWarp.nullClockDensity_continuous
+#print axioms SingularityLab.Geometry.RadialWarp.nullClockDensity_continuous
+#check @SingularityLab.Geometry.RadialWarp.nullClockDensity_lower
+#print axioms SingularityLab.Geometry.RadialWarp.nullClockDensity_lower
+#check @SingularityLab.Geometry.RadialWarp.nullClockDensity_pos
+#print axioms SingularityLab.Geometry.RadialWarp.nullClockDensity_pos
+#check @SingularityLab.Geometry.RadialWarp.nullAffineClock
+#print axioms SingularityLab.Geometry.RadialWarp.nullAffineClock
+#check @SingularityLab.Geometry.RadialWarp.nullTime
+#print axioms SingularityLab.Geometry.RadialWarp.nullTime
+#check @SingularityLab.Geometry.RadialWarp.nullTimeSpeed
+#print axioms SingularityLab.Geometry.RadialWarp.nullTimeSpeed
+#check @SingularityLab.Geometry.RadialWarp.angularClock
+#print axioms SingularityLab.Geometry.RadialWarp.angularClock
+#check @SingularityLab.Geometry.RadialWarp.nullAngle
+#print axioms SingularityLab.Geometry.RadialWarp.nullAngle
+#check @SingularityLab.Geometry.RadialWarp.nullAngleSpeed
+#print axioms SingularityLab.Geometry.RadialWarp.nullAngleSpeed
+#check @SingularityLab.Geometry.RadialWarp.nullAffineClock_apply
+#print axioms SingularityLab.Geometry.RadialWarp.nullAffineClock_apply
+#check @SingularityLab.Geometry.RadialWarp.nullTime_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullTime_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullTimeSpeed_pos
+#print axioms SingularityLab.Geometry.RadialWarp.nullTimeSpeed_pos
+#check @SingularityLab.Geometry.RadialWarp.angularClock_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.angularClock_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullAngle_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullAngle_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullTime_warp_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullTime_warp_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullTimeSpeed_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullTimeSpeed_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullAngleSpeed_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullAngleSpeed_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullUnitPoint
+#print axioms SingularityLab.Geometry.RadialWarp.nullUnitPoint
+#check @SingularityLab.Geometry.RadialWarp.nullUnitTangent
+#print axioms SingularityLab.Geometry.RadialWarp.nullUnitTangent
+#check @SingularityLab.Geometry.RadialWarp.nullCirclePoint
+#print axioms SingularityLab.Geometry.RadialWarp.nullCirclePoint
+#check @SingularityLab.Geometry.RadialWarp.nullCircleTangent
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleTangent
+#check @SingularityLab.Geometry.RadialWarp.nullCircleVector
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleVector
+#check @SingularityLab.Geometry.RadialWarp.radiusSquare_nullUnitPoint
+#print axioms SingularityLab.Geometry.RadialWarp.radiusSquare_nullUnitPoint
+#check @SingularityLab.Geometry.RadialWarp.nullCirclePoint_radiusSquare
+#print axioms SingularityLab.Geometry.RadialWarp.nullCirclePoint_radiusSquare
+#check @SingularityLab.Geometry.RadialWarp.nullCirclePoint_mem_domain
+#print axioms SingularityLab.Geometry.RadialWarp.nullCirclePoint_mem_domain
+#check @SingularityLab.Geometry.RadialWarp.nullCirclePoint_cosmicTime
+#print axioms SingularityLab.Geometry.RadialWarp.nullCirclePoint_cosmicTime
+#check @SingularityLab.Geometry.RadialWarp.nullCirclePoint_edot_tangent
+#print axioms SingularityLab.Geometry.RadialWarp.nullCirclePoint_edot_tangent
+#check @SingularityLab.Geometry.RadialWarp.nullCircleTangent_edot_self
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleTangent_edot_self
+#check @SingularityLab.Geometry.RadialWarp.nullCircleTangent_radialU
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleTangent_radialU
+#check @SingularityLab.Geometry.RadialWarp.nullCircleTangent_angularQ
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleTangent_angularQ
+#check @SingularityLab.Geometry.RadialWarp.nullCircleVector_radialU
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleVector_radialU
+#check @SingularityLab.Geometry.RadialWarp.nullCircleVector_angular_left
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleVector_angular_left
+#check @SingularityLab.Geometry.RadialWarp.nullCircleVector_angularQ
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleVector_angularQ
+#check @SingularityLab.Geometry.RadialWarp.nullCircleVector_g
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleVector_g
+#check @SingularityLab.Geometry.RadialWarp.nullUnitPoint_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullUnitPoint_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullUnitTangent_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullUnitTangent_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullCircleCoords
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleCoords
+#check @SingularityLab.Geometry.RadialWarp.nullCircleMovingTangent
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleMovingTangent
+#check @SingularityLab.Geometry.RadialWarp.nullCircleVelocity
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleVelocity
+#check @SingularityLab.Geometry.RadialWarp.nullCircleTangentVelocity
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleTangentVelocity
+#check @SingularityLab.Geometry.RadialWarp.nullCircleAcceleration
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleAcceleration
+#check @SingularityLab.Geometry.RadialWarp.nullCircleCoords_mem_domain
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleCoords_mem_domain
+#check @SingularityLab.Geometry.RadialWarp.nullCircleCoords_cosmicTime
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleCoords_cosmicTime
+#check @SingularityLab.Geometry.RadialWarp.nullCircleVelocity_eq_vector
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleVelocity_eq_vector
+#check @SingularityLab.Geometry.RadialWarp.nullCircleCoords_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleCoords_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullCircleMovingTangent_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleMovingTangent_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullCircleVelocity_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleVelocity_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullCircleCoords_deriv
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleCoords_deriv
+#check @SingularityLab.Geometry.RadialWarp.nullClock_null_relation
+#print axioms SingularityLab.Geometry.RadialWarp.nullClock_null_relation
+#check @SingularityLab.Geometry.RadialWarp.nullCircleCoords_norm
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleCoords_norm
+#check @SingularityLab.Geometry.RadialWarp.Γ_nullCircleVector
+#print axioms SingularityLab.Geometry.RadialWarp.Γ_nullCircleVector
+#check @SingularityLab.Geometry.RadialWarp.nullWarpPositive
+#print axioms SingularityLab.Geometry.RadialWarp.nullWarpPositive
+#check @SingularityLab.Geometry.RadialWarp.nullCircleAcceleration_eq_neg_Γ
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleAcceleration_eq_neg_Γ
+#check @SingularityLab.Geometry.RadialWarp.isGeodesic_nullCircleCoords
+#print axioms SingularityLab.Geometry.RadialWarp.isGeodesic_nullCircleCoords
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_val
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_val
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_isSpacetimeGeodesic
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_isSpacetimeGeodesic
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_isMaximal
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_isMaximal
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_vel
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_vel
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_norm
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_norm
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_future
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_future
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_vel_ne_zero
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_vel_ne_zero
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_cCone
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_cCone
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_test
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_test
+#check @SingularityLab.Geometry.RadialWarp.spacetime_nonemptyNull
+#print axioms SingularityLab.Geometry.RadialWarp.spacetime_nonemptyNull
+#check @SingularityLab.Geometry.RadialWarp.collarSpacetime_nonemptyNull
+#print axioms SingularityLab.Geometry.RadialWarp.collarSpacetime_nonemptyNull
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_ricA
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_ricA
+#check @SingularityLab.Geometry.RadialWarp.nullTimeSpeed_sq
+#print axioms SingularityLab.Geometry.RadialWarp.nullTimeSpeed_sq
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_ricA_scalar
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_ricA_scalar
+#check @SingularityLab.Geometry.RadialWarp.nullTime_strictMono
+#print axioms SingularityLab.Geometry.RadialWarp.nullTime_strictMono
+#check @SingularityLab.Geometry.RadialWarp.nullTime_ge_one_on_tail
+#print axioms SingularityLab.Geometry.RadialWarp.nullTime_ge_one_on_tail
+#check @SingularityLab.Geometry.RadialWarp.collarNullCurve
+#print axioms SingularityLab.Geometry.RadialWarp.collarNullCurve
+#check @SingularityLab.Geometry.RadialWarp.collarNullRicci
+#print axioms SingularityLab.Geometry.RadialWarp.collarNullRicci
+#check @SingularityLab.Geometry.RadialWarp.collarNullTailStart
+#print axioms SingularityLab.Geometry.RadialWarp.collarNullTailStart
+#check @SingularityLab.Geometry.RadialWarp.collarNullZeroParameter
+#print axioms SingularityLab.Geometry.RadialWarp.collarNullZeroParameter
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_eventually_one
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_eventually_one
+#check @SingularityLab.Geometry.RadialWarp.collarWarp_tail_jets
+#print axioms SingularityLab.Geometry.RadialWarp.collarWarp_tail_jets
+#check @SingularityLab.Geometry.RadialWarp.collarNullRicci_tail
+#print axioms SingularityLab.Geometry.RadialWarp.collarNullRicci_tail
+#check @SingularityLab.Geometry.RadialWarp.collarNullRicci_zero_parameter
+#print axioms SingularityLab.Geometry.RadialWarp.collarNullRicci_zero_parameter
+#check @SingularityLab.Geometry.RadialWarp.collarNullRicci_not_integrable
+#print axioms SingularityLab.Geometry.RadialWarp.collarNullRicci_not_integrable
+#check @SingularityLab.Geometry.RadialWarp.collarSpacetime_negativeRicciOnCompleteNull
+#print axioms SingularityLab.Geometry.RadialWarp.collarSpacetime_negativeRicciOnCompleteNull
+#check @SingularityLab.Geometry.RadialWarp.nullScreenAxis
+#print axioms SingularityLab.Geometry.RadialWarp.nullScreenAxis
+#check @SingularityLab.Geometry.RadialWarp.nullPointScreen
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointScreen
+#check @SingularityLab.Geometry.RadialWarp.nullPointK
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointK
+#check @SingularityLab.Geometry.RadialWarp.nullPointL
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointL
+#check @SingularityLab.Geometry.RadialWarp.nullPointTidalScalar
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointTidalScalar
+#check @SingularityLab.Geometry.RadialWarp.nullPointScreen_u
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointScreen_u
+#check @SingularityLab.Geometry.RadialWarp.nullPointScreen_q
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointScreen_q
+#check @SingularityLab.Geometry.RadialWarp.nullPointScreen_q_tangent
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointScreen_q_tangent
+#check @SingularityLab.Geometry.RadialWarp.nullPointScreen_g
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointScreen_g
+#check @SingularityLab.Geometry.RadialWarp.nullPointScreen_q_k
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointScreen_q_k
+#check @SingularityLab.Geometry.RadialWarp.nullPointScreen_g_k
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointScreen_g_k
+#check @SingularityLab.Geometry.RadialWarp.nullPointScreen_g_l
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointScreen_g_l
+#check @SingularityLab.Geometry.RadialWarp.nullCirclePoint_g_self
+#print axioms SingularityLab.Geometry.RadialWarp.nullCirclePoint_g_self
+#check @SingularityLab.Geometry.RadialWarp.nullCirclePoint_g_tangent
+#print axioms SingularityLab.Geometry.RadialWarp.nullCirclePoint_g_tangent
+#check @SingularityLab.Geometry.RadialWarp.nullCircleTangent_g_self
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleTangent_g_self
+#check @SingularityLab.Geometry.RadialWarp.nullPointL_g_self
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointL_g_self
+#check @SingularityLab.Geometry.RadialWarp.nullPointK_g_l
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointK_g_l
+#check @SingularityLab.Geometry.RadialWarp.nullPointScreen_riem
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointScreen_riem
+#check @SingularityLab.Geometry.RadialWarp.nullPointTidal
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointTidal
+#check @SingularityLab.Geometry.RadialWarp.nullPointTidal_eq
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointTidal_eq
+#check @SingularityLab.Geometry.RadialWarp.rep_chart_id
+#print axioms SingularityLab.Geometry.RadialWarp.rep_chart_id
+#check @SingularityLab.Geometry.RadialWarp.covDA_coordinate
+#print axioms SingularityLab.Geometry.RadialWarp.covDA_coordinate
+#check @SingularityLab.Geometry.RadialWarp.nullScreenField
+#print axioms SingularityLab.Geometry.RadialWarp.nullScreenField
+#check @SingularityLab.Geometry.RadialWarp.nullCompanionField
+#print axioms SingularityLab.Geometry.RadialWarp.nullCompanionField
+#check @SingularityLab.Geometry.RadialWarp.nullCompanionDerivative
+#print axioms SingularityLab.Geometry.RadialWarp.nullCompanionDerivative
+#check @SingularityLab.Geometry.RadialWarp.nullScreenField_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullScreenField_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.Γ_nullScreenField
+#print axioms SingularityLab.Geometry.RadialWarp.Γ_nullScreenField
+#check @SingularityLab.Geometry.RadialWarp.nullScreenField_parallel
+#print axioms SingularityLab.Geometry.RadialWarp.nullScreenField_parallel
+#check @SingularityLab.Geometry.RadialWarp.nullCompanionField_hasDerivAt
+#print axioms SingularityLab.Geometry.RadialWarp.nullCompanionField_hasDerivAt
+#check @SingularityLab.Geometry.RadialWarp.nullPointL_u
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointL_u
+#check @SingularityLab.Geometry.RadialWarp.nullPointL_q_k
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointL_q_k
+#check @SingularityLab.Geometry.RadialWarp.Γ_nullCompanionField
+#print axioms SingularityLab.Geometry.RadialWarp.Γ_nullCompanionField
+#check @SingularityLab.Geometry.RadialWarp.nullCompanionField_parallel
+#print axioms SingularityLab.Geometry.RadialWarp.nullCompanionField_parallel
+#check @SingularityLab.Geometry.RadialWarp.nullCircleVelocity_eq_pointK
+#print axioms SingularityLab.Geometry.RadialWarp.nullCircleVelocity_eq_pointK
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_nullFrame
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_nullFrame
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_tidalA
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_tidalA
+#check @SingularityLab.Geometry.RadialWarp.completeNullCircle_ricA_trace
+#print axioms SingularityLab.Geometry.RadialWarp.completeNullCircle_ricA_trace
+#check @SingularityLab.Geometry.RadialWarp.c2_completeNullCircle_nullFrame
+#print axioms SingularityLab.Geometry.RadialWarp.c2_completeNullCircle_nullFrame
+#check @SingularityLab.Geometry.RadialWarp.c2_completeNullCircle_tidalA
+#print axioms SingularityLab.Geometry.RadialWarp.c2_completeNullCircle_tidalA
+#check @SingularityLab.Geometry.LorentzMetric.Γ_eq_of_firstJet
+#print axioms SingularityLab.Geometry.LorentzMetric.Γ_eq_of_firstJet
+#check @SingularityLab.Geometry.LorentzMetric.g_fderiv_Γ
+#print axioms SingularityLab.Geometry.LorentzMetric.g_fderiv_Γ
+#check @SingularityLab.Geometry.LorentzMetric.secondMetricJetDifference
+#print axioms SingularityLab.Geometry.LorentzMetric.secondMetricJetDifference
+#check @SingularityLab.Geometry.LorentzMetric.secondMetricJetDifference_symm
+#print axioms SingularityLab.Geometry.LorentzMetric.secondMetricJetDifference_symm
+#check @SingularityLab.Geometry.LorentzMetric.g_fderiv_Γ_sub_of_firstJet
+#print axioms SingularityLab.Geometry.LorentzMetric.g_fderiv_Γ_sub_of_firstJet
+#check @SingularityLab.Geometry.LorentzMetric.Rm_sub_of_firstJet
+#print axioms SingularityLab.Geometry.LorentzMetric.Rm_sub_of_firstJet
+#check @SingularityLab.Geometry.LorentzMetric.riem_eq_of_secondJet
+#print axioms SingularityLab.Geometry.LorentzMetric.riem_eq_of_secondJet
+#check @SingularityLab.Geometry.LorentzMetric.ricci_eq_of_secondJet
+#print axioms SingularityLab.Geometry.LorentzMetric.ricci_eq_of_secondJet
+#check @SingularityLab.Geometry.LorentzMetric.covD_eq_of_firstJet
+#print axioms SingularityLab.Geometry.LorentzMetric.covD_eq_of_firstJet
+#check @SingularityLab.Geometry.LorentzMetric.IsGeodesic.of_firstJet
+#print axioms SingularityLab.Geometry.LorentzMetric.IsGeodesic.of_firstJet
+#check @SingularityLab.Geometry.LorentzMetric.isMaximalGeodesic_univ_of_firstJet
+#print axioms SingularityLab.Geometry.LorentzMetric.isMaximalGeodesic_univ_of_firstJet
+#check @SingularityLab.Geometry.smul_product_zeroJet
+#print axioms SingularityLab.Geometry.smul_product_zeroJet
+#check @SingularityLab.Geometry.smul_product_firstJet_zero
+#print axioms SingularityLab.Geometry.smul_product_firstJet_zero
+#check @SingularityLab.Geometry.smul_product_secondJet_zero
+#print axioms SingularityLab.Geometry.smul_product_secondJet_zero
+#check @SingularityLab.Geometry.linear_product_fderiv
+#print axioms SingularityLab.Geometry.linear_product_fderiv
+#check @SingularityLab.Geometry.linear_product_secondJet
+#print axioms SingularityLab.Geometry.linear_product_secondJet
+#check @SingularityLab.Geometry.weighted_linear_product_firstJet
+#print axioms SingularityLab.Geometry.weighted_linear_product_firstJet
+#check @SingularityLab.Geometry.weighted_linear_product_secondJet
+#print axioms SingularityLab.Geometry.weighted_linear_product_secondJet
+#check @SingularityLab.Geometry.coframeSquare
+#print axioms SingularityLab.Geometry.coframeSquare
+#check @SingularityLab.Geometry.coframeSquare_apply
+#print axioms SingularityLab.Geometry.coframeSquare_apply
+#check @SingularityLab.Geometry.coframeSquare_contDiffAt
+#print axioms SingularityLab.Geometry.coframeSquare_contDiffAt
+#check @SingularityLab.Geometry.weightedCoframeSquare
+#print axioms SingularityLab.Geometry.weightedCoframeSquare
+#check @SingularityLab.Geometry.weightedCoframeSquare_contDiffAt
+#print axioms SingularityLab.Geometry.weightedCoframeSquare_contDiffAt
+#check @SingularityLab.Geometry.weightedCoframeSquare_firstJet_zero
+#print axioms SingularityLab.Geometry.weightedCoframeSquare_firstJet_zero
+#check @SingularityLab.Geometry.weightedCoframeSquare_secondJet_zero
+#print axioms SingularityLab.Geometry.weightedCoframeSquare_secondJet_zero
+#check @SingularityLab.Geometry.weightedCoframeSquare_secondJet_apply
+#print axioms SingularityLab.Geometry.weightedCoframeSquare_secondJet_apply
+#check @SingularityLab.Geometry.secondJet_add
+#print axioms SingularityLab.Geometry.secondJet_add
+#check @SingularityLab.Geometry.secondJet_sub
+#print axioms SingularityLab.Geometry.secondJet_sub
+#check @SingularityLab.Geometry.secondJet_neg
+#print axioms SingularityLab.Geometry.secondJet_neg
+#check @SingularityLab.Geometry.doubleCoframePerturbation
+#print axioms SingularityLab.Geometry.doubleCoframePerturbation
+#check @SingularityLab.Geometry.doubleCoframe_contDiffAt
+#print axioms SingularityLab.Geometry.doubleCoframe_contDiffAt
+#check @SingularityLab.Geometry.doubleCoframe_zeroJet
+#print axioms SingularityLab.Geometry.doubleCoframe_zeroJet
+#check @SingularityLab.Geometry.doubleCoframe_firstJet
+#print axioms SingularityLab.Geometry.doubleCoframe_firstJet
+#check @SingularityLab.Geometry.doubleCoframe_secondJet
+#print axioms SingularityLab.Geometry.doubleCoframe_secondJet
+#check @SingularityLab.Geometry.LorentzMetric.doubleCoframe_metric_firstJet
+#print axioms SingularityLab.Geometry.LorentzMetric.doubleCoframe_metric_firstJet
+#check @SingularityLab.Geometry.LorentzMetric.doubleCoframe_metric_secondJet
+#print axioms SingularityLab.Geometry.LorentzMetric.doubleCoframe_metric_secondJet
+#check @SingularityLab.Geometry.LorentzMetric.doubleCoframe_Rm_screen
+#print axioms SingularityLab.Geometry.LorentzMetric.doubleCoframe_Rm_screen
+#check @SingularityLab.Geometry.BrinkmannWave.zeroHeight_metric_g
+#print axioms SingularityLab.Geometry.BrinkmannWave.zeroHeight_metric_g
+#check @SingularityLab.Geometry.BrinkmannWave.zeroHeight_Γ
+#print axioms SingularityLab.Geometry.BrinkmannWave.zeroHeight_Γ
+#check @SingularityLab.Geometry.BrinkmannWave.zeroHeight_riem
+#print axioms SingularityLab.Geometry.BrinkmannWave.zeroHeight_riem
+#check @SingularityLab.Geometry.BrinkmannWave.metric_g_as_doubleCoframe
+#print axioms SingularityLab.Geometry.BrinkmannWave.metric_g_as_doubleCoframe
+#check @SingularityLab.Geometry.BrinkmannWave.metric_firstJet_of_flatHeight
+#print axioms SingularityLab.Geometry.BrinkmannWave.metric_firstJet_of_flatHeight
+#check @SingularityLab.Geometry.BrinkmannWave.Rm_screen_of_flatHeight
+#print axioms SingularityLab.Geometry.BrinkmannWave.Rm_screen_of_flatHeight
+#check @SingularityLab.Geometry.BrinkmannWave.unitTransverseHeight_Rm
+#print axioms SingularityLab.Geometry.BrinkmannWave.unitTransverseHeight_Rm
+#check @SingularityLab.Geometry.RadialWarp.transverseCoordinate
+#print axioms SingularityLab.Geometry.RadialWarp.transverseCoordinate
+#check @SingularityLab.Geometry.RadialWarp.transverseCoordinate_zero_apply
+#print axioms SingularityLab.Geometry.RadialWarp.transverseCoordinate_zero_apply
+#check @SingularityLab.Geometry.RadialWarp.transverseCoordinate_one_apply
+#print axioms SingularityLab.Geometry.RadialWarp.transverseCoordinate_one_apply
+#check @SingularityLab.Geometry.RadialWarp.transverseCoefficient
+#print axioms SingularityLab.Geometry.RadialWarp.transverseCoefficient
+#check @SingularityLab.Geometry.RadialWarp.transverseQuadraticTerm
+#print axioms SingularityLab.Geometry.RadialWarp.transverseQuadraticTerm
+#check @SingularityLab.Geometry.RadialWarp.quadraticAmplitude
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticAmplitude
+#check @SingularityLab.Geometry.RadialWarp.transverseCoefficient_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.transverseCoefficient_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.transverseQuadraticTerm_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.transverseQuadraticTerm_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.quadraticAmplitude_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticAmplitude_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.transverseCoordinate_nullCirclePoint
+#print axioms SingularityLab.Geometry.RadialWarp.transverseCoordinate_nullCirclePoint
+#check @SingularityLab.Geometry.RadialWarp.quadraticAmplitude_zeroJet
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticAmplitude_zeroJet
+#check @SingularityLab.Geometry.RadialWarp.transverseQuadraticTerm_firstJet
+#print axioms SingularityLab.Geometry.RadialWarp.transverseQuadraticTerm_firstJet
+#check @SingularityLab.Geometry.RadialWarp.transverseQuadraticTerm_contDiffAt_two
+#print axioms SingularityLab.Geometry.RadialWarp.transverseQuadraticTerm_contDiffAt_two
+#check @SingularityLab.Geometry.RadialWarp.quadraticAmplitude_firstJet
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticAmplitude_firstJet
+#check @SingularityLab.Geometry.RadialWarp.transverseQuadraticTerm_secondJet
+#print axioms SingularityLab.Geometry.RadialWarp.transverseQuadraticTerm_secondJet
+#check @SingularityLab.Geometry.RadialWarp.quadraticAmplitude_secondJet
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticAmplitude_secondJet
+#check @SingularityLab.Geometry.RadialWarp.quadraticAmplitude_secondJet_screen
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticAmplitude_secondJet_screen
+#check @SingularityLab.Geometry.RadialWarp.circleSquare
+#print axioms SingularityLab.Geometry.RadialWarp.circleSquare
+#check @SingularityLab.Geometry.RadialWarp.angularDomain
+#print axioms SingularityLab.Geometry.RadialWarp.angularDomain
+#check @SingularityLab.Geometry.RadialWarp.circleForm
+#print axioms SingularityLab.Geometry.RadialWarp.circleForm
+#check @SingularityLab.Geometry.RadialWarp.angularEtaCoefficient
+#print axioms SingularityLab.Geometry.RadialWarp.angularEtaCoefficient
+#check @SingularityLab.Geometry.RadialWarp.angularEta
+#print axioms SingularityLab.Geometry.RadialWarp.angularEta
+#check @SingularityLab.Geometry.RadialWarp.doubleNullPlus
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullPlus
+#check @SingularityLab.Geometry.RadialWarp.doubleNullMinus
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullMinus
+#check @SingularityLab.Geometry.RadialWarp.circleSquare_contDiff
+#print axioms SingularityLab.Geometry.RadialWarp.circleSquare_contDiff
+#check @SingularityLab.Geometry.RadialWarp.isOpen_angularDomain
+#print axioms SingularityLab.Geometry.RadialWarp.isOpen_angularDomain
+#check @SingularityLab.Geometry.RadialWarp.angularDomain_subset_domain
+#print axioms SingularityLab.Geometry.RadialWarp.angularDomain_subset_domain
+#check @SingularityLab.Geometry.RadialWarp.circleForm_apply
+#print axioms SingularityLab.Geometry.RadialWarp.circleForm_apply
+#check @SingularityLab.Geometry.RadialWarp.circleForm_contDiff
+#print axioms SingularityLab.Geometry.RadialWarp.circleForm_contDiff
+#check @SingularityLab.Geometry.RadialWarp.radialUForm_eq_fderiv_cosmicTime
+#print axioms SingularityLab.Geometry.RadialWarp.radialUForm_eq_fderiv_cosmicTime
+#check @SingularityLab.Geometry.RadialWarp.radialUForm_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.radialUForm_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.angularEtaCoefficient_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.angularEtaCoefficient_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.angularEta_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.angularEta_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.doubleNullPlus_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullPlus_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.doubleNullMinus_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullMinus_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.circleSquare_nullCirclePoint
+#print axioms SingularityLab.Geometry.RadialWarp.circleSquare_nullCirclePoint
+#check @SingularityLab.Geometry.RadialWarp.nullCirclePoint_mem_angularDomain
+#print axioms SingularityLab.Geometry.RadialWarp.nullCirclePoint_mem_angularDomain
+#check @SingularityLab.Geometry.RadialWarp.angularEtaCoefficient_nullCirclePoint
+#print axioms SingularityLab.Geometry.RadialWarp.angularEtaCoefficient_nullCirclePoint
+#check @SingularityLab.Geometry.RadialWarp.circleForm_self
+#print axioms SingularityLab.Geometry.RadialWarp.circleForm_self
+#check @SingularityLab.Geometry.RadialWarp.circleForm_nullCircleTangent
+#print axioms SingularityLab.Geometry.RadialWarp.circleForm_nullCircleTangent
+#check @SingularityLab.Geometry.RadialWarp.circleForm_nullPointScreen
+#print axioms SingularityLab.Geometry.RadialWarp.circleForm_nullPointScreen
+#check @SingularityLab.Geometry.RadialWarp.angularEta_nullCirclePoint
+#print axioms SingularityLab.Geometry.RadialWarp.angularEta_nullCirclePoint
+#check @SingularityLab.Geometry.RadialWarp.angularEta_nullCircleTangent
+#print axioms SingularityLab.Geometry.RadialWarp.angularEta_nullCircleTangent
+#check @SingularityLab.Geometry.RadialWarp.angularEta_nullPointScreen
+#print axioms SingularityLab.Geometry.RadialWarp.angularEta_nullPointScreen
+#check @SingularityLab.Geometry.RadialWarp.angularEta_nullCircleVector
+#print axioms SingularityLab.Geometry.RadialWarp.angularEta_nullCircleVector
+#check @SingularityLab.Geometry.RadialWarp.angularEta_nullPointL
+#print axioms SingularityLab.Geometry.RadialWarp.angularEta_nullPointL
+#check @SingularityLab.Geometry.RadialWarp.doubleNullPlus_nullCircleVector
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullPlus_nullCircleVector
+#check @SingularityLab.Geometry.RadialWarp.doubleNullMinus_nullCircleVector
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullMinus_nullCircleVector
+#check @SingularityLab.Geometry.RadialWarp.doubleNullPlus_nullPointK
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullPlus_nullPointK
+#check @SingularityLab.Geometry.RadialWarp.doubleNullMinus_nullPointK
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullMinus_nullPointK
+#check @SingularityLab.Geometry.RadialWarp.doubleNullPlus_nullPointScreen
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullPlus_nullPointScreen
+#check @SingularityLab.Geometry.RadialWarp.doubleNullMinus_nullPointScreen
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullMinus_nullPointScreen
+#check @SingularityLab.Geometry.RadialWarp.doubleNullPlus_nullPointL
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullPlus_nullPointL
+#check @SingularityLab.Geometry.RadialWarp.doubleNullMinus_nullPointL
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullMinus_nullPointL
+#check @SingularityLab.Geometry.RadialWarp.doubleNullPlus_actualVelocity
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullPlus_actualVelocity
+#check @SingularityLab.Geometry.RadialWarp.doubleNullMinus_actualVelocity
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullMinus_actualVelocity
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetricField
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetricField
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetricField_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetricField_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetricField_zeroJet
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetricField_zeroJet
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetric_firstJet
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetric_firstJet
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetric_Rm_screen
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetric_Rm_screen
+#check @SingularityLab.Geometry.RadialWarp.quadraticPointTidal
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticPointTidal
+#check @SingularityLab.Geometry.RadialWarp.quadraticPointTidal_eq
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticPointTidal_eq
+#check @SingularityLab.Geometry.RadialWarp.quadraticPointTidal_eq_of_symm
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticPointTidal_eq_of_symm
+#check @SingularityLab.Geometry.DoubleNullUpdate.plus
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.plus
+#check @SingularityLab.Geometry.DoubleNullUpdate.minus
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.minus
+#check @SingularityLab.Geometry.DoubleNullUpdate.updated
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.updated
+#check @SingularityLab.Geometry.DoubleNullUpdate.timeCoordinate
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.timeCoordinate
+#check @SingularityLab.Geometry.DoubleNullUpdate.spaceCoordinate
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.spaceCoordinate
+#check @SingularityLab.Geometry.DoubleNullUpdate.residual
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.residual
+#check @SingularityLab.Geometry.DoubleNullUpdate.positiveRemainder
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.positiveRemainder
+#check @SingularityLab.Geometry.DoubleNullUpdate.plus_apply
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.plus_apply
+#check @SingularityLab.Geometry.DoubleNullUpdate.minus_apply
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.minus_apply
+#check @SingularityLab.Geometry.DoubleNullUpdate.plus_pair
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.plus_pair
+#check @SingularityLab.Geometry.DoubleNullUpdate.minus_pair
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.minus_pair
+#check @SingularityLab.Geometry.DoubleNullUpdate.updated_apply
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.updated_apply
+#check @SingularityLab.Geometry.DoubleNullUpdate.residual_perp_time
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.residual_perp_time
+#check @SingularityLab.Geometry.DoubleNullUpdate.residual_perp_space
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.residual_perp_space
+#check @SingularityLab.Geometry.DoubleNullUpdate.residual_decomposition
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.residual_decomposition
+#check @SingularityLab.Geometry.DoubleNullUpdate.residual_norm
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.residual_norm
+#check @SingularityLab.Geometry.DoubleNullUpdate.residual_nonneg
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.residual_nonneg
+#check @SingularityLab.Geometry.DoubleNullUpdate.positiveRemainder_pos
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.positiveRemainder_pos
+#check @SingularityLab.Geometry.DoubleNullUpdate.updated_time_apply
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.updated_time_apply
+#check @SingularityLab.Geometry.DoubleNullUpdate.updated_time_self
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.updated_time_self
+#check @SingularityLab.Geometry.DoubleNullUpdate.self_eq_positiveRemainder
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.self_eq_positiveRemainder
+#check @SingularityLab.Geometry.DoubleNullUpdate.updated_symm
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.updated_symm
+#check @SingularityLab.Geometry.DoubleNullUpdate.isLorentzian
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.isLorentzian
+#check @SingularityLab.Geometry.DoubleNullUpdate.causal_time_product_neg
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.causal_time_product_neg
+#check @SingularityLab.Geometry.DoubleNullUpdate.future_iff_time_pos
+#print axioms SingularityLab.Geometry.DoubleNullUpdate.future_iff_time_pos
+#check @SingularityLab.Geometry.RadialWarp.circleVector
+#print axioms SingularityLab.Geometry.RadialWarp.circleVector
+#check @SingularityLab.Geometry.RadialWarp.angularSpaceCoefficient
+#print axioms SingularityLab.Geometry.RadialWarp.angularSpaceCoefficient
+#check @SingularityLab.Geometry.RadialWarp.angularSpaceVector
+#print axioms SingularityLab.Geometry.RadialWarp.angularSpaceVector
+#check @SingularityLab.Geometry.RadialWarp.edot_circleVector_left
+#print axioms SingularityLab.Geometry.RadialWarp.edot_circleVector_left
+#check @SingularityLab.Geometry.RadialWarp.angularSpaceVector_edot
+#print axioms SingularityLab.Geometry.RadialWarp.angularSpaceVector_edot
+#check @SingularityLab.Geometry.RadialWarp.angularSpaceVector_u
+#print axioms SingularityLab.Geometry.RadialWarp.angularSpaceVector_u
+#check @SingularityLab.Geometry.RadialWarp.angularSpaceVector_perp_time
+#print axioms SingularityLab.Geometry.RadialWarp.angularSpaceVector_perp_time
+#check @SingularityLab.Geometry.RadialWarp.circleForm_circleVector
+#print axioms SingularityLab.Geometry.RadialWarp.circleForm_circleVector
+#check @SingularityLab.Geometry.RadialWarp.circleVector_contDiff
+#print axioms SingularityLab.Geometry.RadialWarp.circleVector_contDiff
+#check @SingularityLab.Geometry.RadialWarp.angularSpaceCoefficient_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.angularSpaceCoefficient_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.angularSpaceVector_contDiffOn
+#print axioms SingularityLab.Geometry.RadialWarp.angularSpaceVector_contDiffOn
+#check @SingularityLab.Geometry.RadialWarp.angularSpaceVector_g
+#print axioms SingularityLab.Geometry.RadialWarp.angularSpaceVector_g
+#check @SingularityLab.Geometry.RadialWarp.angularSpaceVector_unit
+#print axioms SingularityLab.Geometry.RadialWarp.angularSpaceVector_unit
+#check @SingularityLab.Geometry.RadialWarp.angularSpaceVector_g_form
+#print axioms SingularityLab.Geometry.RadialWarp.angularSpaceVector_g_form
+#check @SingularityLab.Geometry.RadialWarp.nullPointK_g_zero
+#print axioms SingularityLab.Geometry.RadialWarp.nullPointK_g_zero
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetric_ricci_null_trace
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetric_ricci_null_trace
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetric_ricci_null
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetric_ricci_null
+#check @SingularityLab.Geometry.RadialWarp.radialUForm_eq_neg_g_time
+#print axioms SingularityLab.Geometry.RadialWarp.radialUForm_eq_neg_g_time
+#check @SingularityLab.Geometry.RadialWarp.doubleNullPlus_eq_update
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullPlus_eq_update
+#check @SingularityLab.Geometry.RadialWarp.doubleNullMinus_eq_update
+#print axioms SingularityLab.Geometry.RadialWarp.doubleNullMinus_eq_update
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetricField_eq_updated
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetricField_eq_updated
+#check @SingularityLab.Geometry.RadialWarp.isLorentzian_quadraticMetricField
+#print axioms SingularityLab.Geometry.RadialWarp.isLorentzian_quadraticMetricField
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetricField_future_iff
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetricField_future_iff
+#check @SingularityLab.Geometry.RadialWarp.quadraticDomain
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticDomain
+#check @SingularityLab.Geometry.RadialWarp.isOpen_quadraticDomain
+#print axioms SingularityLab.Geometry.RadialWarp.isOpen_quadraticDomain
+#check @SingularityLab.Geometry.RadialWarp.nullCirclePoint_mem_quadraticDomain
+#print axioms SingularityLab.Geometry.RadialWarp.nullCirclePoint_mem_quadraticDomain
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_tidal
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_tidal
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_ricci_null
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_ricci_null
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_null_firstJet
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_null_firstJet
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_null_maximal
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_null_maximal
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_null_norm
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_null_norm
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_null_velocity_ne_zero
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_null_velocity_ne_zero
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_null_future
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_null_future
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_ricci_on_null
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_ricci_on_null
+
+#check @SingularityLab.Geometry.OpenMetric.Carrier
+#print axioms SingularityLab.Geometry.OpenMetric.Carrier
+#check @SingularityLab.Geometry.OpenMetric.carrierCoe
+#print axioms SingularityLab.Geometry.OpenMetric.carrierCoe
+#check @SingularityLab.Geometry.OpenMetric.carrierTopology
+#print axioms SingularityLab.Geometry.OpenMetric.carrierTopology
+#check @SingularityLab.Geometry.OpenMetric.carrierT2
+#print axioms SingularityLab.Geometry.OpenMetric.carrierT2
+#check @SingularityLab.Geometry.OpenMetric.carrierSecondCountable
+#print axioms SingularityLab.Geometry.OpenMetric.carrierSecondCountable
+#check @SingularityLab.Geometry.OpenMetric.val_isOpenEmbedding
+#print axioms SingularityLab.Geometry.OpenMetric.val_isOpenEmbedding
+#check @SingularityLab.Geometry.OpenMetric.chart
+#print axioms SingularityLab.Geometry.OpenMetric.chart
+#check @SingularityLab.Geometry.OpenMetric.chart_apply
+#print axioms SingularityLab.Geometry.OpenMetric.chart_apply
+#check @SingularityLab.Geometry.OpenMetric.chart_source
+#print axioms SingularityLab.Geometry.OpenMetric.chart_source
+#check @SingularityLab.Geometry.OpenMetric.chart_target
+#print axioms SingularityLab.Geometry.OpenMetric.chart_target
+#check @SingularityLab.Geometry.OpenMetric.carrierChartedSpace
+#print axioms SingularityLab.Geometry.OpenMetric.carrierChartedSpace
+#check @SingularityLab.Geometry.OpenMetric.carrierHasGroupoid
+#print axioms SingularityLab.Geometry.OpenMetric.carrierHasGroupoid
+#check @SingularityLab.Geometry.OpenMetric.chart_mem_atlas
+#print axioms SingularityLab.Geometry.OpenMetric.chart_mem_atlas
+#check @SingularityLab.Geometry.OpenMetric.atlas_eq
+#print axioms SingularityLab.Geometry.OpenMetric.atlas_eq
+#check @SingularityLab.Geometry.OpenMetric.chartAt_eq
+#print axioms SingularityLab.Geometry.OpenMetric.chartAt_eq
+#check @SingularityLab.Geometry.OpenMetric.chartAt_apply
+#print axioms SingularityLab.Geometry.OpenMetric.chartAt_apply
+#check @SingularityLab.Geometry.OpenMetric.self_source
+#print axioms SingularityLab.Geometry.OpenMetric.self_source
+#check @SingularityLab.Geometry.OpenMetric.self_apply
+#print axioms SingularityLab.Geometry.OpenMetric.self_apply
+#check @SingularityLab.Geometry.OpenMetric.self_fderiv
+#print axioms SingularityLab.Geometry.OpenMetric.self_fderiv
+#check @SingularityLab.Geometry.OpenMetric.spacetime
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime
+#check @SingularityLab.Geometry.OpenMetric.spacetime_metric
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_metric
+#check @SingularityLab.Geometry.OpenMetric.spacetime_met
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_met
+#check @SingularityLab.Geometry.OpenMetric.spacetime_g
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_g
+#check @SingularityLab.Geometry.OpenMetric.spacetime_timeAt
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_timeAt
+#check @SingularityLab.Geometry.OpenMetric.spacetime_ricci
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_ricci
+#check @SingularityLab.Geometry.OpenMetric.spacetime_isFutureVec_iff
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_isFutureVec_iff
+#check @SingularityLab.Geometry.OpenMetric.spacetime_gA
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_gA
+#check @SingularityLab.Geometry.OpenMetric.spacetime_geodesic_iff
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_geodesic_iff
+#check @SingularityLab.Geometry.OpenMetric.spacetime_vel
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_vel
+#check @SingularityLab.Geometry.OpenMetric.spacetime_ricA
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_ricA
+#check @SingularityLab.Geometry.OpenMetric.rep_chart_id
+#print axioms SingularityLab.Geometry.OpenMetric.rep_chart_id
+#check @SingularityLab.Geometry.OpenMetric.spacetime_covDA
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_covDA
+#check @SingularityLab.Geometry.OpenMetric.spacetime_parallelAt_iff
+#print axioms SingularityLab.Geometry.OpenMetric.spacetime_parallelAt_iff
+#check @SingularityLab.Geometry.RadialWarp.quadraticHessianAt
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticHessianAt
+#check @SingularityLab.Geometry.RadialWarp.quadraticHessianAt_k_zero
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticHessianAt_k_zero
+#check @SingularityLab.Geometry.RadialWarp.quadraticHessianAt_l_zero
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticHessianAt_l_zero
+#check @SingularityLab.Geometry.RadialWarp.quadraticHessianAt_screen
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticHessianAt_screen
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetric_secondJet_all
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetric_secondJet_all
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetric_Rm_vv
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetric_Rm_vv
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetric_Rm_null_cross
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetric_Rm_null_cross
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetric_Rm_screen_all
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetric_Rm_screen_all
+#check @SingularityLab.Geometry.RadialWarp.quadraticMetric_ricci_all
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticMetric_ricci_all
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalCarrierNonempty
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalCarrierNonempty
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_time_timelike
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_time_timelike
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_time_cont
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_time_cont
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalSpacetime
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalSpacetime
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_ricci_all
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalMetric_ricci_all
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_val
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_val
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_isSpacetimeGeodesic
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_isSpacetimeGeodesic
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_isMaximal
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_isMaximal
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_vel
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_vel
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_norm
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_norm
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_future
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_future
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_vel_ne_zero
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_vel_ne_zero
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_cCone
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_cCone
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_test
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_test
+#check @SingularityLab.Geometry.RadialWarp.quadraticLocalSpacetime_nonemptyNull
+#print axioms SingularityLab.Geometry.RadialWarp.quadraticLocalSpacetime_nonemptyNull
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_ricA
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_ricA
+#check @SingularityLab.Geometry.RadialWarp.c2_completeQuadraticNull_ricA
+#print axioms SingularityLab.Geometry.RadialWarp.c2_completeQuadraticNull_ricA
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_gA
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_gA
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_covDA
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_covDA
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_parallelAt_iff
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_parallelAt_iff
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_nullFrame
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_nullFrame
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_tidalA
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_tidalA
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_ricA_trace
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_ricA_trace
+#check @SingularityLab.Geometry.RadialWarp.c2_completeQuadraticNull_nullFrame
+#print axioms SingularityLab.Geometry.RadialWarp.c2_completeQuadraticNull_nullFrame
+#check @SingularityLab.Geometry.RadialWarp.c2_completeQuadraticNull_tidalA
+#print axioms SingularityLab.Geometry.RadialWarp.c2_completeQuadraticNull_tidalA
+#check @SingularityLab.Geometry.RadialWarp.completeQuadraticNull_conjugate_of_prescribed_matrix_neg
+#print axioms SingularityLab.Geometry.RadialWarp.completeQuadraticNull_conjugate_of_prescribed_matrix_neg
+
+noncomputable section
+open SingularityLab.Geometry
+open SingularityLab.Geometry.RadialWarp
+open SingularityLab.Geometry.Minkowski (E4)
+
+example (γ : ℝ → Carrier) (V : ℝ → E4) : rep chart γ V = V := rep_chart_id γ V
+example (a : ℝ → ℝ) (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hp : ∀ t, 0 < a t)
+    (γ : ℝ → Carrier) (V : ℝ → E4) (s : ℝ) :
+    (spacetime a ha hp).covDA γ V s = deriv V s + (metric a ha hp).Γ (γ s : E4)
+      (deriv (fun u => (γ u : E4)) s) (V s) := covDA_coordinate a ha hp γ V s
+example (a : ℝ → ℝ) (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t) (i : Fin 2) :
+    (spacetime a ha (nullWarpPositive hl)).IsParallelAlong (completeNullCircle a ha hl)
+      (nullScreenField a ha hl i) Set.univ := nullScreenField_parallel ha hl i
+example (a : ℝ → ℝ) (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t) :
+    (spacetime a ha (nullWarpPositive hl)).IsParallelAlong (completeNullCircle a ha hl)
+      (nullCompanionField a ha hl) Set.univ := nullCompanionField_parallel ha hl
+example (a : ℝ → ℝ) (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t) :
+    (spacetime a ha (nullWarpPositive hl)).IsNullFrameAlong (completeNullCircle a ha hl)
+      (nullCompanionField a ha hl) (nullScreenField a ha hl) Set.univ := completeNullCircle_nullFrame ha hl
+example (a : ℝ → ℝ) (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t) (s : ℝ) :
+    (spacetime a ha (nullWarpPositive hl)).tidalA (completeNullCircle a ha hl) (nullScreenField a ha hl) s =
+      nullPointTidalScalar a (nullTime a ha hl s) • (1 : Matrix (Fin 2) (Fin 2) ℝ) := completeNullCircle_tidalA ha hl s
+example (a : ℝ → ℝ) (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t) (s : ℝ) :
+    (spacetime a ha (nullWarpPositive hl)).ricA (completeNullCircle a ha hl) s =
+      ((spacetime a ha (nullWarpPositive hl)).tidalA (completeNullCircle a ha hl) (nullScreenField a ha hl) s).trace :=
+  completeNullCircle_ricA_trace ha hl s
+example (a : ℝ → ℝ) (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t) :
+    (spacetime a ha (nullWarpPositive hl)).toC2.IsNullFrameAlong (completeNullCircle a ha hl)
+      (nullCompanionField a ha hl) (nullScreenField a ha hl) Set.univ := c2_completeNullCircle_nullFrame ha hl
+example (a : ℝ → ℝ) (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t) (s : ℝ) :
+    (spacetime a ha (nullWarpPositive hl)).toC2.tidalA (completeNullCircle a ha hl) (nullScreenField a ha hl) s =
+      nullPointTidalScalar a (nullTime a ha hl s) • (1 : Matrix (Fin 2) (Fin 2) ℝ) := c2_completeNullCircle_tidalA ha hl s
+example : collarSpacetime.toC2.IsNullFrameAlong
+    (completeNullCircle collarWarp collarWarp_contDiff (fun t => (collarWarp_bounds t).1))
+    (nullCompanionField collarWarp collarWarp_contDiff (fun t => (collarWarp_bounds t).1))
+    (nullScreenField collarWarp collarWarp_contDiff (fun t => (collarWarp_bounds t).1)) Set.univ :=
+  c2_completeNullCircle_nullFrame collarWarp_contDiff (fun t => (collarWarp_bounds t).1)
+
+section MetricJets
+open Set Filter Topology ContinuousLinearMap
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
+variable {M N : LorentzMetric E} {x : E}
+
+example (h0 : N.g x = M.g x) (h1 : fderiv ℝ N.g x = fderiv ℝ M.g x) :
+    N.Γ x = M.Γ x := LorentzMetric.Γ_eq_of_firstJet h0 h1
+
+example (hxM : x ∈ M.U) (hxN : x ∈ N.U)
+    (h0 : N.g x = M.g x) (h1 : fderiv ℝ N.g x = fderiv ℝ M.g x)
+    (h2 : fderiv ℝ (fderiv ℝ N.g) x = fderiv ℝ (fderiv ℝ M.g) x) (u v w : E) :
+    N.riem x u v w = M.riem x u v w := LorentzMetric.riem_eq_of_secondJet hxM hxN h0 h1 h2 u v w
+
+example (hxM : x ∈ M.U) (hxN : x ∈ N.U)
+    (h0 : N.g x = M.g x) (h1 : fderiv ℝ N.g x = fderiv ℝ M.g x)
+    (h2 : fderiv ℝ (fderiv ℝ N.g) x = fderiv ℝ (fderiv ℝ M.g) x) (v w : E) :
+    N.ricci x v w = M.ricci x v w := LorentzMetric.ricci_eq_of_secondJet hxM hxN h0 h1 h2 v w
+
+example {γ : ℝ → E} {I : Set ℝ} (hγ : M.IsGeodesic γ I)
+    (hmem : ∀ s ∈ I, γ s ∈ N.U) (h0 : ∀ s ∈ I, N.g (γ s) = M.g (γ s))
+    (h1 : ∀ s ∈ I, fderiv ℝ N.g (γ s) = fderiv ℝ M.g (γ s)) :
+    N.IsGeodesic γ I := hγ.of_firstJet hmem h0 h1
+
+example {γ : ℝ → E} (hγ : M.IsGeodesic γ univ) (hmem : ∀ s, γ s ∈ N.U)
+    (h0 : ∀ s, N.g (γ s) = M.g (γ s)) (h1 : ∀ s, fderiv ℝ N.g (γ s) = fderiv ℝ M.g (γ s)) :
+    N.IsMaximalGeodesic γ univ := LorentzMetric.isMaximalGeodesic_univ_of_firstJet hγ hmem h0 h1
+
+example {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F] {A : E → ℝ} {B : E → F}
+    (hA : ContDiffAt ℝ 2 A x) (hB : ContDiffAt ℝ 2 B x)
+    (hA0 : A x = 0) (hdA0 : fderiv ℝ A x = 0) (U V : E) :
+    fderiv ℝ (fderiv ℝ (fun y => A y • B y)) x U V =
+      (fderiv ℝ (fderiv ℝ A) x U V) • B x := smul_product_secondJet_zero hA hB hA0 hdA0 U V
+
+example {C : E → ℝ} (hC : ContDiffAt ℝ 2 C x) (l m : E →L[ℝ] ℝ)
+    (hl : l x = 0) (hm : m x = 0) (U V : E) :
+    fderiv ℝ (fderiv ℝ (fun y => C y * l y * m y)) x U V =
+      C x * (l U * m V + m U * l V) := weighted_linear_product_secondJet hC l m hl hm U V
+
+example {A : E → ℝ} {θ : E → E →L[ℝ] ℝ}
+    (hA : ContDiffAt ℝ 2 A x) (hθ : ContDiffAt ℝ 2 θ x)
+    (hA0 : A x = 0) (hdA0 : fderiv ℝ A x = 0) (U V W Z : E) :
+    fderiv ℝ (fderiv ℝ (weightedCoframeSquare A θ)) x U V W Z =
+      (fderiv ℝ (fderiv ℝ A) x U V) * θ x W * θ x Z :=
+  weightedCoframeSquare_secondJet_apply hA hθ hA0 hdA0 U V W Z
+
+example {A B : E → ℝ} {θ ψ : E → E →L[ℝ] ℝ}
+    (hA : ContDiffAt ℝ 2 A x) (hB : ContDiffAt ℝ 2 B x)
+    (hθ : ContDiffAt ℝ 2 θ x) (hψ : ContDiffAt ℝ 2 ψ x)
+    (hA0 : A x = 0) (hB0 : B x = 0) (hdA0 : fderiv ℝ A x = 0) (hdB0 : fderiv ℝ B x = 0)
+    (hxM : x ∈ M.U) (hxN : x ∈ N.U)
+    (hform : N.g =ᶠ[𝓝 x] (fun y => M.g y + doubleCoframePerturbation A B θ ψ y))
+    (k ei ej : E) (hθi : θ x ei = 0) (hθj : θ x ej = 0) (hψi : ψ x ei = 0) (hψj : ψ x ej = 0) :
+    N.Rm x ej k k ei - M.Rm x ej k k ei =
+      (1 / 2 : ℝ) * ((fderiv ℝ (fderiv ℝ A) x ej ei) * (θ x k) ^ 2 +
+        (fderiv ℝ (fderiv ℝ B) x ej ei) * (ψ x k) ^ 2) :=
+  LorentzMetric.doubleCoframe_Rm_screen hA hB hθ hψ hA0 hB0 hdA0 hdB0 hxM hform hxN
+    k ei ej hθi hθj hψi hψj
+end MetricJets
+
+example {H : E4 → ℝ} (hH : ContDiff ℝ (⊤ : ℕ∞) H) {z : E4}
+    (hH0 : H z = 0) (hdH0 : fderiv ℝ H z = 0) (ei ej : E4) (hi : ei 0 = 0) (hj : ej 0 = 0) :
+    (BrinkmannWave.metric H hH).Rm z ej (Minkowski.ev 0) (Minkowski.ev 0) ei =
+      (1 / 2 : ℝ) * fderiv ℝ (fderiv ℝ H) z ej ei :=
+  BrinkmannWave.Rm_screen_of_flatHeight hH hH0 hdH0 ei ej hi hj
+
+example : (BrinkmannWave.metric (fun y : E4 => y 2 ^ 2) ((contDiff_apply ℝ ℝ 2).pow 2)).Rm
+    0 (Minkowski.ev 2) (Minkowski.ev 0) (Minkowski.ev 0) (Minkowski.ev 2) = 1 :=
+  BrinkmannWave.unitTransverseHeight_Rm
+
+example : ∃ t ∈ Set.Ioc (-1 : ℝ) (200 * Real.pi + 1),
+    BrinkmannWave.rotatingPulseSpacetime.toC2.IsConjugateAlong BrinkmannWave.axisCurve
+      Set.univ (-1) t := BrinkmannWave.rotatingPulse_axis_conjugate
+
+section RadialQuadraticConsumers
+open Set Filter Topology ContinuousLinearMap
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) {Q : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j)) :
+    ContDiffOn ℝ (⊤ : ℕ∞) (quadraticAmplitude a Q) domain := quadraticAmplitude_contDiffOn ha hQ
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) {Q : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j)) (t φ : ℝ) :
+    fderiv ℝ (quadraticAmplitude a Q) (nullCirclePoint t φ) = 0 := quadraticAmplitude_firstJet ha hQ t φ
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) {Q : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j)) (t φ : ℝ) (hA : a t ≠ 0) (i j : Fin 2) :
+    fderiv ℝ (fderiv ℝ (quadraticAmplitude a Q)) (nullCirclePoint t φ)
+      (nullPointScreen a t i) (nullPointScreen a t j) = Q t i j + Q t j i :=
+  quadraticAmplitude_secondJet_screen ha hQ t φ hA i j
+
+example {z : E4} (hz : z ∈ domain) : radialUForm z = fderiv ℝ cosmicTime z :=
+  radialUForm_eq_fderiv_cosmicTime hz
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) :
+    ContDiffOn ℝ (⊤ : ℕ∞) (doubleNullPlus a) angularDomain := doubleNullPlus_contDiffOn ha
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t) (s : ℝ) :
+    doubleNullPlus a (nullCircleCoords a ha hl s) (nullCircleVelocity a ha hl s) =
+      1 / a (nullTime a ha hl s) := doubleNullPlus_actualVelocity ha hl s
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t) (s : ℝ) :
+    doubleNullMinus a (nullCircleCoords a ha hl s) (nullCircleVelocity a ha hl s) = 0 :=
+  doubleNullMinus_actualVelocity ha hl s
+
+example (a : ℝ → ℝ) (t φ : ℝ) (i : Fin 2) :
+    doubleNullPlus a (nullCirclePoint t φ) (nullPointScreen a t i) = 0 :=
+  doubleNullPlus_nullPointScreen a t φ i
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+    (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j)) :
+    ContDiffOn ℝ (⊤ : ℕ∞) (quadraticMetricField a Q L) angularDomain :=
+  quadraticMetricField_contDiffOn ha hQ hL
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hp : ∀ t, 0 < a t)
+    {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+    (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j)) (N : LorentzMetric E4) (t φ : ℝ)
+    (hform : N.g =ᶠ[𝓝 (nullCirclePoint t φ)] quadraticMetricField a Q L) :
+    N.g (nullCirclePoint t φ) = (metric a ha hp).g (nullCirclePoint t φ) ∧
+      fderiv ℝ N.g (nullCirclePoint t φ) = fderiv ℝ (metric a ha hp).g (nullCirclePoint t φ) :=
+  quadraticMetric_firstJet ha hp hQ hL N t φ hform
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hp : ∀ t, 0 < a t)
+    {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+    (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j)) (N : LorentzMetric E4) (t φ : ℝ)
+    (hN : nullCirclePoint t φ ∈ N.U)
+    (hform : N.g =ᶠ[𝓝 (nullCirclePoint t φ)] quadraticMetricField a Q L) :
+    quadraticPointTidal N a t φ = nullPointTidalScalar a t • (1 : Matrix (Fin 2) (Fin 2) ℝ) +
+      (2 * a t ^ 2)⁻¹ • (Q t + (Q t).transpose) := quadraticPointTidal_eq ha hp hQ hL N t φ hN hform
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hp : ∀ t, 0 < a t)
+    {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+    (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j)) (N : LorentzMetric E4) (t φ : ℝ)
+    (hN : nullCirclePoint t φ ∈ N.U)
+    (hform : N.g =ᶠ[𝓝 (nullCirclePoint t φ)] quadraticMetricField a Q L)
+    (hQsym : (Q t).transpose = Q t) :
+    quadraticPointTidal N a t φ = nullPointTidalScalar a t • (1 : Matrix (Fin 2) (Fin 2) ℝ) +
+      (a t ^ 2)⁻¹ • Q t := quadraticPointTidal_eq_of_symm ha hp hQ hL N t φ hN hform hQsym
+
+/-- A real receiving metric consumer for Q=L=0; this is explicitly only the bare-background control. -/
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hp : ∀ t, 0 < a t) (t φ : ℝ) :
+    quadraticPointTidal (metric a ha hp) a t φ = nullPointTidalScalar a t • (1 : Matrix (Fin 2) (Fin 2) ℝ) := by
+  have hform : (metric a ha hp).g =ᶠ[𝓝 (nullCirclePoint t φ)]
+      quadraticMetricField a (fun _ => 0) (fun _ => 0) := Filter.Eventually.of_forall fun z => by
+    ext V W
+    change g a z V W = quadraticMetricField a (fun _ => 0) (fun _ => 0) z V W
+    simp [quadraticMetricField, doubleCoframePerturbation, weightedCoframeSquare,
+      quadraticAmplitude, transverseQuadraticTerm, transverseCoefficient]
+  have h := quadraticPointTidal_eq_of_symm
+    (Q := fun _ : ℝ => (0 : Matrix (Fin 2) (Fin 2) ℝ))
+    (L := fun _ : ℝ => (0 : Matrix (Fin 2) (Fin 2) ℝ))
+    ha hp (fun _ _ => contDiff_const) (fun _ _ => contDiff_const)
+    (metric a ha hp) t φ (nullCirclePoint_mem_domain t φ) hform (by rfl)
+  ext i j
+  have hij := congrFun (congrFun h i) j
+  simpa only [Matrix.add_apply, Matrix.smul_apply, smul_eq_mul, Matrix.zero_apply, mul_zero, add_zero] using hij
+end RadialQuadraticConsumers
+
+section LocalQuadraticConsumers
+open Set Filter Topology ContinuousLinearMap
+
+example {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+    {b : E →L[ℝ] E →L[ℝ] ℝ} {T S : E} {A B : ℝ}
+    (hb : IsLorentzian b) (hT : b T T = -1) (hS : b S S = 1) (hTS : b T S = 0)
+    (hlo : -2 < A + B) (hhi : A + B < 2) :
+    IsLorentzian (DoubleNullUpdate.updated b T S A B) :=
+  DoubleNullUpdate.isLorentzian hb hT hS hTS hlo hhi
+
+example {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+    {b : E →L[ℝ] E →L[ℝ] ℝ} {T S : E} {A B : ℝ}
+    (hb : IsLorentzian b) (hT : b T T = -1) (hS : b S S = 1) (hTS : b T S = 0)
+    (hlo : -2 < A + B) (hhi : A + B < 2) {V : E} (hV : V ≠ 0)
+    (hcausal : DoubleNullUpdate.updated b T S A B V V ≤ 0) :
+    DoubleNullUpdate.updated b T S A B T V < 0 ↔ 0 < -b T V :=
+  DoubleNullUpdate.future_iff_time_pos hb hT hS hTS hlo hhi hV hcausal
+
+example (a : ℝ → ℝ) {z : E4} (hz : z ∈ angularDomain) (hA : a (cosmicTime z) ≠ 0) :
+    g a z (angularSpaceVector a z) (angularSpaceVector a z) = 1 := angularSpaceVector_unit a hz hA
+
+example (a : ℝ → ℝ) {z : E4} (hz : z ∈ angularDomain) (hA : a (cosmicTime z) ≠ 0) :
+    g a z (angularSpaceVector a z) = angularEta a z := angularSpaceVector_g_form a hz hA
+
+example (a : ℝ → ℝ) (Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ) (t φ : ℝ) :
+    nullCirclePoint t φ ∈ quadraticDomain a Q L := nullCirclePoint_mem_quadraticDomain a Q L t φ
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hp : ∀ t, 0 < a t)
+    {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+    (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j)) :
+    ∃ N : LorentzMetric E4, N.U.Nonempty ∧ N.g = quadraticMetricField a Q L ∧
+      ∀ t φ, N.ricci (nullCirclePoint t φ) (nullPointK a t φ) (nullPointK a t φ) =
+        2 * nullPointTidalScalar a t + (Q t).trace / a t ^ 2 := by
+  refine ⟨quadraticLocalMetric a ha hp Q L hQ hL,
+    ⟨nullCirclePoint 0 0, nullCirclePoint_mem_quadraticDomain a Q L 0 0⟩, rfl, ?_⟩
+  exact quadraticLocalMetric_ricci_null ha hp hQ hL
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hp : ∀ t, 0 < a t)
+    {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+    (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j)) (t φ : ℝ) :
+    quadraticPointTidal (quadraticLocalMetric a ha hp Q L hQ hL) a t φ =
+      nullPointTidalScalar a t • (1 : Matrix (Fin 2) (Fin 2) ℝ) + (2 * a t ^ 2)⁻¹ • (Q t + (Q t).transpose) :=
+  quadraticLocalMetric_tidal ha hp hQ hL t φ
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t)
+    {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+    (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j)) :
+    (quadraticLocalMetric a ha (nullWarpPositive hl) Q L hQ hL).IsMaximalGeodesic
+      (nullCircleCoords a ha hl) univ := quadraticLocalMetric_null_maximal ha hl hQ hL
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t)
+    {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+    (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j)) (s : ℝ) :
+    (quadraticLocalMetric a ha (nullWarpPositive hl) Q L hQ hL).g (nullCircleCoords a ha hl s)
+      (deriv (nullCircleCoords a ha hl) s) (deriv (nullCircleCoords a ha hl) s) = 0 :=
+  quadraticLocalMetric_null_norm ha hl hQ hL s
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t) (s : ℝ) :
+    deriv (nullCircleCoords a ha hl) s ≠ 0 := quadraticLocalMetric_null_velocity_ne_zero ha hl s
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t)
+    {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+    (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j)) (s : ℝ) :
+    (quadraticLocalMetric a ha (nullWarpPositive hl) Q L hQ hL).g (nullCircleCoords a ha hl s)
+      (timeVector (nullCircleCoords a ha hl s)) (deriv (nullCircleCoords a ha hl) s) < 0 :=
+  quadraticLocalMetric_null_future ha hl hQ hL s
+
+example {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t)
+    {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+    (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+    (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j)) (s : ℝ) :
+    (quadraticLocalMetric a ha (nullWarpPositive hl) Q L hQ hL).ricci (nullCircleCoords a ha hl s)
+      (deriv (nullCircleCoords a ha hl) s) (deriv (nullCircleCoords a ha hl) s) =
+      2 * nullPointTidalScalar a (nullTime a ha hl s) + (Q (nullTime a ha hl s)).trace / a (nullTime a ha hl s) ^ 2 :=
+  quadraticLocalMetric_ricci_on_null ha hl hQ hL s
+end LocalQuadraticConsumers
+
+
+
+section OpenQuadraticSpacetimeConsumers
+open SingularityLab
+open Set Filter Topology ContinuousLinearMap Manifold Matrix
+
+example (M : LorentzMetric E4) [Nonempty (OpenMetric.Carrier M)] :
+    (OpenMetric.chart M).target = M.U := OpenMetric.chart_target M
+
+example (M : LorentzMetric E4) [Nonempty (OpenMetric.Carrier M)]
+    (T : E4 → E4) (hc : ContinuousOn T M.U) (ht : ∀ z ∈ M.U, M.g z (T z) (T z) < 0)
+    (G : ℝ → OpenMetric.Carrier M) (I : Set ℝ) :
+    (OpenMetric.spacetime M T hc ht).IsSpacetimeGeodesic G I ↔
+      M.IsGeodesic (fun s => (G s : E4)) I := OpenMetric.spacetime_geodesic_iff M T hc ht
+
+example (M : LorentzMetric E4) [Nonempty (OpenMetric.Carrier M)]
+    (T : E4 → E4) (hc : ContinuousOn T M.U) (ht : ∀ z ∈ M.U, M.g z (T z) (T z) < 0)
+    (G : ℝ → OpenMetric.Carrier M) (V : ℝ → E4) (s : ℝ) :
+    (OpenMetric.spacetime M T hc ht).covDA G V s = deriv V s +
+      M.Γ (G s : E4) (deriv (fun u => (G u : E4)) s) (V s) :=
+  OpenMetric.spacetime_covDA M T hc ht G V s
+
+variable {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hl : ∀ t, 1 ≤ a t)
+variable {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+  (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+  (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j))
+
+example (N : LorentzMetric E4) (t φ : ℝ) (v : E4)
+    (hN : nullCirclePoint t φ ∈ N.U)
+    (hform : N.g =ᶠ[𝓝 (nullCirclePoint t φ)] quadraticMetricField a Q L) :
+    N.ricci (nullCirclePoint t φ) v v - (metric a ha (nullWarpPositive hl)).ricci (nullCirclePoint t φ) v v =
+      (Q t).trace * (doubleNullPlus a (nullCirclePoint t φ) v) ^ 2 +
+        (L t).trace * (doubleNullMinus a (nullCirclePoint t φ) v) ^ 2 :=
+  quadraticMetric_ricci_all ha (nullWarpPositive hl) hQ hL N t φ hN hform v
+
+example (t φ : ℝ) (v : E4) :
+    (quadraticLocalMetric a ha (nullWarpPositive hl) Q L hQ hL).ricci (nullCirclePoint t φ) v v -
+      (metric a ha (nullWarpPositive hl)).ricci (nullCirclePoint t φ) v v =
+      (Q t).trace * (doubleNullPlus a (nullCirclePoint t φ) v) ^ 2 +
+        (L t).trace * (doubleNullMinus a (nullCirclePoint t φ) v) ^ 2 :=
+  quadraticLocalMetric_ricci_all ha (nullWarpPositive hl) hQ hL t φ v
+
+example :
+    (quadraticLocalSpacetime ha (nullWarpPositive hl) hQ hL).IsMaximalSpacetimeGeodesic
+      (completeQuadraticNull ha hQ hL hl) univ := completeQuadraticNull_isMaximal ha hQ hL hl
+
+example : P07PlusSpec.IsCompleteNullLine
+    (quadraticLocalSpacetime ha (nullWarpPositive hl) hQ hL) (completeQuadraticNull ha hQ hL hl) :=
+  completeQuadraticNull_test ha hQ hL hl
+
+example : P07PlusSpec.P07PlusNonemptyNull (quadraticLocalSpacetime ha (nullWarpPositive hl) hQ hL) :=
+  quadraticLocalSpacetime_nonemptyNull ha hQ hL hl
+
+example (s : ℝ) :
+    (quadraticLocalSpacetime ha (nullWarpPositive hl) hQ hL).ricA (completeQuadraticNull ha hQ hL hl) s =
+      2 * nullPointTidalScalar a (nullTime a ha hl s) + (Q (nullTime a ha hl s)).trace / a (nullTime a ha hl s)^2 :=
+  completeQuadraticNull_ricA ha hQ hL hl s
+
+example :
+    (quadraticLocalSpacetime ha (nullWarpPositive hl) hQ hL).IsNullFrameAlong
+      (completeQuadraticNull ha hQ hL hl) (nullCompanionField a ha hl) (nullScreenField a ha hl) univ :=
+  completeQuadraticNull_nullFrame ha hl hQ hL
+
+example :
+    (quadraticLocalSpacetime ha (nullWarpPositive hl) hQ hL).toC2.IsNullFrameAlong
+      (completeQuadraticNull ha hQ hL hl) (nullCompanionField a ha hl) (nullScreenField a ha hl) univ :=
+  c2_completeQuadraticNull_nullFrame ha hl hQ hL
+
+example (s : ℝ) :
+    (quadraticLocalSpacetime ha (nullWarpPositive hl) hQ hL).toC2.tidalA
+      (completeQuadraticNull ha hQ hL hl) (nullScreenField a ha hl) s =
+      nullPointTidalScalar a (nullTime a ha hl s) • (1 : Matrix (Fin 2) (Fin 2) ℝ) +
+        (2 * a (nullTime a ha hl s) ^ 2)⁻¹ • (Q (nullTime a ha hl s) + (Q (nullTime a ha hl s)).transpose) :=
+  c2_completeQuadraticNull_tidalA ha hl hQ hL s
+
+example {u v : ℝ} (huv : u < v) (δ ω : ℝ) (hδ : 0 < δ) (hδ' : δ < 1 / 2)
+    (hneg : ∃ c : MatrixODE.TidalSix → ℝ, c ⬝ᵥ
+      (MatrixODE.tidalSixMatrix
+        (fun s => nullPointTidalScalar a (nullTime a ha hl s) • (1 : Matrix (Fin 2) (Fin 2) ℝ) +
+          (2 * a (nullTime a ha hl s) ^ 2)⁻¹ •
+            (Q (nullTime a ha hl s) + (Q (nullTime a ha hl s)).transpose))
+        (MatrixODE.tidalEndpointCutoff δ) u v ω *ᵥ c) < 0) :
+    ∃ t ∈ Ioc u v,
+      (quadraticLocalSpacetime ha (nullWarpPositive hl) hQ hL).toC2.IsConjugateAlong
+        (completeQuadraticNull ha hQ hL hl) univ u t :=
+  completeQuadraticNull_conjugate_of_prescribed_matrix_neg ha hl hQ hL huv δ ω hδ hδ' hneg
+end OpenQuadraticSpacetimeConsumers

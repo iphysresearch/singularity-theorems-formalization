@@ -1,0 +1,92 @@
+#!/usr/bin/env bash
+# SG-04 verification run: incremental build (project build cache is NOT cleared), module coverage
+# (every SingularityLab/**/*.lean is in the root import closure), per-module elaboration of every
+# module of the closure, whole-library audit (types, elision classification, axiom closures),
+# untruncated Chain.noConfusion print, autoImplicit negative control, mathematical expected
+# failure, forbidden-token scan, source identity.  Usage: scripts/sg04_verify.sh <run-tag>
+# Exit status is non-zero if any step deviates from its expected exit code, if any step expected
+# to succeed reports an `error`, if an expected failure fails elsewhere than at its target, if the
+# sources change during the run, or if the run directory already exists.
+set -u
+cd "$(dirname "$0")/.."
+TAG="${1:?run tag}"
+L="logs/$TAG"
+if [ -e "$L" ]; then echo "refusing to reuse existing run directory $L" >&2; exit 2; fi
+mkdir -p "$L"
+FAIL=0
+SRC="lakefile.toml lake-manifest.json lean-toolchain SingularityLab.lean $(find SingularityLab audit -name '*.lean' | sort | tr '\n' ' ') scripts/sg04_verify.sh scripts/sg02_closure.py scripts/lean_source_scan.py scripts/gen_types_appendix_sg04.py"
+{
+  printf 'invocation: '; printf '%q ' "$0" "$@"; echo
+  echo "pwd=$(pwd -P)"
+  echo "git_head=$(git rev-parse HEAD 2>&1)"
+  echo "git_branch=$(git branch --show-current 2>&1)"
+  echo "git_status_porcelain:"; git status --porcelain
+  echo "script_sha256=$(sha256sum scripts/sg04_verify.sh | cut -d' ' -f1)"
+} > "$L/RUN_INFO.txt" 2>&1
+note() { echo "$1" | tee -a "$L/EXIT_CODES.txt"; }
+run() {  # run <name> <expected-exit> <cmd...>: log full output, exact argv, exit code
+  local name="$1" expected="$2"; shift 2
+  { printf '$ '; printf '%q ' "$@"; echo; echo "# started $(date -Is)"; } > "$L/$name.log"
+  "$@" >> "$L/$name.log" 2>&1
+  local rc=$?
+  echo "# exit=$rc expected=$expected finished $(date -Is)" >> "$L/$name.log"
+  local verdict=OK
+  if [ "$rc" != "$expected" ]; then verdict=UNEXPECTED; FAIL=1; fi
+  if [ "$expected" = 0 ] && grep -q -E '(^|: )error' "$L/$name.log"; then verdict="$verdict+ERROR_IN_LOG"; FAIL=1; fi
+  echo "$name exit=$rc expected=$expected $verdict" | tee -a "$L/EXIT_CODES.txt"
+}
+date -Is > "$L/STARTED"
+sha256sum $SRC > "$L/sources_pre.sha256" || FAIL=1
+{ lean --version; lake --version; } > "$L/versions.txt" 2>&1 || FAIL=1
+for p in .lake/packages/*; do echo "$(basename "$p") $(git -C "$p" rev-parse HEAD) dirty=$(git -C "$p" status --porcelain | wc -l)"; done > "$L/package_revs.txt"
+python3 -I scripts/sg02_closure.py SingularityLab.lean > "$L/closure.txt" || FAIL=1
+# module coverage: the closure (minus the root) must be exactly the set of library source files
+grep -v '^SingularityLab$' "$L/closure.txt" | sort > "$L/closure_modules.txt"
+find SingularityLab -name '*.lean' | sed 's/\.lean$//; s#/#.#g' | sort > "$L/source_modules.txt"
+if cmp -s "$L/closure_modules.txt" "$L/source_modules.txt"; then
+  note "module_coverage $(wc -l < "$L/closure_modules.txt") modules OK"
+else
+  note "module_coverage MISMATCH"; diff "$L/closure_modules.txt" "$L/source_modules.txt" >> "$L/EXIT_CODES.txt"; FAIL=1
+fi
+run lake_build_nobuild_mathlib 0 lake build --no-build Mathlib
+run lake_build 0 lake build SingularityLab
+# fresh elaboration of every project module of the closure (imports from the built oleans)
+: > "$L/module_elab_summary.txt"
+while read -r mod; do
+  f="$(echo "$mod" | tr '.' '/').lean"
+  run "elab_${mod}" 0 lake env lean -DautoImplicit=false "$f"
+  echo "$mod $(tail -n1 "$L/elab_${mod}.log")" >> "$L/module_elab_summary.txt"
+done < "$L/closure.txt"
+grep -l -E 'error|warning' "$L"/elab_*.log > "$L/elab_with_diagnostics.txt" 2>/dev/null || true
+note "elab_logs_with_error_or_warning $(wc -l < "$L/elab_with_diagnostics.txt")"
+if [ -s "$L/elab_with_diagnostics.txt" ]; then FAIL=1; fi
+run audit 0 lake env lean -DautoImplicit=false audit/SG04Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit.log" && grep -q '^SG-ELISIONS' "$L/audit.log" || { note "audit PASS/ELISIONS line missing"; FAIL=1; }
+if grep -q 'sorryAx' "$L/audit.log"; then note "sorryAx in audit log"; FAIL=1; fi
+run chain_noConfusion 0 lake env lean -DautoImplicit=false audit/SG04ChainNoConfusion.lean
+if grep -q '⋯' "$L/chain_noConfusion.log"; then note "elision left in Chain.noConfusion print"; FAIL=1; else note "chain_noConfusion no elision OK"; fi
+# negative control: without lakefile options (plain lake env lean) the autoImplicit check must FAIL
+run autoImplicit_negative_control 1 lake env lean SingularityLab/Env/AutoImplicitOff.lean
+# the control file has two independent checks (option guard at line 13, `#guard_msgs` at line 26):
+# exactly these two errors are expected, nothing else
+if [ "$(grep -c -E '(^|: )error' "$L/autoImplicit_negative_control.log")" = 2 ] \
+   && grep -q '^SingularityLab/Env/AutoImplicitOff.lean:13:0: error: SingularityLab must be built with autoImplicit = false' "$L/autoImplicit_negative_control.log" \
+   && grep -q '^SingularityLab/Env/AutoImplicitOff.lean:26:0: error: .*Docstring on `#guard_msgs` does not match generated message' "$L/autoImplicit_negative_control.log"; then
+  note "autoImplicit_negative_control fails at its target OK"
+else note "autoImplicit_negative_control fails elsewhere"; FAIL=1; fi
+# mathematical expected failure: stuck exactly at the genericity hypothesis of Minkowski space
+run expected_failure_generic 1 lake env lean -DautoImplicit=false audit/SG04ExpectedFailure.lean
+if [ "$(grep -c -E '(^|: )error' "$L/expected_failure_generic.log")" = 1 ] && grep -q '⊢ minkowskiSpacetime.CausalGeneric' "$L/expected_failure_generic.log"; then
+  note "expected_failure_generic fails at its target OK"
+else note "expected_failure_generic fails elsewhere"; FAIL=1; fi
+run forbidden_scan 0 python3 -I scripts/lean_source_scan.py SingularityLab.lean $(find SingularityLab audit -name '*.lean' | sort)
+sha256sum $SRC > "$L/sources_post.sha256" || FAIL=1
+if cmp -s "$L/sources_pre.sha256" "$L/sources_post.sha256"; then
+  echo "sources unchanged during run" > "$L/SOURCE_IDENTITY.txt"
+else
+  echo "SOURCES CHANGED DURING RUN" > "$L/SOURCE_IDENTITY.txt"; FAIL=1
+fi
+find .lake/build/lib -name '*.olean' -path '*SingularityLab*' -exec sha256sum {} + | sort -k2 > "$L/oleans.sha256"
+date -Is > "$L/FINISHED"
+if [ "$FAIL" = 0 ]; then echo "RUN VERDICT: PASS" | tee "$L/VERDICT.txt"; else echo "RUN VERDICT: FAIL" | tee "$L/VERDICT.txt"; fi
+exit "$FAIL"

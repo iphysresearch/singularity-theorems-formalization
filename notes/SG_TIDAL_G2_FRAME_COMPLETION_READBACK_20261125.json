@@ -1,0 +1,131 @@
+{
+  "scope": "NOT_COMPILED_NOTES_ONLY_BYTES_READBACK",
+  "date": "2026-11-25",
+  "workspace": "/home/disk/lean-work/Prove2Me-SingularityLab",
+  "source_line_count": 265,
+  "syntactic_public_candidate_count": 14,
+  "syntactic_public_candidates": [
+    "nullProjection",
+    "nullPartner",
+    "nullPartner_spec",
+    "synth",
+    "synth_pair",
+    "extend_two_unit_timelike",
+    "complete_null_preserving_two",
+    "complete_unit_timelike_preserving_two",
+    "two_parallel_normalized",
+    "original_unit_normalized_norm",
+    "six_matrix_normalized",
+    "same_coefficients_negative_original",
+    "original_null_NegSix_of_normalized_two",
+    "original_unit_timelike_NegSix_of_normalized_two"
+  ],
+  "source_first_lines": [
+    "/-!",
+    "NOT COMPILED. Actual prescribed-two-screen completion on the ORIGINAL unit TL",
+    "or null curve, and positive affine transfer of the SAME six coefficients.",
+    "No IsTimelikeFrameAlong predicate is used on a normalized norm-minus-lambda^2",
+    "curve. No invariant two-plane is required. No Lean/validator was run.",
+    "-/"
+  ],
+  "source_last_lines": [
+    "   congr to obtain the hhat of the last two intermediate consumer lemmas.",
+    "5. No hhat/negative-M/continuous-flow provider may be made a field of N or a final",
+    "   spacetime witness. Those hypotheses must be discharged by the reference-flow",
+    "   construction, initial lift and ALL gate separation in the final constructor.",
+    "6. The original all-line test is unit TL or nonzero null. Use this file only after",
+    "   returning to that original parametrization. normalized TL has norm -lambda^2.",
+    "ALL N, strict G2, smooth HFixed and final assembly remain OPEN; no receipt claimed.",
+    "-/",
+    "end SingularityLab.Geometry.G2FrameCompletion"
+  ],
+  "api_first_lines": [
+    "# Prescribed two-screen completion and positive affine NegSix — NOT COMPILED",
+    "",
+    "2026-11-25. Notes-only mathematical candidate: **265 lines / 14 public syntactic candidates**. [Source](SG_TIDAL_G2_FRAME_COMPLETION_20261125.lean.txt). Suggested production `Geometry/G2FrameCompletion.lean`. Every import is an existing production source; this candidate itself has not been compiled. No Lean/lake/build/compiler/validator, production/root/audit/scripts/HEAD/git/goal operation, or external message was performed. Byte records are not proof receipts.",
+    "",
+    "Exact APIs read: actual `C2AlongFrame.transport_nullFrame` / `transport_timelikeFrame`, actual `C2Along.IsParallelAlong.eqOn`, actual `LorentzFrameAlg.exists_orthonormal_perp_timelike` / `timelike_expand`, actual C2 preferred-chart time field / future cone definitions, actual `C2AffineNullFrame.IsParallelAlong.comp_affine'` / `tidalA_comp_affine`, actual `C2SixAffineInvariant.tidalSixMatrix_comp_affine_pos`, pure `TidalSixAffinePositive`, literal G3 `NegSixNull` / `NegSixTimelike`, and Mathlib `CrossProduct.dot_self_cross`, `dot_cross_self`, `cross_dot_cross`."
+  ],
+  "source_api_actual_readback": [
+    {
+      "path": "notes/SG_TIDAL_G2_FRAME_COMPLETION_20261125.lean.txt",
+      "readback_sha256": "ace34b025c5d516e197e74d5d9b6eca2117d1e66cf57f84f3f6972817b653db4",
+      "matches_recorded_bytes": true
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_FRAME_COMPLETION_API_20261125.md",
+      "readback_sha256": "aaea155d79a19ea047157e11bb46d8186a461af63377c44e251bd9470805124e",
+      "matches_recorded_bytes": true
+    }
+  ],
+  "all_recorded_byte_digests": [
+    {
+      "path": "notes/SG_TIDAL_G2_FRAME_COMPLETION_20261125.lean.txt",
+      "bytes": 13702,
+      "sha256": "ace34b025c5d516e197e74d5d9b6eca2117d1e66cf57f84f3f6972817b653db4"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_FRAME_COMPLETION_API_20261125.md",
+      "bytes": 6042,
+      "sha256": "aaea155d79a19ea047157e11bb46d8186a461af63377c44e251bd9470805124e"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_ALL_LINE_ASSEMBLY_20261125.md",
+      "bytes": 5363,
+      "sha256": "524b1644508170c3235598ac66a63419a32f502aa719880e73630add15910902"
+    },
+    {
+      "path": "SingularityLab/Geometry/C2AlongFrame.lean",
+      "bytes": 19018,
+      "sha256": "929a6bd4f68402d88ba7428c367e1eac4f7edb3e41251f830df4ad164a7d1b4e"
+    },
+    {
+      "path": "SingularityLab/Geometry/C2Along.lean",
+      "bytes": 32869,
+      "sha256": "13fc76d67b29ed76b168461abdbd3a7b24ff98a3410f14303ac17466aa68cf4d"
+    },
+    {
+      "path": "SingularityLab/Geometry/C2RadialDefs.lean",
+      "bytes": 5779,
+      "sha256": "7c506d4a965d390c794cd090b8d812001bef6b5731dc7708ab2a28b674384778"
+    },
+    {
+      "path": "SingularityLab/Geometry/C2HPDefs.lean",
+      "bytes": 7542,
+      "sha256": "6a7afd66071a7e2e90f2cbaa8a738b277fc53479e7e1af40ec10506eaf9d7f12"
+    },
+    {
+      "path": "SingularityLab/Geometry/LorentzFrameAlg.lean",
+      "bytes": 11059,
+      "sha256": "07dd535e9d5299e30ab7f998e3e071ec014d835d9175f3b1422de2c533007132"
+    },
+    {
+      "path": "SingularityLab/Geometry/C2AffineNullFrame.lean",
+      "bytes": 4342,
+      "sha256": "78d0f13ddca5f92cf4998ed02547f85848cb09530b418ecafd1b0e1cb9b08caa"
+    },
+    {
+      "path": "SingularityLab/Geometry/C2SixAffineInvariant.lean",
+      "bytes": 5775,
+      "sha256": "7e1612edfa33467a8b3cef0c1f335107ef7f55093144a7b21e1c57cc13ee6465"
+    },
+    {
+      "path": "SingularityLab/Geometry/C2WholeLineMix.lean",
+      "bytes": 3436,
+      "sha256": "328779e6cb390f90cabe9d386b0c45744baa2c58c4c1672fe0ff9d48cf2570ad"
+    },
+    {
+      "path": "SingularityLab/MatrixODE/TidalSixAffinePositive.lean",
+      "bytes": 5394,
+      "sha256": "1a131b4a3be0058d535d4b1dcc872979b2fc2b8cd3e74fbc0d341d7257f02ef9"
+    },
+    {
+      "path": ".lake/packages/mathlib/Mathlib/LinearAlgebra/CrossProduct.lean",
+      "bytes": 7105,
+      "sha256": "c2de1917968f25a1a11bb003663cac4aeeb202fd1db77cbea5804d29427bdaa4"
+    }
+  ],
+  "manifest_sha256": "183bf1d5252671e2e7105555175fc525dc709e3ce2d79cf9df5730dfec210990",
+  "execution_statement": "This worker did not run Lean, lake, compiler, build, validator, production/root/audit/scripts/HEAD/git/goal operations, or external messages. These are byte records, not proof/compile/validation receipts.",
+  "remaining_status": "NOT COMPILED. Final gated-to-parent raw/velocity/Gamma/Riem dictionary, ALL-line normalized initial-data/cap separation, actual pack/family interval identification, ALL N, strict G2, smooth HFixed and final assembly remain OPEN."
+}

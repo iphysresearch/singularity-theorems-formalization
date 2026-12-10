@@ -1,0 +1,333 @@
+import SingularityLab.Geometry.RadialWarpNormalizedIdentities
+import SingularityLab.Geometry.RadialWarpNormalizedClockStability
+import SingularityLab.Geometry.RadialWarpTimelikeScreenTidal
+import SingularityLab.Geometry.RadialWarpControlledNullConjugate
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import Mathlib.Topology.UniformSpace.HeineCantor
+import Mathlib.Topology.UniformSpace.UniformConvergence
+
+/-!
+NOTCOMPILED, 2026-11-25. Candidate RadialWarpNormalizedTidalStability.
+The actual smooth warp/profiles define Kbar explicitly; all continuity,
+uniform convergence and finite-matrix openness are proved, not data fields.
+The preset interval/cutoff/frequency/coefficient vector never depend on q or Jacobi data.
+-/
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+set_option linter.unusedSectionVars false
+namespace SingularityLab.Geometry.RadialWarp
+open Set Filter Topology MeasureTheory Matrix MatrixODE
+
+variable {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a)
+  (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2)
+
+theorem normalizedClockDensity_joint_continuous :
+    Continuous (fun z : ℝ × ℝ => normalizedClockDensity a z.1 z.2) := by
+  unfold normalizedClockDensity nullClockDensity
+  apply Continuous.div
+  · fun_prop
+  · fun_prop
+  · intro z
+    apply (Real.sqrt_pos.mpr _).ne'
+    nlinarith [mul_nonneg (sq_nonneg (a z.2)) (sq_nonneg z.1)]
+
+/-- Each forward clock is a genuine primitive with the proved uniform density bound. -/
+theorem normalizedAffineClock_parameter_continuous (t : ℝ) :
+    Continuous (fun q => normalizedAffineClock a q ha hlower hupper t) := by
+  change Continuous (fun q => ∫ u in (0 : ℝ)..t, normalizedClockDensity a q u)
+  apply intervalIntegral.continuous_of_dominated_interval (bound := fun _ => (2 : ℝ))
+  · intro q
+    exact (normalizedClockDensity_contDiff ha q).continuous.aestronglyMeasurable
+  · intro q
+    exact ae_of_all _ fun u _ => by
+      rw [Real.norm_eq_abs, abs_of_pos (normalizedClockDensity_pos hlower hupper q u)]
+      exact normalizedClockDensity_upper hlower hupper q u
+  · exact intervalIntegrable_const
+  · exact ae_of_all _ fun u _ => by
+      have hc : Continuous (fun q : ℝ => normalizedClockDensity a q u) :=
+        normalizedClockDensity_joint_continuous ha |>.comp (continuous_id.prodMk continuous_const)
+      exact hc
+
+/-- Inverse continuity is derived from the real inverse identity and its actual 1-Lipschitz bound. -/
+theorem normalizedTime_joint_continuous :
+    Continuous (fun z : ℝ × ℝ => normalizedTime a z.1 ha hlower hupper z.2) := by
+  rw [continuous_iff_continuousAt]
+  intro z₀
+  let t₀ := normalizedTime a z₀.1 ha hlower hupper z₀.2
+  have hbound (z : ℝ × ℝ) :
+      ‖normalizedTime a z.1 ha hlower hupper z.2 - t₀‖ ≤
+        |z.2 - normalizedAffineClock a z.1 ha hlower hupper t₀| := by
+    have h := normalizedTime_abs_sub_le ha hlower hupper z.1 z.2
+      (normalizedAffineClock a z.1 ha hlower hupper t₀)
+    have hi : normalizedTime a z.1 ha hlower hupper
+        (normalizedAffineClock a z.1 ha hlower hupper t₀) = t₀ :=
+      (normalizedAffineClock a z.1 ha hlower hupper).symm_apply_apply t₀
+    simpa only [hi, Real.norm_eq_abs] using h
+  have hc : Continuous (fun z : ℝ × ℝ =>
+      |z.2 - normalizedAffineClock a z.1 ha hlower hupper t₀|) :=
+    (continuous_snd.sub
+      ((normalizedAffineClock_parameter_continuous ha hlower hupper t₀).comp continuous_fst)).abs
+  have hz : normalizedAffineClock a z₀.1 ha hlower hupper t₀ = z₀.2 :=
+    (normalizedAffineClock a z₀.1 ha hlower hupper).apply_symm_apply z₀.2
+  have hzero : Tendsto (fun z : ℝ × ℝ =>
+      |z.2 - normalizedAffineClock a z.1 ha hlower hupper t₀|) (𝓝 z₀) (𝓝 0) := by
+    simpa only [hz, sub_self, abs_zero] using hc.tendsto z₀
+  have hd : Tendsto (fun z : ℝ × ℝ =>
+      normalizedTime a z.1 ha hlower hupper z.2 - t₀) (𝓝 z₀) (𝓝 0) :=
+    squeeze_zero_norm hbound hzero
+  have hh := hd.add_const t₀
+  simpa only [sub_add_cancel, zero_add] using hh
+
+/-- The original quantitative estimate is uniform on any fixed bounded test window. -/
+theorem normalizedTime_window_error (q A B s : ℝ) (hs : s ∈ Icc A B) :
+    |normalizedTime a q ha hlower hupper s - nullTime a ha hlower s| ≤
+      q ^ 2 * max |A| |B| := by
+  have habs : |s| ≤ max |A| |B| := by
+    apply abs_le.mpr
+    constructor
+    · have haA := neg_abs_le A
+      have hAmax := le_max_left |A| |B|
+      linarith [hs.1]
+    · exact hs.2.trans ((le_abs_self B).trans (le_max_right |A| |B|))
+  exact (normalizedTime_abs_sub_null ha hlower hupper q s).trans
+    (mul_le_mul_of_nonneg_left habs (sq_nonneg q))
+
+/-- A helper with a fixed compact real interval, including reversed orientation. -/
+theorem intervalIntegral_joint_continuous {F : ℝ → ℝ → ℝ}
+    (hF : Continuous F.uncurry) (A B : ℝ) :
+    Continuous (fun q => ∫ s in A..B, F q s) := by
+  by_cases hab : A ≤ B
+  · have hc := continuous_parametric_integral_of_continuous (μ := volume) hF
+      (isCompact_Icc : IsCompact (Icc A B))
+    simp_rw [integral_Icc_eq_integral_Ioc] at hc
+    simpa only [intervalIntegral.integral_of_le hab] using hc
+  · have hba : B ≤ A := le_of_not_ge hab
+    have hc := continuous_parametric_integral_of_continuous (μ := volume) hF
+      (isCompact_Icc : IsCompact (Icc B A))
+    simp_rw [integral_Icc_eq_integral_Ioc] at hc
+    simpa only [intervalIntegral.integral_of_ge hba] using hc.neg
+
+/-- Joint continuity on a compact parameter rectangle supplies actual uniform convergence. -/
+theorem joint_continuous_uniform_window {Y : Type*} [UniformSpace Y]
+    {F : ℝ → ℝ → Y} (hF : Continuous F.uncurry) (A B : ℝ) :
+    TendstoUniformlyOn F (F 0) (𝓝 0) (Icc A B) := by
+  have hu := ((isCompact_Icc : IsCompact (Icc (-1 : ℝ) 1)).prod
+    (isCompact_Icc : IsCompact (Icc A B))).uniformContinuousOn_of_continuous hF.continuousOn
+  have ht := hu.tendstoUniformlyOn (F := F)
+    (show (0 : ℝ) ∈ Icc (-1 : ℝ) 1 by constructor <;> norm_num)
+  have hn : Icc (-1 : ℝ) 1 ∈ 𝓝 (0 : ℝ) := Icc_mem_nhds (by norm_num) (by norm_num)
+  simpa only [nhdsWithin_eq_nhds.mpr hn] using ht
+
+noncomputable def normalizedCircleTidal
+    (a : ℝ → ℝ) (Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hlower : ∀ t, 1 ≤ a t)
+    (hupper : ∀ t, a t ≤ Real.sqrt 2) (q s : ℝ) : Matrix (Fin 2) (Fin 2) ℝ :=
+  circleScreenTidalFormula a Q L (normalizedTime a q ha hlower hupper s)
+    (normalizedTimeSpeed a q ha hlower hupper s)
+    (normalizedAngleSpeed a q ha hlower hupper s)
+
+variable {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+  (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+  (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j))
+
+theorem normalizedCircleTidal_joint_continuous :
+    Continuous (fun z : ℝ × ℝ => normalizedCircleTidal a Q L ha hlower hupper z.1 z.2) := by
+  have ht := normalizedTime_joint_continuous ha hlower hupper
+  have hA := ha.continuous.comp ht
+  have hdA := (contDiff_infty_iff_deriv.mp ha).2.continuous.comp ht
+  have hddA := (contDiff_infty_iff_deriv.mp (contDiff_infty_iff_deriv.mp ha).2).2.continuous.comp ht
+  have hA0 (z : ℝ × ℝ) : a (normalizedTime a z.1 ha hlower hupper z.2) ≠ 0 :=
+    ne_of_gt (lt_of_lt_of_le zero_lt_one (hlower _))
+  have hu : Continuous (fun z : ℝ × ℝ =>
+      normalizedTimeSpeed a z.1 ha hlower hupper z.2) := by
+    simp_rw [normalizedTimeSpeed_formula]
+    apply Continuous.div
+    · fun_prop
+    · fun_prop
+    · intro z
+      exact mul_ne_zero (mul_ne_zero (Real.sqrt_pos.mpr (by norm_num)).ne' (hA0 z))
+        (Real.sqrt_pos.mpr (by nlinarith [sq_nonneg z.1])).ne'
+  have hv : Continuous (fun z : ℝ × ℝ =>
+      normalizedAngleSpeed a z.1 ha hlower hupper z.2) := by
+    unfold normalizedAngleSpeed
+    apply continuous_const.div
+    · fun_prop
+    · intro z
+      exact mul_ne_zero (mul_ne_zero (Real.sqrt_pos.mpr (by norm_num)).ne'
+        (Real.sqrt_pos.mpr (by nlinarith [sq_nonneg z.1])).ne') (pow_ne_zero 2 (hA0 z))
+  apply continuous_pi
+  intro i
+  apply continuous_pi
+  intro j
+  have hQij := (hQ i j).continuous.comp ht
+  have hQji := (hQ j i).continuous.comp ht
+  have hLij := (hL i j).continuous.comp ht
+  have hLji := (hL j i).continuous.comp ht
+  unfold normalizedCircleTidal circleScreenTidalFormula circleBareScreenTidal
+  fun_prop
+
+theorem normalizedCircleTidal_uniform_window (A B : ℝ) :
+    TendstoUniformlyOn (normalizedCircleTidal a Q L ha hlower hupper)
+      (normalizedCircleTidal a Q L ha hlower hupper 0) (𝓝 0) (Icc A B) :=
+  joint_continuous_uniform_window
+    (normalizedCircleTidal_joint_continuous ha hlower hupper hQ hL) A B
+
+/-- Every original matrix entry is a real continuous parameter integral. -/
+theorem normalizedCircleSixMatrix_continuous {χ : ℝ → ℝ}
+    (hχ : ContDiff ℝ (⊤ : ℕ∞) χ) (A B ω : ℝ) :
+    Continuous (fun q => tidalSixMatrix (normalizedCircleTidal a Q L ha hlower hupper q) χ A B ω) := by
+  have hK := normalizedCircleTidal_joint_continuous ha hlower hupper hQ hL
+  have hχ' : Continuous (deriv χ) := (hχ.of_le (by simp) : ContDiff ℝ 1 χ).continuous_deriv_one
+  apply continuous_pi
+  intro i
+  apply continuous_pi
+  intro j
+  unfold tidalSixMatrix finiteTidalMatrix
+  apply intervalIntegral_joint_continuous _ A B
+  have hi := (tidalSixBasis_contDiff hχ A B ω i).continuous.comp continuous_snd
+  have hj := (tidalSixBasis_contDiff hχ A B ω j).continuous.comp continuous_snd
+  have hpi := (tidalSixBasisPrime_continuous hχ.continuous hχ' A B ω i).comp continuous_snd
+  have hpj := (tidalSixBasisPrime_continuous hχ.continuous hχ' A B ω j).comp continuous_snd
+  unfold tidalPair Matrix.mulVec dotProduct
+  fun_prop
+
+/-- The fixed coefficients are chosen BEFORE the parameter, curvature or Jacobi equation. -/
+theorem normalizedCircleSix_quadratic_continuous {χ : ℝ → ℝ}
+    (hχ : ContDiff ℝ (⊤ : ℕ∞) χ) (A B ω : ℝ) (c : TidalSix → ℝ) :
+    Continuous (fun q => c ⬝ᵥ
+      (tidalSixMatrix (normalizedCircleTidal a Q L ha hlower hupper q) χ A B ω *ᵥ c)) := by
+  have hM := normalizedCircleSixMatrix_continuous ha hlower hupper hQ hL hχ A B ω
+  unfold Matrix.mulVec dotProduct
+  fun_prop
+
+/-- Quantified openness; no stability modulus or negative matrix is a data field. -/
+theorem normalizedCircleSix_preserves_half_margin {χ : ℝ → ℝ}
+    (hχ : ContDiff ℝ (⊤ : ℕ∞) χ) (A B ω : ℝ) (c : TidalSix → ℝ)
+    (hzero : c ⬝ᵥ (tidalSixMatrix
+      (normalizedCircleTidal a Q L ha hlower hupper 0) χ A B ω *ᵥ c) < -1/2) :
+    ∃ δ : ℝ, 0 < δ ∧ ∀ q : ℝ, 0 < q → q < δ →
+      c ⬝ᵥ (tidalSixMatrix (normalizedCircleTidal a Q L ha hlower hupper q) χ A B ω *ᵥ c) < -1/4 := by
+  have hc := normalizedCircleSix_quadratic_continuous ha hlower hupper hQ hL hχ A B ω c
+  have hev : ∀ᶠ q : ℝ in 𝓝 0, c ⬝ᵥ
+      (tidalSixMatrix (normalizedCircleTidal a Q L ha hlower hupper q) χ A B ω *ᵥ c) < -1/4 :=
+    hc.continuousAt.eventually (Iio_mem_nhds (by linarith :
+      c ⬝ᵥ (tidalSixMatrix (normalizedCircleTidal a Q L ha hlower hupper 0) χ A B ω *ᵥ c) < -1/4))
+  obtain ⟨δ, hδ, hsub⟩ := Metric.mem_nhds_iff.mp hev
+  refine ⟨δ, hδ, fun q hq hqd => ?_⟩
+  apply hsub
+  simpa only [Metric.mem_ball, Real.dist_eq, sub_zero, abs_of_pos hq] using hqd
+
+/-- Pure quadratic homogeneity, with no geometric or frame premise. -/
+theorem circleScreenTidalFormula_homogeneous (a : ℝ → ℝ)
+    (Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ) (t α β μ : ℝ) :
+    circleScreenTidalFormula a Q L t (μ * α) (μ * β) =
+      μ ^ 2 • circleScreenTidalFormula a Q L t α β := by
+  ext i j
+  simp only [circleScreenTidalFormula, circleBareScreenTidal, Matrix.smul_apply, smul_eq_mul]
+  ring
+
+/-- Actual full 3-frame principal block on the same Tube spacetime/curve. -/
+theorem normalizedCircleTidal_actual_principal_two {q : ℝ} (hq : 0 < q) (s : ℝ) :
+    normalizedCircleTidal a Q L ha hlower hupper q s =
+      normalizedAffineScale q ^ 2 • Matrix.of (fun i j : Fin 2 =>
+        (Tube.spacetime ha (nullWarpPositive hlower) hQ hL).toC2.tidalA
+          (Tube.completeTimelikeCircle ha hlower hupper q⁻¹ hQ hL)
+          (timelikeCircleFrame a q⁻¹ ha hlower hupper) (normalizedAffineScale q * s)
+          i.castSucc j.castSucc) := by
+  ext i j
+  rw [Tube.c2_completeTimelikeCircle_tidalA_first_two]
+  simp only [Matrix.of_apply, Matrix.smul_apply, smul_eq_mul]
+  unfold normalizedCircleTidal
+  rw [normalizedTime_eq_timelike_scaled ha hlower hupper hq,
+    normalizedTimeSpeed_eq_timelike_scaled ha hlower hupper hq,
+    normalizedAngleSpeed_eq_timelike_scaled ha hlower hupper hq,
+    circleScreenTidalFormula_homogeneous]
+  rfl
+
+/-- Exact q=0 formula; denominator nonvanishing is proved from the warp bound. -/
+theorem circleScreenTidalFormula_null (t : ℝ) :
+    circleScreenTidalFormula a Q L t (Real.sqrt 2 * a t)⁻¹
+      ((Real.sqrt 2 * a t)⁻¹ / a t) =
+      nullPointTidalScalar a t • (1 : Matrix (Fin 2) (Fin 2) ℝ) +
+        (2 * a t ^ 2)⁻¹ • (Q t + (Q t).transpose) := by
+  have hA : a t ≠ 0 := ne_of_gt (lt_of_lt_of_le zero_lt_one (hlower t))
+  have hs : (Real.sqrt 2 : ℝ) ≠ 0 := (Real.sqrt_pos.mpr (by norm_num)).ne'
+  have hs2 : (Real.sqrt 2 : ℝ)^2 = 2 := Real.sq_sqrt (by norm_num)
+  have hp : (Real.sqrt 2)⁻¹ * ((Real.sqrt 2 * a t)⁻¹ +
+      a t * ((Real.sqrt 2 * a t)⁻¹ / a t)) = (a t)⁻¹ := by
+    field_simp [hA, hs]
+    nlinarith [hs2]
+  have hm : (Real.sqrt 2)⁻¹ * ((Real.sqrt 2 * a t)⁻¹ -
+      a t * ((Real.sqrt 2 * a t)⁻¹ / a t)) = 0 := by
+    field_simp [hA, hs] <;> ring
+  have hb : circleBareScreenTidal a t (Real.sqrt 2 * a t)⁻¹
+      ((Real.sqrt 2 * a t)⁻¹ / a t) = nullPointTidalScalar a t := by
+    unfold circleBareScreenTidal nullPointTidalScalar
+    simp only [div_pow, inv_pow, mul_pow, hs2]
+    field_simp [hA] <;> ring
+  ext i j
+  simp only [circleScreenTidalFormula, hb, hp, hm, zero_pow (by norm_num : (2 : ℕ) ≠ 0),
+    mul_zero, add_zero, Matrix.add_apply, Matrix.smul_apply, smul_eq_mul,
+    Matrix.one_apply, Matrix.transpose_apply]
+  field_simp [hA] <;> ring
+
+theorem normalizedCircleTidal_zero_actual_null (s : ℝ) :
+    normalizedCircleTidal a Q L ha hlower hupper 0 s =
+      (Tube.spacetime ha (nullWarpPositive hlower) hQ hL).toC2.tidalA
+        (Tube.completeNull ha hlower hQ hL) (nullScreenField a ha hlower) s := by
+  rw [Tube.c2_completeNull_tidalA]
+  unfold normalizedCircleTidal
+  rw [normalizedTime_zero_parameter ha hlower hupper,
+    normalizedTimeSpeed_zero_parameter ha hlower hupper,
+    normalizedAngleSpeed_zero_parameter ha hlower hupper]
+  simp only [nullTimeSpeed, nullClockDensity, nullAngleSpeed]
+  exact circleScreenTidalFormula_null hlower _
+
+end SingularityLab.Geometry.RadialWarp
+
+namespace SingularityLab.Geometry.RadialWarp.ControlledTube
+open Set Matrix MatrixODE ControlProfile
+
+/-- Concrete original coefficients and original window have the half-unit margin at q=0. -/
+theorem normalizedCircleSix_zero_margin :
+    rotatingSixCoefficients ⬝ᵥ
+      (tidalSixMatrix (normalizedCircleTidal collarWarp Q L collarWarp_contDiff warpLower
+        (fun t => (collarWarp_bounds t).2) 0) (tidalUnitRampCutoff pulseLength)
+        9 (pulseLength+11) (2*(pulseLength+2)) *ᵥ rotatingSixCoefficients) < -1/2 := by
+  have hK := funext (normalizedCircleTidal_zero_actual_null collarWarp_contDiff warpLower
+    (fun t => (collarWarp_bounds t).2) Q_contDiff L_contDiff)
+  rw [hK, nullLine_sixMatrix_eq_target]
+  have hk : Continuous targetK := continuous_pi fun i => continuous_pi fun j =>
+    (targetK_contDiff i j).continuous
+  rw [tidalSixMatrix_quadratic (tidalUnitRampCutoff_contDiff pulseLength)
+    hk.continuousOn (2*(pulseLength+2)) rotatingSixCoefficients]
+  rw [show finiteTestField (tidalSixBasis (tidalUnitRampCutoff pulseLength) 9 (pulseLength+11)
+      (2*(pulseLength+2))) rotatingSixCoefficients = targetTrial from funext targetSixTrial_eq,
+    show finiteTestField (tidalSixBasisPrime (tidalUnitRampCutoff pulseLength)
+      (deriv (tidalUnitRampCutoff pulseLength)) 9 (pulseLength+11) (2*(pulseLength+2)))
+      rotatingSixCoefficients = targetTrialPrime from funext targetSixTrialPrime_eq]
+  exact targetTrial_index_margin
+
+/-- A positive q (large unit momentum p=1/q) exists with the SAME preset negative test. -/
+theorem normalizedCircleSix_positive_small_negative :
+    ∃ δ : ℝ, 0 < δ ∧ ∀ q : ℝ, 0 < q → q < δ →
+      rotatingSixCoefficients ⬝ᵥ
+        (tidalSixMatrix (normalizedCircleTidal collarWarp Q L collarWarp_contDiff warpLower
+          (fun t => (collarWarp_bounds t).2) q) (tidalUnitRampCutoff pulseLength)
+          9 (pulseLength+11) (2*(pulseLength+2)) *ᵥ rotatingSixCoefficients) < -1/4 :=
+  normalizedCircleSix_preserves_half_margin collarWarp_contDiff warpLower
+    (fun t => (collarWarp_bounds t).2) Q_contDiff L_contDiff
+    (tidalUnitRampCutoff_contDiff pulseLength) 9 (pulseLength+11) (2*(pulseLength+2))
+    rotatingSixCoefficients normalizedCircleSix_zero_margin
+
+/-- The positive parameter is selected from the proved open interval, not assumed. -/
+theorem normalizedCircleSix_exists_positive_negative :
+    ∃ q : ℝ, 0 < q ∧ rotatingSixCoefficients ⬝ᵥ
+      (tidalSixMatrix (normalizedCircleTidal collarWarp Q L collarWarp_contDiff warpLower
+        (fun t => (collarWarp_bounds t).2) q) (tidalUnitRampCutoff pulseLength)
+        9 (pulseLength+11) (2*(pulseLength+2)) *ᵥ rotatingSixCoefficients) < 0 := by
+  obtain ⟨δ, hδ, hn⟩ := normalizedCircleSix_positive_small_negative
+  refine ⟨δ/2, by linarith, ?_⟩
+  exact (hn (δ/2) (by linarith) (by linarith)).trans (by norm_num)
+
+end SingularityLab.Geometry.RadialWarp.ControlledTube

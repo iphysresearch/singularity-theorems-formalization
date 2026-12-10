@@ -1,0 +1,1390 @@
+{
+  "status": "AUTHOR_DRAFT_SOURCE_MAP_NOT_NEW_KERNEL_OR_FINAL_V",
+  "head_read_only": "1ec443bbea912631d2c7af0d798ce6ed90893202",
+  "frozen_scope": {
+    "path": "notes/SG_TIDAL_D2_INDEPENDENT_FROZEN_COMPARISON_20261125.md",
+    "sha256": "b795309124b1fea4c086c25d8c875abcfbafa11d90af6edd44ff6afbccc327d7",
+    "ids_original_order": [
+      "B-F1",
+      "B-F2",
+      "B-F3a",
+      "B-F3b",
+      "B-Sing",
+      "T4",
+      "CE25",
+      "KR33",
+      "GS-P2",
+      "GS-T2",
+      "GS-T3",
+      "FG51",
+      "FG51-R",
+      "FG52",
+      "FK31",
+      "FK32",
+      "FK42",
+      "FK44",
+      "FK46",
+      "FK48",
+      "FK21v1",
+      "QEI-TL",
+      "QEI-NL"
+    ],
+    "row_count": 23
+  },
+  "matrix_path": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_DRAFT_20261126.md",
+  "matrix_sha256": "86e1ac672db9e852ea3a62cea4ea8c6dabe9cd1b7a594d3e764c98f533650410",
+  "existing_actual_type_evidence": {
+    "E0": {
+      "inventory_path": "logs/tidal_stage45_public_declarations_20261125.json",
+      "inventory_sha256": "af2ccd60a2435b7dc1fcbe760df31eba6884c45e3cbee8013e40a2ce7e6d7c4c",
+      "status": "Stage45 independent-endpoint real/EReal Ricci integral limits and concrete SAME G2 NCC/TL Ricci/CE complete-maximal necessary-condition failures, plus combined final only-root consumers. G123 mathematics accepted; new isolated clean/full-root-fresh V pending and Borde primary UNKNOWN. Literature predicate is necessary subclass, not full proper-domain CE definition.",
+      "selected_actual_declarations": [
+        {
+          "full_name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_nullRicciConvergence",
+          "source": "SingularityLab/Geometry/RadialWarpLiteratureFailures.lean",
+          "actual_Lean_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_nullRicciConvergence : ¬SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.NullRicciConvergence",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_nullRicciConvergence",
+          "inventory_path": "logs/tidal_stage45_public_declarations_20261125.json",
+          "inventory_sha256": "af2ccd60a2435b7dc1fcbe760df31eba6884c45e3cbee8013e40a2ce7e6d7c4c",
+          "actual_source_readback_sha256": "536652e61bc971a0e5c869d7ccd4943302c9a5f55e43d36f95ff9f95ba256eaa"
+        },
+        {
+          "full_name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_timelikeRicciConvergenceNecessary",
+          "source": "SingularityLab/Geometry/RadialWarpLiteratureFailures.lean",
+          "actual_Lean_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_timelikeRicciConvergenceNecessary : ¬SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.TimelikeRicciConvergenceNecessary",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_timelikeRicciConvergenceNecessary",
+          "inventory_path": "logs/tidal_stage45_public_declarations_20261125.json",
+          "inventory_sha256": "af2ccd60a2435b7dc1fcbe760df31eba6884c45e3cbee8013e40a2ce7e6d7c4c",
+          "actual_source_readback_sha256": "536652e61bc971a0e5c869d7ccd4943302c9a5f55e43d36f95ff9f95ba256eaa"
+        },
+        {
+          "full_name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_independent_ereal_liminf_neg",
+          "source": "SingularityLab/Geometry/RadialWarpLiteratureFailures.lean",
+          "actual_Lean_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_independent_ereal_liminf_neg : Filter.liminf\n    (fun p =>\n      ↑(SingularityLab.Analysis.IndependentEndRicci.independentIntegral\n          (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA\n            SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine)\n          p))\n    SingularityLab.Analysis.IndependentEndRicci.independentEnds <\n  0",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_independent_ereal_liminf_neg",
+          "inventory_path": "logs/tidal_stage45_public_declarations_20261125.json",
+          "inventory_sha256": "af2ccd60a2435b7dc1fcbe760df31eba6884c45e3cbee8013e40a2ce7e6d7c4c",
+          "actual_source_readback_sha256": "536652e61bc971a0e5c869d7ccd4943302c9a5f55e43d36f95ff9f95ba256eaa"
+        },
+        {
+          "full_name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_not_CE1980PositiveIndependentEnds",
+          "source": "SingularityLab/Geometry/RadialWarpLiteratureFailures.lean",
+          "actual_Lean_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_not_CE1980PositiveIndependentEnds : ¬SingularityLab.Analysis.IndependentEndRicci.CE1980PositiveIndependentEnds\n    (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA\n      SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine)",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_not_CE1980PositiveIndependentEnds",
+          "inventory_path": "logs/tidal_stage45_public_declarations_20261125.json",
+          "inventory_sha256": "af2ccd60a2435b7dc1fcbe760df31eba6884c45e3cbee8013e40a2ce7e6d7c4c",
+          "actual_source_readback_sha256": "536652e61bc971a0e5c869d7ccd4943302c9a5f55e43d36f95ff9f95ba256eaa"
+        },
+        {
+          "full_name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.CE1980CompleteMaximalNecessary",
+          "source": "SingularityLab/Geometry/RadialWarpLiteratureFailures.lean",
+          "actual_Lean_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.CE1980CompleteMaximalNecessary : Prop",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.CE1980CompleteMaximalNecessary",
+          "inventory_path": "logs/tidal_stage45_public_declarations_20261125.json",
+          "inventory_sha256": "af2ccd60a2435b7dc1fcbe760df31eba6884c45e3cbee8013e40a2ce7e6d7c4c",
+          "actual_source_readback_sha256": "536652e61bc971a0e5c869d7ccd4943302c9a5f55e43d36f95ff9f95ba256eaa"
+        },
+        {
+          "full_name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_CE1980CompleteMaximalNecessary",
+          "source": "SingularityLab/Geometry/RadialWarpLiteratureFailures.lean",
+          "actual_Lean_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_CE1980CompleteMaximalNecessary : ¬SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.CE1980CompleteMaximalNecessary",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_CE1980CompleteMaximalNecessary",
+          "inventory_path": "logs/tidal_stage45_public_declarations_20261125.json",
+          "inventory_sha256": "af2ccd60a2435b7dc1fcbe760df31eba6884c45e3cbee8013e40a2ce7e6d7c4c",
+          "actual_source_readback_sha256": "536652e61bc971a0e5c869d7ccd4943302c9a5f55e43d36f95ff9f95ba256eaa"
+        },
+        {
+          "full_name": "SingularityLab.Geometry.RadialWarp.G2Strict.actual_global_strict_instance",
+          "source": "SingularityLab/Geometry/RadialWarpG2StrictInstance.lean",
+          "actual_Lean_type": "SingularityLab.Geometry.RadialWarp.G2Strict.actual_global_strict_instance : SingularityLab.Geometry.P07PlusSpec.HFixed\n    SingularityLab.Geometry.RadialWarp.G2Strict.spacetime ∧\n  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.C2TidalHPN\n      SingularityLab.Geometry.RadialWarp.G2Strict.initial SingularityLab.Geometry.RadialWarp.G2Strict.cutoff\n      SingularityLab.Geometry.RadialWarp.G2Strict.frequency ∧\n    SingularityLab.Geometry.P07PlusSpec.P07PlusNonemptyTimelike SingularityLab.Geometry.RadialWarp.G2Strict.spacetime ∧\n      SingularityLab.Geometry.P07PlusSpec.P07PlusNonemptyNull SingularityLab.Geometry.RadialWarp.G2Strict.spacetime ∧\n        MeasureTheory.Integrable\n            (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA\n              SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine)\n            MeasureTheory.MeasureSpace.volume ∧\n          ∫ (s : ℝ),\n                SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA\n                  SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine s <\n              0 ∧\n            ¬SingularityLab.Geometry.P07PlusSpec.NewFixed SingularityLab.Geometry.RadialWarp.G2Strict.spacetime",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.actual_global_strict_instance",
+          "inventory_path": "logs/tidal_stage45_public_declarations_20261125.json",
+          "inventory_sha256": "af2ccd60a2435b7dc1fcbe760df31eba6884c45e3cbee8013e40a2ce7e6d7c4c",
+          "actual_source_readback_sha256": "f98a7ea65987fd717c84234ac5927b4cfc3045aa610b0ea7b7d93e3ddcc94881"
+        },
+        {
+          "full_name": "SingularityLab.Geometry.RadialWarp.G2Strict.finite_actual_affine_endpoint",
+          "source": "SingularityLab/Geometry/RadialWarpG2StrictInstance.lean",
+          "actual_Lean_type": "SingularityLab.Geometry.RadialWarp.G2Strict.finite_actual_affine_endpoint : ∃ G D,\n  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.IsMaximalSpacetimeGeodesic G D ∧\n    (∀ t ∈ D,\n        SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.C2ConeAt (G t) (SingularityLab.Geometry.vel G t)) ∧\n      ∃ T, (IsLUB D T ∧ ∀ t ∈ D, t < T) ∨ IsGLB D T ∧ ∀ t ∈ D, T < t",
+          "actual_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.finite_actual_affine_endpoint",
+          "inventory_path": "logs/tidal_stage45_public_declarations_20261125.json",
+          "inventory_sha256": "af2ccd60a2435b7dc1fcbe760df31eba6884c45e3cbee8013e40a2ce7e6d7c4c",
+          "actual_source_readback_sha256": "f98a7ea65987fd717c84234ac5927b4cfc3045aa610b0ea7b7d93e3ddcc94881"
+        }
+      ]
+    },
+    "E46": {
+      "inventory_path": "logs/tidal_borde_stage46_actual_inventory_20261126.json",
+      "inventory_sha256": "674a81ebbc5c3b858546725aa586afd28f4ad73d03680dfb3f7f5390ecc6fbd7",
+      "status": "BOUNDED_BORDE_CORE_PROVED_D2_OPEN",
+      "selected_actual_declarations": [
+        {
+          "name": "SingularityLab.Analysis.IndependentEndRicci.Borde1987RepeatedIntervals",
+          "kind": "def",
+          "source_line": 17,
+          "actual_type": "SingularityLab.Analysis.IndependentEndRicci.Borde1987RepeatedIntervals : (ℝ → ℝ) → Prop",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "inventory_path": "logs/tidal_borde_stage46_actual_inventory_20261126.json",
+          "inventory_sha256": "674a81ebbc5c3b858546725aa586afd28f4ad73d03680dfb3f7f5390ecc6fbd7",
+          "path": "SingularityLab/Geometry/RadialWarpBordeFailures.lean",
+          "line": 17,
+          "actual_source_readback_sha256": "af094869d530eb3a11acefce1d027dd4ca66137ff30eabfde9a0559f5398059b"
+        },
+        {
+          "name": "SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingOneIntegral",
+          "kind": "def",
+          "source_line": 83,
+          "actual_type": "SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingOneIntegral : (ℝ → ℝ) → ℝ → Prop",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "inventory_path": "logs/tidal_borde_stage46_actual_inventory_20261126.json",
+          "inventory_sha256": "674a81ebbc5c3b858546725aa586afd28f4ad73d03680dfb3f7f5390ecc6fbd7",
+          "path": "SingularityLab/Geometry/RadialWarpBordeFailures.lean",
+          "line": 83,
+          "actual_source_readback_sha256": "af094869d530eb3a11acefce1d027dd4ca66137ff30eabfde9a0559f5398059b"
+        },
+        {
+          "name": "SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingThreeA",
+          "kind": "def",
+          "source_line": 87,
+          "actual_type": "SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingThreeA : (ℝ → ℝ) → ℝ → Prop",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "inventory_path": "logs/tidal_borde_stage46_actual_inventory_20261126.json",
+          "inventory_sha256": "674a81ebbc5c3b858546725aa586afd28f4ad73d03680dfb3f7f5390ecc6fbd7",
+          "path": "SingularityLab/Geometry/RadialWarpBordeFailures.lean",
+          "line": 87,
+          "actual_source_readback_sha256": "af094869d530eb3a11acefce1d027dd4ca66137ff30eabfde9a0559f5398059b"
+        },
+        {
+          "name": "SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingThreeB",
+          "kind": "def",
+          "source_line": 94,
+          "actual_type": "SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingThreeB : (ℝ → ℝ) → ℝ → Prop",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "inventory_path": "logs/tidal_borde_stage46_actual_inventory_20261126.json",
+          "inventory_sha256": "674a81ebbc5c3b858546725aa586afd28f4ad73d03680dfb3f7f5390ecc6fbd7",
+          "path": "SingularityLab/Geometry/RadialWarpBordeFailures.lean",
+          "line": 94,
+          "actual_source_readback_sha256": "af094869d530eb3a11acefce1d027dd4ca66137ff30eabfde9a0559f5398059b"
+        },
+        {
+          "name": "SingularityLab.Analysis.IndependentEndRicci.independentIntegral_uniform_negative_gap",
+          "kind": "theorem",
+          "source_line": 27,
+          "actual_type": "@SingularityLab.Analysis.IndependentEndRicci.independentIntegral_uniform_negative_gap : ∀ {f : ℝ → ℝ},\n  MeasureTheory.Integrable f MeasureTheory.MeasureSpace.volume →\n    ∫ (s : ℝ), f s < 0 →\n      ∃ ε, 0 < ε ∧ ε = (-∫ (s : ℝ), f s) / 4 ∧ ∃ R, 0 < R ∧ ∀ (u v : ℝ), u ≤ -R → R ≤ v → ∫ (s : ℝ) in u..v, f s < -ε",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "inventory_path": "logs/tidal_borde_stage46_actual_inventory_20261126.json",
+          "inventory_sha256": "674a81ebbc5c3b858546725aa586afd28f4ad73d03680dfb3f7f5390ecc6fbd7",
+          "path": "SingularityLab/Geometry/RadialWarpBordeFailures.lean",
+          "line": 27,
+          "actual_source_readback_sha256": "af094869d530eb3a11acefce1d027dd4ca66137ff30eabfde9a0559f5398059b"
+        },
+        {
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_not_Borde1987RepeatedIntervals",
+          "kind": "theorem",
+          "source_line": 172,
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_not_Borde1987RepeatedIntervals : ¬SingularityLab.Analysis.IndependentEndRicci.Borde1987RepeatedIntervals\n    (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA\n      SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine)",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "inventory_path": "logs/tidal_borde_stage46_actual_inventory_20261126.json",
+          "inventory_sha256": "674a81ebbc5c3b858546725aa586afd28f4ad73d03680dfb3f7f5390ecc6fbd7",
+          "path": "SingularityLab/Geometry/RadialWarpBordeFailures.lean",
+          "line": 172,
+          "actual_source_readback_sha256": "af094869d530eb3a11acefce1d027dd4ca66137ff30eabfde9a0559f5398059b"
+        },
+        {
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_Borde_failure_and_actual_focusing",
+          "kind": "theorem",
+          "source_line": 192,
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_Borde_failure_and_actual_focusing : SingularityLab.Geometry.P07PlusSpec.IsCompleteNullLine\n    SingularityLab.Geometry.RadialWarp.G2Strict.spacetime SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine ∧\n  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.IsMaximalSpacetimeGeodesic\n      SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine Set.univ ∧\n    ¬SingularityLab.Analysis.IndependentEndRicci.Borde1987RepeatedIntervals\n          (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA\n            SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine) ∧\n      SingularityLab.MatrixODE.rotatingSixCoefficients ⬝ᵥ\n            (SingularityLab.MatrixODE.tidalSixMatrix\n                  (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.tidalA\n                    SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine\n                    (SingularityLab.Geometry.RadialWarp.nullScreenField SingularityLab.Geometry.RadialWarp.collarWarp\n                      SingularityLab.Geometry.RadialWarp.collarWarp_contDiff\n                      SingularityLab.Geometry.RadialWarp.ControlledTube.warpLower))\n                  SingularityLab.Geometry.RadialWarp.G2Strict.cutoff 9\n                  (SingularityLab.Geometry.RadialWarp.ControlProfile.pulseLength + 11)\n                  SingularityLab.Geometry.RadialWarp.G2Strict.frequency).mulVec\n              SingularityLab.MatrixODE.rotatingSixCoefficients <\n          0 ∧\n        ∃ t ∈ Set.Ioc 9 (SingularityLab.Geometry.RadialWarp.ControlProfile.pulseLength + 11),\n          SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.IsConjugateAlong\n            SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine Set.univ 9 t",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "inventory_path": "logs/tidal_borde_stage46_actual_inventory_20261126.json",
+          "inventory_sha256": "674a81ebbc5c3b858546725aa586afd28f4ad73d03680dfb3f7f5390ecc6fbd7",
+          "path": "SingularityLab/Geometry/RadialWarpBordeFailures.lean",
+          "line": 192,
+          "actual_source_readback_sha256": "af094869d530eb3a11acefce1d027dd4ca66137ff30eabfde9a0559f5398059b"
+        },
+        {
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_all_affine_scales_Borde_half_failure",
+          "kind": "theorem",
+          "source_line": 227,
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_all_affine_scales_Borde_half_failure : ∀\n  (a α start : ℝ),\n  α ≠ 0 →\n    ∀ {n : ℝ},\n      0 < n →\n        ¬SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingOneIntegral\n              (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA fun t =>\n                SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine (α * t + a))\n              start ∧\n          ¬SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingThreeA\n                (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA fun t =>\n                  SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine (α * t + a))\n                n ∧\n            ¬SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingThreeB\n                (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA fun t =>\n                  SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine (α * t + a))\n                n",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "inventory_path": "logs/tidal_borde_stage46_actual_inventory_20261126.json",
+          "inventory_sha256": "674a81ebbc5c3b858546725aa586afd28f4ad73d03680dfb3f7f5390ecc6fbd7",
+          "path": "SingularityLab/Geometry/RadialWarpBordeFailures.lean",
+          "line": 227,
+          "actual_source_readback_sha256": "af094869d530eb3a11acefce1d027dd4ca66137ff30eabfde9a0559f5398059b"
+        },
+        {
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_all_starts_both_orientations_Borde_half_failure",
+          "kind": "theorem",
+          "source_line": 252,
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.negativeNullLine_all_starts_both_orientations_Borde_half_failure : ∀\n  (a σ : ℝ),\n  σ = 1 ∨ σ = -1 →\n    ∀ {n : ℝ},\n      0 < n →\n        ¬SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingOneIntegral\n              (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA fun t =>\n                SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine (σ * t + a))\n              0 ∧\n          ¬SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingThreeA\n                (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA fun t =>\n                  SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine (σ * t + a))\n                n ∧\n            ¬SingularityLab.Analysis.IndependentEndRicci.Borde1987FocusingThreeB\n                (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA fun t =>\n                  SingularityLab.Geometry.RadialWarp.G2Strict.negativeNullLine (σ * t + a))\n                n",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "inventory_path": "logs/tidal_borde_stage46_actual_inventory_20261126.json",
+          "inventory_sha256": "674a81ebbc5c3b858546725aa586afd28f4ad73d03680dfb3f7f5390ecc6fbd7",
+          "path": "SingularityLab/Geometry/RadialWarpBordeFailures.lean",
+          "line": 252,
+          "actual_source_readback_sha256": "af094869d530eb3a11acefce1d027dd4ca66137ff30eabfde9a0559f5398059b"
+        }
+      ]
+    },
+    "E48": {
+      "inventory_path": "logs/tidal_normal_stage48_actual_inventory_20261126.json",
+      "inventory_sha256": "9890e282d7af7fed2f29ca3fe1df56504ca6dac3813d9420172f7af92254ff31",
+      "status": "D2_NORMAL_SUBBLOCK_ROOT_TYPE_VALUE_AXIOM_LEX_PASS_NOT_FINAL_V",
+      "selected_actual_declarations": [
+        {
+          "module": "SingularityLab.Geometry.RadialWarpNormalShape",
+          "path": "SingularityLab/Geometry/RadialWarpNormalShape.lean",
+          "line": 48,
+          "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.unitSliceNormal_slice_shape_zero",
+          "actual_type": "@SingularityLab.Geometry.RadialWarp.ControlledTube.unitSliceNormal_slice_shape_zero : ∀\n  {z : SingularityLab.Geometry.Minkowski.E4},\n  SingularityLab.Geometry.RadialWarp.radiusSquare z = 1 →\n    ∀ (V : SingularityLab.Geometry.Minkowski.E4),\n      SingularityLab.Geometry.RadialWarp.edot z V = 0 →\n        V + ((SingularityLab.Geometry.RadialWarp.ControlledTube.metric.Γ z) V) z = 0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_stage48_actual_inventory_20261126.json",
+          "inventory_sha256": "9890e282d7af7fed2f29ca3fe1df56504ca6dac3813d9420172f7af92254ff31",
+          "actual_source_readback_sha256": "270b2f4ca6692ee23813c42af1ffc1b765d0fcab7bfcda4f5e749e5e71a4e418"
+        },
+        {
+          "module": "SingularityLab.Geometry.RadialWarpNormalShape",
+          "path": "SingularityLab/Geometry/RadialWarpNormalShape.lean",
+          "line": 299,
+          "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.unitSliceNormal_gate_actualSecondFF_zero",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.unitSliceNormal_gate_actualSecondFF_zero : ∀ (ε : ℝ) (j : Fin 4)\n  (q : ℝ) (hq : q ^ 2 = 1) {u : SingularityLab.Geometry.RadialWarp.SphereChart.E3},\n  u ∈ SingularityLab.Geometry.RadialWarp.SphereChart.D →\n    ∀ (v w : SingularityLab.Geometry.RadialWarp.SphereChart.E3),\n      SingularityLab.Geometry.SG32Spec.nullSecondFF\n          (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).toC2\n          (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.unitSliceNormal_sliceGraph ε j q hq)\n          (fun y => ↑(SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.unitSliceNormal_sliceGraph ε j q hq y)) u v\n          w =\n        0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_stage48_actual_inventory_20261126.json",
+          "inventory_sha256": "9890e282d7af7fed2f29ca3fe1df56504ca6dac3813d9420172f7af92254ff31",
+          "actual_source_readback_sha256": "270b2f4ca6692ee23813c42af1ffc1b765d0fcab7bfcda4f5e749e5e71a4e418"
+        },
+        {
+          "module": "SingularityLab.Geometry.RadialWarpNormalShape",
+          "path": "SingularityLab/Geometry/RadialWarpNormalShape.lean",
+          "line": 309,
+          "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.unitSliceNormal_gate_expansion_zero",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.unitSliceNormal_gate_expansion_zero : ∀ (ε : ℝ) (j : Fin 4)\n  (q : ℝ) (hq : q ^ 2 = 1) {u : SingularityLab.Geometry.RadialWarp.SphereChart.E3},\n  u ∈ SingularityLab.Geometry.RadialWarp.SphereChart.D →\n    ∀ (frame : Fin 3 → SingularityLab.Geometry.RadialWarp.SphereChart.E3),\n      SingularityLab.Geometry.SG32Spec.nullExpansion\n          (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).toC2\n          (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.unitSliceNormal_sliceGraph ε j q hq)\n          (fun y => ↑(SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.unitSliceNormal_sliceGraph ε j q hq y)) u\n          frame =\n        0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_stage48_actual_inventory_20261126.json",
+          "inventory_sha256": "9890e282d7af7fed2f29ca3fe1df56504ca6dac3813d9420172f7af92254ff31",
+          "actual_source_readback_sha256": "270b2f4ca6692ee23813c42af1ffc1b765d0fcab7bfcda4f5e749e5e71a4e418"
+        },
+        {
+          "module": "SingularityLab.Geometry.RadialWarpFutureNormal",
+          "path": "SingularityLab/Geometry/RadialWarpFutureNormal.lean",
+          "line": 169,
+          "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf_geodesic",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf_geodesic : ∀ (ε : ℝ) (hε : 0 < ε),\n  (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).IsSpacetimeGeodesic\n    (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf ε hε)\n    SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_stage48_actual_inventory_20261126.json",
+          "inventory_sha256": "9890e282d7af7fed2f29ca3fe1df56504ca6dac3813d9420172f7af92254ff31",
+          "actual_source_readback_sha256": "4b28f5b6976f15dda4ef35d237df0a8c7e7de65f0f639cd77bbd87a221711554"
+        },
+        {
+          "module": "SingularityLab.Geometry.RadialWarpFutureNormal",
+          "path": "SingularityLab/Geometry/RadialWarpFutureNormal.lean",
+          "line": 333,
+          "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf_ricci_zero",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf_ricci_zero : ∀ (ε : ℝ) (hε : 0 < ε),\n  (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).ricA\n      (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf ε hε) 0 =\n    -12",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_stage48_actual_inventory_20261126.json",
+          "inventory_sha256": "9890e282d7af7fed2f29ca3fe1df56504ca6dac3813d9420172f7af92254ff31",
+          "actual_source_readback_sha256": "4b28f5b6976f15dda4ef35d237df0a8c7e7de65f0f639cd77bbd87a221711554"
+        },
+        {
+          "module": "SingularityLab.Geometry.RadialWarpNormalSRay",
+          "path": "SingularityLab/Geometry/RadialWarpNormalSRay.lean",
+          "line": 562,
+          "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf_actual_maximal_S_ray",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf_actual_maximal_S_ray : ∀ (ε : ℝ) (hε : 0 < ε),\n  ∃ G D,\n    (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).toC2.IsMaximalSpacetimeGeodesic G D ∧\n      SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain ⊆ D ∧\n        Set.EqOn (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf ε hε) G\n            SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain ∧\n          G 0 ∈ (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice ε).carrier ∧\n            (∀ s ≥ 0,\n                s ∈ D ∧\n                  (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).gA G\n                        (SingularityLab.Geometry.vel G) (SingularityLab.Geometry.vel G) s =\n                      -1 ∧\n                    (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).properTime G 0 s = s) ∧\n              (∀ s ≥ 0,\n                  ∀ (c : ℝ → SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.GateCarrier ε) (a b : ℝ),\n                    (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).IsCausalCurve c a b →\n                      c a ∈ (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice ε).carrier →\n                        c b = G s →\n                          (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).properTime c a b ≤\n                            (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).properTime G 0 s) ∧\n                (∀ s ∈ D,\n                    (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).toC2.C2ConeAt (G s)\n                      (SingularityLab.Geometry.vel G s)) ∧\n                  ∀ (V : SingularityLab.Geometry.Minkowski.E4),\n                    SingularityLab.Geometry.RadialWarp.edot (↑(G 0)) V = 0 →\n                      ((((SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime ε).met (G 0)).g\n                              (↑(chartAt SingularityLab.Geometry.Minkowski.E4 (G 0)) (G 0)))\n                            (SingularityLab.Geometry.vel G 0))\n                          V =\n                        0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_stage48_actual_inventory_20261126.json",
+          "inventory_sha256": "9890e282d7af7fed2f29ca3fe1df56504ca6dac3813d9420172f7af92254ff31",
+          "actual_source_readback_sha256": "9afe9649c9f721c61e303a2a5c718d1121ffc5af160a0bc069f8f11ffa0587ee"
+        },
+        {
+          "module": "SingularityLab.Geometry.RadialWarpACNormalSray",
+          "path": "SingularityLab/Geometry/RadialWarpACNormalSray.lean",
+          "line": 159,
+          "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf_same_extension_AC_locLip_distance",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf_same_extension_AC_locLip_distance : ∀ (ε : ℝ)\n  (hε : 0 < ε) (G : ℝ → SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.GateCarrier ε) (D : Set ℝ),\n  SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain ⊆ D →\n    Set.EqOn (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalHalf ε hε) G\n        SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain →\n      (¬∃ p, Filter.Tendsto (fun t => G ↑t) Filter.atTop (nhds p)) ∧\n        ∀ s ≥ 0,\n          s ∈ D ∧\n            SupSet.sSup\n                  {l |\n                    ∃ x ∈ (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice ε).carrier,\n                      SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.RawACCausLen ε x (G s) l} =\n                s ∧\n              SupSet.sSup\n                  {l |\n                    ∃ x ∈ (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice ε).carrier,\n                      SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.RawLocLipCausLen ε x (G s) l} =\n                s",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_stage48_actual_inventory_20261126.json",
+          "inventory_sha256": "9890e282d7af7fed2f29ca3fe1df56504ca6dac3813d9420172f7af92254ff31",
+          "actual_source_readback_sha256": "4363ce93322d95a8cc99010d5917e32f9a1c72680e3ac46ef6e2f6a9a05d52e6"
+        }
+      ]
+    },
+    "E49": {
+      "inventory_path": "logs/tidal_kr_cauchy_stage49_actual_inventory_20261126.json",
+      "inventory_sha256": "c02077f7cb4184179514998d12923368b575aeb1c9f9d61c33640172a76aaaba",
+      "status": "D2_KR_CAUCHY_SUBBLOCK_ROOT_TYPE_VALUE_AXIOM_LEX_PASS_NOT_FINAL_V",
+      "selected_actual_declarations": [
+        {
+          "module": "SingularityLab.Analysis.KRHatSelection",
+          "path": "SingularityLab/Analysis/KRHatSelection.lean",
+          "line": 182,
+          "name": "SingularityLab.Analysis.KRHat.KR33Trigger",
+          "actual_type": "SingularityLab.Analysis.KRHat.KR33Trigger : (ℝ → ℝ) → ℝ → ℝ → ℝ → ℝ → ℝ → Prop",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "def",
+          "inventory_path": "logs/tidal_kr_cauchy_stage49_actual_inventory_20261126.json",
+          "inventory_sha256": "c02077f7cb4184179514998d12923368b575aeb1c9f9d61c33640172a76aaaba",
+          "actual_source_readback_sha256": "9a2cad89d61b81f7ae041120a879588679bd7dd65a48614392dd94029d65b65d"
+        },
+        {
+          "module": "SingularityLab.Analysis.KRHatSelection",
+          "path": "SingularityLab/Analysis/KRHatSelection.lean",
+          "line": 187,
+          "name": "SingularityLab.Analysis.KRHat.trigger_has_nonpositive_original_hat",
+          "actual_type": "@SingularityLab.Analysis.KRHat.trigger_has_nonpositive_original_hat : ∀ {k : ℝ → ℝ},\n  Continuous k →\n    ∀ {a b t1 t2 δ : ℝ},\n      SingularityLab.Analysis.KRHat.KR33Trigger k a b t1 t2 δ →\n        ∃ A D,\n          A ∈ Set.Icc (t1 - δ) t1 ∧\n            D ∈ Set.Icc t2 (t2 + δ) ∧\n              Set.Icc A D ⊆ Set.Icc a b ∧ A + δ ≤ D - δ ∧ SingularityLab.Analysis.KRHat.hatIndex k A D δ ≤ 0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_kr_cauchy_stage49_actual_inventory_20261126.json",
+          "inventory_sha256": "c02077f7cb4184179514998d12923368b575aeb1c9f9d61c33640172a76aaaba",
+          "actual_source_readback_sha256": "9a2cad89d61b81f7ae041120a879588679bd7dd65a48614392dd94029d65b65d"
+        },
+        {
+          "module": "SingularityLab.Geometry.RadialWarpKRFailure",
+          "path": "SingularityLab/Geometry/RadialWarpKRFailure.lean",
+          "line": 311,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.negativeNullLine_segment_no_KR33Trigger",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.negativeNullLine_segment_no_KR33Trigger : ∀\n  (V : ℝ → SingularityLab.Geometry.Minkowski.E4) {a b : ℝ},\n  a ≤ b →\n    SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.S.IsParallelAlong\n        SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.γ V (Set.Icc a b) →\n      (∀ s ∈ Set.Icc a b,\n          SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.S.gA\n              SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.γ\n              (SingularityLab.Geometry.vel SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.γ) V s =\n            0) →\n        (∀ s ∈ Set.Icc a b,\n            SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.S.gA\n                SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.γ V V s =\n              1) →\n          ∀ (t1 t2 δ : ℝ),\n            ¬SingularityLab.Analysis.KRHat.KR33Trigger\n                (SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.actualPotential V) a b t1 t2 δ",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_kr_cauchy_stage49_actual_inventory_20261126.json",
+          "inventory_sha256": "c02077f7cb4184179514998d12923368b575aeb1c9f9d61c33640172a76aaaba",
+          "actual_source_readback_sha256": "1d92ed8eab361a5f29d273dc1a63b15b858ee027f9dc0975955d1ed5fcd35f08"
+        },
+        {
+          "module": "SingularityLab.Geometry.RadialWarpKRPhysicalIndex",
+          "path": "SingularityLab/Geometry/RadialWarpKRPhysicalIndex.lean",
+          "line": 88,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.actual_segment_hat_physical_positive",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.actual_segment_hat_physical_positive : ∀\n  (V : ℝ → SingularityLab.Geometry.Minkowski.E4) {A D δ : ℝ},\n  0 < δ →\n    A + δ ≤ D - δ →\n      SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.S.IsParallelAlong\n          SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.γ V (Set.Icc A D) →\n        (∀ t ∈ Set.Icc A D,\n            SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.S.gA\n                SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.γ\n                (SingularityLab.Geometry.vel SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.γ) V t =\n              0) →\n          (∀ t ∈ Set.Icc A D,\n              SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.S.gA\n                  SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.γ V V t =\n                1) →\n            0 < SingularityLab.Geometry.RadialWarp.G2Strict.KRComparison.actualHatIndex V A D δ",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_kr_cauchy_stage49_actual_inventory_20261126.json",
+          "inventory_sha256": "c02077f7cb4184179514998d12923368b575aeb1c9f9d61c33640172a76aaaba",
+          "actual_source_readback_sha256": "8e32e0524ee778cdcf680b89c15d2c94c36728900ea1f804101a955d3418058f"
+        },
+        {
+          "module": "SingularityLab.Geometry.RadialWarpGateCauchyCompact",
+          "path": "SingularityLab/Geometry/RadialWarpGateCauchyCompact.lean",
+          "line": 114,
+          "name": "SingularityLab.Geometry.RadialWarp.G2RawOrbit.standardCauchy_isCompact",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2RawOrbit.standardCauchy_isCompact : ∀\n  (Sigma : Set SingularityLab.Geometry.RadialWarp.G2RawOrbit.Carrier),\n  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.CauchyForInextendibleTimelike Sigma → IsCompact Sigma",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_kr_cauchy_stage49_actual_inventory_20261126.json",
+          "inventory_sha256": "c02077f7cb4184179514998d12923368b575aeb1c9f9d61c33640172a76aaaba",
+          "actual_source_readback_sha256": "dad75fa6f231b2e3fc933747430cc2795271092107cd806a7a713950d9be1b00"
+        },
+        {
+          "module": "SingularityLab.Geometry.RadialWarpGateCauchyCompact",
+          "path": "SingularityLab/Geometry/RadialWarpGateCauchyCompact.lean",
+          "line": 136,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_noncompact_standardTimelikeCauchy",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_noncompact_standardTimelikeCauchy : ¬∃ Sigma,\n    SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.CauchyForInextendibleTimelike Sigma ∧ ¬IsCompact Sigma",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_kr_cauchy_stage49_actual_inventory_20261126.json",
+          "inventory_sha256": "c02077f7cb4184179514998d12923368b575aeb1c9f9d61c33640172a76aaaba",
+          "actual_source_readback_sha256": "dad75fa6f231b2e3fc933747430cc2795271092107cd806a7a713950d9be1b00"
+        },
+        {
+          "module": "SingularityLab.Geometry.RadialWarpGateCauchyCompact",
+          "path": "SingularityLab/Geometry/RadialWarpGateCauchyCompact.lean",
+          "line": 141,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_noncompact_standardCausalCauchy",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.not_noncompact_standardCausalCauchy : ¬∃ Sigma,\n    SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.CauchyForInextendibleCausal Sigma ∧ ¬IsCompact Sigma",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_kr_cauchy_stage49_actual_inventory_20261126.json",
+          "inventory_sha256": "c02077f7cb4184179514998d12923368b575aeb1c9f9d61c33640172a76aaaba",
+          "actual_source_readback_sha256": "dad75fa6f231b2e3fc933747430cc2795271092107cd806a7a713950d9be1b00"
+        }
+      ]
+    },
+    "E50": {
+      "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+      "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+      "status": "D2_NORMAL_LITERAL_ANALYTIC_SUBBLOCK_ROOT_TYPE_VALUE_AXIOM_LEX_PASS_NOT_FINAL_V",
+      "selected_actual_declarations": [
+        {
+          "module": "SingularityLab.Geometry.FK20BetaEndpointsNorms",
+          "path": "SingularityLab/Geometry/FK20BetaEndpointsNorms.lean",
+          "line": 87,
+          "name": "SingularityLab.FK20Beta.profile_endpoint_jets",
+          "actual_type": "SingularityLab.FK20Beta.profile_endpoint_jets : ∀ (m j : ℕ),\n  1 ≤ j →\n    j < m →\n      iteratedDeriv j (SingularityLab.FK20Beta.profile m) 0 = 0 ∧\n        iteratedDeriv j (SingularityLab.FK20Beta.profile m) 1 = 0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "6527b7614ed65e8a6699bde5f2124d1639d93acbd9043f3f74d5b111d25fceb4"
+        },
+        {
+          "module": "SingularityLab.Geometry.FK20BetaEndpointsNorms",
+          "path": "SingularityLab/Geometry/FK20BetaEndpointsNorms.lean",
+          "line": 101,
+          "name": "SingularityLab.FK20Beta.actualA",
+          "actual_type": "SingularityLab.FK20Beta.actualA : ℕ → ℝ",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "def",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "6527b7614ed65e8a6699bde5f2124d1639d93acbd9043f3f74d5b111d25fceb4"
+        },
+        {
+          "module": "SingularityLab.Geometry.FK20BetaEndpointsNorms",
+          "path": "SingularityLab/Geometry/FK20BetaEndpointsNorms.lean",
+          "line": 102,
+          "name": "SingularityLab.FK20Beta.actualB",
+          "actual_type": "SingularityLab.FK20Beta.actualB : ℕ → ℝ",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "def",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "6527b7614ed65e8a6699bde5f2124d1639d93acbd9043f3f74d5b111d25fceb4"
+        },
+        {
+          "module": "SingularityLab.Geometry.FK20BetaEndpointsNorms",
+          "path": "SingularityLab/Geometry/FK20BetaEndpointsNorms.lean",
+          "line": 103,
+          "name": "SingularityLab.FK20Beta.actualC",
+          "actual_type": "SingularityLab.FK20Beta.actualC : ℕ → ℝ",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "def",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "6527b7614ed65e8a6699bde5f2124d1639d93acbd9043f3f74d5b111d25fceb4"
+        },
+        {
+          "module": "SingularityLab.Geometry.FK44SharpApprox",
+          "path": "SingularityLab/Geometry/FK44SharpApprox.lean",
+          "line": 74,
+          "name": "SingularityLab.FK20Scalar.boundary_J_ge_three_div_length",
+          "actual_type": "@SingularityLab.FK20Scalar.boundary_J_ge_three_div_length : ∀ {rho f : ℝ → ℝ} {tau : ℝ},\n  0 < tau →\n    AbsolutelyContinuousOnInterval f 0 tau →\n      f 0 = 1 →\n        f tau = 0 →\n          IntervalIntegrable (fun t => deriv f t ^ 2) MeasureTheory.MeasureSpace.volume 0 tau →\n            IntervalIntegrable (fun t => rho t * f t ^ 2) MeasureTheory.MeasureSpace.volume 0 tau →\n              (∀ t ∈ Set.Icc 0 tau, 0 ≤ rho t) → 3 / tau ≤ SingularityLab.FK20Scalar.J rho f tau",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "4c4363ed9f898bb41896165c3add9230e49c699d271e2a99dc9f8ee973c9dad6"
+        },
+        {
+          "module": "SingularityLab.Geometry.FK20SmoothQEIBridge",
+          "path": "SingularityLab/Geometry/FK20SmoothQEIBridge.lean",
+          "line": 145,
+          "name": "SingularityLab.FK20Beta.Smooth.repaired_trial_qei_of_smooth_qei",
+          "actual_type": "SingularityLab.FK20Beta.Smooth.repaired_trial_qei_of_smooth_qei : ∀ (rhoExt : ℝ → ℝ) (m : ℕ),\n  1 ≤ m →\n    ∀ (tau tau0 Qm Q0 : ℝ),\n      0 < tau →\n        0 < tau0 →\n          0 < Qm →\n            0 ≤ Q0 →\n              ContinuousOn rhoExt (Set.Icc (-tau0) tau) →\n                (∀ (G : ℝ → ℝ),\n                    ContDiff ℝ (↑⊤) G →\n                      HasCompactSupport G →\n                        tsupport G ⊆ Set.Ioo (-tau0) tau →\n                          ∫ (t : ℝ) in -tau0..tau, rhoExt t * G t ^ 2 ≤\n                            (Qm * ∫ (t : ℝ) in -tau0..tau, iteratedDeriv m G t ^ 2) +\n                              Q0 * ∫ (t : ℝ) in -tau0..tau, G t ^ 2) →\n                  ∀ {u v : ℝ},\n                    u ∈ Set.Ioo 0 tau →\n                      v ∈ Set.Ioo 0 tau0 →\n                        ∫ (t : ℝ) in -tau0..tau,\n                            rhoExt t *\n                              SingularityLab.FK20Beta.extendedTrial (SingularityLab.FK20Beta.profile m) u v t ^ 2 ≤\n                          (Qm *\n                              ∫ (t : ℝ) in -tau0..tau,\n                                iteratedDeriv m\n                                    (SingularityLab.FK20Beta.extendedTrial (SingularityLab.FK20Beta.profile m) u v) t ^\n                                  2) +\n                            Q0 *\n                              ∫ (t : ℝ) in -tau0..tau,\n                                SingularityLab.FK20Beta.extendedTrial (SingularityLab.FK20Beta.profile m) u v t ^ 2",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "5177f936f3047dcff15dfb528a7806c2c0faf861f1aae1d74339faf6ff03b4f9"
+        },
+        {
+          "module": "SingularityLab.Geometry.FK20SmoothQEIBridge",
+          "path": "SingularityLab/Geometry/FK20SmoothQEIBridge.lean",
+          "line": 219,
+          "name": "SingularityLab.FK20Beta.Smooth.original_smooth_qei_threshold_ge_sharp",
+          "actual_type": "SingularityLab.FK20Beta.Smooth.original_smooth_qei_threshold_ge_sharp : ∀ (rho rhoExt : ℝ → ℝ) (m : ℕ),\n  1 ≤ m →\n    ∀ (tau tau0 Qm Q0 rhoMin : ℝ),\n      0 < tau →\n        0 < tau0 →\n          0 < Qm →\n            0 ≤ Q0 →\n              ContinuousOn rho (Set.Icc 0 tau) →\n                (∀ t ∈ Set.Icc 0 tau, 0 ≤ rho t) →\n                  ContinuousOn rhoExt (Set.Icc (-tau0) tau) →\n                    Set.EqOn rhoExt rho (Set.Icc 0 tau) →\n                      (∀ t ∈ Set.Icc (-tau0) 0, rhoMin ≤ rhoExt t) →\n                        (∀ (G : ℝ → ℝ),\n                            ContDiff ℝ (↑⊤) G →\n                              HasCompactSupport G →\n                                tsupport G ⊆ Set.Ioo (-tau0) tau →\n                                  ∫ (t : ℝ) in -tau0..tau, rhoExt t * G t ^ 2 ≤\n                                    (Qm * ∫ (t : ℝ) in -tau0..tau, iteratedDeriv m G t ^ 2) +\n                                      Q0 * ∫ (t : ℝ) in -tau0..tau, G t ^ 2) →\n                          3 / tau ≤\n                            InfSet.sInf (SingularityLab.FK20Beta.normHat1 m Qm Q0 '' Set.Ioc 0 tau) +\n                              InfSet.sInf (SingularityLab.FK20Beta.normHat2 m Qm Q0 rhoMin '' Set.Ioc 0 tau0)",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "5177f936f3047dcff15dfb528a7806c2c0faf861f1aae1d74339faf6ff03b4f9"
+        },
+        {
+          "module": "SingularityLab.Geometry.FK20SmoothQEIBridge",
+          "path": "SingularityLab/Geometry/FK20SmoothQEIBridge.lean",
+          "line": 253,
+          "name": "SingularityLab.FK20Beta.Smooth.original_smooth_qei_no_zero_mean_trigger",
+          "actual_type": "SingularityLab.FK20Beta.Smooth.original_smooth_qei_no_zero_mean_trigger : ∀ (rho rhoExt : ℝ → ℝ) (m : ℕ),\n  1 ≤ m →\n    ∀ (tau tau0 Qm Q0 rhoMin K : ℝ),\n      0 < tau →\n        0 < tau0 →\n          0 < Qm →\n            0 ≤ Q0 →\n              K = 0 →\n                ContinuousOn rho (Set.Icc 0 tau) →\n                  (∀ t ∈ Set.Icc 0 tau, 0 ≤ rho t) →\n                    ContinuousOn rhoExt (Set.Icc (-tau0) tau) →\n                      Set.EqOn rhoExt rho (Set.Icc 0 tau) →\n                        (∀ t ∈ Set.Icc (-tau0) 0, rhoMin ≤ rhoExt t) →\n                          (∀ (G : ℝ → ℝ),\n                              ContDiff ℝ (↑⊤) G →\n                                HasCompactSupport G →\n                                  tsupport G ⊆ Set.Ioo (-tau0) tau →\n                                    ∫ (t : ℝ) in -tau0..tau, rhoExt t * G t ^ 2 ≤\n                                      (Qm * ∫ (t : ℝ) in -tau0..tau, iteratedDeriv m G t ^ 2) +\n                                        Q0 * ∫ (t : ℝ) in -tau0..tau, G t ^ 2) →\n                            InfSet.sInf (SingularityLab.FK20Beta.normHat1 m Qm Q0 '' Set.Ioc 0 tau) +\n                                  InfSet.sInf (SingularityLab.FK20Beta.normHat2 m Qm Q0 rhoMin '' Set.Ioc 0 tau0) ≤\n                                -K →\n                              False",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "5177f936f3047dcff15dfb528a7806c2c0faf861f1aae1d74339faf6ff03b4f9"
+        },
+        {
+          "module": "SingularityLab.Geometry.NormalExtendedScalar",
+          "path": "SingularityLab/Geometry/NormalExtendedScalar.lean",
+          "line": 72,
+          "name": "SingularityLab.LiteratureNormalScalar.prefix_tendsto_actualHalfImproperValue",
+          "actual_type": "@SingularityLab.LiteratureNormalScalar.prefix_tendsto_actualHalfImproperValue : ∀ {r : ℝ → ℝ},\n  (∀ t ≥ 0, r t ≤ 0) →\n    (∀ T ≥ 0, IntervalIntegrable r MeasureTheory.MeasureSpace.volume 0 T) →\n      Filter.Tendsto (fun T => ↑(SingularityLab.LiteratureNormalScalar.integralPrefix r T)) Filter.atTop\n        (nhds (SingularityLab.LiteratureNormalScalar.actualHalfImproperValue r))",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "6a3fd9b5ca61fea751ea80523b761b51f70f14058d54006b6217ff81915932bf"
+        },
+        {
+          "module": "SingularityLab.Geometry.G2NormalLiteratureConsumer",
+          "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+          "line": 50,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actual_GS_initial_reference_pairing",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actual_GS_initial_reference_pairing : ∀\n  (G : ℝ → SingularityLab.Geometry.RadialWarp.G2Strict.Carrier),\n  Set.EqOn SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.halfNormal G\n      SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain →\n    G 0 ∈\n        (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice\n            SingularityLab.Geometry.RadialWarp.G2Strict.radius).carrier →\n      (((SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.met (G 0)).g\n              (↑(chartAt SingularityLab.Geometry.Minkowski.E4 (G 0)) (G 0)))\n            (SingularityLab.Geometry.vel G 0))\n          ↑(G 0) =\n        -1",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937"
+        },
+        {
+          "module": "SingularityLab.Geometry.G2NormalLiteratureConsumer",
+          "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+          "line": 67,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actualRadialMean_zero",
+          "actual_type": "@SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actualRadialMean_zero : ∀\n  {x : SingularityLab.Geometry.RadialWarp.G2Strict.Carrier},\n  x ∈\n      (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice\n          SingularityLab.Geometry.RadialWarp.G2Strict.radius).carrier →\n    ∀ (e : Fin 3 → SingularityLab.Geometry.Minkowski.E4),\n      (∀ (i : Fin 3), SingularityLab.Geometry.RadialWarp.edot (↑x) (e i) = 0) →\n        SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actualRadialMean x e = 0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937"
+        },
+        {
+          "module": "SingularityLab.Geometry.G2NormalLiteratureConsumer",
+          "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+          "line": 81,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actual_initial_tangent_frame",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actual_initial_tangent_frame : ∀\n  (G : ℝ → SingularityLab.Geometry.RadialWarp.G2Strict.Carrier),\n  Set.EqOn SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.halfNormal G\n      SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain →\n    G 0 ∈\n        (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice\n            SingularityLab.Geometry.RadialWarp.G2Strict.radius).carrier →\n      SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.gA G (SingularityLab.Geometry.vel G)\n            (SingularityLab.Geometry.vel G) 0 =\n          -1 →\n        ∃ e,\n          (∀ (i : Fin 3), SingularityLab.Geometry.RadialWarp.edot (↑(G 0)) (e i) = 0) ∧\n            (∀ (i j : Fin 3),\n                (((SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.met (G 0)).g\n                        (↑(chartAt SingularityLab.Geometry.Minkowski.E4 (G 0)) (G 0)))\n                      (e i))\n                    (e j) =\n                  if i = j then 1 else 0) ∧\n              SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actualRadialMean (G 0) e = 0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937"
+        },
+        {
+          "module": "SingularityLab.Geometry.G2NormalLiteratureConsumer",
+          "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+          "line": 131,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actualRicci_zero",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actualRicci_zero : ∀\n  (G : ℝ → SingularityLab.Geometry.RadialWarp.G2Strict.Carrier),\n  Set.EqOn SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.halfNormal G\n      SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain →\n    SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G 0 = -12",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937"
+        },
+        {
+          "module": "SingularityLab.Geometry.G2NormalLiteratureConsumer",
+          "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+          "line": 124,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actualRicci_negative_future",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actualRicci_negative_future : ∀\n  (G : ℝ → SingularityLab.Geometry.RadialWarp.G2Strict.Carrier),\n  Set.EqOn SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.halfNormal G\n      SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain →\n    ∀ s ≥ 0, SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G s < 0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937"
+        },
+        {
+          "module": "SingularityLab.Geometry.G2NormalLiteratureConsumer",
+          "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+          "line": 214,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.GS_fullScreen_exists_on_actual_maximal",
+          "actual_type": "@SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.GS_fullScreen_exists_on_actual_maximal : ∀\n  {G : ℝ → SingularityLab.Geometry.RadialWarp.G2Strict.Carrier} {D : Set ℝ},\n  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.IsMaximalSpacetimeGeodesic G D →\n    0 ∈ D →\n      SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.gA G (SingularityLab.Geometry.vel G)\n            (SingularityLab.Geometry.vel G) 0 =\n          -1 →\n        ∃ e,\n          SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.IsTimelikeFrameAlong G e D ∧\n            ∀ t ∈ D,\n              (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.tidalA G e t).trace =\n                SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G t",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937"
+        },
+        {
+          "module": "SingularityLab.Geometry.G2NormalLiteratureConsumer",
+          "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+          "line": 195,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actual_ricci_improper_limit",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actual_ricci_improper_limit : ∀\n  (G : ℝ → SingularityLab.Geometry.RadialWarp.G2Strict.Carrier),\n  Set.EqOn SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.halfNormal G\n      SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain →\n    Filter.Tendsto\n      (fun T =>\n        ↑(SingularityLab.LiteratureNormalScalar.integralPrefix\n            (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G) T))\n      Filter.atTop\n      (nhds\n        (SingularityLab.LiteratureNormalScalar.actualHalfImproperValue\n          (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G)))",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937"
+        },
+        {
+          "module": "SingularityLab.Geometry.G2NormalLiteratureConsumer",
+          "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+          "line": 232,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.FK46_initial_square_bound_impossible",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.FK46_initial_square_bound_impossible : ∀\n  (x : SingularityLab.Geometry.RadialWarp.G2Strict.Carrier) (v Hhat : SingularityLab.Geometry.Minkowski.E4),\n  v ≠ 0 →\n    (((SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.met x).g\n              (↑(chartAt SingularityLab.Geometry.Minkowski.E4 x) x))\n            v)\n          v =\n        0 →\n      SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.IsFutureVec x v →\n        ∀ {rho0 : ℝ},\n          rho0 ≤ 0 →\n            ¬-(SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.met x).ricci\n                    (↑(chartAt SingularityLab.Geometry.Minkowski.E4 x) x) v v ≤\n                rho0 *\n                  (((SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.met x).g\n                          (↑(chartAt SingularityLab.Geometry.Minkowski.E4 x) x))\n                        v)\n                      Hhat ^\n                    2",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937"
+        },
+        {
+          "module": "SingularityLab.Geometry.G2NormalLiteratureConsumer",
+          "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+          "line": 252,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.same_actual_maximal_normal_literature_failures",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.same_actual_maximal_normal_literature_failures : ∃ G D,\n  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.IsMaximalSpacetimeGeodesic G D ∧\n    SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain ⊆ D ∧\n      Set.EqOn SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.halfNormal G\n          SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain ∧\n        G 0 ∈\n            (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice\n                SingularityLab.Geometry.RadialWarp.G2Strict.radius).carrier ∧\n          (∀ s ≥ 0,\n              s ∈ D ∧\n                SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.gA G (SingularityLab.Geometry.vel G)\n                      (SingularityLab.Geometry.vel G) s =\n                    -1 ∧\n                  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.properTime G 0 s = s) ∧\n            (∀ s ≥ 0,\n                ∀ (c : ℝ → SingularityLab.Geometry.RadialWarp.G2Strict.Carrier) (a b : ℝ),\n                  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.IsCausalCurve c a b →\n                    c a ∈\n                        (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice\n                            SingularityLab.Geometry.RadialWarp.G2Strict.radius).carrier →\n                      c b = G s →\n                        SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.properTime c a b ≤\n                          SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.properTime G 0 s) ∧\n              (∀ s ∈ D,\n                  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.C2ConeAt (G s)\n                    (SingularityLab.Geometry.vel G s)) ∧\n                (∀ (V : SingularityLab.Geometry.Minkowski.E4),\n                    SingularityLab.Geometry.RadialWarp.edot (↑(G 0)) V = 0 →\n                      (((SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.met (G 0)).g\n                              (↑(chartAt SingularityLab.Geometry.Minkowski.E4 (G 0)) (G 0)))\n                            (SingularityLab.Geometry.vel G 0))\n                          V =\n                        0) ∧\n                  (∃ e,\n                      (∀ (i : Fin 3), SingularityLab.Geometry.RadialWarp.edot (↑(G 0)) (e i) = 0) ∧\n                        (∀ (i j : Fin 3),\n                            (((SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.met (G 0)).g\n                                    (↑(chartAt SingularityLab.Geometry.Minkowski.E4 (G 0)) (G 0)))\n                                  (e i))\n                                (e j) =\n                              if i = j then 1 else 0) ∧\n                          SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actualRadialMean (G 0) e = 0) ∧\n                    SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G 0 = -12 ∧\n                      (∀ s ≥ 0, SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G s < 0) ∧\n                        ¬SingularityLab.LiteratureNormalScalar.GSProp2ImproperAbove\n                              (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G) 0 ∧\n                          ¬SingularityLab.LiteratureNormalScalar.GSLiminfAbove\n                                (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G) 0 ∧\n                            ¬SingularityLab.LiteratureNormalScalar.FG51LineCriterion\n                                  (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G) 0 ∧\n                              ¬SingularityLab.LiteratureNormalScalar.FK31LineCriterion\n                                    (fun s => -SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G s) 0 ∧\n                                ¬∃ rho0 ≤ 0,\n                                    ∃ tau0,\n                                      0 < tau0 ∧\n                                        ∀ t ∈ Set.Icc 0 tau0,\n                                          -SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G t ≤ rho0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937"
+        },
+        {
+          "module": "SingularityLab.Geometry.G2NormalLiteratureConsumer",
+          "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+          "line": 331,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.not_FG51MaximalNormalNecessary",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.not_FG51MaximalNormalNecessary : ¬SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.FG51MaximalNormalNecessary",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937"
+        },
+        {
+          "module": "SingularityLab.Geometry.G2NormalLiteratureConsumer",
+          "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+          "line": 343,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.not_FG51AmbientPWSRayNecessary",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.not_FG51AmbientPWSRayNecessary : ¬SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.FG51AmbientPWSRayNecessary",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937"
+        },
+        {
+          "module": "SingularityLab.Geometry.NormalFK44ActualPastConsumer",
+          "path": "SingularityLab/Geometry/NormalFK44ActualPastConsumer.lean",
+          "line": 161,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.original_past_extension_FK44_trigger_impossible",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.original_past_extension_FK44_trigger_impossible : ∀\n  (G : ℝ → SingularityLab.Geometry.RadialWarp.G2Strict.Carrier) (D : Set ℝ),\n  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.IsMaximalSpacetimeGeodesic G D →\n    SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain ⊆ D →\n      Set.EqOn SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.halfNormal G\n          SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain →\n        G 0 ∈\n            (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice\n                SingularityLab.Geometry.RadialWarp.G2Strict.radius).carrier →\n          SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.gA G (SingularityLab.Geometry.vel G)\n                (SingularityLab.Geometry.vel G) 0 =\n              -1 →\n            ∀ (e : Fin 3 → SingularityLab.Geometry.Minkowski.E4),\n              (∀ (i : Fin 3), SingularityLab.Geometry.RadialWarp.edot (↑(G 0)) (e i) = 0) →\n                (∀ (i j : Fin 3),\n                    (((SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.met (G 0)).g\n                            (↑(chartAt SingularityLab.Geometry.Minkowski.E4 (G 0)) (G 0)))\n                          (e i))\n                        (e j) =\n                      if i = j then 1 else 0) →\n                  ∀ (m : ℕ),\n                    1 ≤ m →\n                      ∀ (tau tau0 qm q0 Qm Q0 rhoMin : ℝ),\n                        0 < tau →\n                          0 < tau0 →\n                            0 < qm →\n                              0 ≤ q0 →\n                                qm ≤ Qm →\n                                  q0 ≤ Q0 →\n                                    ∀ (psi : ℝ → SingularityLab.Geometry.RadialWarp.G2Strict.Carrier) (J : Set ℝ),\n                                      SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.IsSpacetimeGeodesic psi\n                                          J →\n                                        Set.Icc (-tau0) tau ⊆ J →\n                                          psi 0 = G 0 →\n                                            SingularityLab.Geometry.vel psi 0 = SingularityLab.Geometry.vel G 0 →\n                                              (∀ (F : ℝ → ℝ),\n                                                  ContDiff ℝ (↑⊤) F →\n                                                    HasCompactSupport F →\n                                                      tsupport F ⊆ Set.Ioo (-tau0) tau →\n                                                        ∫ (t : ℝ) in -tau0..tau,\n                                                            -SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA\n                                                                  psi t *\n                                                              F t ^ 2 ≤\n                                                          (qm * ∫ (t : ℝ) in -tau0..tau, iteratedDeriv m F t ^ 2) +\n                                                            q0 * ∫ (t : ℝ) in -tau0..tau, F t ^ 2) →\n                                                (∀ t ∈ Set.Icc (-tau0) 0,\n                                                    rhoMin ≤\n                                                      -SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA psi\n                                                          t) →\n                                                  InfSet.sInf\n                                                          (SingularityLab.FK20Beta.normHat1 m Qm Q0 '' Set.Ioc 0 tau) +\n                                                        InfSet.sInf\n                                                          (SingularityLab.FK20Beta.normHat2 m Qm Q0 rhoMin ''\n                                                            Set.Ioc 0 tau0) ≤\n                                                      -SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actualRadialMean\n                                                          (G 0) e →\n                                                    False",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "fa801a3e601c919cef96c8b6d77c13242c611c9ba34abcdfbe4f986747df3055"
+        },
+        {
+          "module": "SingularityLab.Geometry.NormalFK44ActualPastConsumer",
+          "path": "SingularityLab/Geometry/NormalFK44ActualPastConsumer.lean",
+          "line": 232,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.not_FK44ActualPastTrigger",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.not_FK44ActualPastTrigger : ∀\n  (G : ℝ → SingularityLab.Geometry.RadialWarp.G2Strict.Carrier) (D : Set ℝ),\n  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.IsMaximalSpacetimeGeodesic G D →\n    Set.EqOn SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.halfNormal G\n        SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain →\n      G 0 ∈\n          (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice\n              SingularityLab.Geometry.RadialWarp.G2Strict.radius).carrier →\n        SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.gA G (SingularityLab.Geometry.vel G)\n              (SingularityLab.Geometry.vel G) 0 =\n            -1 →\n          ∀ (e : Fin 3 → SingularityLab.Geometry.Minkowski.E4),\n            (∀ (i : Fin 3), SingularityLab.Geometry.RadialWarp.edot (↑(G 0)) (e i) = 0) →\n              (∀ (i j : Fin 3),\n                  (((SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.met (G 0)).g\n                          (↑(chartAt SingularityLab.Geometry.Minkowski.E4 (G 0)) (G 0)))\n                        (e i))\n                      (e j) =\n                    if i = j then 1 else 0) →\n                ¬SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.FK44ActualPastTrigger G D e",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "fa801a3e601c919cef96c8b6d77c13242c611c9ba34abcdfbe4f986747df3055"
+        },
+        {
+          "module": "SingularityLab.Geometry.NormalFK44ActualPastConsumer",
+          "path": "SingularityLab/Geometry/NormalFK44ActualPastConsumer.lean",
+          "line": 250,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.normalDomain_has_legal_past_segment",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.normalDomain_has_legal_past_segment : ∀ (D : Set ℝ),\n  SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain ⊆ D →\n    ∃ tau tau0, 0 < tau ∧ 0 < tau0 ∧ Set.Icc (-tau0) tau ⊆ D",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "fa801a3e601c919cef96c8b6d77c13242c611c9ba34abcdfbe4f986747df3055"
+        },
+        {
+          "module": "SingularityLab.Geometry.NormalFK44ActualPastConsumer",
+          "path": "SingularityLab/Geometry/NormalFK44ActualPastConsumer.lean",
+          "line": 264,
+          "name": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.same_actual_maximal_normal_all_comparisons",
+          "actual_type": "SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.same_actual_maximal_normal_all_comparisons : ∃ G D,\n  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.toC2.IsMaximalSpacetimeGeodesic G D ∧\n    SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain ⊆ D ∧\n      Set.EqOn SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.halfNormal G\n          SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.positiveNormalDomain ∧\n        SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.ActualFutureUnitNormal G D ∧\n          SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.AmbientPWSRayMaximizing G ∧\n            (¬∃ p, Filter.Tendsto (fun t => G ↑t) Filter.atTop (nhds p)) ∧\n              (∀ s ≥ 0,\n                  SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.properTime G 0 s = s ∧\n                    SupSet.sSup\n                          {l |\n                            ∃\n                              x ∈\n                                (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice\n                                    SingularityLab.Geometry.RadialWarp.G2Strict.radius).carrier,\n                              SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.RawACCausLen\n                                SingularityLab.Geometry.RadialWarp.G2Strict.radius x (G s) l} =\n                        s ∧\n                      SupSet.sSup\n                          {l |\n                            ∃\n                              x ∈\n                                (SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateEmbeddedUnitSlice\n                                    SingularityLab.Geometry.RadialWarp.G2Strict.radius).carrier,\n                              SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.RawLocLipCausLen\n                                SingularityLab.Geometry.RadialWarp.G2Strict.radius x (G s) l} =\n                        s) ∧\n                ∃ e,\n                  (∀ (i : Fin 3), SingularityLab.Geometry.RadialWarp.edot (↑(G 0)) (e i) = 0) ∧\n                    (∀ (i j : Fin 3),\n                        (((SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.met (G 0)).g\n                                (↑(chartAt SingularityLab.Geometry.Minkowski.E4 (G 0)) (G 0)))\n                              (e i))\n                            (e j) =\n                          if i = j then 1 else 0) ∧\n                      SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.actualRadialMean (G 0) e = 0 ∧\n                        SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G 0 = -12 ∧\n                          (∀ s ≥ 0, SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G s < 0) ∧\n                            ¬SingularityLab.LiteratureNormalScalar.GSProp2ImproperAbove\n                                  (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G) 0 ∧\n                              ¬SingularityLab.LiteratureNormalScalar.FG51LineCriterion\n                                    (SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G) 0 ∧\n                                ¬SingularityLab.LiteratureNormalScalar.FK31LineCriterion\n                                      (fun s => -SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G s) 0 ∧\n                                  (¬∃ rho0 ≤ 0,\n                                        ∃ tau0,\n                                          0 < tau0 ∧\n                                            ∀ t ∈ Set.Icc 0 tau0,\n                                              -SingularityLab.Geometry.RadialWarp.G2Strict.spacetime.ricA G t ≤ rho0) ∧\n                                    ¬SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureNormal.FK44ActualPastTrigger\n                                        G D e",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "kind": "theorem",
+          "inventory_path": "logs/tidal_normal_literature_stage50_actual_inventory_20261126.json",
+          "inventory_sha256": "cf1422606ccb527e1b9565e2873fbb87321a9b7910a1e79779847654b3ce0b47",
+          "actual_source_readback_sha256": "fa801a3e601c919cef96c8b6d77c13242c611c9ba34abcdfbe4f986747df3055"
+        }
+      ]
+    }
+  },
+  "selector_gaps": [],
+  "accepted_source_bytes_readback": [
+    {
+      "evidence": "E46",
+      "path": "SingularityLab/Geometry/RadialWarpBordeFailures.lean",
+      "accepted_sha256": "af094869d530eb3a11acefce1d027dd4ca66137ff30eabfde9a0559f5398059b",
+      "current_sha256": "af094869d530eb3a11acefce1d027dd4ca66137ff30eabfde9a0559f5398059b",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E46",
+      "path": "audit/Borde1987Check.lean",
+      "accepted_sha256": "55baee61806f4d9fdfd9d83fb4b43ffb76c7ae67b396a5d4c5aec8adac6b0a6d",
+      "current_sha256": "55baee61806f4d9fdfd9d83fb4b43ffb76c7ae67b396a5d4c5aec8adac6b0a6d",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "SingularityLab/Geometry/ACChartBridge.lean",
+      "accepted_sha256": "b9d05dd4aed2d6f630ee860065e600cf553d85a65b0de8b8504cdb5afcabd08f",
+      "current_sha256": "b9d05dd4aed2d6f630ee860065e600cf553d85a65b0de8b8504cdb5afcabd08f",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "SingularityLab/Geometry/ACClosedIntervalExtension.lean",
+      "accepted_sha256": "702100814a41b85de6c2be836219f0c99f4b9fd71da8f8165b3ba9574460581c",
+      "current_sha256": "702100814a41b85de6c2be836219f0c99f4b9fd71da8f8165b3ba9574460581c",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "SingularityLab/Geometry/RadialWarpACClosedInterval.lean",
+      "accepted_sha256": "c84c928ff4b245ffdfaf2e7f01059dbdf739a09812c828c4a1c8bab7bdeb61b2",
+      "current_sha256": "c84c928ff4b245ffdfaf2e7f01059dbdf739a09812c828c4a1c8bab7bdeb61b2",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "SingularityLab/Geometry/RadialWarpACGateLength.lean",
+      "accepted_sha256": "fea8540bcc8249a0ce5241e2078c5b0104da8bcc9c151b7a2dcb5629ed8b37f1",
+      "current_sha256": "fea8540bcc8249a0ce5241e2078c5b0104da8bcc9c151b7a2dcb5629ed8b37f1",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "SingularityLab/Geometry/RadialWarpACNormalSray.lean",
+      "accepted_sha256": "4363ce93322d95a8cc99010d5917e32f9a1c72680e3ac46ef6e2f6a9a05d52e6",
+      "current_sha256": "4363ce93322d95a8cc99010d5917e32f9a1c72680e3ac46ef6e2f6a9a05d52e6",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "SingularityLab/Geometry/RadialWarpFutureNormal.lean",
+      "accepted_sha256": "4b28f5b6976f15dda4ef35d237df0a8c7e7de65f0f639cd77bbd87a221711554",
+      "current_sha256": "4b28f5b6976f15dda4ef35d237df0a8c7e7de65f0f639cd77bbd87a221711554",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "SingularityLab/Geometry/RadialWarpNormalNoFutureEnd.lean",
+      "accepted_sha256": "0a74be5ab16856c7cbb3c9c88442cbcc7ba455930e6e742d576a7dc03c9c4aa4",
+      "current_sha256": "0a74be5ab16856c7cbb3c9c88442cbcc7ba455930e6e742d576a7dc03c9c4aa4",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "SingularityLab/Geometry/RadialWarpNormalSRay.lean",
+      "accepted_sha256": "9afe9649c9f721c61e303a2a5c718d1121ffc5af160a0bc069f8f11ffa0587ee",
+      "current_sha256": "9afe9649c9f721c61e303a2a5c718d1121ffc5af160a0bc069f8f11ffa0587ee",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "SingularityLab/Geometry/RadialWarpNormalShape.lean",
+      "accepted_sha256": "270b2f4ca6692ee23813c42af1ffc1b765d0fcab7bfcda4f5e749e5e71a4e418",
+      "current_sha256": "270b2f4ca6692ee23813c42af1ffc1b765d0fcab7bfcda4f5e749e5e71a4e418",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "SingularityLab/Geometry/RadialWarpPWLengthDictionary.lean",
+      "accepted_sha256": "e9936205a1ddfd182ed2d18a9dba3a906ff084f9887cd362c622c022b997fd02",
+      "current_sha256": "e9936205a1ddfd182ed2d18a9dba3a906ff084f9887cd362c622c022b997fd02",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "audit/NormalRayCheck.lean",
+      "accepted_sha256": "f0f2e2a10cbfdb342d7ede51ad25a28bafeaef5e8736698ff331d8cd04b1807e",
+      "current_sha256": "f0f2e2a10cbfdb342d7ede51ad25a28bafeaef5e8736698ff331d8cd04b1807e",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E48",
+      "path": "audit/NormalRayDependencies.lean",
+      "accepted_sha256": "201d2d9961f341661d3a85c25431e5c752815cc1ba479c4ffb55bd2b885b9f02",
+      "current_sha256": "201d2d9961f341661d3a85c25431e5c752815cc1ba479c4ffb55bd2b885b9f02",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Analysis/KRHatFTC.lean",
+      "accepted_sha256": "92341e6b9fa94c6dd49871b11ef7e089b8154fe90ba751bc158db7a5ebf51025",
+      "current_sha256": "92341e6b9fa94c6dd49871b11ef7e089b8154fe90ba751bc158db7a5ebf51025",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Analysis/KRHatSelection.lean",
+      "accepted_sha256": "9a2cad89d61b81f7ae041120a879588679bd7dd65a48614392dd94029d65b65d",
+      "current_sha256": "9a2cad89d61b81f7ae041120a879588679bd7dd65a48614392dd94029d65b65d",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Geometry/RadialWarpGateCauchyAchronal.lean",
+      "accepted_sha256": "7d93c17de0058dfdd8ddfee053f3d2c847f3bff62c8d63b17876edb5e8865ed7",
+      "current_sha256": "7d93c17de0058dfdd8ddfee053f3d2c847f3bff62c8d63b17876edb5e8865ed7",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Geometry/RadialWarpGateCauchyCompact.lean",
+      "accepted_sha256": "dad75fa6f231b2e3fc933747430cc2795271092107cd806a7a713950d9be1b00",
+      "current_sha256": "dad75fa6f231b2e3fc933747430cc2795271092107cd806a7a713950d9be1b00",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Geometry/RadialWarpGateCauchyContinuity.lean",
+      "accepted_sha256": "bc869e822606a318cedb6a0100f783f0d54991c17ba7a2d2ec15a2a152b4fa50",
+      "current_sha256": "bc869e822606a318cedb6a0100f783f0d54991c17ba7a2d2ec15a2a152b4fa50",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Geometry/RadialWarpGateCauchyOpenProjection.lean",
+      "accepted_sha256": "7bb7c38279be27d36b080e80726e3a9d3848fab76a0ec240b5f39c3896970e38",
+      "current_sha256": "7bb7c38279be27d36b080e80726e3a9d3848fab76a0ec240b5f39c3896970e38",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Geometry/RadialWarpGateCauchyPolar.lean",
+      "accepted_sha256": "16971043fc99155446f3f090bfdc0bea572a65665741aa428da3bd482c809462",
+      "current_sha256": "16971043fc99155446f3f090bfdc0bea572a65665741aa428da3bd482c809462",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Geometry/RadialWarpGateCauchyProjection.lean",
+      "accepted_sha256": "8a3f28aaecde18073101c8f2abc73fb6027d5269d5f8dcd6f2ef501af07781d4",
+      "current_sha256": "8a3f28aaecde18073101c8f2abc73fb6027d5269d5f8dcd6f2ef501af07781d4",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Geometry/RadialWarpGateRadialOrbit.lean",
+      "accepted_sha256": "13ecd69481a36b44b4fd3e786580672545cb22b4b815e1e02812f6a40320635c",
+      "current_sha256": "13ecd69481a36b44b4fd3e786580672545cb22b4b815e1e02812f6a40320635c",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Geometry/RadialWarpKRFailure.lean",
+      "accepted_sha256": "1d92ed8eab361a5f29d273dc1a63b15b858ee027f9dc0975955d1ed5fcd35f08",
+      "current_sha256": "1d92ed8eab361a5f29d273dc1a63b15b858ee027f9dc0975955d1ed5fcd35f08",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Geometry/RadialWarpKRPhysicalIndex.lean",
+      "accepted_sha256": "8e32e0524ee778cdcf680b89c15d2c94c36728900ea1f804101a955d3418058f",
+      "current_sha256": "8e32e0524ee778cdcf680b89c15d2c94c36728900ea1f804101a955d3418058f",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "SingularityLab/Geometry/StandardCauchyCurves.lean",
+      "accepted_sha256": "94f84dd4c7a59a86c4f7c9ae88d19a5e0e89880a471c80a5a00841e7bcb2bcb7",
+      "current_sha256": "94f84dd4c7a59a86c4f7c9ae88d19a5e0e89880a471c80a5a00841e7bcb2bcb7",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "audit/KRCauchyCheck.lean",
+      "accepted_sha256": "382a5f5ba60848d8704b8c8e54f245bbb008b16e71d1bed631227b36a219932c",
+      "current_sha256": "382a5f5ba60848d8704b8c8e54f245bbb008b16e71d1bed631227b36a219932c",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E49",
+      "path": "audit/KRCauchyDependencies.lean",
+      "accepted_sha256": "88829b09b8e7d5fd51b00234491fb3932344e81abb8f10fde37a805b72208a0e",
+      "current_sha256": "88829b09b8e7d5fd51b00234491fb3932344e81abb8f10fde37a805b72208a0e",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "SingularityLab/Geometry/FK20BetaEndpointsNorms.lean",
+      "accepted_sha256": "6527b7614ed65e8a6699bde5f2124d1639d93acbd9043f3f74d5b111d25fceb4",
+      "current_sha256": "6527b7614ed65e8a6699bde5f2124d1639d93acbd9043f3f74d5b111d25fceb4",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "SingularityLab/Geometry/FK20BetaQEIComposite.lean",
+      "accepted_sha256": "ebbc7804e1f0483c9bcf5668b276c6d7cb73bea6a09f92ac1b5580c25a4dd822",
+      "current_sha256": "ebbc7804e1f0483c9bcf5668b276c6d7cb73bea6a09f92ac1b5580c25a4dd822",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "SingularityLab/Geometry/FK20ScalarCertificate.lean",
+      "accepted_sha256": "9e23368a8d0a036b9434db1e9626e107df91418ce7543289c8a8720644439f12",
+      "current_sha256": "9e23368a8d0a036b9434db1e9626e107df91418ce7543289c8a8720644439f12",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "SingularityLab/Geometry/FK20SmoothDensityBounds.lean",
+      "accepted_sha256": "1ed2b93c2394298ea7717a9610954c11658796ec898cd9c587344f1bdd40d743",
+      "current_sha256": "1ed2b93c2394298ea7717a9610954c11658796ec898cd9c587344f1bdd40d743",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "SingularityLab/Geometry/FK20SmoothDensityConstruction.lean",
+      "accepted_sha256": "f9ff04ddb5c75b40c0d2b52821fac28ba4e473b2daf0c050a53814fb1d64e08e",
+      "current_sha256": "f9ff04ddb5c75b40c0d2b52821fac28ba4e473b2daf0c050a53814fb1d64e08e",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "SingularityLab/Geometry/FK20SmoothDensityConvergence.lean",
+      "accepted_sha256": "26b07a3b62cb4c63358fe4e4cdaea9de04906e0b6d7c29e0e3184b9155b48c78",
+      "current_sha256": "26b07a3b62cb4c63358fe4e4cdaea9de04906e0b6d7c29e0e3184b9155b48c78",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "SingularityLab/Geometry/FK20SmoothQEIBridge.lean",
+      "accepted_sha256": "5177f936f3047dcff15dfb528a7806c2c0faf861f1aae1d74339faf6ff03b4f9",
+      "current_sha256": "5177f936f3047dcff15dfb528a7806c2c0faf861f1aae1d74339faf6ff03b4f9",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "SingularityLab/Geometry/FK44SharpApprox.lean",
+      "accepted_sha256": "4c4363ed9f898bb41896165c3add9230e49c699d271e2a99dc9f8ee973c9dad6",
+      "current_sha256": "4c4363ed9f898bb41896165c3add9230e49c699d271e2a99dc9f8ee973c9dad6",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "SingularityLab/Geometry/G2NormalLiteratureConsumer.lean",
+      "accepted_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937",
+      "current_sha256": "2a7957ce4b7b3b2c7b9cc2b6af105fc706f56688407a310bc111927571bea937",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "SingularityLab/Geometry/NormalExtendedScalar.lean",
+      "accepted_sha256": "6a3fd9b5ca61fea751ea80523b761b51f70f14058d54006b6217ff81915932bf",
+      "current_sha256": "6a3fd9b5ca61fea751ea80523b761b51f70f14058d54006b6217ff81915932bf",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "SingularityLab/Geometry/NormalFK44ActualPastConsumer.lean",
+      "accepted_sha256": "fa801a3e601c919cef96c8b6d77c13242c611c9ba34abcdfbe4f986747df3055",
+      "current_sha256": "fa801a3e601c919cef96c8b6d77c13242c611c9ba34abcdfbe4f986747df3055",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "audit/NormalLiteratureCheck.lean",
+      "accepted_sha256": "7bc66a8d4a19dfb0581895eebf4c5a2ca9ce9d8f4bc860e331cc53c66a8bd94f",
+      "current_sha256": "7bc66a8d4a19dfb0581895eebf4c5a2ca9ce9d8f4bc860e331cc53c66a8bd94f",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E50",
+      "path": "audit/NormalLiteratureDependencies.lean",
+      "accepted_sha256": "1045e2f1dc233a52e009374860b1a67f7f7b02ba24239e5b38be11d9757ff939",
+      "current_sha256": "1045e2f1dc233a52e009374860b1a67f7f7b02ba24239e5b38be11d9757ff939",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E0",
+      "path": "SingularityLab/Geometry/RadialWarpLiteratureFailures.lean",
+      "accepted_sha256": "536652e61bc971a0e5c869d7ccd4943302c9a5f55e43d36f95ff9f95ba256eaa",
+      "current_sha256": "536652e61bc971a0e5c869d7ccd4943302c9a5f55e43d36f95ff9f95ba256eaa",
+      "current_matches_accepted": true
+    },
+    {
+      "evidence": "E0",
+      "path": "SingularityLab/Geometry/RadialWarpG2StrictInstance.lean",
+      "accepted_sha256": "f98a7ea65987fd717c84234ac5927b4cfc3045aa610b0ea7b7d93e3ddcc94881",
+      "current_sha256": "f98a7ea65987fd717c84234ac5927b4cfc3045aa610b0ea7b7d93e3ddcc94881",
+      "current_matches_accepted": true
+    }
+  ],
+  "source_mismatches": [],
+  "other_existing_artifacts_readback": [
+    {
+      "path": "logs/tidal_final_r1_receipt_20261125.json",
+      "sha256": "2b36343023cdb3267ad36b23dc40a84a0ce34ab579ca2dcdd22fcd48821368ef"
+    },
+    {
+      "path": "logs/abv_final_receipt_20261124.json",
+      "sha256": "b154db0ad503340e541f6ecc66f0a9b529962b0cb2ae60ec83085c7a8a5e8cda"
+    },
+    {
+      "path": "notes/SG_TIDAL_BORDE_STAGE46_20261126.md",
+      "sha256": "cffc79f80ff0b34e9084bb2d78c0a6616ee5040a9108f17c7e64be0ef5dbb087"
+    },
+    {
+      "path": "notes/SG_TIDAL_NORMAL_STAGE48_20261126.md",
+      "sha256": "7da15dd2fb2c29b707710f082bac4a6df658bc3f6781dff131639851f14e42e9"
+    },
+    {
+      "path": "notes/SG_TIDAL_KR_CAUCHY_STAGE49_20261126.md",
+      "sha256": "3f2862fcd628d51f0ef3d0897825f52a1ff48bc42913b9d1216f715d2caf2589"
+    },
+    {
+      "path": "audit/Borde1987Check.lean",
+      "sha256": "55baee61806f4d9fdfd9d83fb4b43ffb76c7ae67b396a5d4c5aec8adac6b0a6d"
+    },
+    {
+      "path": "audit/NormalRayCheck.lean",
+      "sha256": "f0f2e2a10cbfdb342d7ede51ad25a28bafeaef5e8736698ff331d8cd04b1807e"
+    },
+    {
+      "path": "audit/KRCauchyCheck.lean",
+      "sha256": "382a5f5ba60848d8704b8c8e54f245bbb008b16e71d1bed631227b36a219932c"
+    },
+    {
+      "path": "audit/NormalLiteratureCheck.lean",
+      "sha256": "7bc66a8d4a19dfb0581895eebf4c5a2ca9ce9d8f4bc860e331cc53c66a8bd94f"
+    },
+    {
+      "path": "audit/NormalLiteratureDependencies.lean",
+      "sha256": "1045e2f1dc233a52e009374860b1a67f7f7b02ba24239e5b38be11d9757ff939"
+    },
+    {
+      "path": "logs/tidal_literature_source_provenance_20261124.json",
+      "sha256": "136eef82265f37841a8cfdb13083e4466f4682941b067f6cb1913e27da0b3187"
+    },
+    {
+      "path": "notes/SG_TIDAL_LITERATURE_UPDATE_STAGE44_20261125.md",
+      "sha256": "04f05f15f4731dcd6cc093d391f96f5b40240701c129b3cd871e73f6fe92827e"
+    },
+    {
+      "path": "notes/SG_TIDAL_D2_INDEPENDENT_FROZEN_COMPARISON_20261125.md",
+      "sha256": "b795309124b1fea4c086c25d8c875abcfbafa11d90af6edd44ff6afbccc327d7"
+    },
+    {
+      "path": "notes/SG_TIDAL_D2_INDEPENDENT_BORDE_PRIMARY_20261125.md",
+      "sha256": "33b8bd92668adb45d6da298a6620158281bcacb2201d21a1d8f2df1f9bfa0702"
+    }
+  ],
+  "local_primary_pdf_bytes": [
+    {
+      "path": "sources/Borde1987_Geodesic_focusing_energy_conditions_and_singularities.pdf",
+      "sha256": "eaad26506a4f856b162eeb04806f3556f66e22d669051d5984ad393d42d35e27",
+      "bytes": 771467
+    },
+    {
+      "path": "sources/KannarRacz1992_tidal_20261124.pdf",
+      "sha256": "c109e613fbbd9977992746373ea785f99fda9cde13c10573352414bddd7ac1c2",
+      "bytes": 874143
+    },
+    {
+      "path": "sources/GallowaySenovilla2010_tidal_20261124.pdf",
+      "sha256": "8f75b28421f27fe7eae44c51c93bf6e09c427d677271db9a91ffacda003dc3b7",
+      "bytes": 179338
+    },
+    {
+      "path": "sources/FewsterGalloway2011_tidal_20261124.pdf",
+      "sha256": "4fa86a3b3c22a8298896a547b0834d8cbbbd407ddbe83650ed4e9fe3672e5e01",
+      "bytes": 267267
+    },
+    {
+      "path": "sources/FewsterKontou2020_tidal_20261124.pdf",
+      "sha256": "45e69a8f06f7272681e762379118fe8a698b0e7d9b8b542fd1cf3c6adde2c40d",
+      "bytes": 4767141
+    },
+    {
+      "path": "sources/FewsterKontou2022_arxiv2021_tidal_20261124.pdf",
+      "sha256": "8395cdccd166e03d067bf56c451481fbf2301e323432787366f9c70722e619ef",
+      "bytes": 511399
+    }
+  ],
+  "primary_source_limit": "Tipler and CE no local original PDF bytes: reuse existing primary provenance, do not invent SHA or new pixel review.",
+  "open_cell": "FG51-R.C0HE literal HE arbitrary continuous causal curve S-ray fixed-endpoint envelope; PW/AC/locLip is not renamed C0.",
+  "lean_lake_scanner_validator_commands_run_by_worker": [],
+  "forbidden_production_root_audit_script_edits_by_worker": [],
+  "frozen_original_table_rows": [
+    "| B-F1 p345–346 / PDF4–5 | 一条 t≥t₀ 完备仿射 causal；∀ε∃b∀远阈值∃长≥b闭区间，区间内所有 ∫t₀^u r≥−ε；θ(t₀)≤0 | 单 congruence 恒零或未来有限 focal；不是共轭对/全局奇性 | 逐起点、α≠0 的 actual negativeNullLine density<0，前缀积分单调且一段严格负→条件失败 | pointwise_Ricci_neg 已形式化；新原谓词/逐起点取向包装 OPEN |",
+    "| B-F2 p347 / PDF6 | 完整 affine causal ℝ；∀ε∃b∀t₁<t₂∃左右闭区间长≥b，∀u,v 截断积分≥−ε；同线 generic | 实际共轭点对 | L¹ 总负→独立端点统一严格负→原条件失败；同线已有 negativeM/conj/generic | root 实现新 generic lemma / actual consumer；OPEN 至回执 |",
+    "| B-F3a p351–352 / PDF10–11 | γ:[0,∞)，∃t₀≥t₁>0；∀t∈[0,t₁]∫t^t₀r≥0；尾部重复前缀下界 n/t₁−ε | 该半线共轭对 | 每个 actual 起点/取向 r<0，在 t=0 破坏初段必要条件 | 新 predicate/consumer OPEN；不用整线总负代推 |",
+    "| B-F3b 同页 | ∃t₀>t₁>0；初段积分≥n/t₁；∀q>t₁ 尾部重复下界−ε | 该半线共轭对 | 逐点 r<0、n/t₁>0，t=0 反例 | 新 predicate/consumer OPEN |",
+    "| B-Sing p353 / PDF12 | 全局 NCC；一点过去 cone 再会聚 | 单连通、stable causal、无紧 achronal edgeless 3-slice；过去 NL 不完备 | same S 的 actual notNCC 就足以破坏前提合取；其它前提不猜 | existing not_nullRicciConvergence；新增绑定原表/consumer 待 root |",
+    "| T4 Tipler1978 pp2526–2527 | ALL null NCC；ALL complete affine TL 全线 Ric 积分≥0，等号仅 density≡0；不能加原文没有的全称 L¹ | chronology、generic、HP 三入口之一；因果不完备，方向/类别未指定 | same actual null point/velocity Ric<0→NCC失败；不借 ¬Old 或只借负总积分 | existing not_nullRicciConvergence；一手旧 provenance 的原陈述/页码复用 |",
+    "| CE25 CE1980 Eq15 pp312–313 | ALL inextendible affine causal γ:(a,b)，两截点**独立**趋向真实两端，EReal liminf ∫Ric>0；含+∞ | chronology、HP之一；无独立 generic 假设；因果不完备 | actual complete/maximal negativeNullLine 是该全称式的一个合法反例；独立-end L¹ limit=负总 | existing CE complete-maximal necessary subclass failure；不冒完整 proper-D CE 形式化 |",
+    "| KR33 pp2843–2844 / PDF3–4 | 任一 affine causal finite [a,b]；parallel unit spacelike E⊥T；t₁,t₂内点，0<δ≤(t₂−t₁)/2；[t₁−δ,t₂+δ]⊆[a,b]；k_E 在 [t₁−δ,t₁+δ]、[t₂−δ,t₂+δ] **各自**不变号；∫t₁^t₂ k_E≥2/δ，含等号 | 局部共轭点对；无 completeness/global 入口 | 在 same G2 canonical complete NL 上，证明任意该固定 E 的合法 shifted 3-piece hat Q>0；KR 触发→原选端 hat Q≤0，故触发不存在 | ordinary proof plan见下；piecewise FTC/原选端/δ等号/actual Gate及任意E字典全部 OPEN；C∞ Q≥0 不够 |",
+    "| GS-P2 p5 / PDF5 | spacelike ζ 任意余维 m，future-complete normal γ，r_P=R(N,·,N,·):parallel tangent projection；∫₀∞r_P>θ(n)，θ不必负 | 单 normal focal，不给定位 | I=S³ 属 m=1，可比较 r_P=Ric 的 TL normal；拟证 II=θ=0，构造 same Gate future-complete normal，r<0排除积分触发 | II/normal 实际桥 OPEN；不能用旧 complete fastTL 冒充 normal |",
+    "| GS-T2 p7 / PDF7 | ALL future-inextendible normal **null** γ:[0,a)，积分至实际端点 a；∫₀^a r_P>θ(n) | closed ζ、非紧 Cauchy / Penrose分支；未来 NL 不完备；同时保留 Prop3 compact-E-or-incomplete 的局部全局分层 | 同一 I 是 hypersurface、无 null normals，因此不是同一载体问题；对同一 S 的全局适用需实际排除非紧 Cauchy 或给指定ζ，不靠缺证书 | 拟用 compact spacelike I→任何 Cauchy紧的投影证明；新形式桥 OPEN。Prop3 不带非紧 Cauchy的共同紧性结论另列，不偷排除 |",
+    "| GS-T3 p8 / PDF8 | chronology/generic/SEC；closed f-trapped arbitrary-codim ζ；ALL null normals Eq3.1 projected tidal≥0。m=1无nullnormal额外条件/均曲率条件 | 因果不完备 | same actual unit-TL Ric<0 明确破坏全局 SEC 必要条件 | existing not_timelikeRicciConvergenceNecessary；不把 Prop2 积分替换进原 Thm3 |",
+    "| FG51 p11 / PDF11 | ALL future-complete **unit-TL normals** γ:[0,∞) from S；逐线∃c≥0，liminfT∫₀ᵀe^(−2ct/3)r>θ+c/2 | smooth compact spacelike Cauchy S、GH；未来 TL 不完备 | 拟用 same I 的 θ=0 与 actual future-complete radial normal、r<0，逐所有 c 排除 strict >；量词先固定，不能只检验c=0 | actual halfline normal/II bridges OPEN；普通数学符号计算已明确 |",
+    "| FG51-R p13 / PDF13 remarks2/3 | 放宽为 compact acausal S 的 D(S)，且只检查 S-rays 已足 | 相应未来 TL / D(S)结论 | normal 反例不自动是 S-ray；需证其 ray 性或独立检查 ray/域传递。原 I未先验global acausal | 该更强比较 OPEN；不能借 normal branch失败排除原备注所有版本 |",
+    "| FG52 p13 / PDF13 | compact acausal codim2 Σ；两指定 future null fields ℓ± 固定初始尺度；ALL future-complete affine null normals，逐线∃c≥0，liminf weighted r>θ±+c/2，d=2 | 非紧 Cauchy；未来 NL 不完备 | I³不是Σ²；same S 全局非紧Cauchy待证明排除；共同部分是 actual normal expansion/weighted scalar focal test，不能拿负整线Ric代半线θ判据 | global projection桥 OPEN；若另选Σ必须先冻结新比较子问题，不能称原I替代成功 |",
+    "| FK31 p12 / PDF14 | unit future-TL normal γ:[0,∞)；ρ_FK=−r_SG，∃c≥0，c/2+liminfτ∫₀^τ(1−t/τ)² e^(−2ct/3)ρ_FK<−K | 局部 focal；若ALL normals、compact Cauchy则未来 TL 不完备 | same I拟证K=0，actual future-complete normal有ρ_FK>0，逐τ积分≥0，故所有c触发失败 | normal/II桥 OPEN；不错误交换 liminf(−F) 与 −liminf F |",
+    "| FK32 p12 / PDF14 | future-converging achronal codim2 P，Hhat·γ′(0)=1；null ramp²/damping d=2；阈值 −2H | 局部 focal；compact P+非紧 Cauchy+ALL normals→未来 NL 不完备 | I³无这种Hhat/两nullnormal输入；共同有限index/actualII/affine归一化要明确；same S全局非紧Cauchy用投影路线 | object差异明确；未排除另一P局部criterion。global必要输入排除 OPEN |",
+    "| FK42 p15 / PDF17 | ALL unitTL normal segments长度τ；ALL real smooth compact tests QEI38，统一m≥1,Qm>0,Q0≥0；初段ρ≤ρ0≤0、τ0∈(0,τ)；−K≥min{3/τ0,ν*}，含≥ | GH、compact Cauchy；从S任意future TL长度≤τ，未来TL不完备 | same future-complete normalρ>0在t=0反证初段必要条件；不能据此说QEI本身失败 | normal段任意τ存在/II字典 OPEN；actual TL Ric<0已有 |",
+    "| FK44 p18 / PDF20 | ALL normal lengthτ 有真实过去延拓[−τ0,τ]；统一QEI38、有限统一ρmin下界；−K≥L1(τ)+L2(τ0)，含等号/真实原阈值 | GH、compact Cauchy；未来TL长度≤τ | same I K=0、ρ>0使所有非零scalar boundary tests J=∫(3f′²+ρf²)>0；原lemma4.3构造QEI+阈值⇒某J≤0，故联合触发不能成立 | 需 root 实接 original lemma/阈值，不只口称threshold正；QEI可由大常数成立，不能单独记FAIL。OPEN |",
+    "| FK46 p20 / PDF22 | null QEI73为(−1/2)-density及Hhat-normalized lengthℓ；ALL normals、统一常数、初段ρ≤ρ0≤0、−2H≥min{2/ℓ0,ν*} | GH+非紧Cauchy、compact achronal future-converging codim2 P；某实际future null Hhat-length<ℓ / NL不完备 | I³不是P²；全局非紧Cauchy必要输入路线如上；finite scalartrace与vector-M共同内容另比较 | 不从普通 affine 重标偷换Hhat-length；global桥 OPEN |",
+    "| FK48 p22 / PDF24 | ALL同类null段有过去Hhat-lengthℓ0延拓；统一density QEI73及有限ρmin；−2H≥L1(ℓ)+L2(ℓ0) | 同上非紧Cauchy等；某future inextendible NL长度<ℓ | 与FK46分开记录真实过去/密度/阈值；同 S 全局必要输入待投影排除 | OPEN，不把无Hhat/物理数据说false |",
+    "| FK21v1 Thm5.1 p13 / PDF13；Defs3.1/3.2 p9 / PDF9 | actual φmax-SEE triple(M,g,ω)，Hadamard/Wick²界；ALL unitTL normal [0,τ]均T_t=T0(1−t/τ)-regular（含真实past extension与全部Hadamard态局部QEI）；初段ρ≤ρ0≤0，0<τ0<τT0/(T0+2τ)；−K≥min{3/τ0,ν*} | smooth spacelike Cauchy S，不要求紧；future TL曲线长度≤τ及futureTL不完备 | bare SG metric不是带ω的SEE对象，不能由无ω证书否定∃ω。共同几何初段必要条件可由same实际normalρ>0检验；如果normal桥闭合则该固定I的触发失败，与量子态是否存在无关 | 额外物理输入是另一问题；共同几何比较仍有具体任务，不能blanket UNKNOWN。normal桥 OPEN |",
+    "| QEI-TL FK20 Eq38 p14 / PDF16 | ∀f∈C∞c(0,τ), ∫ρf²≤Qm||f^(m)||²+Q0||f||²；uniform across全部指定 normals | 仅能量估计本身不自动奇性，必须真实initialthreshold | Ric_SG<0给ρ>0，**不**自动否定这样的上界；局部有界ρ甚至可选大Q0。检查常数/全normal/阈值合取 | 不作allQEI排除；若宣称定理trigger失败，指出具体初段/收缩而不是QEI无证 |",
+    "| QEI-NL FK20 Eq73 pp19–20 / PDF21–22 | 几何密度形式、Hhat归一化和所有指定有限null段的统一常数 | 同above；由特定codim2初始几何和阈值给future方向结论 | scalar trace/isotropic test与SG实际有限6维向量index共有变分原理；向量变分不是项目首次发现 | 对共同method登记重叠；不以notNew或G1 fixedQ排除QEI |"
+  ],
+  "readback_structure": {
+    "frozen_original_table_row_count": 23,
+    "matrix_first_table_ids": [
+      "B-F1",
+      "B-F2",
+      "B-F3a",
+      "B-F3b",
+      "B-Sing",
+      "T4",
+      "CE25",
+      "KR33",
+      "GS-P2",
+      "GS-T2",
+      "GS-T3",
+      "FG51",
+      "FG51-R",
+      "FG52",
+      "FK31",
+      "FK32",
+      "FK42",
+      "FK44",
+      "FK46",
+      "FK48",
+      "FK21v1",
+      "QEI-TL",
+      "QEI-NL"
+    ],
+    "note": "The first matrix table retains these 23 IDs; later helper/model tables are not extra frozen rows."
+  }
+}

@@ -1,0 +1,114 @@
+import SingularityLab.Geometry.RadialWarpFutureNormal
+import SingularityLab.Geometry.FK20ScalarCertificate
+
+/-!
+NOT COMPILED. Intended import names refer to the earlier sealed future
+normal draft and the accompanying generic scalar certificate draft.
+Root alone may promote/elaborate. No new spacetime/density witness is used.
+The source density is exactly minus actual Ricci on the SAME unit normal.
+-/
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+noncomputable section
+
+namespace SingularityLab.Geometry.RadialWarp.ControlledTube.Gate
+open Set Filter Topology MeasureTheory
+open Minkowski (E4)
+attribute [local instance] gateCarrier_nonempty
+
+noncomputable def normalFKRho (ε : ℝ) (hε : 0 < ε) (s : ℝ) : ℝ :=
+  -(gateSpacetime ε).ricA (positiveNormalHalf ε hε) s
+
+theorem normalFKRho_zero (ε : ℝ) (hε : 0 < ε) :
+    normalFKRho ε hε 0 = 12 := by
+  unfold normalFKRho
+  rw [positiveNormalHalf_ricci_zero ε hε]
+  norm_num
+
+theorem normalFKRho_pos_on_domain (ε : ℝ) (hε : 0 < ε)
+    {s : ℝ} (hs : s ∈ positiveNormalDomain) :
+    0 < normalFKRho ε hε s :=
+  neg_pos.mpr (positiveNormalHalf_ricci_neg ε hε hs)
+
+theorem normalFKRho_pos_future (ε : ℝ) (hε : 0 < ε)
+    {s : ℝ} (hs : 0 ≤ s) : 0 < normalFKRho ε hε s := by
+  apply normalFKRho_pos_on_domain ε hε
+  change -normalEta < s
+  linarith [normalEta_pos]
+
+/-- Regularity is proved from the actual Ricci formula on the actual legal
+domain. The corner of the stored total representative outside I is unused. -/
+theorem normalFKRho_continuousOn (ε : ℝ) (hε : 0 < ε) :
+    ContinuousOn (normalFKRho ε hε) positiveNormalDomain := by
+  have hdd : ContDiff ℝ (⊤ : ℕ∞) (deriv (deriv collarWarp)) :=
+    (contDiff_infty_iff_deriv.mp
+      (contDiff_infty_iff_deriv.mp collarWarp_contDiff).2).2
+  have hfrac : Continuous (fun s => deriv (deriv collarWarp) s / collarWarp s) :=
+    hdd.continuous.div collarWarp_contDiff.continuous
+      (fun s => (collarWarp_pos s).ne')
+  have hQT : Continuous (fun s => (Q s).trace) := by
+    simpa only [Matrix.trace, Matrix.diag, Fin.sum_univ_two] using
+      (Q_contDiff 0 0).continuous.add (Q_contDiff 1 1).continuous
+  have hLT : Continuous (fun s => (L s).trace) := by
+    simpa only [Matrix.trace, Matrix.diag, Fin.sum_univ_two] using
+      (L_contDiff 0 0).continuous.add (L_contDiff 1 1).continuous
+  let r : ℝ → ℝ := fun s => 3 * (deriv (deriv collarWarp) s / collarWarp s) -
+    ((Q s).trace + (L s).trace) / 2
+  have hrc : Continuous r :=
+    (continuous_const.mul hfrac).sub ((hQT.add hLT).div_const 2)
+  have heq : EqOn (normalFKRho ε hε) r positiveNormalDomain := by
+    intro s hs
+    unfold normalFKRho
+    rw [positiveNormalHalf_ricci ε hε hs]
+    simp only [acceleration, warpSecond, warpValue, positiveNormalRaw_cosmicTime]
+    dsimp only [r]
+    ring
+  intro s hs
+  have hev : normalFKRho ε hε =ᶠ[𝓝 s] r :=
+    Filter.mem_of_superset (isOpen_Ioi.mem_nhds hs) heq
+  exact (ContinuousAt.congr hrc.continuousAt hev.symm).continuousWithinAt
+
+theorem normalFKRho_continuousOn_segment (ε : ℝ) (hε : 0 < ε)
+    {tau : ℝ} (htau : 0 ≤ tau) :
+    ContinuousOn (normalFKRho ε hε) (Icc 0 tau) := by
+  apply (normalFKRho_continuousOn ε hε).mono
+  intro s hs
+  change -normalEta < s
+  linarith [normalEta_pos, hs.1]
+
+/-- ALL finite-energy continuous boundary tests on EVERY future segment
+of the same actual unit normal have positive scalar FK index J. -/
+theorem normalFK_J_pos (ε : ℝ) (hε : 0 < ε)
+    {tau : ℝ} (htau : 0 < tau) (f : ℝ → ℝ)
+    (hf : ContinuousOn f (Icc 0 tau)) (hf0 : f 0 = 1) (hft : f tau = 0)
+    (henergy : IntervalIntegrable (fun t => deriv f t ^ 2) volume 0 tau) :
+    0 < SingularityLab.FK20Scalar.J (normalFKRho ε hε) f tau :=
+  SingularityLab.FK20Scalar.every_boundary_test_J_pos htau
+    (normalFKRho_continuousOn_segment ε hε htau.le)
+    (fun t ht => normalFKRho_pos_future ε hε ht.1) f hf hf0 hft henergy
+
+/-- The exact necessary initial-density predicate shared by FK20 Scenario1
+and FK21 Thm5.1(ii) fails in the SAME spacetime and on the SAME normal.
+This says nothing against the existence of a QEI upper bound or a state. -/
+theorem normalFK_no_nonpositive_initial_upper (ε : ℝ) (hε : 0 < ε) :
+    ¬ ∃ rho0 : ℝ, rho0 ≤ 0 ∧
+      ∃ tau0 : ℝ, 0 < tau0 ∧
+        ∀ t ∈ Icc 0 tau0, normalFKRho ε hε t ≤ rho0 :=
+  SingularityLab.FK20Scalar.no_nonpositive_initial_upper_bound
+    (by rw [normalFKRho_zero ε hε]; norm_num)
+
+theorem g2_normalFK_J_pos {tau : ℝ} (htau : 0 < tau) (f : ℝ → ℝ)
+    (hf : ContinuousOn f (Icc 0 tau)) (hf0 : f 0 = 1) (hft : f tau = 0)
+    (henergy : IntervalIntegrable (fun t => deriv f t ^ 2) volume 0 tau) :
+    0 < SingularityLab.FK20Scalar.J
+      (normalFKRho G2Strict.radius G2Strict.radius_pos) f tau :=
+  normalFK_J_pos G2Strict.radius G2Strict.radius_pos htau f hf hf0 hft henergy
+
+theorem g2_normalFK_no_nonpositive_initial_upper :
+    ¬ ∃ rho0 : ℝ, rho0 ≤ 0 ∧
+      ∃ tau0 : ℝ, 0 < tau0 ∧
+        ∀ t ∈ Icc 0 tau0,
+          normalFKRho G2Strict.radius G2Strict.radius_pos t ≤ rho0 :=
+  normalFK_no_nonpositive_initial_upper G2Strict.radius G2Strict.radius_pos
+
+end SingularityLab.Geometry.RadialWarp.ControlledTube.Gate

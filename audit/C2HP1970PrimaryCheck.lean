@@ -1,0 +1,60 @@
+import SingularityLab
+set_option autoImplicit false
+open SingularityLab.Geometry SingularityLab.Geometry.LorentzSpacetimeC2
+
+-- Genuine primary-p533 curves, real infinity smoothing, actual endpoint and
+-- horismos dictionaries, original curvature conventions and geometric branches.
+#check C2SmoothTLPiece
+#check C2HPTimelikeApproxOn
+#check C2HPCausalCurveOn
+#check C2HPCompactOpenCausalOn.hpCausalCurveOn
+#check C2HPCausalCurveOn.caus
+#check c2_exists_smooth_velocity_same_integral
+#check c2_exists_smooth_phase_same_endpoints
+#check c2_exists_slow_smooth_cutoff
+#check c2_exists_smooth_phase_corner
+#check C2SmoothArcChronIn.trans
+#check IsPWFutureTimelikeC2.smoothChronIn
+#check IsPWFutureCausalC2.hpCausalCurveOn
+#check c2_hpChronEndpoint_iff
+#check c2_hpCausEndpoint_iff
+#check c2_hpEFut_eq
+#check c2_hpEPast_eq
+#check C2HPIsPastTrapped.reverse_c2
+#check C2HPIsFutureTrapped.of_reverse_c2
+#check LorentzMetricC2.hpGamma_eq_Gamma
+#check LorentzMetricC2.fderiv_hpGamma
+#check LorentzMetricC2.hpRiem_negativeMetric_coeff
+#check LorentzMetricC2.dualCovD_commutator
+#check LorentzMetricC2.hpRicci_eq_neg_transpose
+#check LorentzMetricC2.hpGenericAntisym_eq_neg_quarter
+#check c2_hpUnitTimelikeRicci_iff
+#check c2_hpCausalGenericAntisym_iff
+#check c2_hp_noCompactCausalDisconnection
+#check c2_hp1970_causalCore_primaryCurves
+#check c2_hp1970_closedTrappedSurface_primaryCurves
+#check c2_hp1970_pastCone_primaryCurves
+#check c2_hp1970_compactSpacelikeHypersurface_primaryCurves
+#check c2_hp1970_pastTrappedSurface_primaryCurves
+#check c2_hp1970_futureCone_primaryCurves
+#check c2_hp1970_geometric_primaryCurves
+#check c2_hp1970_ricci
+#check BounceWindow.actual_goalWitness
+#check BounceWindow.spacetime_incomplete_endpoint
+
+#print C2HPChronEndpoint
+#print C2HPCausEndpoint
+#print C2HPUnitTimelikeRicci
+#print C2HP1970RicciStatement
+#print axioms c2_hpCausEndpoint_iff
+#print axioms c2_hpUnitTimelikeRicci_iff
+#print axioms c2_hp_noCompactCausalDisconnection
+#print axioms c2_hp1970_causalCore_primaryCurves
+#print axioms c2_hp1970_geometric_primaryCurves
+#print axioms BounceWindow.actual_goalWitness
+#print axioms BounceWindow.spacetime_incomplete_endpoint
+
+#check c2_raychaudhuri_timelike_hp_four
+#check c2_raychaudhuri_null_hp_four
+#print axioms c2_raychaudhuri_timelike_hp_four
+#print axioms c2_raychaudhuri_null_hp_four

@@ -1,0 +1,12 @@
+{"declEnd":{"col":77,"line":29,"offset":1391},"declStart":{"col":0,"line":23,"offset":929},"docstring":{"end":{"col":62,"line":24,"offset":1089},"start":{"col":0,"line":23,"offset":929}},"kind":"decl","nameText":"concave_implies_budget_comparison","privateTok":null,"valKind":"simple","valStart":{"col":47,"line":28,"offset":1311}}
+{"declEnd":{"col":33,"line":46,"offset":2200},"declStart":{"col":0,"line":31,"offset":1393},"docstring":{"end":{"col":100,"line":32,"offset":1578},"start":{"col":0,"line":31,"offset":1393}},"kind":"decl","nameText":"classical_focusing_of_le","privateTok":null,"valKind":"simple","valStart":{"col":27,"line":39,"offset":1891}}
+{"declEnd":{"col":90,"line":55,"offset":2665},"declStart":{"col":0,"line":48,"offset":2202},"docstring":{"end":{"col":72,"line":48,"offset":2275},"start":{"col":0,"line":48,"offset":2202}},"kind":"decl","nameText":"classical_focusing","privateTok":null,"valKind":"simple","valStart":{"col":29,"line":54,"offset":2568}}
+{"declEnd":{"col":53,"line":63,"offset":3082},"declStart":{"col":0,"line":57,"offset":2667},"docstring":{"end":{"col":59,"line":57,"offset":2728},"start":{"col":0,"line":57,"offset":2667}},"kind":"decl","nameText":"classical_focusing_contDiff","privateTok":null,"valKind":"simple","valStart":{"col":29,"line":61,"offset":2963}}
+{"const":"SingularityLab.Scalar.concave_implies_budget_comparison","end":{"col":41,"line":25,"offset":1131},"kind":"ref","start":{"col":8,"line":25,"offset":1098}}
+{"const":"SingularityLab.Scalar.classical_focusing_of_le","end":{"col":32,"line":33,"offset":1611},"kind":"ref","start":{"col":8,"line":33,"offset":1587}}
+{"const":"SingularityLab.Scalar.budget_focusing","end":{"col":24,"line":41,"offset":1998},"kind":"ref","start":{"col":9,"line":41,"offset":1983}}
+{"const":"SingularityLab.Scalar.classical_focusing","end":{"col":26,"line":49,"offset":2302},"kind":"ref","start":{"col":8,"line":49,"offset":2284}}
+{"const":"SingularityLab.Scalar.classical_focusing_of_le","end":{"col":26,"line":55,"offset":2597},"kind":"ref","start":{"col":2,"line":55,"offset":2573}}
+{"const":"SingularityLab.Scalar.classical_focusing_contDiff","end":{"col":35,"line":58,"offset":2764},"kind":"ref","start":{"col":8,"line":58,"offset":2737}}
+{"const":"SingularityLab.Scalar.hasDerivAt_of_contDiff_two","end":{"col":51,"line":62,"offset":3024},"kind":"ref","start":{"col":25,"line":62,"offset":2998}}
+{"const":"SingularityLab.Scalar.classical_focusing","end":{"col":26,"line":63,"offset":3054},"kind":"ref","start":{"col":8,"line":63,"offset":3036}}

@@ -1,0 +1,210 @@
+/-!
+NOT COMPILED. Notes-only Stage27/G1 pointwise quotient draft, 2026-11-25.
+No Lean/lake/validator run by the author. Mathematical/API candidate only.
+No topology/transport/arbitrary-frame/affine completion is claimed.
+-/
+import SingularityLab.Geometry.C2AlongFrame
+import Mathlib.LinearAlgebra.Quotient.Bilinear
+import Mathlib.LinearAlgebra.Isomorphisms
+import Mathlib.LinearAlgebra.QuadraticForm.Basic
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+noncomputable section
+namespace SingularityLab.Geometry.NullScreenQuotient
+open Set Matrix
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [FiniteDimensional ℝ E]
+
+/-- The actual kernel of the real metric covector b(k,-). -/
+def Perp (b : E →L[ℝ] E →L[ℝ] ℝ) (k : E) : Submodule ℝ E :=
+  LinearMap.ker (b k).toLinearMap
+
+/-- The actual ambient span(k), restricted to k-perp, not a free subspace field. -/
+def Ray (b : E →L[ℝ] E →L[ℝ] ℝ) (k : E) : Submodule ℝ (Perp b k) :=
+  (Submodule.span ℝ ({k} : Set E)).submoduleOf (Perp b k)
+
+abbrev Screen (b : E →L[ℝ] E →L[ℝ] ℝ) (k : E) := (Perp b k) ⧸ Ray b k
+
+variable (b : E →L[ℝ] E →L[ℝ] ℝ) (k : E)
+
+theorem span_le_perp (hk : b k k = 0) :
+    Submodule.span ℝ ({k} : Set E) ≤ Perp b k := by
+  rw [Submodule.span_singleton_le_iff_mem]
+  exact hk
+
+/-- Neither a null proof nor a frame is hidden in the quotient type. -/
+theorem mem_ray_iff (v : Perp b k) :
+    v ∈ Ray b k ↔ ∃ c : ℝ, c • k = (v : E) := by
+  change (v : E) ∈ Submodule.span ℝ ({k} : Set E) ↔ _
+  exact Submodule.mem_span_singleton
+
+def coordinates (e : Fin 2 → E) : Perp b k →ₗ[ℝ] (Fin 2 → ℝ) :=
+  LinearMap.pi fun i => ((b (e i)).toLinearMap).comp (Perp b k).subtype
+
+theorem ray_le_ker_coordinates (e : Fin 2 → E) (hs : IsSymmForm b)
+    (hke : ∀ i, b k (e i) = 0) : Ray b k ≤ LinearMap.ker (coordinates b k e) := by
+  intro v hv
+  obtain ⟨c, hc⟩ := (mem_ray_iff b k v).mp hv
+  change coordinates b k e v = 0
+  ext i
+  change b (e i) (v : E) = 0
+  rw [← hc, map_smul, hs (e i) k, hke i]
+  simp
+
+def coordinateLift (e : Fin 2 → E) (hs : IsSymmForm b)
+    (hke : ∀ i, b k (e i) = 0) : Screen b k →ₗ[ℝ] (Fin 2 → ℝ) :=
+  (Ray b k).liftQ (coordinates b k e) (ray_le_ker_coordinates b k e hs hke)
+
+@[simp] theorem coordinateLift_mk (e : Fin 2 → E) (hs : IsSymmForm b)
+    (hke : ∀ i, b k (e i) = 0) (v : Perp b k) (i : Fin 2) :
+    coordinateLift b k e hs hke (Submodule.Quotient.mk v) i = b (e i) (v : E) := rfl
+
+/-- Full null-frame algebra identifies exactly the kernel; no quotient assertion input. -/
+theorem coordinates_ker (e : Fin 2 → E) (l : E) (hs : IsSymmForm b)
+    (hk : b k k = 0) (hl : b l l = 0) (hkl : b k l = -1)
+    (hke : ∀ i, b k (e i) = 0) (hle : ∀ i, b l (e i) = 0)
+    (hee : ∀ i j, b (e i) (e j) = if i = j then 1 else 0)
+    (hdim : Module.finrank ℝ E = 4) :
+    LinearMap.ker (coordinates b k e) = Ray b k := by
+  apply le_antisymm
+  · intro v hv
+    have hz : ∀ i, b (e i) (v : E) = 0 := fun i => congrFun hv i
+    have he := FormAlg.null_expand hs hk hl hkl hke hle hee hdim v.property
+    apply (mem_ray_iff b k v).mpr
+    refine ⟨-b l (v : E), ?_⟩
+    simpa only [hz, zero_smul, Finset.sum_const_zero, add_zero] using he.symm
+  · exact ray_le_ker_coordinates b k e hs hke
+
+theorem coordinates_surjective (e : Fin 2 → E)
+    (hke : ∀ i, b k (e i) = 0)
+    (hee : ∀ i j, b (e i) (e j) = if i = j then 1 else 0) :
+    Function.Surjective (coordinates b k e) := by
+  intro c
+  have hp : b k (∑ i, c i • e i) = 0 := by simp [map_sum, map_smul, hke]
+  refine ⟨⟨∑ i, c i • e i, hp⟩, ?_⟩
+  ext j
+  change b (e j) (∑ i, c i • e i) = c j
+  simp [map_sum, map_smul, hee]
+
+/-- Actual quotient and Fin2 coordinates, via the checked first-isomorphism API. -/
+def screenEquiv (e : Fin 2 → E) (l : E) (hs : IsSymmForm b)
+    (hk : b k k = 0) (hl : b l l = 0) (hkl : b k l = -1)
+    (hke : ∀ i, b k (e i) = 0) (hle : ∀ i, b l (e i) = 0)
+    (hee : ∀ i j, b (e i) (e j) = if i = j then 1 else 0)
+    (hdim : Module.finrank ℝ E = 4) : Screen b k ≃ₗ[ℝ] (Fin 2 → ℝ) := by
+  change ((Perp b k) ⧸ Ray b k) ≃ₗ[ℝ] (Fin 2 → ℝ)
+  rw [← coordinates_ker b k e l hs hk hl hkl hke hle hee hdim]
+  exact (coordinates b k e).quotKerEquivOfSurjective
+    (coordinates_surjective b k e hke hee)
+
+/-- Restrict the actual continuous bilinear form, retaining both metric slots. -/
+def restrictedForm : LinearMap.BilinForm ℝ (Perp b k) :=
+  LinearMap.mk₂ ℝ (fun v w : Perp b k => b (v : E) (w : E))
+    (fun _ _ _ => by simp [map_add]) (fun _ _ _ => by simp [map_smul])
+    (fun _ _ _ => by simp) (fun _ _ _ => by simp)
+
+theorem ray_le_ker_form : Ray b k ≤ LinearMap.ker (restrictedForm b k) := by
+  intro v hv
+  obtain ⟨c, hc⟩ := (mem_ray_iff b k v).mp hv
+  change restrictedForm b k v = 0
+  ext w
+  change b (v : E) (w : E) = 0
+  rw [← hc, map_smul]
+  simp only [w.property, smul_eq_mul, mul_zero]
+
+theorem ray_le_ker_form_flip (hs : IsSymmForm b) :
+    Ray b k ≤ LinearMap.ker (restrictedForm b k).flip := by
+  intro v hv
+  obtain ⟨c, hc⟩ := (mem_ray_iff b k v).mp hv
+  change (restrictedForm b k).flip v = 0
+  ext w
+  change b (w : E) (v : E) = 0
+  rw [← hc, map_smul, hs (w : E) k]
+  simp only [w.property, smul_eq_mul, mul_zero]
+
+/-- A genuine quotient form produced by liftQ2, not supplied as a field. -/
+def quotientForm (hs : IsSymmForm b) : LinearMap.BilinForm ℝ (Screen b k) :=
+  (restrictedForm b k).liftQ₂ (Ray b k) (Ray b k)
+    (ray_le_ker_form b k) (ray_le_ker_form_flip b k hs)
+
+@[simp] theorem quotientForm_mk (hs : IsSymmForm b) (v w : Perp b k) :
+    quotientForm b k hs (Submodule.Quotient.mk v) (Submodule.Quotient.mk w) =
+      b (v : E) (w : E) := rfl
+
+theorem quotientForm_posDef (hb : IsLorentzian b) (hk : b k k = 0) (hk0 : k ≠ 0) :
+    (quotientForm b k hb.1).toQuadraticMap.PosDef := by
+  intro q
+  refine Submodule.Quotient.induction_on (Ray b k) q ?_
+  intro v hv
+  change 0 < b (v : E) (v : E)
+  apply hb.pos_of_perp_null_not_mem hk hk0 v.property
+  intro c hc
+  apply hv
+  apply Submodule.Quotient.mk_eq_zero.mpr
+  exact (mem_ray_iff b k v).mpr ⟨c, hc.symm⟩
+
+/-- Frame coordinates realize the induced metric as the ordinary Euclidean dot product. -/
+theorem pairing_eq_coordinates (e : Fin 2 → E) (l : E) (hs : IsSymmForm b)
+    (hk : b k k = 0) (hl : b l l = 0) (hkl : b k l = -1)
+    (hke : ∀ i, b k (e i) = 0) (hle : ∀ i, b l (e i) = 0)
+    (hee : ∀ i j, b (e i) (e j) = if i = j then 1 else 0)
+    (hdim : Module.finrank ℝ E = 4) (v w : Perp b k) :
+    quotientForm b k hs (Submodule.Quotient.mk v) (Submodule.Quotient.mk w) =
+      coordinates b k e v ⬝ᵥ coordinates b k e w := by
+  change b (v : E) (w : E) = ∑ i, b (e i) (v : E) * b (e i) (w : E)
+  conv_lhs => rw [FormAlg.null_expand hs hk hl hkl hke hle hee hdim v.property]
+  simp [map_add, map_sum, map_smul, w.property]
+
+section ActualC2
+variable (M : LorentzMetricC2 E) (x k : E) (hx : x ∈ M.U)
+
+/-- The actual constructed Riemann operator restricted to k-perp. -/
+def tidalOnPerp : Perp (M.g x) k →ₗ[ℝ] Perp (M.g x) k where
+  toFun v := ⟨M.riemOp x k k (v : E), M.g_riem_tangent hx (v : E) k⟩
+  map_add' v w := by apply Subtype.ext; exact (M.riemOp x k k).map_add _ _
+  map_smul' c v := by apply Subtype.ext; exact (M.riemOp x k k).map_smul _ _
+
+theorem tidalOnPerp_zero_on_ray {v : Perp (M.g x) k}
+    (hv : v ∈ Ray (M.g x) k) : tidalOnPerp M x k hx v = 0 := by
+  obtain ⟨c, hc⟩ := (mem_ray_iff (M.g x) k v).mp hv
+  apply Subtype.ext
+  change M.riemOp x k k (v : E) = 0
+  rw [← hc, map_smul]
+  simp [LorentzMetricC2.riemOp_apply, M.riem_self]
+
+/-- Actual quotient endomorphism, with descent proved from the constructed Riemann. -/
+def tidalOnScreen : Screen (M.g x) k →ₗ[ℝ] Screen (M.g x) k :=
+  (Ray (M.g x) k).mapQ (Ray (M.g x) k) (tidalOnPerp M x k hx) (by
+    intro v hv
+    change tidalOnPerp M x k hx v ∈ Ray (M.g x) k
+    rw [tidalOnPerp_zero_on_ray M x k hx hv]
+    exact Submodule.zero_mem _)
+
+@[simp] theorem tidalOnScreen_mk (v : Perp (M.g x) k) :
+    tidalOnScreen M x k hx (Submodule.Quotient.mk v) =
+      Submodule.Quotient.mk (tidalOnPerp M x k hx v) := rfl
+
+theorem quotient_tidal_pairing (v w : Perp (M.g x) k) :
+    quotientForm (M.g x) k (M.isSymmForm_g hx) (Submodule.Quotient.mk w)
+      (tidalOnScreen M x k hx (Submodule.Quotient.mk v)) =
+      M.g x (w : E) (M.riem x (v : E) k k) := rfl
+
+/-- In particular this gives the actual K_ij on the actual screen basis. -/
+theorem coordinate_tidal_mk (e : Fin 2 → E)
+    (hke : ∀ i, M.g x k (e i) = 0) (v : Perp (M.g x) k) (i : Fin 2) :
+    coordinateLift (M.g x) k e (M.isSymmForm_g hx) hke
+      (tidalOnScreen M x k hx (Submodule.Quotient.mk v)) i =
+      M.g x (e i) (M.riem x (v : E) k k) := rfl
+
+/-- Actual Lorentz signature and nonzero nullness supply the frame, rather than a provider. -/
+theorem actualScreen_nonempty_equiv (hk : M.g x k k = 0) (hk0 : k ≠ 0)
+    (hdim : Module.finrank ℝ E = 4) :
+    Nonempty (Screen (M.g x) k ≃ₗ[ℝ] (Fin 2 → ℝ)) := by
+  obtain ⟨l, e, hl, hkl, hke, hle, hee⟩ :=
+    FormAlg.exists_null_frame (M.lorentz x hx) hk hk0 hdim
+  exact ⟨screenEquiv (M.g x) k e l (M.isSymmForm_g hx)
+    hk hl hkl hke hle hee hdim⟩
+
+end ActualC2
+end SingularityLab.Geometry.NullScreenQuotient

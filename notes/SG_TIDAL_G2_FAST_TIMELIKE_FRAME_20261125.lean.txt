@@ -1,0 +1,322 @@
+import SingularityLab.Geometry.RadialWarpTimelikeTube
+import SingularityLab.Geometry.RadialWarpNullFrame
+
+/-!
+NOTCOMPILED, 2026-11-25. Candidate RadialWarpTimelikeFrame.
+Three explicit actual normal fields; their derivatives, connection equation,
+unit/perpendicular pairings and full parallel frame are conclusions.
+-/
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+namespace SingularityLab.Geometry.RadialWarp
+open Set
+open Minkowski (E4)
+
+theorem nullCircleVector_angularQ_cross (t θ α β γ δ : ℝ) :
+    angularQ (nullCirclePoint t θ) (nullCircleVector t θ α β)
+      (nullCircleVector t θ γ δ) = β * δ := by
+  rw [nullCircleVector_angular_left, angularQ_radial (nullCirclePoint_mem_domain t θ)]
+  rw [angularQ_symm _ (nullCircleTangent t θ) (nullCircleVector t θ γ δ)]
+  rw [nullCircleVector_angular_left, angularQ_radial (nullCirclePoint_mem_domain t θ),
+    nullCircleTangent_angularQ]
+  ring
+
+theorem nullCircleVector_g_cross (a : ℝ → ℝ) (t θ α β γ δ : ℝ) :
+    g a (nullCirclePoint t θ) (nullCircleVector t θ α β)
+      (nullCircleVector t θ γ δ) = a t ^ 2 * β * δ - α * γ := by
+  rw [g_eq_radial_angular, nullCircleVector_angularQ_cross,
+    nullCircleVector_radialU, nullCircleVector_radialU]
+  simp only [warpValue, nullCirclePoint_cosmicTime]
+  ring
+
+theorem nullPointScreen_q_circleVector (a : ℝ → ℝ) (t θ α β : ℝ) (i : Fin 2) :
+    angularQ (nullCirclePoint t θ) (nullPointScreen a t i)
+      (nullCircleVector t θ α β) = 0 := by
+  rw [angularQ_symm, nullCircleVector_angular_left,
+    angularQ_radial (nullCirclePoint_mem_domain t θ)]
+  rw [angularQ_symm _ (nullCircleTangent t θ) (nullPointScreen a t i),
+    nullPointScreen_q_tangent]
+  ring
+
+theorem nullPointScreen_g_circleVector (a : ℝ → ℝ) (t θ α β : ℝ) (i : Fin 2) :
+    g a (nullCirclePoint t θ) (nullPointScreen a t i) (nullCircleVector t θ α β) = 0 := by
+  rw [g_eq_radial_angular, nullPointScreen_q_circleVector, nullPointScreen_u]
+  ring
+
+theorem Γ_nullCircleVectors (a : ℝ → ℝ) (ha : ContDiff ℝ (⊤ : ℕ∞) a)
+    (hp : ∀ t, 0 < a t) (t θ α β γ δ : ℝ) :
+    (metric a ha hp).Γ (nullCirclePoint t θ) (nullCircleVector t θ α β)
+      (nullCircleVector t θ γ δ) =
+      ((1 + a t * deriv a t) * β * δ - α * γ) • nullCirclePoint t θ +
+        ((deriv a t / a t - 1) * (α * δ + γ * β)) • nullCircleTangent t θ := by
+  rw [Γ_eq ha hp (nullCirclePoint_mem_domain t θ)]
+  simp only [Gam, nullCircleVector_radialU, nullCircleVector_angularQ_cross,
+    hubble, warpPrime, warpValue, nullCirclePoint_cosmicTime]
+  ext j
+  simp only [nullCircleVector, Pi.add_apply, Pi.smul_apply, smul_eq_mul]
+  ring
+
+theorem Γ_nullCircleScreen (a : ℝ → ℝ) (ha : ContDiff ℝ (⊤ : ℕ∞) a)
+    (hp : ∀ t, 0 < a t) (t θ α β : ℝ) (i : Fin 2) :
+    (metric a ha hp).Γ (nullCirclePoint t θ) (nullCircleVector t θ α β)
+      (nullPointScreen a t i) =
+      ((deriv a t / a t - 1) * α) • nullPointScreen a t i := by
+  have hq : angularQ (nullCirclePoint t θ) (nullCircleVector t θ α β)
+      (nullPointScreen a t i) = 0 := by
+    rw [angularQ_symm]
+    exact nullPointScreen_q_circleVector a t θ α β i
+  rw [Γ_eq ha hp (nullCirclePoint_mem_domain t θ)]
+  simp only [Gam, nullCircleVector_radialU, nullPointScreen_u, hq,
+    zero_smul, add_zero, zero_mul, mul_zero, sub_zero, hubble, warpPrime,
+    warpValue, nullCirclePoint_cosmicTime, smul_smul]
+
+noncomputable def timelikeCircleScreen (a : ℝ → ℝ) (p : ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hlower : ∀ t, 1 ≤ a t)
+    (hupper : ∀ t, a t ≤ Real.sqrt 2) (i : Fin 2) (s : ℝ) : E4 :=
+  nullPointScreen a (timelikeTime a p ha hlower hupper s) i
+
+noncomputable def timelikeCircleLongitudinal (a : ℝ → ℝ) (p : ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hlower : ∀ t, 1 ≤ a t)
+    (hupper : ∀ t, a t ≤ Real.sqrt 2) (s : ℝ) : E4 :=
+  (a (timelikeTime a p ha hlower hupper s) * timelikeAngleSpeed a p ha hlower hupper s) •
+      timelikeCircleCoords a p ha hlower hupper s +
+    (timelikeTimeSpeed a p ha hlower hupper s / a (timelikeTime a p ha hlower hupper s)) •
+      timelikeCircleMovingTangent a p ha hlower hupper s
+
+noncomputable def timelikeCircleLongitudinalDerivative (a : ℝ → ℝ) (p : ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hlower : ∀ t, 1 ≤ a t)
+    (hupper : ∀ t, a t ≤ Real.sqrt 2) (s : ℝ) : E4 :=
+  (timelikeTimeSpeed a p ha hlower hupper s * timelikeAngleSpeed a p ha hlower hupper s *
+    (a (timelikeTime a p ha hlower hupper s) - deriv a (timelikeTime a p ha hlower hupper s) -
+      1 / a (timelikeTime a p ha hlower hupper s))) • timelikeCircleCoords a p ha hlower hupper s +
+  ((a (timelikeTime a p ha hlower hupper s) - deriv a (timelikeTime a p ha hlower hupper s)) *
+    (timelikeAngleSpeed a p ha hlower hupper s ^ 2 +
+      timelikeTimeSpeed a p ha hlower hupper s ^ 2 / a (timelikeTime a p ha hlower hupper s) ^ 2)) •
+    timelikeCircleMovingTangent a p ha hlower hupper s
+
+noncomputable def timelikeCircleFrame (a : ℝ → ℝ) (p : ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hlower : ∀ t, 1 ≤ a t)
+    (hupper : ∀ t, a t ≤ Real.sqrt 2) : Fin 3 → ℝ → E4 :=
+  ![timelikeCircleScreen a p ha hlower hupper 0,
+    timelikeCircleScreen a p ha hlower hupper 1,
+    timelikeCircleLongitudinal a p ha hlower hupper]
+
+variable {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a)
+  (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2) (p : ℝ)
+
+theorem timelikeCircleScreen_hasDerivAt (i : Fin 2) (s : ℝ) :
+    HasDerivAt (timelikeCircleScreen a p ha hlower hupper i)
+      (((1 - deriv a (timelikeTime a p ha hlower hupper s) /
+          a (timelikeTime a p ha hlower hupper s)) * timelikeTimeSpeed a p ha hlower hupper s) •
+        timelikeCircleScreen a p ha hlower hupper i s) s := by
+  have hA : a (timelikeTime a p ha hlower hupper s) ≠ 0 := (nullWarpPositive hlower _).ne'
+  have hd := ((timelikeTime_hasDerivAt ha hlower hupper p s).exp.div
+    (timelikeTime_warp_hasDerivAt ha hlower hupper p s) hA).smul_const (nullScreenAxis i)
+  apply hd.congr_deriv
+  ext j
+  simp [timelikeCircleScreen, nullPointScreen]
+  field_simp [hA] <;> ring
+
+theorem timelikeCircleLongitudinal_hasDerivAt (s : ℝ) :
+    HasDerivAt (timelikeCircleLongitudinal a p ha hlower hupper)
+      (timelikeCircleLongitudinalDerivative a p ha hlower hupper s) s := by
+  have hA : a (timelikeTime a p ha hlower hupper s) ≠ 0 := (nullWarpPositive hlower _).ne'
+  have h1 := ((timelikeTime_warp_hasDerivAt ha hlower hupper p s).mul
+    (timelikeAngleSpeed_hasDerivAt ha hlower hupper p s)).smul
+      (timelikeCircleCoords_hasDerivAt ha hlower hupper p s)
+  have h2 := ((timelikeTimeSpeed_hasDerivAt ha hlower hupper p s).div
+    (timelikeTime_warp_hasDerivAt ha hlower hupper p s) hA).smul
+      (timelikeCircleMovingTangent_hasDerivAt ha hlower hupper p s)
+  apply (h1.add h2).congr_deriv
+  ext j
+  simp [timelikeCircleLongitudinal, timelikeCircleLongitudinalDerivative,
+    timelikeCircleVelocity, timelikeCircleTangentVelocity, timelikeAngleSpeed]
+  field_simp [hA] <;> ring
+
+theorem Γ_timelikeCircleLongitudinal (s : ℝ) :
+    (metric a ha (nullWarpPositive hlower)).Γ (timelikeCircleCoords a p ha hlower hupper s)
+      (timelikeCircleVelocity a p ha hlower hupper s)
+      (timelikeCircleLongitudinal a p ha hlower hupper s) =
+      -timelikeCircleLongitudinalDerivative a p ha hlower hupper s := by
+  have hA : a (timelikeTime a p ha hlower hupper s) ≠ 0 := (nullWarpPositive hlower _).ne'
+  change (metric a ha (nullWarpPositive hlower)).Γ
+    (nullCirclePoint (timelikeTime a p ha hlower hupper s) (timelikeAngle a p ha hlower hupper s))
+    (nullCircleVector _ _ (timelikeTimeSpeed a p ha hlower hupper s)
+      (timelikeAngleSpeed a p ha hlower hupper s))
+    (nullCircleVector _ _ (a (timelikeTime a p ha hlower hupper s) *
+      timelikeAngleSpeed a p ha hlower hupper s)
+      (timelikeTimeSpeed a p ha hlower hupper s / a (timelikeTime a p ha hlower hupper s))) = _
+  rw [Γ_nullCircleVectors]
+  ext j
+  simp only [timelikeCircleLongitudinalDerivative, timelikeCircleCoords,
+    timelikeCircleMovingTangent, Pi.add_apply, Pi.neg_apply, Pi.smul_apply, smul_eq_mul]
+  field_simp [hA] <;> ring
+
+theorem timelikeCircleScreen_parallel_equation (i : Fin 2) (s : ℝ) :
+    deriv (timelikeCircleScreen a p ha hlower hupper i) s +
+      (metric a ha (nullWarpPositive hlower)).Γ (timelikeCircleCoords a p ha hlower hupper s)
+        (timelikeCircleVelocity a p ha hlower hupper s)
+        (timelikeCircleScreen a p ha hlower hupper i s) = 0 := by
+  rw [(timelikeCircleScreen_hasDerivAt ha hlower hupper p i s).deriv]
+  change _ + (metric a ha (nullWarpPositive hlower)).Γ
+    (nullCirclePoint (timelikeTime a p ha hlower hupper s) (timelikeAngle a p ha hlower hupper s))
+    (nullCircleVector _ _ (timelikeTimeSpeed a p ha hlower hupper s)
+      (timelikeAngleSpeed a p ha hlower hupper s))
+    (nullPointScreen a (timelikeTime a p ha hlower hupper s) i) = 0
+  rw [Γ_nullCircleScreen]
+  ext j
+  simp only [timelikeCircleScreen, Pi.add_apply, Pi.smul_apply, smul_eq_mul, Pi.zero_apply]
+  ring
+
+theorem timelikeCircleLongitudinal_parallel_equation (s : ℝ) :
+    deriv (timelikeCircleLongitudinal a p ha hlower hupper) s +
+      (metric a ha (nullWarpPositive hlower)).Γ (timelikeCircleCoords a p ha hlower hupper s)
+        (timelikeCircleVelocity a p ha hlower hupper s)
+        (timelikeCircleLongitudinal a p ha hlower hupper s) = 0 := by
+  rw [(timelikeCircleLongitudinal_hasDerivAt ha hlower hupper p s).deriv,
+    Γ_timelikeCircleLongitudinal]
+  exact add_neg_cancel _
+
+theorem timelikeCircleScreen_g_velocity (i : Fin 2) (s : ℝ) :
+    g a (timelikeCircleCoords a p ha hlower hupper s)
+      (timelikeCircleVelocity a p ha hlower hupper s)
+      (timelikeCircleScreen a p ha hlower hupper i s) = 0 := by
+  rw [g_symm]
+  exact nullPointScreen_g_circleVector a _ _ _ _ i
+
+theorem timelikeCircleLongitudinal_g_velocity (s : ℝ) :
+    g a (timelikeCircleCoords a p ha hlower hupper s)
+      (timelikeCircleVelocity a p ha hlower hupper s)
+      (timelikeCircleLongitudinal a p ha hlower hupper s) = 0 := by
+  have hA : a (timelikeTime a p ha hlower hupper s) ≠ 0 := (nullWarpPositive hlower _).ne'
+  change g a (nullCirclePoint _ _) (nullCircleVector _ _ _ _) (nullCircleVector _ _ _ _) = 0
+  rw [nullCircleVector_g_cross]
+  field_simp [hA] <;> ring
+
+theorem timelikeCircleScreen_g_longitudinal (i : Fin 2) (s : ℝ) :
+    g a (timelikeCircleCoords a p ha hlower hupper s)
+      (timelikeCircleScreen a p ha hlower hupper i s)
+      (timelikeCircleLongitudinal a p ha hlower hupper s) = 0 :=
+  nullPointScreen_g_circleVector a _ _ _ _ i
+
+theorem timelikeCircleLongitudinal_unit (s : ℝ) :
+    g a (timelikeCircleCoords a p ha hlower hupper s)
+      (timelikeCircleLongitudinal a p ha hlower hupper s)
+      (timelikeCircleLongitudinal a p ha hlower hupper s) = 1 := by
+  have hA : a (timelikeTime a p ha hlower hupper s) ≠ 0 := (nullWarpPositive hlower _).ne'
+  change g a (nullCirclePoint _ _) (nullCircleVector _ _ _ _) (nullCircleVector _ _ _ _) = 1
+  rw [nullCircleVector_g]
+  calc
+    _ = timelikeTimeSpeed a p ha hlower hupper s ^ 2 -
+        a (timelikeTime a p ha hlower hupper s) ^ 2 *
+          timelikeAngleSpeed a p ha hlower hupper s ^ 2 := by field_simp [hA] <;> ring
+    _ = 1 := by linarith [timelikeClock_unit_relation ha hlower hupper p s]
+
+theorem timelikeCircleFrame_first_two (i : Fin 2) (s : ℝ) :
+    timelikeCircleFrame a p ha hlower hupper i.castSucc s =
+      timelikeCircleScreen a p ha hlower hupper i s := by fin_cases i <;> rfl
+
+theorem timelikeCircleFrame_perp (i : Fin 3) (s : ℝ) :
+    g a (timelikeCircleCoords a p ha hlower hupper s)
+      (timelikeCircleVelocity a p ha hlower hupper s)
+      (timelikeCircleFrame a p ha hlower hupper i s) = 0 := by
+  fin_cases i
+  · exact timelikeCircleScreen_g_velocity ha hlower hupper p 0 s
+  · exact timelikeCircleScreen_g_velocity ha hlower hupper p 1 s
+  · exact timelikeCircleLongitudinal_g_velocity ha hlower hupper p s
+
+theorem timelikeCircleFrame_orthonormal (i j : Fin 3) (s : ℝ) :
+    g a (timelikeCircleCoords a p ha hlower hupper s)
+      (timelikeCircleFrame a p ha hlower hupper i s)
+      (timelikeCircleFrame a p ha hlower hupper j s) = if i = j then 1 else 0 := by
+  have hA : a (timelikeTime a p ha hlower hupper s) ≠ 0 := (nullWarpPositive hlower _).ne'
+  fin_cases i <;> fin_cases j
+  · exact nullPointScreen_g a _ _ hA 0 0
+  · exact nullPointScreen_g a _ _ hA 0 1
+  · exact timelikeCircleScreen_g_longitudinal ha hlower hupper p 0 s
+  · exact nullPointScreen_g a _ _ hA 1 0
+  · exact nullPointScreen_g a _ _ hA 1 1
+  · exact timelikeCircleScreen_g_longitudinal ha hlower hupper p 1 s
+  · rw [g_symm]; exact timelikeCircleScreen_g_longitudinal ha hlower hupper p 0 s
+  · rw [g_symm]; exact timelikeCircleScreen_g_longitudinal ha hlower hupper p 1 s
+  · exact timelikeCircleLongitudinal_unit ha hlower hupper p s
+
+end SingularityLab.Geometry.RadialWarp
+
+namespace SingularityLab.Geometry.RadialWarp.Tube
+open Set
+open Minkowski (E4)
+variable {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a)
+  (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2) (p : ℝ)
+variable {Q L : ℝ → Matrix (Fin 2) (Fin 2) ℝ}
+  (hQ : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => Q t i j))
+  (hL : ∀ i j, ContDiff ℝ (⊤ : ℕ∞) (fun t => L t i j))
+
+theorem completeTimelikeCircle_gA (V W : ℝ → E4) (s : ℝ) :
+    (spacetime ha (nullWarpPositive hlower) hQ hL).gA
+      (completeTimelikeCircle ha hlower hupper p hQ hL) V W s =
+      g a (timelikeCircleCoords a p ha hlower hupper s) (V s) (W s) := by
+  change (metric a ha (nullWarpPositive hlower) Q L hQ hL).g
+    (timelikeCircleCoords a p ha hlower hupper s) (V s) (W s) = _
+  rw [(metric_timelikeCircle_firstJet ha hlower hupper p hQ hL s).1]
+
+theorem completeTimelikeCircle_parallelAt_iff_coordinates (V : ℝ → E4) (s : ℝ) :
+    (spacetime ha (nullWarpPositive hlower) hQ hL).ParallelAt
+      (completeTimelikeCircle ha hlower hupper p hQ hL) V s ↔
+      DifferentiableAt ℝ V s ∧ deriv V s +
+        (RadialWarp.metric a ha (nullWarpPositive hlower)).Γ
+          (timelikeCircleCoords a p ha hlower hupper s)
+          (timelikeCircleVelocity a p ha hlower hupper s) (V s) = 0 := by
+  rw [spacetime, OpenMetric.spacetime_parallelAt_iff]
+  change DifferentiableAt ℝ V s ∧ deriv V s +
+    (metric a ha (nullWarpPositive hlower) Q L hQ hL).Γ
+      (timelikeCircleCoords a p ha hlower hupper s)
+      (deriv (timelikeCircleCoords a p ha hlower hupper) s) (V s) = 0 ↔ _
+  rw [timelikeCircleCoords_deriv, LorentzMetric.Γ_eq_of_firstJet
+    (metric_timelikeCircle_firstJet ha hlower hupper p hQ hL s).1
+    (metric_timelikeCircle_firstJet ha hlower hupper p hQ hL s).2]
+
+theorem completeTimelikeCircle_screen_parallel (i : Fin 2) :
+    (spacetime ha (nullWarpPositive hlower) hQ hL).IsParallelAlong
+      (completeTimelikeCircle ha hlower hupper p hQ hL)
+      (timelikeCircleScreen a p ha hlower hupper i) univ := by
+  intro s _
+  apply (completeTimelikeCircle_parallelAt_iff_coordinates ha hlower hupper p hQ hL _ s).mpr
+  exact ⟨(timelikeCircleScreen_hasDerivAt ha hlower hupper p i s).differentiableAt,
+    timelikeCircleScreen_parallel_equation ha hlower hupper p i s⟩
+
+theorem completeTimelikeCircle_longitudinal_parallel :
+    (spacetime ha (nullWarpPositive hlower) hQ hL).IsParallelAlong
+      (completeTimelikeCircle ha hlower hupper p hQ hL)
+      (timelikeCircleLongitudinal a p ha hlower hupper) univ := by
+  intro s _
+  apply (completeTimelikeCircle_parallelAt_iff_coordinates ha hlower hupper p hQ hL _ s).mpr
+  exact ⟨(timelikeCircleLongitudinal_hasDerivAt ha hlower hupper p s).differentiableAt,
+    timelikeCircleLongitudinal_parallel_equation ha hlower hupper p s⟩
+
+theorem completeTimelikeCircle_timelikeFrame :
+    (spacetime ha (nullWarpPositive hlower) hQ hL).IsTimelikeFrameAlong
+      (completeTimelikeCircle ha hlower hupper p hQ hL)
+      (timelikeCircleFrame a p ha hlower hupper) univ := by
+  refine ⟨completeTimelikeCircle_isSpacetimeGeodesic ha hlower hupper p hQ hL, ?_,
+    fun s _ => completeTimelikeCircle_unit ha hlower hupper p hQ hL s, ?_, ?_⟩
+  · intro i
+    fin_cases i
+    · exact completeTimelikeCircle_screen_parallel ha hlower hupper p hQ hL 0
+    · exact completeTimelikeCircle_screen_parallel ha hlower hupper p hQ hL 1
+    · exact completeTimelikeCircle_longitudinal_parallel ha hlower hupper p hQ hL
+  · intro s _ i
+    rw [completeTimelikeCircle_gA, completeTimelikeCircle_vel]
+    exact timelikeCircleFrame_perp ha hlower hupper p i s
+  · intro s _ i j
+    rw [completeTimelikeCircle_gA]
+    exact timelikeCircleFrame_orthonormal ha hlower hupper p i j s
+
+theorem c2_completeTimelikeCircle_timelikeFrame :
+    (spacetime ha (nullWarpPositive hlower) hQ hL).toC2.IsTimelikeFrameAlong
+      (completeTimelikeCircle ha hlower hupper p hQ hL)
+      (timelikeCircleFrame a p ha hlower hupper) univ :=
+  ((spacetime ha (nullWarpPositive hlower) hQ hL).toC2_timelikeFrame_iff _ _ _).mpr
+    (completeTimelikeCircle_timelikeFrame ha hlower hupper p hQ hL)
+
+end SingularityLab.Geometry.RadialWarp.Tube

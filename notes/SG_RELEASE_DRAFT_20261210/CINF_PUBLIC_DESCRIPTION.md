@@ -1,0 +1,15 @@
+# Smooth Lorentzian Geometry and Focusing
+
+This Project organizes the analytic and geometric ingredients of Lorentzian focusing in Lean: scalar comparison estimates, matrix ordinary differential equations, Riccati and Raychaudhuri identities, Jacobi fields, index forms, conjugate points, and focal-point interfaces. It is intended as a reusable account of the proof chain from explicit differential and integral inequalities to the corresponding geometric conclusions.
+
+One representative analytic result concerns a real function initially equal to one with derivative −κ. Under the stated derivative regularity, a nonnegative continuous comparison coefficient, and an integral budget strictly below κ, a sufficiently long finite interval forces a zero. The matrix and spacetime modules supply further bridges using their own frame, Jacobi, curvature, initial-value, and domain hypotheses. A scalar zero, a determinant zero, a conjugate point, and a focal point are separate conclusions; their geometric identifications are made by specific declarations.
+
+The smooth layer shares some infrastructure with the C² Project. The title does not replace the regularity assumptions in a Lean declaration. Control examples are displayed with their exact proved properties and are kept separate from hypotheses asserting the existence of a geometric or physical witness. In particular, a control model is not automatically an Einstein–matter solution.
+
+The source and theorem/dependency manifests determine the precise scope. Statements must be read with all of their explicit arguments, including derivative, interval, dimension, frame, curvature, and compatibility assumptions. This Project by itself does not identify local focusing with global geodesic incompleteness, construct arbitrary Einstein initial data or a maximal globally hyperbolic development, or establish strong or weak cosmic censorship.
+
+This is release candidate 0.1.0 of the planned repository singularity-theorems-formalization, owned by iphysresearch. The repository is not yet published. The environment is pinned to Lean 4.33.1 and Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474. The frozen baseline is 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7. Historical verification receipts apply to the source they identify; independent verification of this Project release is pending and will be recorded with its exact manifest and source checksums.
+
+He Wang is the sole author of this formalization. Affiliation: International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: https://orcid.org/0000-0002-1353-391X. Contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences.
+
+Project-owned source code, scripts, manifests, and documentation are licensed under Apache-2.0. Author-owned papers and PDFs are licensed separately under CC BY 4.0. Third-party dependencies and reference materials retain their original licenses. Chinese papers, PDFs, and historical research logs are supplementary material, with their provenance and status recorded separately.

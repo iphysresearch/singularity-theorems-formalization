@@ -1,0 +1,39 @@
+-- D2 same-G2 Cauchy necessity consumer, notes-only and NOT COMPILED.
+-- Promote only after the preceding actual modules enter the production root.
+import SingularityLab
+
+set_option autoImplicit false
+open Set SingularityLab.Geometry SingularityLab.Geometry.RadialWarp
+
+#check LorentzSpacetime.IsInextendiblePWCurveOn
+#check LorentzSpacetime.CauchyForInextendibleTimelike
+#check LorentzSpacetime.CauchyForInextendibleCausal
+#check LorentzSpacetime.cauchyForInextendibleCausal_timelike
+#check G2RawOrbit.dom
+#check G2RawOrbit.inextendible_timelike
+#check G2RawOrbit.dom_shift
+#check G2RawOrbit.standardCauchy_achronal
+#check G2RawOrbit.continuous_hitTime
+#check G2RawOrbit.continuous_projection
+#check G2RawOrbit.projection_saturation
+#check G2RawOrbit.projection_isOpenMap
+#check G2RawOrbit.partialDomain_isOpen
+#check G2RawOrbit.unitProjection_isLocalHomeomorph
+#check G2RawOrbit.standardCauchy_isCompact
+#check G2Strict.LiteratureFailure.not_noncompact_standardTimelikeCauchy
+#check G2Strict.LiteratureFailure.not_noncompact_standardCausalCauchy
+#check G2Strict.LiteratureFailure.not_GH_noncompact_standardCauchy
+
+example (Sigma : Set G2Strict.Carrier)
+    (hSigma : G2Strict.spacetime.CauchyForInextendibleTimelike Sigma) : IsCompact Sigma :=
+  G2RawOrbit.standardCauchy_isCompact Sigma hSigma
+
+example : ¬ ∃ Sigma : Set G2Strict.Carrier,
+    G2Strict.spacetime.CauchyForInextendibleCausal Sigma ∧ ¬ IsCompact Sigma :=
+  G2Strict.LiteratureFailure.not_noncompact_standardCausalCauchy
+
+#print axioms G2RawOrbit.standardCauchy_achronal
+#print axioms G2RawOrbit.continuous_projection
+#print axioms G2RawOrbit.unitProjection_isLocalHomeomorph
+#print axioms G2RawOrbit.standardCauchy_isCompact
+#print axioms G2Strict.LiteratureFailure.not_noncompact_standardCausalCauchy

@@ -1,0 +1,253 @@
+import SingularityLab.Geometry.RadialWarpNormalizedClocks
+import SingularityLab.Geometry.RadialWarpTimelikeClocks
+
+/-!
+NOTCOMPILED, 2026-11-25. Candidate RadialWarpNormalizedIdentities.
+Actual positive-q clock identity with the already actual unit-p family,
+p = q⁻¹. The q=0 extension is the actual canonical null clock and angle.
+This is real analysis only; no K/Jacobi/conjugacy/witness input occurs.
+-/
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+set_option linter.unusedSectionVars false
+namespace SingularityLab.Geometry.RadialWarp
+open Set MeasureTheory
+
+noncomputable def normalizedAffineScale (q : ℝ) : ℝ :=
+  q / (Real.sqrt 2 * Real.sqrt (1 + q ^ 2))
+
+theorem normalizedAffineScale_pos {q : ℝ} (hq : 0 < q) :
+    0 < normalizedAffineScale q := by
+  unfold normalizedAffineScale
+  exact div_pos hq (mul_pos (Real.sqrt_pos.mpr (by norm_num))
+    (Real.sqrt_pos.mpr (by nlinarith [sq_nonneg q])))
+
+theorem normalizedAffineScale_sq (q : ℝ) :
+    normalizedAffineScale q ^ 2 = q ^ 2 / (2 * (1 + q ^ 2)) := by
+  simp only [normalizedAffineScale, div_pow, mul_pow,
+    Real.sq_sqrt (show (0 : ℝ) ≤ 2 by norm_num),
+    Real.sq_sqrt (show 0 ≤ 1 + q ^ 2 by nlinarith [sq_nonneg q])]
+
+/-- The positive q is essential; changing its sign changes the square root factor. -/
+theorem reciprocalClockRoot {q : ℝ} (hq : 0 < q) (A : ℝ) :
+    Real.sqrt (A ^ 2 + (q⁻¹) ^ 2) = Real.sqrt (1 + A ^ 2 * q ^ 2) / q := by
+  have hmul : q * Real.sqrt (A ^ 2 + (q⁻¹) ^ 2) =
+      Real.sqrt (1 + A ^ 2 * q ^ 2) := by
+    apply (sq_eq_sq₀ (mul_nonneg hq.le (Real.sqrt_nonneg _)) (Real.sqrt_nonneg _)).mp
+    rw [mul_pow, Real.sq_sqrt (add_nonneg (sq_nonneg A) (sq_nonneg _)),
+      Real.sq_sqrt (show 0 ≤ 1 + A ^ 2 * q ^ 2 by
+        nlinarith [mul_nonneg (sq_nonneg A) (sq_nonneg q)])]
+    field_simp [hq.ne'] <;> ring
+  apply (eq_div_iff hq.ne').mpr
+  simpa only [mul_comm] using hmul
+
+theorem normalizedClockDensity_eq_timelike_scaled (a : ℝ → ℝ)
+    {q : ℝ} (hq : 0 < q) (t : ℝ) :
+    normalizedClockDensity a q t =
+      timelikeClockDensity a q⁻¹ t / normalizedAffineScale q := by
+  have hU : Real.sqrt (1 + q ^ 2) ≠ 0 :=
+    (Real.sqrt_pos.mpr (by nlinarith [sq_nonneg q])).ne'
+  have hV : Real.sqrt (1 + a t ^ 2 * q ^ 2) ≠ 0 :=
+    (Real.sqrt_pos.mpr (by
+      nlinarith [mul_nonneg (sq_nonneg (a t)) (sq_nonneg q)])).ne'
+  have htwo : (Real.sqrt 2 : ℝ) ≠ 0 := (Real.sqrt_pos.mpr (by norm_num)).ne'
+  unfold normalizedClockDensity nullClockDensity timelikeClockDensity normalizedAffineScale
+  rw [reciprocalClockRoot hq]
+  field_simp [hq.ne', hU, hV, htwo] <;> ring
+
+variable {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a)
+  (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2)
+
+/-- Genuine whole forward functions, on all signed real t. -/
+theorem normalizedAffineClock_eq_timelike_scaled {q : ℝ} (hq : 0 < q) :
+    (normalizedAffineClock a q ha hlower hupper : ℝ → ℝ) =
+      fun t => timelikeAffineClock a q⁻¹ ha hlower hupper t / normalizedAffineScale q := by
+  funext t
+  change (∫ u in (0 : ℝ)..t, normalizedClockDensity a q u) =
+    (∫ u in (0 : ℝ)..t, timelikeClockDensity a q⁻¹ u) / normalizedAffineScale q
+  simp_rw [normalizedClockDensity_eq_timelike_scaled a hq]
+  exact intervalIntegral.integral_div _ _
+
+/-- The actual homeomorphism inverses agree globally, before taking derivatives. -/
+theorem normalizedTime_eq_timelike_scaled {q : ℝ} (hq : 0 < q) :
+    normalizedTime a q ha hlower hupper =
+      fun s => timelikeTime a q⁻¹ ha hlower hupper (normalizedAffineScale q * s) := by
+  funext s
+  apply (normalizedAffineClock a q ha hlower hupper).injective
+  have hclock := congrFun (normalizedAffineClock_eq_timelike_scaled ha hlower hupper hq)
+    (timelikeTime a q⁻¹ ha hlower hupper (normalizedAffineScale q * s))
+  have hi : timelikeAffineClock a q⁻¹ ha hlower hupper
+      (timelikeTime a q⁻¹ ha hlower hupper (normalizedAffineScale q * s)) =
+        normalizedAffineScale q * s :=
+    (timelikeAffineClock a q⁻¹ ha hlower hupper).apply_symm_apply _
+  calc
+    normalizedAffineClock a q ha hlower hupper (normalizedTime a q ha hlower hupper s) = s :=
+      (normalizedAffineClock a q ha hlower hupper).apply_symm_apply s
+    _ = (normalizedAffineScale q * s) / normalizedAffineScale q := by
+      field_simp [(normalizedAffineScale_pos hq).ne']
+    _ = timelikeAffineClock a q⁻¹ ha hlower hupper
+        (timelikeTime a q⁻¹ ha hlower hupper (normalizedAffineScale q * s)) /
+          normalizedAffineScale q := by rw [hi]
+    _ = normalizedAffineClock a q ha hlower hupper
+        (timelikeTime a q⁻¹ ha hlower hupper (normalizedAffineScale q * s)) := hclock.symm
+
+noncomputable def normalizedAngularDensity (a : ℝ → ℝ) (q t : ℝ) : ℝ :=
+  1 / (a t * Real.sqrt (1 + a t ^ 2 * q ^ 2))
+noncomputable def normalizedAngularClock (a : ℝ → ℝ) (q : ℝ) : ℝ → ℝ :=
+  BounceWindow.integralClock (normalizedAngularDensity a q)
+noncomputable def normalizedAngle (a : ℝ → ℝ) (q : ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hlower : ∀ t, 1 ≤ a t)
+    (hupper : ∀ t, a t ≤ Real.sqrt 2) (s : ℝ) : ℝ :=
+  normalizedAngularClock a q (normalizedTime a q ha hlower hupper s)
+noncomputable def normalizedTimeSpeed (a : ℝ → ℝ) (q : ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hlower : ∀ t, 1 ≤ a t)
+    (hupper : ∀ t, a t ≤ Real.sqrt 2) (s : ℝ) : ℝ :=
+  (normalizedClockDensity a q (normalizedTime a q ha hlower hupper s))⁻¹
+noncomputable def normalizedAngleSpeed (a : ℝ → ℝ) (q : ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hlower : ∀ t, 1 ≤ a t)
+    (hupper : ∀ t, a t ≤ Real.sqrt 2) (s : ℝ) : ℝ :=
+  1 / (Real.sqrt 2 * Real.sqrt (1 + q ^ 2) *
+    a (normalizedTime a q ha hlower hupper s) ^ 2)
+
+include ha hlower in
+theorem normalizedAngularDensity_contDiff (q : ℝ) :
+    ContDiff ℝ (⊤ : ℕ∞) (normalizedAngularDensity a q) := by
+  have hrad : ∀ t, 0 < 1 + a t ^ 2 * q ^ 2 := by
+    intro t
+    nlinarith [mul_nonneg (sq_nonneg (a t)) (sq_nonneg q)]
+  have hroot := (contDiff_const.add ((ha.pow 2).mul contDiff_const)).sqrt
+    (fun t => (hrad t).ne')
+  unfold normalizedAngularDensity
+  exact contDiff_const.div (ha.mul hroot) (fun t =>
+    mul_ne_zero (ne_of_gt (lt_of_lt_of_le zero_lt_one (hlower t)))
+      (Real.sqrt_pos.mpr (hrad t)).ne')
+
+include ha hlower in
+theorem normalizedAngularClock_hasDerivAt (q t : ℝ) :
+    HasDerivAt (normalizedAngularClock a q) (normalizedAngularDensity a q t) t :=
+  BounceWindow.integralClock_hasDerivAt (normalizedAngularDensity_contDiff ha hlower q).continuous t
+
+include ha hlower in
+theorem normalizedAngularClock_contDiff (q : ℝ) :
+    ContDiff ℝ (⊤ : ℕ∞) (normalizedAngularClock a q) := by
+  apply contDiff_infty_iff_deriv.mpr
+  have hd : deriv (normalizedAngularClock a q) = normalizedAngularDensity a q :=
+    funext fun t => (normalizedAngularClock_hasDerivAt ha hlower q t).deriv
+  exact ⟨fun t => (normalizedAngularClock_hasDerivAt ha hlower q t).differentiableAt,
+    by rw [hd]; exact normalizedAngularDensity_contDiff ha hlower q⟩
+
+theorem normalizedTimeSpeed_formula (q s : ℝ) :
+    normalizedTimeSpeed a q ha hlower hupper s =
+      Real.sqrt (1 + a (normalizedTime a q ha hlower hupper s) ^ 2 * q ^ 2) /
+        (Real.sqrt 2 * a (normalizedTime a q ha hlower hupper s) * Real.sqrt (1 + q ^ 2)) := by
+  simp only [normalizedTimeSpeed, normalizedClockDensity, nullClockDensity, inv_div]
+
+theorem normalizedTime_hasDerivAt_speed (q s : ℝ) :
+    HasDerivAt (normalizedTime a q ha hlower hupper)
+      (normalizedTimeSpeed a q ha hlower hupper s) s :=
+  normalizedTime_hasDerivAt ha hlower hupper q s
+
+theorem normalizedAngle_hasDerivAt (q s : ℝ) :
+    HasDerivAt (normalizedAngle a q ha hlower hupper)
+      (normalizedAngleSpeed a q ha hlower hupper s) s := by
+  have hA : a (normalizedTime a q ha hlower hupper s) ≠ 0 :=
+    ne_of_gt (lt_of_lt_of_le zero_lt_one (hlower _))
+  have hU : Real.sqrt (1 + q ^ 2) ≠ 0 :=
+    (Real.sqrt_pos.mpr (by nlinarith [sq_nonneg q])).ne'
+  have hV : Real.sqrt (1 + a (normalizedTime a q ha hlower hupper s) ^ 2 * q ^ 2) ≠ 0 :=
+    (Real.sqrt_pos.mpr (by nlinarith [mul_nonneg
+      (sq_nonneg (a (normalizedTime a q ha hlower hupper s))) (sq_nonneg q)])).ne'
+  have htwo : (Real.sqrt 2 : ℝ) ≠ 0 := (Real.sqrt_pos.mpr (by norm_num)).ne'
+  have hd := (normalizedAngularClock_hasDerivAt ha hlower q
+    (normalizedTime a q ha hlower hupper s)).comp s
+      (normalizedTime_hasDerivAt_speed ha hlower hupper q s)
+  unfold normalizedAngle normalizedAngleSpeed
+  convert hd using 1 <;> first | rfl |
+    (rw [normalizedTimeSpeed_formula];
+      unfold normalizedAngularDensity;
+      field_simp [hA, hU, hV, htwo] <;> ring)
+
+theorem normalizedAngle_contDiff (q : ℝ) :
+    ContDiff ℝ (⊤ : ℕ∞) (normalizedAngle a q ha hlower hupper) :=
+  (normalizedAngularClock_contDiff ha hlower q).comp
+    (normalizedTime_contDiff ha hlower hupper q)
+
+theorem normalizedAngularDensity_eq_timelike (a : ℝ → ℝ) {q : ℝ} (hq : 0 < q) :
+    normalizedAngularDensity a q = timelikeAngularDensity a q⁻¹ := by
+  funext t
+  unfold normalizedAngularDensity timelikeAngularDensity
+  rw [reciprocalClockRoot hq]
+  -- No cancellation of a t is needed, so the identity is also valid at a t = 0.
+  simp only [div_eq_mul_inv, mul_inv_rev, inv_inv, one_mul, ← mul_assoc,
+    inv_mul_cancel₀ hq.ne']
+
+theorem normalizedAngularClock_eq_timelike (a : ℝ → ℝ) {q : ℝ} (hq : 0 < q) :
+    normalizedAngularClock a q = timelikeAngularClock a q⁻¹ := by
+  unfold normalizedAngularClock timelikeAngularClock
+  rw [normalizedAngularDensity_eq_timelike a hq]
+
+theorem normalizedAngle_eq_timelike_scaled {q : ℝ} (hq : 0 < q) :
+    normalizedAngle a q ha hlower hupper =
+      fun s => timelikeAngle a q⁻¹ ha hlower hupper (normalizedAffineScale q * s) := by
+  funext s
+  unfold normalizedAngle timelikeAngle
+  rw [normalizedAngularClock_eq_timelike a hq,
+    normalizedTime_eq_timelike_scaled ha hlower hupper hq]
+
+theorem normalizedTimeSpeed_eq_timelike_scaled {q : ℝ} (hq : 0 < q) (s : ℝ) :
+    normalizedTimeSpeed a q ha hlower hupper s = normalizedAffineScale q *
+      timelikeTimeSpeed a q⁻¹ ha hlower hupper (normalizedAffineScale q * s) := by
+  rw [normalizedTimeSpeed_formula,
+    normalizedTime_eq_timelike_scaled ha hlower hupper hq]
+  unfold timelikeTimeSpeed normalizedAffineScale
+  rw [reciprocalClockRoot hq]
+  have hA : a (timelikeTime a q⁻¹ ha hlower hupper
+      (normalizedAffineScale q * s)) ≠ 0 :=
+    ne_of_gt (lt_of_lt_of_le zero_lt_one (hlower _))
+  have hU : Real.sqrt (1 + q ^ 2) ≠ 0 :=
+    (Real.sqrt_pos.mpr (by nlinarith [sq_nonneg q])).ne'
+  have htwo : (Real.sqrt 2 : ℝ) ≠ 0 := (Real.sqrt_pos.mpr (by norm_num)).ne'
+  field_simp [hq.ne', hA, hU, htwo] <;> ring
+
+theorem normalizedAngleSpeed_eq_timelike_scaled {q : ℝ} (hq : 0 < q) (s : ℝ) :
+    normalizedAngleSpeed a q ha hlower hupper s = normalizedAffineScale q *
+      timelikeAngleSpeed a q⁻¹ ha hlower hupper (normalizedAffineScale q * s) := by
+  unfold normalizedAngleSpeed timelikeAngleSpeed
+  rw [normalizedTime_eq_timelike_scaled ha hlower hupper hq]
+  have hA : a (timelikeTime a q⁻¹ ha hlower hupper
+      (normalizedAffineScale q * s)) ≠ 0 :=
+    ne_of_gt (lt_of_lt_of_le zero_lt_one (hlower _))
+  have hU : Real.sqrt (1 + q ^ 2) ≠ 0 :=
+    (Real.sqrt_pos.mpr (by nlinarith [sq_nonneg q])).ne'
+  have htwo : (Real.sqrt 2 : ℝ) ≠ 0 := (Real.sqrt_pos.mpr (by norm_num)).ne'
+  unfold normalizedAffineScale
+  field_simp [hq.ne', hA, hU, htwo] <;> ring
+
+theorem normalizedAngularClock_zero_parameter (a : ℝ → ℝ) :
+    normalizedAngularClock a 0 = angularClock a := by
+  funext t
+  simp only [normalizedAngularClock, normalizedAngularDensity, angularClock,
+    zero_pow (by norm_num : (2 : ℕ) ≠ 0), mul_zero, add_zero, Real.sqrt_one, mul_one, one_div]
+
+theorem normalizedAngle_zero_parameter :
+    normalizedAngle a 0 ha hlower hupper = nullAngle a ha hlower := by
+  unfold normalizedAngle nullAngle
+  rw [normalizedAngularClock_zero_parameter,
+    normalizedTime_zero_parameter ha hlower hupper]
+
+theorem normalizedTimeSpeed_zero_parameter :
+    normalizedTimeSpeed a 0 ha hlower hupper = nullTimeSpeed a ha hlower := by
+  funext s
+  unfold normalizedTimeSpeed nullTimeSpeed
+  rw [normalizedTime_zero_parameter ha hlower hupper,
+    normalizedClockDensity_zero_parameter]
+
+theorem normalizedAngleSpeed_zero_parameter :
+    normalizedAngleSpeed a 0 ha hlower hupper = nullAngleSpeed a ha hlower := by
+  funext s
+  simp only [normalizedAngleSpeed, nullAngleSpeed, nullTimeSpeed, nullClockDensity,
+    normalizedTime_zero_parameter ha hlower hupper,
+    zero_pow (by norm_num : (2 : ℕ) ≠ 0), add_zero, Real.sqrt_one, mul_one]
+  simp only [one_div, div_eq_mul_inv, mul_inv_rev, pow_two, mul_assoc, mul_left_comm, mul_comm]
+
+end SingularityLab.Geometry.RadialWarp

@@ -1,0 +1,10 @@
+NOTCOMPILED. Notes-only seal, 2026-11-25 +08.
+No Lean/lake/compiler/validator/project-scanner run. Root is sole compiler.
+376 lines / 23 public source declarations / 2 private edot helper theorems.
+00da9508e98df8fa6557e13fce0868da6d42a773736d51c8b078e3e074219111  notes/SG_TIDAL_G2_GATE_ENDPOINT_IDENTIFICATION_20261125.lean.txt
+4756e0193ad7d3548c773794bbce685f084d732e0256d05fb3ea95824ac2e35a  notes/SG_TIDAL_G2_GATE_ENDPOINT_IDENTIFICATION_API_20261125.md
+Dependency initial-extension candidate to compile is r3, not preserved r2:
+27decf7b6bd6c2dc89a680964fe1469328655276d9dfaa9bef727744567bbb51  notes/SG_TIDAL_G2_GATE_INITIAL_EXTENSION_20261125_r3.lean.txt
+Readback: source header, actual preimage uniqueness, actual normalization and final
+actual gateSpacetime consumer; API inventory/exact remaining and this SHA file.
+All imported candidate dependencies also remain NOTCOMPILED. ALL N and strict G2 OPEN.

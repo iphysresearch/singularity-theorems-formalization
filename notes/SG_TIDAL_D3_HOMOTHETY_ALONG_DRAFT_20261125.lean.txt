@@ -1,0 +1,145 @@
+-- D3 notes-only complete proof attempts, NOT COMPILED.
+-- Intended module: SingularityLab.Geometry.SpacetimeHomothetyAlong.
+import SingularityLab.Geometry.SpacetimeHomothety
+import SingularityLab.Geometry.RadialWarpSmoothHBridge
+import SingularityLab.Geometry.G2FrameCompletion
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+noncomputable section
+namespace SingularityLab.Geometry.LorentzSpacetime
+open Set Filter Topology ContinuousLinearMap Matrix MatrixODE
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
+variable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]
+  [ChartedSpace E X]
+  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]
+  [Fact (Module.finrank ℝ E=4)]
+variable (S : LorentzSpacetime E X) {c q : ℝ} (hc : 0<c) (hq : 0<q)
+
+theorem homothety_c2Geodesic_iff (γ : ℝ → X) (D : Set ℝ) :
+    (S.homothety c q hc hq).toC2.IsSpacetimeGeodesic γ D ↔
+      S.toC2.IsSpacetimeGeodesic γ D :=
+  ((S.homothety c q hc hq).toC2_isSpacetimeGeodesic_iff γ D).trans
+    ((homothety_isSpacetimeGeodesic_iff S hc hq).trans
+      (S.toC2_isSpacetimeGeodesic_iff γ D).symm)
+
+theorem homothety_c2ConeAt_iff (x : X) (v : E) :
+    (S.homothety c q hc hq).toC2.C2ConeAt x v ↔ S.toC2.C2ConeAt x v :=
+  homothety_CCone_iff S hc hq x v
+
+theorem homothety_c2TimelikeAt_iff (x : X) (v : E) :
+    (S.homothety c q hc hq).toC2.C2TimelikeAt x v ↔ S.toC2.C2TimelikeAt x v :=
+  homothety_TCone_iff S hc hq x v
+
+theorem homothety_c2gA (γ : ℝ → X) (V W : ℝ → E) (t : ℝ) :
+    (S.homothety c q hc hq).toC2.gA γ V W t=c*S.toC2.gA γ V W t := rfl
+
+theorem homothety_c2covDA (γ : ℝ → X) (V : ℝ → E) (t : ℝ) :
+    (S.homothety c q hc hq).toC2.covDA γ V t=S.toC2.covDA γ V t := by
+  change ((S.met (γ t)).homothety c hc).covD
+    (fun s => chartAt E (γ t) (γ s)) (rep (chartAt E (γ t)) γ V) t =
+      (S.met (γ t)).covD (fun s => chartAt E (γ t) (γ s))
+        (rep (chartAt E (γ t)) γ V) t
+  exact (S.met (γ t)).homothety_covD hc (S.met_mem_U (γ t))
+
+theorem homothety_c2riemA (γ : ℝ → X) (U V W : ℝ → E) (t : ℝ) :
+    (S.homothety c q hc hq).toC2.riemA γ U V W t=S.toC2.riemA γ U V W t := by
+  change ((S.met (γ t)).homothety c hc).riem
+    (chartAt E (γ t) (γ t)) (U t) (V t) (W t) = _
+  exact (S.met (γ t)).homothety_riem hc (S.met_mem_U (γ t)) (U t) (V t) (W t)
+
+theorem homothety_c2ricA (γ : ℝ → X) (t : ℝ) :
+    (S.homothety c q hc hq).toC2.ricA γ t=S.toC2.ricA γ t := by
+  change ((S.met (γ t)).homothety c hc).ricci
+    (chartAt E (γ t) (γ t)) (vel γ t) (vel γ t) = _
+  exact (S.met (γ t)).homothety_ricci hc (S.met_mem_U (γ t)) (vel γ t) (vel γ t)
+
+theorem homothety_c2ParallelAlong_iff (γ : ℝ → X) (V : ℝ → E) (D : Set ℝ) :
+    (S.homothety c q hc hq).toC2.IsParallelAlong γ V D ↔
+      S.toC2.IsParallelAlong γ V D := by
+  simp only [LorentzSpacetimeC2.IsParallelAlong,LorentzSpacetimeC2.ParallelAt,
+    homothety_c2covDA]
+
+variable {λ : ℝ} (hλ : 0<λ)
+
+theorem homothety_square_nullFrame {γ : ℝ → X} {D : Set ℝ}
+    {l : ℝ → E} {e : Fin 2 → ℝ → E}
+    (hF : S.toC2.IsNullFrameAlong γ l e D) :
+    (S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2.IsNullFrameAlong
+      γ (fun s => (λ⁻¹)^2 • l s) (fun i s => λ⁻¹ • e i s) D := by
+  let S' := S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)
+  have hn : λ≠0 := hλ.ne'
+  have hparl : S'.toC2.IsParallelAlong γ (fun s => (λ⁻¹)^2 • l s) D :=
+    (homothety_c2ParallelAlong_iff S (sq_pos_of_pos hλ) (inv_pos.mpr hλ) _ _ _).mpr
+      (hF.parallel_l.smul ((λ⁻¹)^2))
+  have hpare : ∀ i,S'.toC2.IsParallelAlong γ (fun s => λ⁻¹ • e i s) D := by
+    intro i
+    exact (homothety_c2ParallelAlong_iff S (sq_pos_of_pos hλ) (inv_pos.mpr hλ) _ _ _).mpr
+      ((hF.parallel i).smul λ⁻¹)
+  refine ⟨(homothety_c2Geodesic_iff S (sq_pos_of_pos hλ) (inv_pos.mpr hλ) γ D).mpr hF.geod,
+    hparl,hpare,?_,?_,?_,?_,?_,?_⟩
+  · intro t ht
+    rw [homothety_c2gA,hF.null t ht,mul_zero]
+  · intro t ht
+    rw [homothety_c2gA]
+    simp only [LorentzSpacetimeC2.gA,map_smul,smul_apply,smul_eq_mul]
+    have hh := hF.null_l t ht
+    simp only [LorentzSpacetimeC2.gA] at hh
+    rw [hh]
+    ring
+  · intro t ht
+    rw [homothety_c2gA]
+    simp only [LorentzSpacetimeC2.gA,map_smul,smul_apply,smul_eq_mul]
+    have hh := hF.cross t ht
+    simp only [LorentzSpacetimeC2.gA] at hh
+    rw [hh]
+    field_simp [hn]
+  · intro t ht i
+    rw [homothety_c2gA]
+    simp only [LorentzSpacetimeC2.gA,map_smul,smul_apply,smul_eq_mul]
+    have hh := hF.perp_k t ht i
+    simp only [LorentzSpacetimeC2.gA] at hh
+    rw [hh]
+    ring
+  · intro t ht i
+    rw [homothety_c2gA]
+    simp only [LorentzSpacetimeC2.gA,map_smul,smul_apply,smul_eq_mul]
+    have hh := hF.perp_l t ht i
+    simp only [LorentzSpacetimeC2.gA] at hh
+    rw [hh]
+    ring
+  · intro t ht i j
+    rw [homothety_c2gA]
+    simp only [LorentzSpacetimeC2.gA,map_smul,smul_apply,smul_eq_mul]
+    have hh := hF.orthonormal t ht i j
+    simp only [LorentzSpacetimeC2.gA] at hh
+    rw [hh]
+    split_ifs <;> field_simp [hn]
+
+/-- The SAME curve and affine parameter, with true λ⁻¹-normalized screens.
+Metric λ² and the two screen factors cancel; actual Riemann is unchanged. -/
+theorem homothety_square_tidalA (γ : ℝ → X) {d : ℕ} (e : Fin d → ℝ → E) (t : ℝ) :
+    (S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2.tidalA
+      γ (fun i s => λ⁻¹ • e i s) t = S.toC2.tidalA γ e t := by
+  ext i j
+  change (λ^2)*(S.met (γ t)).g (chartAt E (γ t) (γ t)) (λ⁻¹ • e i t)
+    (((S.met (γ t)).homothety (λ^2) (sq_pos_of_pos hλ)).riem
+      (chartAt E (γ t) (γ t)) (λ⁻¹ • e j t) (vel γ t) (vel γ t)) = _
+  rw [LorentzMetric.homothety_riem _ (sq_pos_of_pos hλ) (S.met_mem_U (γ t)),
+    LorentzMetric.riem_smul_left]
+  simp only [map_smul,smul_apply,smul_eq_mul]
+  change (λ^2)*(λ⁻¹*((λ⁻¹)*_))=_
+  field_simp [hλ.ne']
+
+theorem homothety_square_NegSixNull {γ : ℝ → X} {χ : ℝ → ℝ} {ω : ℝ}
+    (hN : G3WholeLine.NegSixNull S.toC2 χ ω γ) :
+    G3WholeLine.NegSixNull
+      (S.homothety (λ^2) (λ⁻¹) (sq_pos_of_pos hλ) (inv_pos.mpr hλ)).toC2 χ ω γ := by
+  obtain ⟨l,e,a,b,hF,hab,v,hv⟩ := hN
+  refine ⟨(fun s => (λ⁻¹)^2 • l s),(fun i s => λ⁻¹ • e i s),a,b,
+    homothety_square_nullFrame S hλ hF,hab,v,?_⟩
+  have hK := funext (homothety_square_tidalA S hλ γ e)
+  rw [hK]
+  exact hv
+
+end SingularityLab.Geometry.LorentzSpacetime

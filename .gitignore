@@ -1,0 +1,9 @@
+/.lake/
+/scratch/
+/release/
+/credentials.json
+*.olean
+*.ilean
+*.pyc
+__pycache__/
+.env

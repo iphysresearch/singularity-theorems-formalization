@@ -1,0 +1,314 @@
+# NOTES-ONLY complete helper candidate; NOT EXECUTED or validated.
+# Paste read-only helpers into BOTH new support/integrity files independently.
+# Paste the two writer entrypoints ONLY into the new support file.
+# Existing support helpers are intentionally not imported or trusted here.
+from pathlib import Path
+import hashlib
+import json
+import re
+import sys
+sys.dont_write_bytecode = True
+
+_DAG_SCHEMA = 'SG_TIDAL_EXT_ROOT_IMPORT_DAG_V1'
+_DAG_FACT_SCHEMA = 'SG_TIDAL_EXT_ROOT_OBJECT_BINDINGS_V1'
+_DAG_LOG = 'iso_extended_root_dependencies.log'
+_DAG_MODULE = 'TIDAL-EXT-ROOT-MODULE '
+_DAG_EDGE = 'TIDAL-EXT-ROOT-EDGE '
+_DAG_SUMMARY = 'TIDAL-EXT-ROOT-SUMMARY '
+_DAG_TARGET = 'TIDAL-EXT-BORDE-TARGET '
+_DAG_VALUE = 'TIDAL-EXT-BORDE-VALUE '
+_DAG_FINAL = 'TIDAL-EXT-IMPORT-DAG PASS actual-root-closure; Borde=2targets/5VALUE; not final V'
+_DAG_BORDE_GENERIC = 'SingularityLab.Analysis.IndependentEndRicci.'
+_DAG_BORDE_ACTUAL = 'SingularityLab.Geometry.RadialWarp.G2Strict.LiteratureFailure.'
+_DAG_G2 = 'SingularityLab.Geometry.RadialWarp.G2Strict.'
+_DAG_BORDE_TARGETS = [
+    _DAG_BORDE_GENERIC + 'not_Borde1987RepeatedIntervals_of_negative_total',
+    _DAG_BORDE_ACTUAL + 'negativeNullLine_Borde_failure_and_actual_focusing',
+]
+_DAG_BORDE_EDGES = [
+    (_DAG_BORDE_GENERIC + 'not_Borde1987RepeatedIntervals_of_negative_total',
+     _DAG_BORDE_GENERIC + 'independentIntegral_uniform_negative_gap'),
+    (_DAG_BORDE_ACTUAL + 'negativeNullLine_not_Borde1987RepeatedIntervals',
+     _DAG_BORDE_GENERIC + 'not_Borde1987RepeatedIntervals_of_negative_total'),
+    (_DAG_BORDE_ACTUAL + 'negativeNullLine_Borde_failure_and_actual_focusing',
+     _DAG_BORDE_ACTUAL + 'negativeNullLine_not_Borde1987RepeatedIntervals'),
+    (_DAG_BORDE_ACTUAL + 'negativeNullLine_Borde_failure_and_actual_focusing',
+     _DAG_G2 + 'negativeNullLine_sixMatrix_negative'),
+    (_DAG_BORDE_ACTUAL + 'negativeNullLine_Borde_failure_and_actual_focusing',
+     _DAG_G2 + 'negativeNullLine_actual_conjugate_pair'),
+]
+
+
+def _dag_need(ok, message):
+    if not ok:
+        raise RuntimeError('EXTENDED ROOT DEPENDENCIES: ' + message)
+
+
+def _dag_sha(path):
+    h = hashlib.sha256()
+    with Path(path).open('rb') as handle:
+        for block in iter(lambda: handle.read(1024 * 1024), b''):
+            h.update(block)
+    return h.hexdigest()
+
+
+def _dag_json(path):
+    return json.loads(Path(path).read_text())
+
+
+def _dag_regular(path):
+    path = Path(path)
+    _dag_need(path.is_file() and not path.is_symlink(), 'missing/symlink object: ' + str(path))
+    return path.resolve(strict=True)
+
+
+def _dag_safe_name(name):
+    _dag_need(isinstance(name, str) and bool(name) and
+              not any(c in name for c in '\r\n\t/\\') and
+              all(part and part not in {'.', '..'} for part in name.split('.')),
+              'unsafe/empty module name: ' + repr(name))
+    return name
+
+
+def _dag_manifest(path):
+    rows = {}
+    for line in Path(path).read_text().splitlines():
+        sha, sep, name = line.partition('  ')
+        _dag_need(bool(sep) and bool(re.fullmatch('[0-9a-f]{64}', sha)), 'bad source manifest row')
+        _dag_need(name not in rows, 'duplicate source manifest path: ' + name)
+        p = Path(name)
+        _dag_need(not p.is_absolute() and '..' not in p.parts, 'unsafe source manifest path: ' + name)
+        rows[name] = sha
+    return rows
+
+
+def _dag_parse(run):
+    log_path = Path(run) / _DAG_LOG
+    text = log_path.read_text()
+    plain = re.sub(r'\x1b\[[0-9;]*m', '', text)
+    modules, edges, summaries, targets, values = [], [], [], [], []
+    for line in plain.splitlines():
+        if line.startswith(_DAG_MODULE):
+            modules.append(json.loads(line[len(_DAG_MODULE):]))
+        elif line.startswith(_DAG_EDGE):
+            edge = json.loads(line[len(_DAG_EDGE):])
+            _dag_need(set(edge) == {'from', 'to'}, 'unexpected edge fields')
+            edges.append((_dag_safe_name(edge['from']), _dag_safe_name(edge['to'])))
+        elif line.startswith(_DAG_SUMMARY):
+            summaries.append(json.loads(line[len(_DAG_SUMMARY):]))
+        elif line.startswith(_DAG_TARGET):
+            targets.append(line[len(_DAG_TARGET):])
+        elif line.startswith(_DAG_VALUE):
+            parts = line[len(_DAG_VALUE):].split(' -> ')
+            _dag_need(len(parts) == 2, 'malformed Borde VALUE record')
+            values.append(tuple(parts))
+    _dag_need(plain.splitlines().count(_DAG_FINAL) == 1, 'missing/duplicate final audit marker')
+    _dag_need(targets == _DAG_BORDE_TARGETS, 'Borde target records differ')
+    _dag_need(values == _DAG_BORDE_EDGES, 'Borde actual VALUE records differ')
+    _dag_need(len(summaries) == 1 and bool(modules), 'missing/duplicate import summary or empty graph')
+    summary = summaries[0]
+    _dag_need(set(summary) == {'schema', 'root', 'module_count', 'edge_count', 'audit_direct_imports'},
+              'unexpected summary fields')
+    _dag_need(summary['schema'] == _DAG_SCHEMA and summary['root'] == 'SingularityLab', 'wrong import schema/root')
+    names = [_dag_safe_name(row['name']) for row in modules]
+    _dag_need(names == sorted(set(names)), 'modules not canonical/unique')
+    _dag_need(summary['module_count'] == len(modules), 'actual module count mismatch')
+    _dag_need(summary['edge_count'] == len(edges), 'actual edge count mismatch')
+    direct = summary['audit_direct_imports']
+    _dag_need(direct == sorted(set(direct)) and 'SingularityLab' in direct and
+              set(direct) <= {'Init', 'SingularityLab'}, 'extra/missing direct audit import')
+    n = len(modules)
+    _dag_need([row['ordinal'] for row in modules] == list(range(n)), 'canonical ordinal mismatch')
+    _dag_need(sorted(row['header_ordinal'] for row in modules) == list(range(n)), 'header ordinal not a permutation')
+    expected_edges = []
+    for row in modules:
+        _dag_need(set(row) == {'name', 'ordinal', 'header_ordinal', 'direct_imports',
+                              'raw_direct_import_count', 'olean_path', 'has_data'}, 'unexpected module fields')
+        _dag_need(type(row['ordinal']) is int and type(row['header_ordinal']) is int and
+                  type(row['raw_direct_import_count']) is int and type(row['has_data']) is bool,
+                  'wrong module field types')
+        deps = [_dag_safe_name(name) for name in row['direct_imports']]
+        _dag_need(deps == sorted(set(deps)), 'direct import list not canonical/unique: ' + row['name'])
+        _dag_need(row['raw_direct_import_count'] >= len(deps), 'raw import count too small')
+        _dag_need(isinstance(row['olean_path'], str) and bool(row['olean_path']) and
+                  not any(c in row['olean_path'] for c in '\r\n\t'), 'unsafe object path')
+        expected_edges.extend((row['name'], name) for name in deps)
+    _dag_need(edges == expected_edges, 'edge table differs from actual per-module imports')
+    graph = {row['name']: row['direct_imports'] for row in modules}
+    _dag_need('SingularityLab' in graph, 'actual root missing')
+    reached, todo = set(), ['SingularityLab']
+    while todo:
+        name = todo.pop()
+        if name in reached:
+            continue
+        _dag_need(name in graph, 'dangling actual dependency: ' + name)
+        reached.add(name)
+        todo.extend(graph[name])
+    _dag_need(reached == set(names), 'actual loaded set differs from root transitive closure')
+    return {'summary': summary, 'modules': modules, 'edges': [list(edge) for edge in edges],
+            'borde_targets': targets, 'borde_value_edges': [list(edge) for edge in values],
+            'log_sha256': _dag_sha(log_path)}
+
+
+def _dag_project_source_closure(tree):
+    # Independent project-source traversal. All actual external dependencies
+    # come from the real loaded DAG above, NOT from this project-only helper.
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('sg_extended_root_readonly_tokenizer',
+                                                 Path(tree) / 'scripts/lean_source_scan.py')
+    tokenizer = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(tokenizer)
+    reached, todo = set(), ['SingularityLab']
+    while todo:
+        name = todo.pop()
+        if name in reached:
+            continue
+        reached.add(name)
+        source = Path(tree) / (name.replace('.', '/') + '.lean')
+        _dag_regular(source)
+        body = tokenizer.blank(source.read_text())
+        for match in re.finditer(r'^\s*(?:public\s+)?import\s+(.+)$', body, re.M):
+            for dep in match[1].split():
+                if dep == 'SingularityLab' or dep.startswith('SingularityLab.'):
+                    todo.append(dep)
+    return reached
+
+
+def _dag_package_manifest(run):
+    found = {}
+    for line in (Path(run) / 'dependencies_immutable_pre.tsv').read_text().splitlines():
+        parts = line.split('\t', 2)
+        _dag_need(len(parts) == 3, 'malformed immutable dependency row')
+        kind, sha, name = parts
+        _dag_need(kind in {'file', 'symlink'} and name not in found, 'bad/duplicate immutable dependency row')
+        found[name] = (kind, sha)
+    return found
+
+
+def _dag_object_parts(main):
+    # Presence AND absence are re-evaluated at closing; an added companion
+    # changes the record and fails the equality check.
+    choices = [main, Path(str(main) + '.private'), Path(str(main) + '.server'),
+               main.with_suffix('.ilean'), main.with_suffix('.ir')]
+    return [p for p in choices if p.exists() or p.is_symlink()]
+
+
+def _dag_record(isolated, run):
+    isolated, run = Path(isolated).resolve(), Path(run).resolve()
+    tree = isolated / 'tree'
+    project_base = (tree / '.lake/build/lib/lean').resolve(strict=True)
+    package_base = (tree / '.lake/packages').resolve(strict=True)
+    tc = _dag_json(run / 'TOOLCHAIN_PRE.json')
+    _dag_need(tc.get('lock') == 'leanprover/lean4:v4.33.1', 'wrong pinned toolchain')
+    lean_binary = _dag_regular(tc['tools']['lean']['path'])
+    core_base = (lean_binary.parent.parent / 'lib/lean').resolve(strict=True)
+    binding = _dag_json(run / 'BINDING.json')
+    contract = _dag_json(run / 'RUN_CONTRACT.json')
+    version = binding.get('V')
+    _dag_need(bool(re.fullmatch('[0-9a-f]{40}', str(version))) and contract.get('V') == version,
+              'V not bound consistently')
+    source_manifest_sha = _dag_sha(run / 'sources_pre.sha256')
+    _dag_need(binding.get('source_manifest_sha256') == source_manifest_sha, 'source manifest hash differs')
+    source_manifest = _dag_manifest(run / 'sources_pre.sha256')
+    parsed = _dag_parse(run)
+    graph_project = {row['name'] for row in parsed['modules']
+                     if row['name'] == 'SingularityLab' or row['name'].startswith('SingularityLab.')}
+    source_project = _dag_project_source_closure(tree)
+    build = _dag_json(run / 'BUILD_FACTS.json')
+    _dag_need(graph_project == source_project == set(build.get('root_source_closure', [])),
+              'actual project import graph differs from source/cold-built closure')
+    _dag_need(build.get('root_source_closure_count') == len(source_project), 'build source closure count differs')
+    _dag_need(build.get('mathlib_built') == 0 and build.get('cold_build') is True and
+              build.get('complete') is True, 'cold/no-Mathlib-build facts missing')
+    package_manifest = _dag_package_manifest(run)
+    records = []
+    for row in parsed['modules']:
+        p = Path(row['olean_path'])
+        _dag_need(p.suffix == '.olean', 'findOLean did not name an olean: ' + str(p))
+        if not p.is_absolute():
+            p = tree / p
+        main = _dag_regular(p)
+        name = row['name']
+        expected_suffix = Path(name.replace('.', '/') + '.olean').parts
+        _dag_need(main.parts[-len(expected_suffix):] == expected_suffix,
+                  'object module/path suffix mismatch: ' + name)
+        if main.is_relative_to(project_base):
+            owner, base = 'project', project_base
+            _dag_need(name in graph_project, 'external module loaded from project output')
+        elif main.is_relative_to(package_base):
+            owner, base = 'package', package_base
+            _dag_need(name not in graph_project, 'project module substituted by package object')
+        elif main.is_relative_to(core_base):
+            owner, base = 'toolchain', core_base
+            _dag_need(name not in graph_project, 'project module substituted by toolchain object')
+        else:
+            raise RuntimeError('EXTENDED ROOT DEPENDENCIES: foreign/original-cache object: ' + str(main))
+        objects = []
+        for part in _dag_object_parts(main):
+            actual = _dag_regular(part)
+            _dag_need(actual.is_relative_to(base), 'object companion escapes owner root')
+            digest = _dag_sha(actual)
+            relative = str(actual.relative_to(base))
+            if owner == 'package':
+                _dag_need(package_manifest.get(relative) == ('file', digest),
+                          'actual package object differs from copied immutable manifest: ' + relative)
+            objects.append({'path': str(actual), 'owner_relative': relative, 'sha256': digest})
+        source = None
+        if owner == 'project':
+            relative = name.replace('.', '/') + '.lean'
+            path = _dag_regular(tree / relative)
+            digest = _dag_sha(path)
+            _dag_need(source_manifest.get(relative) == digest, 'actual project source not bound at V: ' + relative)
+            source = {'path': relative, 'sha256': digest}
+        records.append({'name': name, 'owner': owner, 'main_olean': str(main),
+                        'objects': objects, 'project_source': source})
+    return {'schema': _DAG_FACT_SCHEMA, 'V': version,
+            'source_manifest_sha256': source_manifest_sha,
+            'actual_import_graph': parsed, 'project_source_closure': sorted(source_project),
+            'owner_roots': {'project': str(project_base), 'package': str(package_base), 'toolchain': str(core_base)},
+            'module_bindings': records, 'module_count': len(records),
+            'object_count': sum(len(row['objects']) for row in records)}
+
+
+def _dag_write_json_x(path, data):
+    with Path(path).open('x') as handle:
+        json.dump(data, handle, ensure_ascii=False, indent=2, sort_keys=True)
+        handle.write('\n')
+
+
+# SUPPORT ONLY: dispatch from the new step-30 support subcommand.
+def root_dependencies_facts(isolated, run):
+    record = _dag_record(isolated, run)
+    run = Path(run)
+    _dag_write_json_x(run / 'ROOT_DEPENDENCIES_PRE.json', record)
+    with (run / 'root_dependencies.tsv').open('x') as handle:
+        for row in record['module_bindings']:
+            for obj in row['objects']:
+                handle.write(row['name'] + '\t' + row['owner'] + '\t' + obj['sha256'] + '\t' + obj['path'] + '\n')
+    print('EXTENDED ROOT DEPENDENCY FACTS PASS modules=' + str(record['module_count']) +
+          ' objects=' + str(record['object_count']) + ' actual-full-import-DAG=true')
+
+
+# SUPPORT ONLY: append this call INSIDE old dependencies_end, after its current checks.
+def root_dependencies_post(isolated, run):
+    record = _dag_record(isolated, run)
+    before = _dag_json(Path(run) / 'ROOT_DEPENDENCIES_PRE.json')
+    _dag_need(record == before, 'actual import/core/package/project object bindings changed')
+    _dag_write_json_x(Path(run) / 'ROOT_DEPENDENCIES_POST.json', record)
+    print('EXTENDED ROOT DEPENDENCIES UNCHANGED PASS modules=' + str(record['module_count']))
+
+
+# INTEGRITY ONLY: copy read-only helpers above, not the writers; call this
+# from inspect and catch an exception into that checker's failure list.
+def inspect_root_dependencies(isolated, run):
+    run = Path(run)
+    before = _dag_json(run / 'ROOT_DEPENDENCIES_PRE.json')
+    after = _dag_json(run / 'ROOT_DEPENDENCIES_POST.json')
+    current = _dag_record(isolated, run)
+    _dag_need(before == after == current, 'PRE/POST/current all-root bindings differ')
+    expected_rows = ''.join(row['name'] + '\t' + row['owner'] + '\t' + obj['sha256'] + '\t' + obj['path'] + '\n'
+                            for row in current['module_bindings'] for obj in row['objects'])
+    _dag_need((run / 'root_dependencies.tsv').read_text() == expected_rows, 'actual dependency TSV differs')
+    return {'actual_full_root_import_modules': current['module_count'],
+            'actual_full_root_bound_object_parts': current['object_count'],
+            'root_import_dag_log_sha256': current['actual_import_graph']['log_sha256']}

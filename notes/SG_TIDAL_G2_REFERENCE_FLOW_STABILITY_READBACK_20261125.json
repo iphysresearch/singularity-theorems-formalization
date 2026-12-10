@@ -1,0 +1,135 @@
+{
+  "scope": "NOT_COMPILED_NOTES_ONLY_BYTES_READBACK",
+  "date": "2026-11-25",
+  "workspace": "/home/disk/lean-work/Prove2Me-SingularityLab",
+  "source_line_count": 346,
+  "syntactic_public_candidate_count": 17,
+  "syntactic_public_candidates": [
+    "reference_axis_joint_continuous",
+    "compact_reference_uniform",
+    "reference_integral_continuousAt",
+    "stateScreen",
+    "stateTidal",
+    "stateTidal_continuousAt",
+    "actualK",
+    "actualK_continuousOn",
+    "indexIntegrand_continuous",
+    "actual_index_integrable",
+    "indexForm_continuousAt_of_reference_axis",
+    "presetSixQ",
+    "presetSixQ_eq_actual_index",
+    "canonical_stateTidal",
+    "canonical_stateTidal_eq_target",
+    "canonical_family_reference_margin",
+    "exists_canonical_stable_six_family"
+  ],
+  "source_first_lines": [
+    "/-!",
+    "NOT COMPILED. Notes-only continuation of the three sealed augmented-flow drafts.",
+    "Suggested production: Geometry/RadialWarpReferenceFlowStability.lean.",
+    "No Lean/lake/build/validator was run. Imports naming the three draft modules are",
+    "prospective. Every declaration below is a candidate, not a validation receipt."
+  ],
+  "source_last_lines": [
+    "4. Inner-collar endpoint separation, ALL-complete-line gate implications, and",
+    "   normalized-parameter initial data entering V remain independent G2 work.",
+    "5. No ALL prescribed-line N, final strict G2 instance, or final V is claimed.",
+    "-/",
+    "",
+    "end SingularityLab.Geometry.RadialWarp.ControlledTube.Augmented"
+  ],
+  "api_first_lines": [
+    "# Actual reference flow and original-six stability — NOT COMPILED",
+    "",
+    "2026-11-25. Pure mathematical notes worker. Only new notes artifacts were written. No Lean, lake, build, validator, production/root/audit/scripts/HEAD/git/goal operation was run. This is a candidate implementation for the unique compiler to inspect and compile. It is not a proof receipt or a declaration that G2 is closed.",
+    "",
+    "The companion [Lean text](SG_TIDAL_G2_REFERENCE_FLOW_STABILITY_20261125.lean.txt) has **346 lines / 17 public syntactic candidates** and one private actual-parent Nonempty lemma. Suggested production path: `SingularityLab/Geometry/RadialWarpReferenceFlowStability.lean`. The three preceding augmented draft imports are prospective and remain NOT COMPILED. Candidate counts are not Lean-certified inventories."
+  ],
+  "files_read_again_after_manifest_write": [
+    {
+      "path": "notes/SG_TIDAL_G2_REFERENCE_FLOW_STABILITY_20261125.lean.txt",
+      "readback_sha256": "807222b5cece073b90b3e0d2eb786a9087790900329b66e48bf9295843d423d4",
+      "matches_recorded_bytes": true
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_REFERENCE_FLOW_STABILITY_API_20261125.md",
+      "readback_sha256": "2549c012ab319aad0717cfe6d193839eb84d35b3219d899f2944f42b7eb434d9",
+      "matches_recorded_bytes": true
+    }
+  ],
+  "all_recorded_byte_digests": [
+    {
+      "path": "notes/SG_TIDAL_G2_REFERENCE_FLOW_STABILITY_20261125.lean.txt",
+      "bytes": 18324,
+      "sha256": "807222b5cece073b90b3e0d2eb786a9087790900329b66e48bf9295843d423d4"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_REFERENCE_FLOW_STABILITY_API_20261125.md",
+      "bytes": 9070,
+      "sha256": "2549c012ab319aad0717cfe6d193839eb84d35b3219d899f2944f42b7eb434d9"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_AUGMENTED_FLOW_FIELD_20261125.lean.txt",
+      "bytes": 6711,
+      "sha256": "bd3c5e7347fc1e5d2c89b1d15d5b81241b592522b506c766cbaa8c368e70a7bc"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_AUGMENTED_FLOW_LOCAL_WINDOW_20261125.lean.txt",
+      "bytes": 7523,
+      "sha256": "5c230e8bc94e2d8b9730f9605919f51052c0f9a840aa3accdb223548083faf4a"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_AUGMENTED_FLOW_CANONICAL_20261125.lean.txt",
+      "bytes": 3844,
+      "sha256": "bed5ac5098eb30be68955d4ae04a77186431821462f3f996227c320858bad19d"
+    },
+    {
+      "path": "SingularityLab/Analysis/C1Flow.lean",
+      "bytes": 17027,
+      "sha256": "f08c0614baa40572d0a7ca6ae438f9c487cde61e4a6e8fc2b0045e3e73697f3b"
+    },
+    {
+      "path": "SingularityLab/Analysis/FlowSmooth.lean",
+      "bytes": 24622,
+      "sha256": "71387bb27f4c2d4b72bf278cbeb215794d911c27b22161c36456abb6dc89fd8b"
+    },
+    {
+      "path": "SingularityLab/Geometry/Curvature.lean",
+      "bytes": 10121,
+      "sha256": "f16f8335a7178d422fddc94cbbf07af92bab228a937fe21321e8e1e7af3e10ab"
+    },
+    {
+      "path": "SingularityLab/Geometry/Jacobi.lean",
+      "bytes": 18912,
+      "sha256": "9f2240ce1172ff89983f204f18b3d9520130755c5e3060ebfb3776fc429d91a3"
+    },
+    {
+      "path": "SingularityLab/Geometry/RadialWarpTargetMatrixCertificate.lean",
+      "bytes": 6988,
+      "sha256": "b6fe0193d05054d098171d3b512534c08df0c9958b190c6c9d127ef2abb751d0"
+    },
+    {
+      "path": "SingularityLab/Geometry/RadialWarpControlledNullWindow.lean",
+      "bytes": 3718,
+      "sha256": "d9e441faa62d1511322c618a4c379d110107f7d5a0c1ede32d56276e5cbf78f2"
+    },
+    {
+      "path": "SingularityLab/MatrixODE/TidalHarmonicTests.lean",
+      "bytes": 7202,
+      "sha256": "086bf7fd3d07b66b4825e7d852b24d08b6994f487f2e1df356a53638ca3021ac"
+    },
+    {
+      "path": ".lake/packages/mathlib/Mathlib/Topology/Compactness/Compact.lean",
+      "bytes": 65719,
+      "sha256": "670d9e0723f9b803fd68e21c02b735475cafb7a4612aa0dac16733c5dedb49aa"
+    },
+    {
+      "path": ".lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+      "bytes": 71676,
+      "sha256": "93908eb0c771ba8edcb47537dfe1a40e98a1545be9d427c1eb9823d44decdcd5"
+    }
+  ],
+  "manifest_sha256": "a8f9685c4d0af6fdef80271106d56b3a54625a3494f4c46b4a0425403d2068af",
+  "execution_statement": "No Lean, lake, compiler, build, validator, production/root/audit/scripts/HEAD/git/goal operation was performed by this worker. These digests describe bytes, not proof or validation status.",
+  "remaining_status": "Antecedent 331/26 draft and this 346/17 candidate remain NOT COMPILED. Initial screen selection, normalized initial-data entry, original-unit affine transfer/full-frame completion, ALL gate implication, ALL N and strict G2 remain OPEN."
+}

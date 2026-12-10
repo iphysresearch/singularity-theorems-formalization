@@ -1,0 +1,231 @@
+#!/usr/bin/env bash
+# SG-17 verification run (copied from sg16_verify.sh; the primary audit is the SG-17 audit (incl. the
+# dependency layering and the regularity input audit), the expected-type harness is the SG-17 one,
+# the SG-16 audit and harness become regressions next to the SG-15 … SG-06 ones, the SG-17 import
+# controls are added, and the SG-17 identity check (against the SG-16 delivery head c5e2a8d, with
+# the effective SG-16 run audit as baseline) runs inside the verified run).
+# The mutex / run-directory / step-log / closing sections are unchanged from SG-08R.
+#
+# Usage: scripts/sg17_verify.sh <run-tag>
+# Exit status is non-zero if the project lock is held (3), the run directory exists (4), any step
+# deviates from its expected exit code, an expected success reports `error`, an expected failure
+# fails elsewhere, the sources change during the run, or the structural postcheck fails.
+set -u
+cd "$(dirname "$0")/.."
+TAG="${1:?run tag}"
+FAIL=0
+. scripts/sg08r_harness.sh
+sg_lock_acquire "$TAG" || exit 3
+L="$(sg_run_dir "$TAG")" || exit 4
+note() { sg_note "$1"; }
+run() { sg_step "$@"; }
+SRC="lakefile.toml lake-manifest.json lean-toolchain CAS_NONE SingularityLab.lean $(find SingularityLab audit -name '*.lean' | sort | tr '\n' ' ') CLAUDE.md scripts/sg08r_harness.sh scripts/sg08r_integrity.py scripts/sg02_closure.py scripts/lean_source_scan.py scripts/gen_types_appendix_sg11.py scripts/sg09_identity.py scripts/sg10_identity.py scripts/sg11_identity.py scripts/sg11_review_diffs.sh scripts/sg11_package.py scripts/sg11_outer.py scripts/sg11r_review_diffs.sh scripts/sg11r_package.py scripts/sg11r_outer.py scripts/gen_types_appendix_sg11r.py scripts/sg11r_identity.py scripts/sg11r_verify.sh scripts/sg12_verify.sh scripts/sg12_identity.py scripts/sg12_review_diffs.sh scripts/sg12_package.py scripts/sg12_outer.py scripts/gen_types_appendix_sg12.py scripts/sg12_autosave.py scripts/sg13_verify.sh scripts/sg13_identity.py scripts/sg13_review_diffs.sh scripts/sg13_package.py scripts/sg13_outer.py scripts/gen_types_appendix_sg13.py scripts/sg13_autosave.py scripts/sg14_verify.sh scripts/sg14_identity.py scripts/sg14_autosave.py scripts/sg14_review_diffs.sh scripts/sg14_package.py scripts/sg14_outer.py scripts/gen_types_appendix_sg14.py scripts/sg15_verify.sh scripts/sg15_identity.py scripts/sg15_autosave.py scripts/sg15_review_diffs.sh scripts/sg15_package.py scripts/sg15_outer.py scripts/gen_types_appendix_sg15.py scripts/sg16_verify.sh scripts/sg16_identity.py scripts/sg16_autosave.py scripts/sg16_review_diffs.sh scripts/sg16_package.py scripts/sg16_outer.py scripts/gen_types_appendix_sg16.py scripts/sg17_verify.sh scripts/sg17_identity.py scripts/sg17_autosave.py scripts/sg17_review_diffs.sh scripts/sg17_package.py scripts/sg17_outer.py scripts/gen_types_appendix_sg17.py logs/sg16_run1/audit.log logs/sg15_run1/audit.log"
+SRC="${SRC/CAS_NONE /}"
+{
+  printf 'invocation: '; printf '%q ' "$0" "$@"; echo
+  echo "pwd=$(pwd -P)"
+  echo "run_id=$SG08R_RUN_ID"
+  echo "wrapper_pid=$$"
+  echo "git_head=$(git rev-parse HEAD 2>&1)"
+  echo "git_branch=$(git branch --show-current 2>&1)"
+  echo "git_status_porcelain:"; git status --porcelain
+  echo "script_sha256=$(sha256sum scripts/sg17_verify.sh scripts/sg08r_harness.sh | tr '\n' ' ')"
+} > "$L/RUN_INFO.txt" 2>&1
+: > "$L/EXIT_CODES.txt"; : > "$L/STEP_MANIFEST.tsv"; : > "$L/ANNOTATIONS.txt"
+date -Is > "$L/STARTED"
+sha256sum $SRC > "$L/sources_pre.sha256" || FAIL=1
+{ lean --version; lake --version; } > "$L/versions.txt" 2>&1 || FAIL=1
+for p in .lake/packages/*; do echo "$(basename "$p") $(git -C "$p" rev-parse HEAD) dirty=$(git -C "$p" status --porcelain | wc -l)"; done > "$L/package_revs.txt"
+python3 -I scripts/sg02_closure.py SingularityLab.lean > "$L/closure.txt" || FAIL=1
+grep -v '^SingularityLab$' "$L/closure.txt" | sort > "$L/closure_modules.txt"
+find SingularityLab -name '*.lean' | sed 's/\.lean$//; s#/#.#g' | sort > "$L/source_modules.txt"
+if cmp -s "$L/closure_modules.txt" "$L/source_modules.txt"; then
+  note "module_coverage $(wc -l < "$L/closure_modules.txt") modules OK"
+else
+  note "module_coverage MISMATCH"; diff "$L/closure_modules.txt" "$L/source_modules.txt" >> "$L/ANNOTATIONS.txt"; FAIL=1
+fi
+run lake_build_nobuild_mathlib 0 lake build --no-build Mathlib
+run lake_build 0 lake build SingularityLab
+: > "$L/module_elab_summary.txt"
+while read -r mod; do
+  f="$(echo "$mod" | tr '.' '/').lean"
+  run "elab_${mod}" 0 lake env lean -DautoImplicit=false "$f"
+  echo "$mod $(tail -n1 "$L/elab_${mod}.log")" >> "$L/module_elab_summary.txt"
+done < "$L/closure.txt"
+grep -l -E 'error|warning' "$L"/elab_*.log > "$L/elab_with_diagnostics.txt" 2>/dev/null || true
+note "elab_logs_with_error_or_warning $(wc -l < "$L/elab_with_diagnostics.txt")"
+if [ -s "$L/elab_with_diagnostics.txt" ]; then FAIL=1; fi
+# primary audit: the SG-17 audit (whole library, full-constant + SG-17 dependency tiers + regularity inputs)
+run audit 0 lake env lean -DautoImplicit=false audit/SG17Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit.log" && grep -q '^SG-ELISIONS' "$L/audit.log" && grep -q '^SG-DEP PASS' "$L/audit.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit.log" && grep -q '^SG-REG-INPUT PASS' "$L/audit.log" || { note "SG-17 audit PASS/ELISIONS/DEP/REG-INPUT line missing"; FAIL=1; }
+if grep -q 'sorryAx' "$L/audit.log"; then note "sorryAx in audit log"; FAIL=1; fi
+# expected-type harness: the fixed SG-17 target types must elaborate unchanged
+run expected_types 0 lake env lean -DautoImplicit=false audit/SG17Expected.lean
+# identity against the SG-16 delivery head (old public types/exposure, byte-frozen modules, root imports only)
+run identity 0 python3 -I scripts/sg17_identity.py logs/sg16_run1/audit.log "$L/audit.log" HEAD logs/sg15_run1/audit.log
+grep -q '^IDENTITY VERDICT: PASS' "$L/identity.log" || { note "SG-17 identity verdict missing"; FAIL=1; }
+# regressions: the unchanged SG-16 audit and expected-type harness still pass
+run audit_sg16_regression 0 lake env lean -DautoImplicit=false audit/SG16Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg16_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg16_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg16_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg16_regression.log" || { note "SG-16 audit regression PASS line missing"; FAIL=1; }
+run expected_types_sg16_regression 0 lake env lean -DautoImplicit=false audit/SG16Expected.lean
+# regressions: the unchanged SG-15 audit and expected-type harness still pass
+run audit_sg15_regression 0 lake env lean -DautoImplicit=false audit/SG15Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg15_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg15_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg15_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg15_regression.log" || { note "SG-15 audit regression PASS line missing"; FAIL=1; }
+run expected_types_sg15_regression 0 lake env lean -DautoImplicit=false audit/SG15Expected.lean
+# regressions: the unchanged SG-14 audit and expected-type harness still pass
+run audit_sg14_regression 0 lake env lean -DautoImplicit=false audit/SG14Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg14_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg14_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg14_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg14_regression.log" || { note "SG-14 audit regression PASS line missing"; FAIL=1; }
+run expected_types_sg14_regression 0 lake env lean -DautoImplicit=false audit/SG14Expected.lean
+# regressions: the unchanged SG-13 audit and expected-type harness still pass
+run audit_sg13_regression 0 lake env lean -DautoImplicit=false audit/SG13Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg13_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg13_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg13_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg13_regression.log" || { note "SG-13 audit regression PASS line missing"; FAIL=1; }
+run expected_types_sg13_regression 0 lake env lean -DautoImplicit=false audit/SG13Expected.lean
+# regressions: the unchanged SG-12 audit and expected-type harness still pass
+run audit_sg12_regression 0 lake env lean -DautoImplicit=false audit/SG12Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg12_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg12_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg12_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg12_regression.log" || { note "SG-12 audit regression PASS line missing"; FAIL=1; }
+run expected_types_sg12_regression 0 lake env lean -DautoImplicit=false audit/SG12Expected.lean
+# regressions: the unchanged SG-11R audit and expected-type harness still pass
+run audit_sg11r_regression 0 lake env lean -DautoImplicit=false audit/SG11RAudit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg11r_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg11r_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg11r_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg11r_regression.log" || { note "SG-11R audit regression PASS line missing"; FAIL=1; }
+run expected_types_sg11r_regression 0 lake env lean -DautoImplicit=false audit/SG11RExpected.lean
+# regressions: the unchanged SG-11, SG-10, SG-09, SG-08, SG-07 and SG-06 audit files still pass
+run audit_sg11_regression 0 lake env lean -DautoImplicit=false audit/SG11Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg11_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg11_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg11_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg11_regression.log" || { note "SG-11 audit regression PASS line missing"; FAIL=1; }
+run audit_sg10_regression 0 lake env lean -DautoImplicit=false audit/SG10Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg10_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg10_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg10_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg10_regression.log" || { note "SG-10 audit regression PASS line missing"; FAIL=1; }
+# regression: the unchanged SG-09 audit file still passes on the SG-11 library
+run audit_sg09_regression 0 lake env lean -DautoImplicit=false audit/SG09Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg09_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg09_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg09_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg09_regression.log" || { note "SG-09 audit regression PASS line missing"; FAIL=1; }
+run audit_sg08_regression 0 lake env lean -DautoImplicit=false audit/SG08Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg08_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg08_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg08_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg08_regression.log" || { note "SG-08 audit regression PASS line missing"; FAIL=1; }
+run audit_sg07_regression 0 lake env lean -DautoImplicit=false audit/SG07Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg07_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg07_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg07_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg07_regression.log" || { note "SG-07 audit regression PASS line missing"; FAIL=1; }
+run audit_sg06_regression 0 lake env lean -DautoImplicit=false audit/SG06Audit.lean
+grep -q '^SG-AUDIT PASS' "$L/audit_sg06_regression.log" && grep -q '^SG-AUDIT-LOCAL PASS' "$L/audit_sg06_regression.log" && grep -q '^SG-DEP PASS' "$L/audit_sg06_regression.log" && grep -q '^SG-DEP-PRIVATE PASS' "$L/audit_sg06_regression.log" || { note "SG-06 audit regression PASS line missing"; FAIL=1; }
+# single-module import control (SG-06 regression)
+run import_control 0 lake env lean -DautoImplicit=false audit/SG06ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control.log" || { note "import control PASS line missing"; FAIL=1; }
+run import_negative_control 1 lake env lean -DautoImplicit=false audit/SG06ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control.log")" = 1 ] \
+   && grep -q '^audit/SG06ImportNegative.lean:10:8: error(lean.unknownIdentifier): Unknown identifier `SingularityLab.MatrixODE.tidal_eq_zero_of_index_avg`' "$L/import_negative_control.log"; then
+  note "import_negative_control fails at its target OK"
+else note "import_negative_control fails elsewhere"; FAIL=1; fi
+run import_control_sg07 0 lake env lean -DautoImplicit=false audit/SG07ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg07.log" || { note "SG-07 import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg07 1 lake env lean -DautoImplicit=false audit/SG07ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg07.log")" = 1 ] \
+   && grep -q 'error(lean.unknownIdentifier): Unknown identifier `SingularityLab.Geometry.PlaneWave.planeWave_curvature_pair_strictness`' "$L/import_negative_control_sg07.log"; then
+  note "import_negative_control_sg07 fails at its target OK"
+else note "import_negative_control_sg07 fails elsewhere"; FAIL=1; fi
+run import_control_sg08 0 lake env lean -DautoImplicit=false audit/SG08ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg08.log" || { note "SG-08 import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg08 1 lake env lean -DautoImplicit=false audit/SG08ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg08.log")" = 1 ] \
+   && grep -q 'error(lean.unknownIdentifier): Unknown identifier `SingularityLab.Geometry.LorentzSpacetime.TrappedSurfaceFiniteBudget`' "$L/import_negative_control_sg08.log"; then
+  note "import_negative_control_sg08 fails at its target OK"
+else note "import_negative_control_sg08 fails elsewhere"; FAIL=1; fi
+# SG-09 single-module import control: importing only Geometry.PointPlateauBudget exposes the
+# point-source budget, the real point-cone exit and the branch roots, but not the unified root
+run import_control_sg09 0 lake env lean -DautoImplicit=false audit/SG09ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg09.log" || { note "SG-09 import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg09 1 lake env lean -DautoImplicit=false audit/SG09ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg09.log")" = 1 ] \
+   && grep -q 'error(lean.unknownIdentifier): Unknown constant `SingularityLab.Geometry.LorentzSpacetime.HPFiniteBudgetTrappingCondition`' "$L/import_negative_control_sg09.log"; then
+  note "import_negative_control_sg09 fails at its target OK"
+else note "import_negative_control_sg09 fails elsewhere"; FAIL=1; fi
+# SG-10 single-module import control: importing only Geometry.MatterConvergence exposes the independent matter averages and their equivalence, but not the matter budget trigger module
+run import_control_sg10 0 lake env lean -DautoImplicit=false audit/SG10ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg10.log" || { note "SG-10 import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg10 1 lake env lean -DautoImplicit=false audit/SG10ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg10.log")" = 1 ] && grep -qE 'error[(]lean[.]unknownIdentifier[)]: Unknown (identifier|constant) .*NullMatterPlateauAverage' "$L/import_negative_control_sg10.log"; then
+  note "import_negative_control_sg10 fails at its target OK"
+else note "import_negative_control_sg10 fails elsewhere"; FAIL=1; fi
+run import_control_sg17 0 lake env lean -DautoImplicit=false audit/SG17ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg17.log" || { note "SG-17 import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg17 1 lake env lean -DautoImplicit=false audit/SG17ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg17.log")" = 1 ] && grep -qE 'error[(]lean[.]unknownIdentifier[)]: Unknown (identifier|constant) .*isGeodesic_toC2_iff' "$L/import_negative_control_sg17.log"; then
+  note "import_negative_control_sg17 fails at its target OK"
+else note "import_negative_control_sg17 fails elsewhere"; FAIL=1; fi
+run import_control_sg16 0 lake env lean -DautoImplicit=false audit/SG16ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg16.log" || { note "SG-16 import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg16 1 lake env lean -DautoImplicit=false audit/SG16ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg16.log")" = 1 ] && grep -qE 'error[(]lean[.]unknownIdentifier[)]: Unknown (identifier|constant) .*new_iff_ricci_integrals' "$L/import_negative_control_sg16.log"; then
+  note "import_negative_control_sg16 fails at its target OK"
+else note "import_negative_control_sg16 fails elsewhere"; FAIL=1; fi
+run import_control_sg15 0 lake env lean -DautoImplicit=false audit/SG15ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg15.log" || { note "SG-15 import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg15 1 lake env lean -DautoImplicit=false audit/SG15ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg15.log")" = 1 ] && grep -qE 'error[(]lean[.]unknownIdentifier[)]: Unknown (identifier|constant) .*hawking_penrose_matterSEC' "$L/import_negative_control_sg15.log"; then
+  note "import_negative_control_sg15 fails at its target OK"
+else note "import_negative_control_sg15 fails elsewhere"; FAIL=1; fi
+run import_control_sg14 0 lake env lean -DautoImplicit=false audit/SG14ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg14.log" || { note "SG-14 import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg14 1 lake env lean -DautoImplicit=false audit/SG14ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg14.log")" = 1 ] && grep -qE 'error[(]lean[.]unknownIdentifier[)]: Unknown (identifier|constant) .*CosmicFlrw[.]exp_not_TPA' "$L/import_negative_control_sg14.log"; then
+  note "import_negative_control_sg14 fails at its target OK"
+else note "import_negative_control_sg14 fails elsewhere"; FAIL=1; fi
+run import_control_sg13 0 lake env lean -DautoImplicit=false audit/SG13ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg13.log" || { note "SG-13 import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg13 1 lake env lean -DautoImplicit=false audit/SG13ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg13.log")" = 1 ] && grep -qE 'error[(]lean[.]unknownIdentifier[)]: Unknown (identifier|constant) .*Flrw[.]hpTrappingCondition' "$L/import_negative_control_sg13.log"; then
+  note "import_negative_control_sg13 fails at its target OK"
+else note "import_negative_control_sg13 fails elsewhere"; FAIL=1; fi
+run import_control_sg12 0 lake env lean -DautoImplicit=false audit/SG12ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg12.log" || { note "SG-12 import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg12 1 lake env lean -DautoImplicit=false audit/SG12ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg12.log")" = 1 ] && grep -qE 'error[(]lean[.]unknownIdentifier[)]: Unknown (identifier|constant) .*pw_isReconvergingDir_via_area' "$L/import_negative_control_sg12.log"; then
+  note "import_negative_control_sg12 fails at its target OK"
+else note "import_negative_control_sg12 fails elsewhere"; FAIL=1; fi
+run import_control_sg11r 0 lake env lean -DautoImplicit=false audit/SG11RImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg11r.log" || { note "SG-11R import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg11r 1 lake env lean -DautoImplicit=false audit/SG11RImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg11r.log")" = 1 ] && grep -qE 'error[(]lean[.]unknownIdentifier[)]: Unknown (identifier|constant) .*phiU_scalarStress_conjugate' "$L/import_negative_control_sg11r.log"; then
+  note "import_negative_control_sg11r fails at its target OK"
+else note "import_negative_control_sg11r fails elsewhere"; FAIL=1; fi
+run import_control_sg11 0 lake env lean -DautoImplicit=false audit/SG11ImportControl.lean
+grep -q '^SG-IMPORT PASS' "$L/import_control_sg11.log" || { note "SG-11 import control PASS line missing"; FAIL=1; }
+run import_negative_control_sg11 1 lake env lean -DautoImplicit=false audit/SG11ImportNegative.lean
+if [ "$(grep -c -E '(^|: )error' "$L/import_negative_control_sg11.log")" = 1 ] && grep -qE 'error[(]lean[.]unknownIdentifier[)]: Unknown (identifier|constant) .*hawking_penrose_scalar' "$L/import_negative_control_sg11.log"; then
+  note "import_negative_control_sg11 fails at its target OK"
+else note "import_negative_control_sg11 fails elsewhere"; FAIL=1; fi
+run identity_git_negative_control 0 python3 -I scripts/sg17_identity.py --git-negative-control
+grep -q '^GIT-NEGATIVE-CONTROL VERDICT: PASS' "$L/identity_git_negative_control.log" || { note "identity git failure-closed negative control missing"; FAIL=1; }
+run chain_noConfusion 0 lake env lean -DautoImplicit=false audit/SG04ChainNoConfusion.lean
+if grep -q '⋯' "$L/chain_noConfusion.log"; then note "elision left in Chain.noConfusion print"; FAIL=1; else note "chain_noConfusion no elision OK"; fi
+run autoImplicit_negative_control 1 lake env lean SingularityLab/Env/AutoImplicitOff.lean
+if [ "$(grep -c -E '(^|: )error' "$L/autoImplicit_negative_control.log")" = 2 ] \
+   && grep -q '^SingularityLab/Env/AutoImplicitOff.lean:13:0: error: SingularityLab must be built with autoImplicit = false' "$L/autoImplicit_negative_control.log" \
+   && grep -q '^SingularityLab/Env/AutoImplicitOff.lean:26:0: error: .*Docstring on `#guard_msgs` does not match generated message' "$L/autoImplicit_negative_control.log"; then
+  note "autoImplicit_negative_control fails at its target OK"
+else note "autoImplicit_negative_control fails elsewhere"; FAIL=1; fi
+run expected_failure_generic 1 lake env lean -DautoImplicit=false audit/SG04ExpectedFailure.lean
+if [ "$(grep -c -E '(^|: )error' "$L/expected_failure_generic.log")" = 1 ] && grep -q '⊢ minkowskiSpacetime.CausalGeneric' "$L/expected_failure_generic.log"; then
+  note "expected_failure_generic fails at its target OK"
+else note "expected_failure_generic fails elsewhere"; FAIL=1; fi
+run forbidden_scan 0 python3 -I scripts/lean_source_scan.py SingularityLab.lean $(find SingularityLab audit -name '*.lean' | sort)
+sha256sum $SRC > "$L/sources_post.sha256" || FAIL=1
+if cmp -s "$L/sources_pre.sha256" "$L/sources_post.sha256"; then
+  echo "sources unchanged during run" > "$L/SOURCE_IDENTITY.txt"
+else
+  echo "SOURCES CHANGED DURING RUN" > "$L/SOURCE_IDENTITY.txt"; FAIL=1
+fi
+find .lake/build/lib -name '*.olean' -path '*SingularityLab*' -exec sha256sum {} + | sort -k2 > "$L/oleans.sha256"
+date -Is > "$L/FINISHED"
+if [ "$FAIL" = 0 ]; then echo "RUN VERDICT: PASS" > "$L/VERDICT.txt"; else echo "RUN VERDICT: FAIL" > "$L/VERDICT.txt"; fi
+# --- structural postcheck: read-only, on the CLOSED run, report written outside it ----------------
+STRUCT=0
+python3 -I scripts/sg08r_integrity.py . "$L" --report "logs/$TAG.integrity.json" \
+  > "$L/STRUCTURE_CHECK.txt" 2>&1 || STRUCT=$?
+{
+  echo "run_verdict=$(cat "$L/VERDICT.txt")"
+  echo "structure_check_exit=$STRUCT"
+  echo "structure_check_report=logs/$TAG.integrity.json"
+  if [ "$FAIL" = 0 ] && [ "$STRUCT" = 0 ]; then
+    echo "FINAL VERDICT: PASS (steps + structure)"
+  else
+    echo "FINAL VERDICT: FAIL (steps rc=$FAIL, structure rc=$STRUCT)"
+  fi
+} > "$L/FINAL_VERDICT.txt"
+cat "$L/FINAL_VERDICT.txt"
+if [ "$FAIL" != 0 ] || [ "$STRUCT" != 0 ]; then exit 1; fi
+exit 0

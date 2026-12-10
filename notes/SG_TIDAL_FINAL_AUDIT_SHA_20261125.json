@@ -1,0 +1,26 @@
+{
+  "scope": "notes-only candidates; NOT_COMPILED_NOT_FINAL_V",
+  "mathematical_checkpoint": "93c940c4de936569a271d545bbcbad7b4df91dd5",
+  "files": [
+    {
+      "path": "notes/SG_TIDAL_FINAL_GOAL_CHECK_20261125.lean.txt",
+      "sha256": "d2d535e959494b19423faae542c95d5db437e5bb8c92767c57b56e1c64254dda",
+      "bytes": 430358
+    },
+    {
+      "path": "notes/SG_TIDAL_FINAL_DEPENDENCIES_20261125.lean.txt",
+      "sha256": "c398612989ec4fe113d834ea3d28d7db98ba06b62dc169b1033eeb170b67862d",
+      "bytes": 44066
+    },
+    {
+      "path": "notes/SG_TIDAL_FINAL_AUDIT_API_20261125.md",
+      "sha256": "4062f5359c1f4d1726d7abfa729c1513cb4235394d945ecd601522805b4010cc",
+      "bytes": 5755
+    },
+    {
+      "path": "logs/tidal_final_audit_preparation_readback_20261125.json",
+      "sha256": "3a73031d0628137f19b09b9b6adc137e74d892fd8d70b315e6bf53b1a107b932",
+      "bytes": 29659
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Singularity Theorems Formalization
+Copyright 2026 He Wang
+
+Author: He Wang
+International Centre for Theoretical Physics Asia-Pacific (ICTP-AP),
+University of Chinese Academy of Sciences (UCAS), Beijing, China
+ORCID: https://orcid.org/0000-0002-1353-391X
+Contact: hewang@ucas.ac.cn
+
+Acknowledgments
+The author thanks Li Li (李理), Institute of Theoretical Physics,
+Chinese Academy of Sciences.
+
+Lean and Mathlib are independent third-party dependencies with their own
+licenses. They are not relicensed by this repository.

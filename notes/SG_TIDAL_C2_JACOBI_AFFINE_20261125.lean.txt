@@ -1,0 +1,106 @@
+/-!
+NOT COMPILED. Actual C² Jacobi affine pullback on the literal preimage of D.
+Suggested production Geometry/C2JacobiAffine.lean. Reuses the actual constructed
+connection/curvature. This is a compatibility lemma with a LEGITIMATE input J;
+it supplies no Jacobi provider to a focusing criterion.
+-/
+import SingularityLab.Geometry.C2AffineCovariant
+import SingularityLab.Geometry.SG30Scale
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+noncomputable section
+namespace SingularityLab.Geometry.LorentzSpacetimeC2
+open Set Filter Topology ContinuousLinearMap
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
+variable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]
+  [ChartedSpace E X]
+  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]
+variable {S : LorentzSpacetimeC2 E X}
+
+/-- First establish equality on the ACTUAL open preimage domain before differentiating it. -/
+theorem covDA_comp_affine_eventuallyEq {γ : ℝ → X} {D : Set ℝ} {V : ℝ → E}
+    (hG : S.IsSpacetimeGeodesic γ D) (hV : ∀ t ∈ D, AlongDiffAt γ V t)
+    (α β : ℝ) {s : ℝ} (hs : s ∈ (fun r => α*r+β) ⁻¹' D) :
+    S.covDA (fun r => γ (α*r+β)) (fun r => V (α*r+β)) =ᶠ[𝓝 s]
+      (fun r => α • S.covDA γ V (α*r+β)) := by
+  have hopen : IsOpen ((fun r : ℝ => α*r+β) ⁻¹' D) :=
+    hG.1.preimage (by fun_prop)
+  filter_upwards [hopen.mem_nhds hs] with r hr
+  exact S.covDA_comp_affine_on hG hV α β hr
+
+/-- No α-sign assumption is needed for the local Jacobi equation itself.
+The geodesic input gives actual CurveDiffAt and the open domain needed for the germ. -/
+theorem IsJacobiAlong.comp_affine' {γ : ℝ → X} {D : Set ℝ} {J : ℝ → E}
+    (hJ : S.IsJacobiAlong γ J D) (hG : S.IsSpacetimeGeodesic γ D) (α β : ℝ) :
+    S.IsJacobiAlong (fun r => γ (α*r+β)) (fun r => J (α*r+β))
+      ((fun r => α*r+β) ⁻¹' D) := by
+  intro s hs
+  obtain ⟨⟨hd1, hd2⟩, heq⟩ := hJ (α*s+β) hs
+  have hDgerm := covDA_comp_affine_eventuallyEq hG
+    (fun t ht => (hJ t ht).1.1) α β hs
+  have hP : AlongDiffAt (fun r => γ (α*r+β))
+      (fun r => α • S.covDA γ J (α*r+β)) s :=
+    AlongDiffAt.smul α (hd2.comp_affine (α := α) (β := β) (s := s))
+  refine ⟨⟨hd1.comp_affine, alongDiffAt_congr hDgerm.symm hP⟩, ?_⟩
+  have hDD : S.covDA (fun r => γ (α*r+β))
+      (S.covDA (fun r => γ (α*r+β)) (fun r => J (α*r+β))) s =
+      (α*α) • S.covDA γ (S.covDA γ J) (α*s+β) := by
+    calc
+      _ = S.covDA (fun r => γ (α*r+β))
+          (α • (fun r => S.covDA γ J (α*r+β))) s := S.covDA_congr hDgerm
+      _ = α • S.covDA (fun r => γ (α*r+β))
+          (fun r => S.covDA γ J (α*r+β)) s := S.covDA_smul α hd2.comp_affine
+      _ = α • (α • S.covDA γ (S.covDA γ J) (α*s+β)) :=
+        congrArg (fun v : E => α • v)
+          (S.covDA_comp_affine γ (S.covDA γ J) α β s (hG.curveDiffAt S hs) hd2)
+      _ = _ := smul_smul α α _
+  have hR : S.riemA (fun r => γ (α*r+β)) (fun r => J (α*r+β))
+      (vel (fun r => γ (α*r+β))) (vel (fun r => γ (α*r+β))) s =
+      (α*α) • S.riemA γ J (vel γ) (vel γ) (α*s+β) := by
+    simp only [riemA, vel_comp_affine_local, riem_smul_smul]
+  rw [hDD, hR, ← smul_add, heq, smul_zero]
+
+/-- Preserve endpoint order and the nonzero INITIAL covariant derivative for α>0. -/
+theorem IsConjugateAlong.comp_affine_pos {γ : ℝ → X} {D : Set ℝ} {α β a b : ℝ}
+    (hC : S.IsConjugateAlong γ D (α*a+β) (α*b+β)) (hα : 0 < α) :
+    S.IsConjugateAlong (fun r => γ (α*r+β)) ((fun r => α*r+β) ⁻¹' D) a b := by
+  obtain ⟨hG, ha, hb, hab, J, hJ, hJa, hDJa, hJb⟩ := hC
+  refine ⟨hG.comp_affine' hα.ne' β, ha, hb, ?_,
+    (fun r => J (α*r+β)), hJ.comp_affine' hG α β, hJa, ?_, hJb⟩
+  · exact (mul_lt_mul_left hα).mp ((add_lt_add_iff_right β).mp hab)
+  · rw [S.covDA_comp_affine γ J α β a (hG.curveDiffAt S ha) (hJ _ ha).1.1]
+    exact smul_ne_zero hα.ne' hDJa
+
+/-- Inverse affine pullback supplies the iff without D=univ, maximality or completeness. -/
+theorem isConjugateAlong_comp_affine_pos_iff {γ : ℝ → X} {D : Set ℝ} {α β a b : ℝ}
+    (hα : 0 < α) :
+    S.IsConjugateAlong (fun r => γ (α*r+β)) ((fun r => α*r+β) ⁻¹' D) a b ↔
+      S.IsConjugateAlong γ D (α*a+β) (α*b+β) := by
+  constructor
+  · intro hC
+    have hback (t : ℝ) : α*(α⁻¹*t+-(α⁻¹*β))+β = t := by
+      field_simp [hα.ne'] <;> ring
+    have hforw (s : ℝ) : α⁻¹*(α*s+β)+-(α⁻¹*β) = s := by
+      field_simp [hα.ne'] <;> ring
+    have hC0 : S.IsConjugateAlong (fun r => γ (α*r+β))
+        ((fun r => α*r+β) ⁻¹' D)
+        (α⁻¹*(α*a+β)+-(α⁻¹*β)) (α⁻¹*(α*b+β)+-(α⁻¹*β)) := by
+      simpa only [hforw] using hC
+    have hBack := hC0.comp_affine_pos (inv_pos.2 hα)
+    have hcurve : (fun t => γ (α*(α⁻¹*t+-(α⁻¹*β))+β)) = γ :=
+      funext fun t => congrArg γ (hback t)
+    have hdomain : (fun t : ℝ => α⁻¹*t+-(α⁻¹*β)) ⁻¹'
+        ((fun r => α*r+β) ⁻¹' D) = D := by
+      ext t
+      change (α*(α⁻¹*t+-(α⁻¹*β))+β ∈ D) ↔ t ∈ D
+      rw [hback]
+    change S.IsConjugateAlong (fun t => γ (α*(α⁻¹*t+-(α⁻¹*β))+β))
+      ((fun t => α⁻¹*t+-(α⁻¹*β)) ⁻¹' ((fun r => α*r+β) ⁻¹' D))
+      (α*a+β) (α*b+β) at hBack
+    rw [hcurve, hdomain] at hBack
+    exact hBack
+  · intro hC
+    exact hC.comp_affine_pos hα
+
+end SingularityLab.Geometry.LorentzSpacetimeC2

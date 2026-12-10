@@ -1,0 +1,34 @@
+{
+  "scope": "production-root declaration inventory plus official per-file parser/elaborator oracles; no isolated/fresh kernel claim",
+  "steps": 4,
+  "all_real_rc0": true,
+  "declaration_count": 13120,
+  "module_count": 820,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "files": {
+    "notes/SG_RELEASE_DRAFT_20261210/DECLARATIONS.jsonl": {
+      "sha256": "a7cdc53f86ea03f55ddd1d61aa3968bb17878e4a447b5009512236a679944077",
+      "jsonl_rows": 13120
+    },
+    "notes/SG_RELEASE_DRAFT_20261210/MODULE_IMPORTS.jsonl": {
+      "sha256": "5a785cb5fe5210b8bd3bf7b72ecd4635de9c95a9daef232c703b52d6cda26097",
+      "jsonl_rows": 820
+    },
+    "release/publish_20261211/receipts/BudgetFocusing.r2.sketch.jsonl": {
+      "sha256": "2aa82d70e4a8d0becc8fbc50916f8dfe23df86a583cbe002f28ecbf67d4d1c81",
+      "jsonl_rows": 39
+    },
+    "release/publish_20261211/receipts/ClassicalLimit.r2.sketch.jsonl": {
+      "sha256": "e455219044b36b55d09e39dadfc113ff715d8c7174867aa4cc007250cba2879e",
+      "jsonl_rows": 12
+    },
+    "release/publish_20261211/receipts/ThetaBridge.r2.sketch.jsonl": {
+      "sha256": "cf8f712cc38b0abd6c1767556c2f01910d26fc3c2a955bd0fef71b2c6538991f",
+      "jsonl_rows": 37
+    }
+  }
+}

@@ -1,0 +1,9 @@
+NOTCOMPILED. Notes seal only, 2026-11-25 +08 r2.
+No Lean/lake/validator/compiler/scanner run. Root is sole compiler.
+413 lines / 30 public source declarations / 6 private helpers.
+Original unsuffixed WIP preserved: 390 lines / 28 public source declarations.
+b186a4d55b60cb681bbb8db55dd2a773a0a2d0ec2356d86d70172186a6454d23  notes/SG_TIDAL_G2_GATE_INITIAL_EXTENSION_20261125.lean.txt
+3b0cfb1417539d56e60bbca6c434ab6d1aaa1e7d92ab4a38d1e5a688823b5e70  notes/SG_TIDAL_G2_GATE_INITIAL_EXTENSION_20261125_r2.lean.txt
+6776a855699f5698b278aab1c8b7110a6abae22e225323dca94d2aeaa5bebe9d  notes/SG_TIDAL_G2_GATE_INITIAL_EXTENSION_API_20261125_r2.md
+Readback performed on source header, explicit scalar/norm theorem, final causal theorem,
+API first/remaining paragraphs and this SHA text. No compiler result is represented.
