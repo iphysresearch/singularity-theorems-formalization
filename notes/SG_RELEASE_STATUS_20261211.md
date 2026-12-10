@@ -1,5 +1,3 @@
-> Historical progress snapshot copied for provenance. Its earlier “fresh running” sections have been superseded: the isolated 22-step run of original export71bfd finished PASS. Current amendment/verification scope is [METADATA_AMENDMENT_STATUS_20261211.md](SG_RELEASE_DRAFT_20261210/METADATA_AMENDMENT_STATUS_20261211.md). Platform counts in this copied snapshot remain timestamped readbacks and are updated separately.
-
 # 发布推进回执（2026-12-11，Asia/Shanghai）
 
 用户确认仓库 `iphysresearch/singularity-theorems-formalization`；代码/文档 Apache-2.0，作者所有 PDF CC BY 4.0；唯一作者 He Wang，ICTP-AP/UCAS，ORCID 0000-0002-1353-391X，hewang@ucas.ac.cn。致谢 Li Li（李理），Institute of Theoretical Physics, Chinese Academy of Sciences。
@@ -62,3 +60,27 @@ Prove2Me 既有授权可用，平台 0.14.5 与工程 Lean4.33.1/Mathlib0df444 �
 4. 新V结束后按LICENSE_SCOPE_AMENDMENT_RECOMMENDATION澄清：源码/文档（含历史MD/TXT稿源）Apache-2.0，只有明确列出的作者PDF CC BY4，当前导出零PDF。同步Zenodo/Project措辞；候选若改metadata须单独新提交、保持820数学源SHA不变，旧receipt仍绑定原71bfd，不伪称验证了新档案字节；重新生成checksums和archive/metadata检查。
 5. GitHub认证完成后推送用户创建的repo。普通git曾rc128且无凭据；插件当前未登录。备用connector Git-tree传输 payload已为原71bfd备于github_transport（79个text tree batches+24large blobs），尚无任何GitHub写入；若元数据HEAD改变需新plan，不改旧计划。
 6. C²主目标仍是400模块/2194声明计划；不挂无关标量定理冒充因果主证明，不把源码图当服务器验收图。两个Project proposal都仍Draft，整体public launch未完成；Zenodo未deposit/无DOI/无tag。
+
+## 新隔离 V 已真完成，第二批局部移植 r2 通过
+
+`release/publish_20261211/receipts/release_isolated_20261211_r1.receipt.json` 与 `ISOLATED_VALIDATION_REPORT_20261211.md` 已生成。22/22 rc0 + external integrity PASS，cold820/MathlibBuilt0用20分05秒，实际全根全依赖fresh43分46秒rc0；所有源码/controls/实际DAG对象/原与ISO依赖包/整工具链前后相同。绑定71bfd054da07a745863f0e1afdb08415dc7d9966，锁已释放。无新数学源码改动。只读loaded_dependency_source_audit也确认9锁定包HEAD匹配且所有loaded依赖都有tracked源码，项目模块全部从项目自身加载，没有旧Mathlib未跟踪草稿shadow。
+
+第二批validation r1真实失败于Lean模块路径：verified/Theorems目录遮蔽dependency_inputs/Theorems，缺已证明预算依赖的olean，不是数学公式失败。r1日志保留。r2将三个既有proof-bearing镜像与三个新镜像置同一Theorems根再逐一编译，25/25真实rc0、结构审计PASS、所有声明/solution/mirror实际类型逐字等于原始类型、solution/definition公理std3、控制及源pre/post哈希同。回执 `staged_second/VALIDATION_RECEIPT.json` 与 `logs/release_second_batch_20261211_r2.integrity.json`。
+
+第二批当前正在API上传（session83906），记录 `receipts/prove2me_second_batch_upload_r1.log`：先expansion定义，再first_zero、scalar_raychaudhuri_iff、theta_blowup三定理逐项publish/verify；未见真实terminal回执前不标Proved。现有release_prove2me.py已支持upload-second-batch，硬依赖r2 receipt/integrity/输入Hash和精确solutionHash。
+
+release_metadata_audit agent正执行新的metadata-only本地提交：仅许可证PDF例外措辞、Zenodo及描述、portable新V回执/当前清单等，不改820生产源码、不动第二批输入。完成后会产生新export HEAD与archive；旧V仍绑定原71bfd，明确区分metadata档案字节和实际数学源相同关系。无GitHub/API写入由该agent执行。GitHub最近仍USER_NOT_LOGGED_IN。
+
+## 本轮第二批服务器验收完成
+
+expansion定义已公开： https://prove2.me/definitions/0a5c08d5-7e49-56c1-a36b-c1a119e91222 。新增三个定理均publish PUBLISHED、verify ACCEPTED、读回Proved/public，返回证明字节SHA逐一匹配上传值：
+
+- first_zero: https://prove2.me/theorems/01a51fd5-865e-56aa-bf3a-51977ba4f9bf
+- scalar_raychaudhuri_iff: https://prove2.me/theorems/39aa5952-a278-5aa5-aca7-5438850eeda0
+- theta_blowup: https://prove2.me/theorems/0c6506cd-0c03-5269-bba5-249e515c1877
+
+C∞ Project已引用6个公开Proved定理+1定义，5个标量目标、1个bootstrap支持milestone；Project容器仍Draft。C² Project描述明确主因果节点未移植，未借标量节点替代实际依赖。全部未列条目在PLATFORM_STATUS中默认not-transferred。两Project说明已同步PDF-only许可范围及真实V/源码等价边界。
+
+源码格式化source引用允许后续PATCH；所有来源写明冻结开发commit071b...、发布快照71bfd...、文件/行号以及GitHub认证推送未完成，不假装链接已经可读。第二批准备时“先读publicsource”是流程建议，实际平台source接受精确citation；出处策略的细化未改变任一Lean声明、proof、type/axiom gate或已绑定输入。
+
+独立导出已由metadata agent更新到2b7e9ac1c41bf5989f4ef302529cfa3a1761c0d8（parent71bfd）：仅许可/清单/便携V证据，820生产源及827受保护输入全部原字节，归档校验/解包通过。root正在再保存6条实际公开回执等metadata-only最终快照，仍保持数学源等价。尚未GitHub push成功、无发布tag、无Zenodo DOI/deposition；不能把发布全流程标complete。

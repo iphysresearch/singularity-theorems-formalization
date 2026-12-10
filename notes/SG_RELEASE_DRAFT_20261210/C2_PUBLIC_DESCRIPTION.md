@@ -1,6 +1,6 @@
 # C² Actual Causal Geometry and Hawking–Penrose Interfaces
 
-Transfer status (2026-12-11): this container is a Draft. The actual C² causal-core and endpoint declarations have not yet been transplanted and accepted by the platform. The offline declaration-reachability plan is available in the source release drafts; it is not a server-verified graph. The three published scalar nodes from the smooth Project are not substituted for the actual C² headline dependencies.
+Transfer status (2026-12-11): this container remains a Draft. Its actual causal-core and endpoint declarations have not yet been transplanted and accepted by the platform. The offline declaration-reachability plan is a source graph, not a server-verified graph. The six public scalar theorems in the smooth Project do not replace the actual C² headline dependencies.
 
 This Project organizes C² Lorentzian causal geometry in Lean, from local normal and focal geometry to global causal contradiction and finite affine-endpoint statements. Its modules study normalized null directions over embedded carriers, compactness and uniform expansion estimates, focal and post-focal constructions, future and past trapped sets, and the development of near-maximal curves into a single maximal affine geodesic. The actual parameter domain is retained throughout these interfaces.
 
@@ -15,3 +15,6 @@ This is release candidate 0.1.0 of the planned repository singularity-theorems-f
 He Wang is the sole author of this formalization. Affiliation: International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: https://orcid.org/0000-0002-1353-391X. Contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences.
 
 Project-owned source code, scripts, manifests, verification records, repository documentation, and historical manuscript Markdown/plain-text sources are licensed under Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software candidate contains no PDF. A future PDF deposit will use a separate linked CC BY 4.0 publication/supplement record. Third-party dependencies and reference materials retain their original licenses.
+
+
+Source verification: isolated cold build of all 820 production modules, full-root standard-axiom audit, and the actual entire-root/full-dependency fresh kernel replay passed for publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966. Later metadata-only publication commits retain all 820 production files byte-for-byte. This does not certify untransplanted platform nodes or constitute public Project launch, a final release tag, or a Zenodo DOI.

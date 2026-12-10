@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "scope": "25-step transcript structure and exact source/control pre/post binding; not full-root fresh verification",
+  "step_count": 25,
+  "run_id": "20261210T183939Z-1973268-release_second_batch_20261211_r2",
+  "validation_receipt_sha256": "c51071b8f20be92f6182b30e4afa3838ab0ecab7abe0c350a5a2dbf8b66bd70e"
+}

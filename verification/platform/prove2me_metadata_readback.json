@@ -1,0 +1,32 @@
+[
+  {
+    "name": "SingularityLab.Scalar.deriv_neg_of_pos",
+    "theorem_id": "fad13857-29a8-54d1-87da-98703ec18b55",
+    "metadata_exact_match": true,
+    "source_pending_mirror_disclosure_present": true,
+    "public": true,
+    "status": "Proved",
+    "deprecated": false,
+    "environment": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
+  {
+    "name": "SingularityLab.Scalar.budget_focusing",
+    "theorem_id": "d372306d-9dc2-5122-8955-64a8cd85a233",
+    "metadata_exact_match": true,
+    "source_pending_mirror_disclosure_present": true,
+    "public": true,
+    "status": "Proved",
+    "deprecated": false,
+    "environment": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
+  {
+    "name": "SingularityLab.Scalar.classical_focusing",
+    "theorem_id": "4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+    "metadata_exact_match": true,
+    "source_pending_mirror_disclosure_present": true,
+    "public": true,
+    "status": "Proved",
+    "deprecated": false,
+    "environment": "0df444a360eaa60ab8c11dca51a86af692955474"
+  }
+]

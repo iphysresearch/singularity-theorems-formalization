@@ -1,0 +1,31 @@
+{
+  "name": "SingularityLab_Scalar_ThetaExpansion",
+  "write_pending": false,
+  "job_id": "1eab8680-0762-4a46-86a4-c146396438d5",
+  "publish_job": {
+    "id": "1eab8680-0762-4a46-86a4-c146396438d5",
+    "kind": "definition",
+    "theorem_name": "SingularityLab_Scalar_ThetaExpansion",
+    "theorem_title": "Scalar expansion associated with an amplitude",
+    "formal_statement": "",
+    "natural_language_statement": "For real $d$ and functions $W,W':\\mathbb R\\to\\mathbb R$, define the scalar expansion by\n$$\\operatorname{expansion}(d,W,W')(t)=\\frac{d\\,W'(t)}{W(t)}.$$\nThis is a total real-valued Lean definition using real division. Statements that use it as a logarithmic derivative separately impose $W(t)\\ne0$ (or positivity) and genuine derivative assumptions; the definition itself imposes no geometric interpretation.",
+    "definitions": "import Mathlib\n\n\n/-!\n# SG-01 §2.3: scalar θ/W bridge\n\nOn the region `W > 0` put `θ = d W' / W` (`d > 0`; in the geometric reading `d = n - 1` for a\ntimelike and `d = n - 2` for a null congruence in `n` spacetime dimensions).  From genuine\nsecond-order differentiability we prove the Riccati identity\n\n`θ' + θ² / d = d W'' / W`.\n\nWith the frozen focusing convention `θ' = -θ²/d - ‖σ‖² - ℛ` (`ℛ` a Ricci focusing coefficient,\n`‖σ‖² ≥ 0` the shear square) this is equivalent to `W'' = -((ℛ + ‖σ‖²)/d) W`.\n\n**Status of the geometric bridge.**  Everything in this file is an identity / implication between\n*scalar* equations.  The Raychaudhuri equation enters only as an explicit hypothesis on real\nfunctions `σsq`, `R`; it is *not* derived here from a connection, a geodesic congruence or a\ncurvature tensor (no such objects exist in this project yet, see `notes/SG_00_ENV.md`).\nStatus: \"scalar identity proved; geometric bridge pending\" (SG-02).\n\nThe blow-up `θ → -∞` at the first zero of `W` proved here is a statement about scalar functions.\nOnly after a bridge identifying `W` with the geometric Jacobi/volume amplitude of a congruence, with\nthe appropriate boundary conditions, may it be read as a caustic or focal point.  Even then it is\n**not** geodesic incompleteness: an individual geodesic can be continued through a caustic.\n-/\n\nnamespace SingularityLab.Scalar\n\nopen Set Filter Topology intervalIntegral\n\n/-- The expansion `θ = d W' / W` associated with a Jacobi-type amplitude `W`. -/\nnoncomputable def expansion (d : ℝ) (W W' : ℝ → ℝ) (t : ℝ) : ℝ := d * W' t / W t\n\nsection Bridge\n\nvariable {d : ℝ} {W W' W'' : ℝ → ℝ} {t : ℝ}\n\n\n\n\n\n\n\n\n\n\n\nend Bridge\n\nsection Focusing\n\nvariable {d T κ : ℝ} {W W' W'' a σsq R : ℝ → ℝ}\n\n\n\n\n\nend Focusing\n\nend SingularityLab.Scalar\n",
+    "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.expansion, lines 31–32. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L31-L32. GitHub mirror push is pending authentication. The exact Lean statement and proof are supplied to Prove2Me.",
+    "tags": [
+      "singularity-theorems-formalization",
+      "cinf-focusing",
+      "scalar-focusing",
+      "differential-equations"
+    ],
+    "visibility": "public",
+    "status": "PUBLISHED",
+    "error_message": "",
+    "theorem_id": "0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+    "created_at": "2026-12-10T18:42:46.317333+00:00",
+    "updated_at": "2026-12-10T18:42:55.54382+00:00"
+  },
+  "definition_id": "0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+  "readback": "public",
+  "url": "https://prove2.me/definitions/0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+  "definition_sha256": "fbd59fa492cf1cb6a5ff247d78ce0104d7eda90643dbf1ccf466d38b10c9bf26"
+}

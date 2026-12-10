@@ -45,11 +45,13 @@ Two Prove2Me proposal containers now exist with status Draft and requested visib
 - [x] Compile the exact three publication statements and three sorry-free solutions
 - [x] Compare all original and transformed types: byte-identical printed types
 - [x] Verify the three proved dependency mirrors use only standard axioms
-- [ ] Record server publish-job and proof-verification acceptance for each node
-- [ ] Add accepted nodes to the C∞ proposal, set its goal and milestones
+- [x] Record server publish-job and proof-verification acceptance for first six nodes plus one definition; download and match all proof bytes
+- [x] Add the accepted six-node/one-definition references to the C∞ proposal, set its scalar goals and supporting milestone
 - [ ] Finish the C² declaration transplant and its own server verification
 - [ ] Human self-audit and submit complete proposal items for platform review
 
 ## Isolated verification binding
 
 All 22 exclusive validation steps passed for original export commit `71bfd054da07a745863f0e1afdb08415dc7d9966`; the cold build built 820 project modules, MathlibBuilt0, and the full-root `--fresh` returned real rc0. The portable receipt is `verification/isolated_release_20261211/release_isolated_20261211_r1.receipt.json` in the export. Later metadata-only commits preserve all 820 production source bytes and the Lean/Mathlib pins. This is not a claim that the old receipt replayed newly changed metadata/archive bytes. Platform progress remains the separate snapshot in PLATFORM_STATUS.json.
+
+Final source-wide verification is bound to 71bfd, not a claim of kernel checking newly changed archive metadata. Source equality and archive/metadata checks for descendants are explicit in their separate receipts. The complete platform Project transfer/public launch, GitHub push, final tags and Zenodo deposition remain open.

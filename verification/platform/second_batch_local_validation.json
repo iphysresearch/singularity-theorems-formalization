@@ -1,0 +1,125 @@
+{
+  "status": "local-transplant-validation-passed",
+  "scope": "Exact statement, solution and proof-bearing mirror type comparison plus standard-axiom audit; not isolated/fresh kernel validation, API publication, server proof acceptance, or Project completion.",
+  "validated_at_utc": "2026-12-10T18:42:11.814760+00:00",
+  "checks": [
+    {
+      "theorem_name": "SingularityLab.Scalar.budget_focusing_first_zero",
+      "modes": {
+        "statement": {
+          "type_equals_original": true,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_sha256": "49e6d5637c4b147a81720266dc4f2b1e9c2fb052c3e3a586841117a6beb7ea6e"
+        },
+        "solution": {
+          "type_equals_original": true,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_sha256": "213ef367151beb856d1f54fdbfe1eb455d84e5d743de1ed56748fef1ad4f85ef"
+        },
+        "mirror": {
+          "type_equals_original": true,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_sha256": "1b0df7d8a7390ff44ca4964a48701aee9c17d1dd7480813ac866367d68b9b9a0"
+        }
+      },
+      "solution_sha256": "61aff1facfb9334be5833e4b946dbc47835e991747bb89abd16cc843cd9be312",
+      "own_target_import": false,
+      "solution_sorry_free": true
+    },
+    {
+      "theorem_name": "SingularityLab.Scalar.scalar_raychaudhuri_iff",
+      "modes": {
+        "statement": {
+          "type_equals_original": true,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_sha256": "a50cf85124461396a32e7a35ef9a14777583fd484ab5713ddf762d4f9006be6f"
+        },
+        "solution": {
+          "type_equals_original": true,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_sha256": "76df0e2431e295e4bd5d1747d05ced0fe13dc2cb327959ebb4cf5a9eb2b3c9ef"
+        },
+        "mirror": {
+          "type_equals_original": true,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_sha256": "5e4c66804f6dab146fb79500a03a460c03d9421956cff4a14160fb4392b49338"
+        }
+      },
+      "solution_sha256": "7a388ef027768679389e01a215848466e25a40f62996b08bcaa0128c8172c704",
+      "own_target_import": false,
+      "solution_sorry_free": true
+    },
+    {
+      "theorem_name": "SingularityLab.Scalar.budget_focusing_theta_blowup",
+      "modes": {
+        "statement": {
+          "type_equals_original": true,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_sha256": "e45ec3c11711c6b122d456da87095b21f6d8f95cafd54fce3ef0b0010d688b66"
+        },
+        "solution": {
+          "type_equals_original": true,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_sha256": "4569d8a46d765081c53c0ff941c0f465b0cc586367287b50be80529b05daa45a"
+        },
+        "mirror": {
+          "type_equals_original": true,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "audit_sha256": "6f0118660d6f1b5d7599e930e5bf6ec94c9478e2c590d7c0c210ee3e6b3ee510"
+        }
+      },
+      "solution_sha256": "9778b504adf1cd6057fe8e56258cede04c7b343bb2d9cf64c5e45f52fe54935e",
+      "own_target_import": false,
+      "solution_sorry_free": true
+    }
+  ],
+  "definition_check": {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source_declaration": "SingularityLab.Scalar.expansion",
+    "type": "ℝ → (ℝ → ℝ) → (ℝ → ℝ) → ℝ → ℝ"
+  },
+  "second_batch_sha256": "7166a578ef46941e96f650ff7978cc939fec86a7d001ccb4a8a2024ac3763734"
+}

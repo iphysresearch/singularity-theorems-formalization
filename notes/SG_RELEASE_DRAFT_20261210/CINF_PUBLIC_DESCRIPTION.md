@@ -1,6 +1,6 @@
 # Smooth Lorentzian Geometry and Focusing
 
-Transfer status (2026-12-11): the initial three scalar nodes are publicly Proved on the platform: derivative negativity under a finite comparison budget, finite-interval budget focusing, and classical scalar focusing. Their exact proof bytes were downloaded and matched to the uploaded SHA256 values. Other inventory nodes remain pending transfer. The Project container remains a Draft; the GitHub source mirror is awaiting authenticated push.
+Transfer status (2026-12-11): one scalar expansion definition and six theorem nodes are public. All six theorem proof submissions are ACCEPTED and their nodes are Proved: derivative negativity, finite-interval budget focusing, classical focusing, the first zero with a transverse derivative bound, the scalar Raychaudhuri equivalence, and budget-forced expansion divergence. Returned proof bytes match their uploaded SHA256 values. Other inventory nodes remain pending transfer. The Project container remains a Draft; the GitHub source mirror is awaiting authenticated push.
 
 This Project organizes the analytic and geometric ingredients of Lorentzian focusing in Lean: scalar comparison estimates, matrix ordinary differential equations, Riccati and Raychaudhuri identities, Jacobi fields, index forms, conjugate points, and focal-point interfaces. It is intended as a reusable account of the proof chain from explicit differential and integral inequalities to the corresponding geometric conclusions.
 
@@ -15,3 +15,6 @@ This is release candidate 0.1.0 of the planned repository singularity-theorems-f
 He Wang is the sole author of this formalization. Affiliation: International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: https://orcid.org/0000-0002-1353-391X. Contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences.
 
 Project-owned source code, scripts, manifests, verification records, repository documentation, and historical manuscript Markdown/plain-text sources are licensed under Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software candidate contains no PDF. A future PDF deposit will use a separate linked CC BY 4.0 publication/supplement record. Third-party dependencies and reference materials retain their original licenses.
+
+
+Source verification: isolated cold build of all 820 production modules, full-root standard-axiom audit, and the actual entire-root/full-dependency fresh kernel replay passed for publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966. Later metadata-only publication commits retain all 820 production files byte-for-byte. This does not certify untransplanted platform nodes or constitute public Project launch, a final release tag, or a Zenodo DOI.
