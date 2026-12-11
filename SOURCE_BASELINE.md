@@ -19,3 +19,7 @@ All 820 production modules and pinned Lean/Lake configuration remain byte-identi
 The final read-only server audit independently fetched 121 new public definitions and all 460 C² theorem/verification/returned-proof records; its latest submission statuses are all ACCEPTED. Both live mission structures were unchanged and all goals/milestones completed. See `verification/prove2me/README.md` and `projects/`.
 
 Original evidence is copied without rewriting embedded paths, dates, statuses or commit IDs. `verification/prove2me/ARCHIVE_PATH_MAP.json` maps selected exact files to their archive paths. Historical pre/post receipts describe the original complete local receipt set; only selected evidence is redistributed here. Prior local commit URLs remain historical citations, not a claim that those commits are present in the newly published GitHub history.
+
+## Published version and post-publication receipts
+
+Version tag `v0.1.0` points to archived source commit `e165d388c21250272b45e7e0982f85ead27a63f5`, tree `4d1d56fe0ea4c55ce99ea776f93a59efb9b9421e`. Initial public main commit `296e941e35030634271b942860d707cbd9042ee6` has that exact tree and preserves the original verified export in its ancestry. The native Git push made those original commits reachable on GitHub. This later main-branch metadata update adds final publication receipts and updates current publication status; all production and accepted platform Lean files and both mission manifests remain byte-identical to the immutable tagged source.

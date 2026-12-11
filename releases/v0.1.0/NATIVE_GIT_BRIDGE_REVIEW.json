@@ -1,0 +1,50 @@
+{
+  "status": "NATIVE_GIT_TWO_PARENT_EXACT_TREE_BRIDGE_REVIEW_PASS",
+  "checked_at": "2026-12-11T12:26:08.017655+00:00",
+  "allow_prepared_nonforce_fast_forward_push_after_user_token_setup": true,
+  "review_scope": "offline local Git object/ancestor/tree/worktree and frozen archive checks; no API/network/Lean/credentials access",
+  "source_local_head": "e165d388c21250272b45e7e0982f85ead27a63f5",
+  "prepared_publication_commit": "296e941e35030634271b942860d707cbd9042ee6",
+  "exact_tree": "4d1d56fe0ea4c55ce99ea776f93a59efb9b9421e",
+  "parents_in_order": [
+    "72dec432140d1fcaef91d0754ab23ea14213042c",
+    "e165d388c21250272b45e7e0982f85ead27a63f5"
+  ],
+  "first_parent_expected_remote_main": "72dec432140d1fcaef91d0754ab23ea14213042c",
+  "second_parent_preserves_complete_reviewed_release_history": "e165d388c21250272b45e7e0982f85ead27a63f5",
+  "first_parent_is_ancestor": true,
+  "source_commit_is_ancestor": true,
+  "original_verified_export_71bfd_is_local_ancestor": true,
+  "remote_71bfd_reachability_not_yet_claimed": true,
+  "prepared_branch": "publication-main",
+  "local_remote_tracking_main": "72dec432140d1fcaef91d0754ab23ea14213042c",
+  "remote_current_main_not_independently_queried": true,
+  "ordinary_nonforce_fast_forward_is_structurally_valid": true,
+  "force_required": false,
+  "publication_file_changes": [],
+  "files": 5896,
+  "worktree_clean": true,
+  "source_archive_unchanged": {
+    "bytes": 34136462,
+    "sha256": "86994b872d7d57aabac98d945f726ae2af6edbcf596c656519ce1b96c0cb08ee"
+  },
+  "all5895root_checksums_current": true,
+  "original820production_and_platform_proofs_retained": true,
+  "no_new_mathematical_or_published_Zenodo_claim": true,
+  "native_push_not_yet_executed_or_claimed": true,
+  "parent_full_tree_reviews_still_applicable": true,
+  "remaining_obligations": [
+    "User provides GitHub contents-write PAT file under strict600 permissions; root/helper validates without exposing its contents",
+    "Push publication-main:main without force and preserve real exit/status",
+    "Fresh official GitHub ref/commit/tree/critical-file and old71bfd reachability readback",
+    "Upload release verification/checksums to existing Zenodo draft, authorized publish and public readback"
+  ],
+  "bound_sha256": {
+    "release/final_publication_20261211_r1/NATIVE_GIT_PREPARE_RECEIPT.json": "fc2025b50eaea4ae778ea57b8e7f91dfcc1de33bfa0889bd819ba1080fede8cd",
+    "release/final_publication_20261211_r1/LOCAL_COMMIT_RECEIPT.json": "c48333f9143a046242f45703b9de2ee69c4dab3616bfcf7453d92dd5befb3a2e",
+    "release/final_publication_20261211_r1/SOURCE_ARCHIVE_RECEIPT.json": "20e13656d1f2f15a2dd9963a3170776143131560a9a220dc83c09a7ceb6246cc",
+    "release/final_publication_20261211_r1/FINAL_PREPUBLICATION_REVIEW.json": "403805bbaabb881cae6727492fb4cac893a3f2631e37c2d27f8465ebe4836ef0",
+    "release/final_publication_20261211_r1/FINAL_RESERVED_DOI_OVERLAY_REVIEW.json": "46c6b9a0d7fff905c49e8d95986fd0822012277382f42779af27fdef6c4dc76c"
+  },
+  "failures": []
+}

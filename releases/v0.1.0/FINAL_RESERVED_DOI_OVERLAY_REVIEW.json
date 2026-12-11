@@ -1,0 +1,46 @@
+{
+  "status": "FINAL_RESERVED_DOI_METADATA_OVERLAY_REVIEW_PASS",
+  "checked_at": "2026-12-11T12:02:17.832443+00:00",
+  "allow_commit_and_external_publication_preparation": true,
+  "no_Lean_API_external_credentials_or_repository_modification": true,
+  "reservation_source": "Root supplied actual Zenodo draft creation/readback; this independent review did not call Zenodo API",
+  "zenodo_deposition_id": 25089525,
+  "reserved_doi": "10.5281/zenodo.25089525",
+  "zenodo_published": false,
+  "file_count": 5896,
+  "exact_changed_files": [
+    ".zenodo.json",
+    "CITATION.cff",
+    "PUBLICATION_STATUS.json",
+    "SOURCE_SHA256SUMS"
+  ],
+  "all_other_files_byte_identical": 5892,
+  "production_sources_unchanged": 820,
+  "accepted_platform_proofs_and_all_mission_manifests_unchanged": true,
+  "author_affiliation_ORCID_email_license_version_and_acknowledgment_unchanged": true,
+  "no_new_mathematical_or_published_Zenodo_claim": true,
+  "CITATION_change": "real reserved DOI plus citation message only; publication remains explicitly pending in publication status",
+  "current_checksum_entries": 5895,
+  "parent_full_independent_review_sha256": "403805bbaabb881cae6727492fb4cac893a3f2631e37c2d27f8465ebe4836ef0",
+  "bound_overlay_sha256": "36aee25afbb1d55bfb2a81d07a608409a51b8c57783c97ce40b487ad3bbe29db",
+  "bound_pre_filemap_sha256": "2f9cc097881534c85e973120d5ee0da7d49fbc4da53828b28d6934cbccf53cc5",
+  "before_after": {
+    ".zenodo.json": {
+      "before": "896095b9d80e9188d1cdf0ee3222917a7dca52dd392070caac5ef7592971f9ae",
+      "after": "46af30a494153f0dce0b3e43bc8fb8db67c6e9074ab5c0714a61e7026e404484"
+    },
+    "CITATION.cff": {
+      "before": "e47b3e4a03f0e3a86306902a8fa04c791e4243a452c985bb9151c0332150ec05",
+      "after": "9e2e7fc976323f895212c1ed7893fd652b36c385e906e7c9fff356b1a52dc6be"
+    },
+    "PUBLICATION_STATUS.json": {
+      "before": "5bda4b54187d73364eb76e1786d4bdf18d2b51d0217fb0f3a2fcdd2fc2e42e27",
+      "after": "fdf9a51117c9ef3f26fd2a0847be9e1d87a0119714e72d570a60a7376d608dfe"
+    },
+    "SOURCE_SHA256SUMS": {
+      "before": "26f72b412070e7cd8eac763a30366e0589c5bc6e7354c2232027bf78b511c97e",
+      "after": "2891aa2fb0b02c489f5abe057c05d8cb0a05bf8e4d6dada9e22ad938afb700a6"
+    }
+  },
+  "failures": []
+}

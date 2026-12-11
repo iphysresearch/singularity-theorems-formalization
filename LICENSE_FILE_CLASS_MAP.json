@@ -3,7 +3,7 @@
   "status": "EXACT_CURRENT_PUBLICATION_FILE_CLASS_MAP",
   "license_default": "Apache-2.0",
   "pdf_exception": "Only separately enumerated author-owned PDFs use CC BY 4.0. This software snapshot contains no PDF.",
-  "file_count": 5896,
+  "file_count": 5910,
   "classes": {
     "repository_metadata_configuration_or_documentation": 11,
     "license_legal_text_or_scope_notice": 4,
@@ -13,6 +13,7 @@
     "platform_accepted_source_or_documentation": 1100,
     "isolated_incomplete_problem_template": 466,
     "current_mission_manifest_or_documentation": 14,
+    "postpublication_receipt_or_release_documentation": 14,
     "project_script": 307,
     "verification_record_or_historical_evidence": 2200
   },
@@ -16960,6 +16961,76 @@
     {
       "path": "projects/mission-ii/theorem-dependencies.tsv",
       "class": "current_mission_manifest_or_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/2026-12-11T124122.579461_0000_8249207d_public-record.json",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/FINAL_PREPUBLICATION_REVIEW.json",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/FINAL_RESERVED_DOI_OVERLAY_REVIEW.json",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/GITHUB_FINAL_CONTENT_READBACK.json",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/NATIVE_GIT_BRIDGE_REVIEW.json",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/NATIVE_GIT_PUSH_RECEIPT.json",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/NATIVE_HISTORY_DISCLOSURE_REVIEW.json",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/README.md",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/RECEIPTS_SHA256SUMS",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/SHA256SUMS",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/SOURCE_ARCHIVE_RECEIPT.json",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/TAG_PUBLICATION_RECEIPT.json",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/ZENODO_FINAL_PUBLIC_ACCESS_RECEIPT.json",
+      "class": "postpublication_receipt_or_release_documentation",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "releases/v0.1.0/publication-verification.json",
+      "class": "postpublication_receipt_or_release_documentation",
       "projectLicenseScope": "Apache-2.0"
     },
     {

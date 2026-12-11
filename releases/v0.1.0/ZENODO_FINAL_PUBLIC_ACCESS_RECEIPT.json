@@ -1,0 +1,55 @@
+{
+  "status": "PUBLIC_RECORD_FILES_AND_CHECKSUMS_VERIFIED",
+  "checked_at": "2026-12-11T12:50:38.687605+00:00",
+  "record_id": 25089525,
+  "doi": "10.5281/zenodo.25089525",
+  "public_record_url": "https://zenodo.org/records/25089525",
+  "record_public_http_status": 200,
+  "credentials_used": false,
+  "write_requests": 0,
+  "version": "0.1.0",
+  "author_affiliation_orcid_exact": true,
+  "software_license_canonical": "Apache-2.0",
+  "legacy_license_id": "apache2.0",
+  "small_file_full_anonymous_hashes": [
+    {
+      "filename": "publication-verification.json",
+      "public_complete_sha256": "82ad7d0cec89d361f927baba3d6d9e8f67cb91ee7a282b06a6d4c26255146ecc",
+      "complete_anonymous_download_verified": true
+    },
+    {
+      "filename": "SHA256SUMS",
+      "public_complete_sha256": "887cddc71387f5e89ab0f30079c476b0da37929f24bd031c1d8976d9d5212aba",
+      "complete_anonymous_download_verified": true
+    }
+  ],
+  "archive_bytes": 34136462,
+  "archive_sha256": "86994b872d7d57aabac98d945f726ae2af6edbcf596c656519ce1b96c0cb08ee",
+  "archive_md5_confirmed_by_complete_server_upload_and_published_metadata": "47f634c38527bc14cfde9a189486824b",
+  "anonymous_archive_prefix_exact_bytes": 2097152,
+  "additional_exact_public_ranges": [
+    {
+      "offset": 17068231,
+      "length": 65536,
+      "http_status": 206,
+      "content_range": "bytes 17068231-17133766/34136462",
+      "exact_source_bytes": true
+    },
+    {
+      "offset": 34070926,
+      "length": 65536,
+      "http_status": 206,
+      "content_range": "bytes 34070926-34136461/34136462",
+      "exact_source_bytes": true
+    }
+  ],
+  "full_anonymous_archive_download_completed": false,
+  "earlier_full_download_network_timeout_preserved": "public_downloads_r1.log",
+  "verification_scope": "Complete source archive was checked locally and fully uploaded with server MD5 confirmation; public small files, archive prefix/ranges and public MD5 match. Full anonymous archive re-download timed out and is not claimed.",
+  "doi_resolver": {
+    "http_status": 200,
+    "resolved_url": "https://zenodo.org/records/25089525",
+    "resolved_to_published_record": true
+  },
+  "source_files_unchanged": 820
+}

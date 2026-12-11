@@ -1,0 +1,451 @@
+{
+  "status": "NATIVE_HISTORY_DISCLOSURE_REVIEW_PASS",
+  "checked_at": "2026-12-11T12:33:04.104508+00:00",
+  "allow_native_push_of_reviewed_bridge_history": true,
+  "review_scope": "all reachable immutable Git trees/pathnames and all additional historical blob bytes, plus commit-message/header secret scan; exact reviewed HEAD blob content reused",
+  "no_API_network_Lean_or_external_credentials_file_access": true,
+  "repository_or_notes_modified": false,
+  "publication_commit": "296e941e35030634271b942860d707cbd9042ee6",
+  "exact_reviewed_tree": "4d1d56fe0ea4c55ce99ea776f93a59efb9b9421e",
+  "reachable_commit_count": 7,
+  "reachable_object_counts": {
+    "commit": 7,
+    "tree": 92,
+    "blob": 5434
+  },
+  "reachable_total_unique_blob_count": 5434,
+  "HEAD_tracked_file_count": 5896,
+  "HEAD_unique_blobs_reusing_full_review": 5404,
+  "new_historical_unique_blobs_scanned": 30,
+  "new_historical_blob_bytes_scanned": 1050395,
+  "new_historical_path_classes": {
+    "project_script": 2,
+    "project_documentation_or_status_metadata": 20,
+    "checksum_or_license_scope_manifest": 4,
+    "repository_release_metadata": 4
+  },
+  "all_history_unique_paths_checked": 5896,
+  "file_modes_seen": {
+    "100644": 19697,
+    "100755": 762
+  },
+  "all_source_containing_commits_preserve820production_blob_ids": true,
+  "source_commit_checks": [
+    {
+      "commit": "296e941e35030634271b942860d707cbd9042ee6",
+      "production_source_count": 820,
+      "all_source_blob_ids_identical_to_reviewed_HEAD": true
+    },
+    {
+      "commit": "72dec432140d1fcaef91d0754ab23ea14213042c",
+      "production_source_count": 0,
+      "reason": "bootstrap only; no production source"
+    },
+    {
+      "commit": "e165d388c21250272b45e7e0982f85ead27a63f5",
+      "production_source_count": 820,
+      "all_source_blob_ids_identical_to_reviewed_HEAD": true
+    },
+    {
+      "commit": "bf60cce8313e2660eb92aa11d1b45a35bb77ffb0",
+      "production_source_count": 820,
+      "all_source_blob_ids_identical_to_reviewed_HEAD": true
+    },
+    {
+      "commit": "ba6d73c91dc53429718e026545925f8ab680d991",
+      "production_source_count": 820,
+      "all_source_blob_ids_identical_to_reviewed_HEAD": true
+    },
+    {
+      "commit": "2b7e9ac1c41bf5989f4ef302529cfa3a1761c0d8",
+      "production_source_count": 820,
+      "all_source_blob_ids_identical_to_reviewed_HEAD": true
+    },
+    {
+      "commit": "71bfd054da07a745863f0e1afdb08415dc7d9966",
+      "production_source_count": 820,
+      "all_source_blob_ids_identical_to_reviewed_HEAD": true
+    }
+  ],
+  "all_commit_messages_and_headers_secret_scanned": 7,
+  "forbidden_historical_paths": [],
+  "credential_or_binary_findings_values_redacted": [],
+  "secret_patterns_match_full_review": [
+    "github_token",
+    "openai_token",
+    "jwt",
+    "private_key_pem",
+    "aws_access_key",
+    "literal_credential_field"
+  ],
+  "historical_blobs": [
+    {
+      "git_blob_sha": "0097b2facc76d4ec94f9ce00202fa75b63840707",
+      "sha256": "0f78ef458088ba4a39676366a9e19cb2dac54e3a75381d8ca35a33e63c1a35c9",
+      "bytes": 31152,
+      "all_reachable_paths": [
+        "scripts/release_prove2me.py"
+      ],
+      "path_classes": [
+        "project_script"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "04b8f0048f51c339964ff1be0e312630cd164254",
+      "sha256": "f58723072aa824f5b565cd16271e34e3fc85f61a214d98dd6c04dc3a01793705",
+      "bytes": 8380,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_STATUS_20261211.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "239a3c70913d2f9a20a71f294d4800a2a3dcaa69",
+      "sha256": "c72345de134a1a3148c25a5ec81c339bf48a6e0fa4be3c079e932612aa7a6943",
+      "bytes": 2369,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/PROJECT_UPLOAD_PAYLOADS.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "2cd0f580d06e4a4782b46c1c31a78f8681288b59",
+      "sha256": "e53e2f8ee0896e5dceff9809abffb5624233712f49038ddfb719f79d1d9420ba",
+      "bytes": 4002,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/RELEASE_VERIFICATION_CHECKLIST.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "3402b27fa0b48613a15f1b0abac58b8504f7be1f",
+      "sha256": "28cf95fcd4406a18e695451a136853594559379b1fd28e55357f53deb4c6662a",
+      "bytes": 226114,
+      "all_reachable_paths": [
+        "SOURCE_SHA256SUMS"
+      ],
+      "path_classes": [
+        "checksum_or_license_scope_manifest"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "3d43f3a4c3fb5e986c5915691f50e37efc7b09d9",
+      "sha256": "8a6df8a81dd8166b78b798a74ddb1ec404887e9ced79925bd37a5bd1021779ee",
+      "bytes": 235744,
+      "all_reachable_paths": [
+        "SOURCE_SHA256SUMS"
+      ],
+      "path_classes": [
+        "checksum_or_license_scope_manifest"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "47377037bd37723ee039a691099766caf61ddb41",
+      "sha256": "cd8f28925193395a77b6a57428813db955c94c0b1bdcb5a0f839fd8635a89e4a",
+      "bytes": 3207,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/RELEASE_VERIFICATION_CHECKLIST.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "488e66c32055f67675dbed1e207d3b413d49ed59",
+      "sha256": "ade43a2ce240db30915ec59e2973db0d08654ee41aeb545c589d9886fd1eec12",
+      "bytes": 3178,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/CINF_PUBLIC_DESCRIPTION.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "489066ba1a8eee055fe3bd42b8b201cedf636b66",
+      "sha256": "47ec2d14996ec9dc9b1517bb2d2bb6f17aa637b884198ff87d72f1510b4334cc",
+      "bytes": 1538,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/PROJECT_C2.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "4df5ccae6f47af2d8c8762aad5195c6c479daf50",
+      "sha256": "cb2cfbce68e8f37eaf3a56f5ed24267d22e6a147c74a58d40440b7e332ecbbec",
+      "bytes": 3103,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/PROJECT_UPLOAD_PAYLOADS.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "51f278ebe0a64fe7613958a330a4df9315b552ba",
+      "sha256": "2e96529c78629baaaf6720a7ca40fcc0cd0383d255515d63a451823916830599",
+      "bytes": 4502,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/CINF_PUBLIC_DESCRIPTION.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "52ff003421afcfd105de37313c0999f6bb7cafb3",
+      "sha256": "2ec5d6cd2ea022db3e885649135da58388ce1e77b9c46c96fb92e22a3cec38a9",
+      "bytes": 3645,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/C2_PUBLIC_DESCRIPTION.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "6d97bff3a7dd35bb243a8c7085c71f49291489b8",
+      "sha256": "695cd7ce4baeea1f1de4e314f5e000f1e9112693fba538e5f6e490d1c0eea3f3",
+      "bytes": 4431,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/C2_PUBLIC_DESCRIPTION.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "87055353aeb3a76ce94490916c7e37fb04077f3d",
+      "sha256": "97c22f8ff0b2073c14fe26e56d324009c82d1198501d49ce57f9252df4749fab",
+      "bytes": 1304,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/PROJECT_CINF.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "a37887ef2ee5348922522536460e19c30df00103",
+      "sha256": "830cee1a662b47006ec6e161a92c1321100a2ded4fbd1c09666bb815becc2c80",
+      "bytes": 4052,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/RELEASE_PLAN_DRAFT.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "b478865846be367607f84708d864bb33f72fa6e7",
+      "sha256": "5e41827dce63f1a5d1fa2e98bd6eda029ad99690b45d8f3d49befc80fbe4643b",
+      "bytes": 2126,
+      "all_reachable_paths": [
+        ".zenodo.json"
+      ],
+      "path_classes": [
+        "repository_release_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "b5a56133ebd37f97372b79896742fe234447b1f1",
+      "sha256": "bd7a7153feb25fc825b83bcfb097a0342390a052a2f9c5a0f986282a0ce8a8f7",
+      "bytes": 751,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/LICENSE_RECOMMENDATION.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "b685533346a767f3456cfa3823ec4b199952fa1f",
+      "sha256": "b85f60a1995a6a3ef24f4c8d933e99a7580203e299b1a94f66e9f2218c3c333d",
+      "bytes": 4846,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/C2_PUBLIC_DESCRIPTION.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "bf72749fdbad4128c13104402315a8700a853238",
+      "sha256": "cea2e3024c860949a33d4ef36caa30c2deadf7f6459a4f2fdab755547162ead7",
+      "bytes": 9338,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/PLATFORM_STATUS.json"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "c22cd0ce73d81129471e1575b324dd71dc854a31",
+      "sha256": "07170a4ce3523186f2e2f6d6f5e238b914b8e409b12e314abf4180decd0a3c23",
+      "bytes": 6700,
+      "all_reachable_paths": [
+        "scripts/release_prove2me.py"
+      ],
+      "path_classes": [
+        "project_script"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "c41c58437649c42a00e156e8e478e171a9f1a807",
+      "sha256": "f53b250237d9c0a803f55030ff817a750e3950b2920c8d114deb9465440da9c6",
+      "bytes": 3914,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/CINF_PUBLIC_DESCRIPTION.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "c5f61b2aa4d36005f6cdd15359058fe93d3115f0",
+      "sha256": "199507afbdedcc34436e407602503d3c8225ddd6c8b14735a348b81d3ad3b212",
+      "bytes": 2216,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/ZENODO_METADATA_DRAFT.json"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "d6619b1687bc6a1b8bebed1f160f2f2acc998908",
+      "sha256": "f350a1e81ddf7f89942ee67748462faacc21cffb169ddd800f2025c34cb3f77a",
+      "bytes": 4616,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/PLATFORM_STATUS.json"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "d936223600aabe830990182344d2678f362d544a",
+      "sha256": "83fb6f486fc5b760538a996acda10d8a10c9eab5cbe8fc530086fde259080cab",
+      "bytes": 815,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/PROJECT_UPLOAD_PAYLOADS.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "eae78062a3388665f70d5e270890f7674bcc3bfc",
+      "sha256": "c36e982fa1702135d75ba758cf73fd588c0e29edff31165ce8d0236d4c0e85ea",
+      "bytes": 2741,
+      "all_reachable_paths": [
+        "README.md"
+      ],
+      "path_classes": [
+        "repository_release_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "ec6c880e5f68809cac879f1eb6207fd3c619b0ac",
+      "sha256": "c070dc83dd6740e21c0b72ba8a49e120e87c78e6f4c5659cec560ab6898d9b7b",
+      "bytes": 232814,
+      "all_reachable_paths": [
+        "SOURCE_SHA256SUMS"
+      ],
+      "path_classes": [
+        "checksum_or_license_scope_manifest"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "f5434f5df14df42ebb64e030e079289959cfe105",
+      "sha256": "eddb10a942088b12f91373246978c9a64ed1de16fb21e64301469aa5b77e372b",
+      "bytes": 916,
+      "all_reachable_paths": [
+        "LICENSING.md"
+      ],
+      "path_classes": [
+        "repository_release_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "fd38ee887d7a4993d372fa4ffc6da2e5f5b40933",
+      "sha256": "c9ec222a6b22e16b2a5b845c6146d799635ecf9f0de2f1ad6956608a11bef5c2",
+      "bytes": 915,
+      "all_reachable_paths": [
+        "SOURCE_BASELINE.md"
+      ],
+      "path_classes": [
+        "repository_release_metadata"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "fd4d94dc38b537d5bfd2e527b93eaf7f1232a25b",
+      "sha256": "4b06006adb9025c0c72a3c11bf9a05961367325dbc56ffce45621dd59539fa8b",
+      "bytes": 236719,
+      "all_reachable_paths": [
+        "SOURCE_SHA256SUMS"
+      ],
+      "path_classes": [
+        "checksum_or_license_scope_manifest"
+      ],
+      "secret_findings": 0
+    },
+    {
+      "git_blob_sha": "ffe23b5eca7c9a0d1ff4d21c931ddc1e5b21b82c",
+      "sha256": "0ccf90f9ad6a50334b0f989c618cf26dece9f726e1b051b439691b580108450f",
+      "bytes": 4247,
+      "all_reachable_paths": [
+        "notes/SG_RELEASE_DRAFT_20261210/RELEASE_PLAN_DRAFT.md"
+      ],
+      "path_classes": [
+        "project_documentation_or_status_metadata"
+      ],
+      "secret_findings": 0
+    }
+  ],
+  "source_archive_unchanged_sha256": "86994b872d7d57aabac98d945f726ae2af6edbcf596c656519ce1b96c0cb08ee",
+  "bound_prior_reviews_sha256": {
+    "release/final_publication_20261211_r1/FINAL_PREPUBLICATION_REVIEW.json": "403805bbaabb881cae6727492fb4cac893a3f2631e37c2d27f8465ebe4836ef0",
+    "release/final_publication_20261211_r1/FINAL_RESERVED_DOI_OVERLAY_REVIEW.json": "46c6b9a0d7fff905c49e8d95986fd0822012277382f42779af27fdef6c4dc76c",
+    "release/final_publication_20261211_r1/NATIVE_GIT_BRIDGE_REVIEW.json": "1f2a83b6672dbcf2ebd919e227c708463ad661f4e85d2d973bffece797543da1",
+    "release/final_publication_20261211_r1/NATIVE_GIT_PREPARE_RECEIPT.json": "fc2025b50eaea4ae778ea57b8e7f91dfcc1de33bfa0889bd819ba1080fede8cd"
+  },
+  "limitations": "No live remote state or PAT file was queried; ordinary nonforce push, official GitHub readback and Zenodo publish/public readback remain root obligations."
+}

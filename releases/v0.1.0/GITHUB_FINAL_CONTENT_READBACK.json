@@ -1,0 +1,32 @@
+{
+  "status": "GITHUB_ALL_5896_FILES_AND_KEY_MANIFESTS_EXACT",
+  "checked_at": "2026-12-11T12:37:21.939494+00:00",
+  "commit": "296e941e35030634271b942860d707cbd9042ee6",
+  "tree": "4d1d56fe0ea4c55ce99ea776f93a59efb9b9421e",
+  "files": 5896,
+  "all_git_blob_ids_and_modes_exact": true,
+  "raw_tree_response_sha256": "3b0973c3dfafe8a255e45913e7059d02de773bfae3727bc55b69d9f639db38e6",
+  "key_files": [
+    {
+      "path": "projects/mission-i/manifest.json",
+      "sha256": "f573e8521e3cc84fb889fe5007e905218be524d6a42bc420b3bc257c8122a0a8",
+      "remote_bytes_exact": true
+    },
+    {
+      "path": "projects/mission-ii/manifest.json",
+      "sha256": "cca1acd859ae41a17df83dbff73062b7700daadaaa4842aa8af497f76efe3141",
+      "remote_bytes_exact": true
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "9e2e7fc976323f895212c1ed7893fd652b36c385e906e7c9fff356b1a52dc6be",
+      "remote_bytes_exact": true
+    },
+    {
+      "path": ".zenodo.json",
+      "sha256": "46af30a494153f0dce0b3e43bc8fb8db67c6e9074ab5c0714a61e7026e404484",
+      "remote_bytes_exact": true
+    }
+  ],
+  "credential_used": false
+}

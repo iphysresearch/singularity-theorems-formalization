@@ -1,0 +1,167 @@
+{
+  "method": "GET",
+  "url": "https://zenodo.org/api/records/25089525",
+  "status": 200,
+  "body": {
+    "created": "2026-12-11T12:40:18.915730+00:00",
+    "modified": "2026-12-11T12:40:19.214253+00:00",
+    "id": 25089525,
+    "conceptrecid": "25089524",
+    "doi": "10.5281/zenodo.25089525",
+    "conceptdoi": "10.5281/zenodo.25089524",
+    "doi_url": "https://doi.org/10.5281/zenodo.25089525",
+    "metadata": {
+      "title": "Singularity Theorems Formalization: Smooth Focusing and C² Causal Geometry",
+      "doi": "10.5281/zenodo.25089525",
+      "publication_date": "2026-12-11",
+      "description": "Lean 4 formalization of smooth Lorentzian focusing and C² causal geometry, organized as two related public Singularity Theorems missions. The version contains all 820 production Lean modules, exact theorem and dependency manifests, 466 accepted platform proof solutions, and hash-bound verification receipts. Mission I has six proved theorem references and one definition reference. Mission II has nine proved theorem references and eight definition references, supported by 451 separately published proved theorem nodes. Both live missions and all of their goals and milestones were Proved in the final 11 December 2026 server readback. Every theorem retains its complete quantified hypotheses. The development includes actual maximal affine domains, Jacobi and index geometry, focusing, trapped carriers, causal continuation and Hawking–Penrose endpoint interfaces. Local, controlled and conditional results remain explicitly distinguished. This release does not claim an Einstein–matter initial-data theorem, MGHD, SCC, WCCC, or an unrestricted singularity theorem.",
+      "access_right": "open",
+      "creators": [
+        {
+          "name": "Wang, He",
+          "affiliation": "International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China",
+          "orcid": "0000-0002-1353-391X"
+        }
+      ],
+      "keywords": [
+        "Lean",
+        "formalized mathematics",
+        "Lorentzian geometry",
+        "Jacobi fields",
+        "conjugate points",
+        "focal points",
+        "causal geometry",
+        "Hawking–Penrose"
+      ],
+      "related_identifiers": [
+        {
+          "identifier": "https://github.com/iphysresearch/singularity-theorems-formalization",
+          "relation": "isSupplementTo",
+          "resource_type": "software",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://prove2.me/mission-proposals/8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+          "relation": "isSupplementTo",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://prove2.me/mission-proposals/3450cbfe-32ff-4344-839c-c60e7b56ffde",
+          "relation": "isSupplementTo",
+          "scheme": "url"
+        }
+      ],
+      "version": "0.1.0",
+      "references": [
+        "Lean 4.33.1",
+        "Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474",
+        "S. W. Hawking and R. Penrose (1970), The singularities of gravitational collapse and cosmology, Proceedings of the Royal Society A 314, 529–548. DOI: 10.1098/rspa.1970.0021."
+      ],
+      "resource_type": {
+        "title": "Software",
+        "type": "software"
+      },
+      "license": {
+        "id": "apache2.0"
+      },
+      "relations": {
+        "version": [
+          {
+            "index": 0,
+            "is_last": true,
+            "parent": {
+              "pid_type": "recid",
+              "pid_value": "25089524"
+            }
+          }
+        ]
+      },
+      "notes": "Version 0.1.0. Sole author: He Wang; contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Project-owned software, manifests, documentation and historical Markdown/plain-text manuscripts use Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software archive includes no PDF. A future PDF is a separate linked CC BY 4.0 deposit. No Zenodo community is designated. Production source files are byte-identical to frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7 and the independently verified original export 71bfd054da07a745863f0e1afdb08415dc7d9966. Historical fresh-kernel receipts retain their original commit bindings; no replay of changed documentation is claimed. The final platform readback found all 460 C² proof submissions ACCEPTED and exact."
+    },
+    "title": "Singularity Theorems Formalization: Smooth Focusing and C² Causal Geometry",
+    "links": {
+      "self": "https://zenodo.org/api/records/25089525",
+      "self_html": "https://zenodo.org/records/25089525",
+      "preview_html": "https://zenodo.org/records/25089525?preview=1",
+      "doi": "https://doi.org/10.5281/zenodo.25089525",
+      "self_doi": "https://doi.org/10.5281/zenodo.25089525",
+      "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.25089525",
+      "reserve_doi": "https://zenodo.org/api/records/25089525/draft/pids/doi",
+      "parent": "https://zenodo.org/api/records/25089524",
+      "parent_html": "https://zenodo.org/records/25089524",
+      "parent_doi": "https://doi.org/10.5281/zenodo.25089524",
+      "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.25089524",
+      "self_iiif_manifest": "https://zenodo.org/api/iiif/record:25089525/manifest",
+      "self_iiif_sequence": "https://zenodo.org/api/iiif/record:25089525/sequence/default",
+      "files": "https://zenodo.org/api/records/25089525/files",
+      "media_files": "https://zenodo.org/api/records/25089525/media-files",
+      "latest": "https://zenodo.org/api/records/25089525/versions/latest",
+      "latest_html": "https://zenodo.org/records/25089525/latest",
+      "versions": "https://zenodo.org/api/records/25089525/versions",
+      "draft": "https://zenodo.org/api/records/25089525/draft",
+      "access_links": "https://zenodo.org/api/records/25089525/access/links",
+      "access_grants": "https://zenodo.org/api/records/25089525/access/grants",
+      "access_users": "https://zenodo.org/api/records/25089525/access/users",
+      "access_request": "https://zenodo.org/api/records/25089525/access/request",
+      "access": "https://zenodo.org/api/records/25089525/access",
+      "communities": "https://zenodo.org/api/records/25089525/communities",
+      "communities-suggestions": "https://zenodo.org/api/records/25089525/communities-suggestions",
+      "request_deletion": "https://zenodo.org/api/records/25089525/request-deletion",
+      "file_modification": "https://zenodo.org/api/records/25089525/file-modification",
+      "quota_increase": "https://zenodo.org/api/records/25089525/quota-increase",
+      "requests": "https://zenodo.org/api/records/25089525/requests"
+    },
+    "updated": "2026-12-11T12:40:19.214253+00:00",
+    "recid": "25089525",
+    "revision": 4,
+    "files": [
+      {
+        "id": "69d093e7-0fce-45e6-bd15-3b2f9c92b087",
+        "key": "publication-verification.json",
+        "size": 31072,
+        "checksum": "md5:3a37d36958d97f19516afaa47ff9104e",
+        "links": {
+          "self": "https://zenodo.org/api/records/25089525/files/publication-verification.json/content"
+        }
+      },
+      {
+        "id": "f8ff4209-78ea-4cd8-b39e-a7597af51256",
+        "key": "singularity-theorems-formalization-0.1.0.tar.gz",
+        "size": 34136462,
+        "checksum": "md5:47f634c38527bc14cfde9a189486824b",
+        "links": {
+          "self": "https://zenodo.org/api/records/25089525/files/singularity-theorems-formalization-0.1.0.tar.gz/content"
+        }
+      },
+      {
+        "id": "189518e7-4c5c-4d21-a2cc-6608f3567e3b",
+        "key": "SHA256SUMS",
+        "size": 210,
+        "checksum": "md5:977adce571c2417ca28886d90955cfd1",
+        "links": {
+          "self": "https://zenodo.org/api/records/25089525/files/SHA256SUMS/content"
+        }
+      }
+    ],
+    "swh": {},
+    "owners": [
+      {
+        "id": "56228"
+      }
+    ],
+    "status": "published",
+    "stats": {
+      "downloads": 0,
+      "unique_downloads": 0,
+      "views": 0,
+      "unique_views": 0,
+      "version_downloads": 0,
+      "version_unique_downloads": 0,
+      "version_unique_views": 0,
+      "version_views": 0
+    },
+    "state": "done",
+    "submitted": true
+  },
+  "checked_at": "2026-12-11T12:41:22.579432+00:00"
+}

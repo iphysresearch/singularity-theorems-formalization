@@ -2,6 +2,8 @@
 
 Lean formalizations of Lorentzian focusing and causal geometry, by **He Wang**. Version **0.1.0**.
 
+Published as [v0.1.0](https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0) and archived at [Zenodo DOI 10.5281/zenodo.25089525](https://doi.org/10.5281/zenodo.25089525). [Final publication receipts](releases/v0.1.0/README.md) record the exact source/tag, GitHub tree, public record and verification scope. The version tag and archive preserve the original 5896-file source snapshot; later main-branch changes here only add publication records.
+
 | Related project | Platform references | Final live status |
 | --- | --- | --- |
 | [Singularity Theorems I: C∞ Lorentzian Geometry and Focusing](projects/mission-i/README.md) | 6 proved theorems + 1 definition | Proved; 5 goals and 1 milestone complete |

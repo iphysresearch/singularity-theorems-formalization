@@ -1,0 +1,19 @@
+{
+  "status": "EXACT_REVIEWED_SOURCE_ARCHIVE_PASS",
+  "verified_at": "2026-12-11T12:05:58.944466+00:00",
+  "verification_mode": "r2-fresh-full-read-only-archive-audit",
+  "historical_failed_checker": "archive_r1.log",
+  "archive_was_not_recreated_or_modified": true,
+  "normalized_top_directory_handled_explicitly": true,
+  "local_source_commit": "e165d388c21250272b45e7e0982f85ead27a63f5",
+  "source_tree_sha": "4d1d56fe0ea4c55ce99ea776f93a59efb9b9421e",
+  "archive": "/home/disk/lean-work/Prove2Me-SingularityLab/release/final_publication_20261211_r1/singularity-theorems-formalization-0.1.0.tar.gz",
+  "archive_sha256": "86994b872d7d57aabac98d945f726ae2af6edbcf596c656519ce1b96c0cb08ee",
+  "archive_bytes": 34136462,
+  "files": 5896,
+  "all_archived_file_sha256_match": true,
+  "source_checksums_sha256": "2891aa2fb0b02c489f5abe057c05d8cb0a05bf8e4d6dada9e22ad938afb700a6",
+  "production_sources_unchanged": 820,
+  "github_commit_not_yet_bound": true,
+  "zenodo_not_yet_published": true
+}

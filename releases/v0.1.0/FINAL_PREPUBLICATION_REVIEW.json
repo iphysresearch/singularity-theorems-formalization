@@ -1,0 +1,66 @@
+{
+  "status": "FINAL_PREPUBLICATION_REVIEW_PASS",
+  "checked_at": "2026-12-11T11:56:26.683905+00:00",
+  "allow_commit_and_external_publication_preparation": true,
+  "review_scope": "independent offline source/metadata/manifest/license/selected-evidence/credential scan; no Lean, API or external credential access",
+  "version": "0.1.0",
+  "files": 5896,
+  "bytes": 330365607,
+  "max_file_bytes": 28910511,
+  "root_checksum_entries": 5895,
+  "project_checksum_entries": 13,
+  "license_map_complete_including_itself": true,
+  "production_sources_frozen": 820,
+  "build_configs_frozen": 3,
+  "archive_exact_path_map_rows": 3666,
+  "reference_checks": 19654,
+  "explicit_sha_reference_checks": 17229,
+  "mission_visible_proved_theorems": {
+    "I": 6,
+    "II": 9
+  },
+  "supporting_proved_theorems": 451,
+  "canonical_platform_counts": {
+    "definitions": 167,
+    "theorems": 466,
+    "solutions": 466,
+    "problem-templates": 466
+  },
+  "strict_production_and_complete_proof_files_scanned": 1919,
+  "expected_incomplete_statement_templates_isolated": 466,
+  "credential_findings_redacted": [],
+  "forbidden_complete_proof_findings": [],
+  "pdf_count": 0,
+  "symlink_count": 0,
+  "initial_packaging_issue_resolved": "Added six historically verified scalar theorem mirrors and six exact scalar problem templates; all Mission I theorem import dependencies now have canonical providers. No new mathematics or changed accepted proof was introduced.",
+  "authorization_metadata_checked": {
+    "author": "He Wang",
+    "affiliation": "International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China",
+    "orcid": "0000-0002-1353-391X",
+    "email": "hewang@ucas.ac.cn",
+    "acknowledgment": "Li Li, Institute of Theoretical Physics, Chinese Academy of Sciences",
+    "code_docs_license": "Apache-2.0",
+    "author_pdf_exception": "CC BY4.0 only for separately enumerated PDFs; none included",
+    "zenodo_community": null
+  },
+  "old_receipt_bytes_preserved_and_paths_mapped": true,
+  "single_new_full_fresh_run_claimed": false,
+  "github_or_zenodo_publication_claimed_by_this_review": false,
+  "checksums_sha256": {
+    "SOURCE_SHA256SUMS": "26f72b412070e7cd8eac763a30366e0589c5bc6e7354c2232027bf78b511c97e",
+    "projects/SHA256SUMS": "3cde2390f406c72663e987009683c291b537a176550b9af89ac51d406fc3049f"
+  },
+  "key_metadata_sha256": {
+    "README.md": "f4f1d3a2c64259ae99e0a3ae8567417dafffa94aa67e2f167bf3618bd10fa62f",
+    "CITATION.cff": "e47b3e4a03f0e3a86306902a8fa04c791e4243a452c985bb9151c0332150ec05",
+    ".zenodo.json": "896095b9d80e9188d1cdf0ee3222917a7dca52dd392070caac5ef7592971f9ae",
+    "LICENSING.md": "5fb85003b1eee2fafdf0c1600299c801ee564c7788fa21d159b8c0cbcf4041ad",
+    "LICENSE_FILE_CLASS_MAP.json": "58400c593e9015b078d58766e6026a1df4331a7e348590c7c2a45bf354f695a0",
+    "SOURCE_BASELINE.md": "14a9e82ba54b61dca4ef569cc56fd6105bc91272c7506835387b23a715043173",
+    "PUBLICATION_STATUS.json": "5bda4b54187d73364eb76e1786d4bdf18d2b51d0217fb0f3a2fcdd2fc2e42e27",
+    "verification/prove2me/ARCHIVE_PATH_MAP.json": "4759f44d082361a349ce300a7774850e244205652aced24e92c6b912f5cbad1e"
+  },
+  "reviewer_script_sha256": "15d35f80617bdda0d2efbb132b490166592ede203b436bd25cf0fcaa00d56c5d",
+  "warnings": [],
+  "failures": []
+}

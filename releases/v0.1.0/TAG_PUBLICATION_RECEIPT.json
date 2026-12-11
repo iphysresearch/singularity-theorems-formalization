@@ -1,0 +1,12 @@
+{
+  "status": "VERSION_TAG_PUBLISHED_AND_READ_BACK",
+  "tag": "v0.1.0",
+  "annotated_tag_sha": "868e9295aa47a067c7bae26ed13b378c897ab416",
+  "target_source_commit": "e165d388c21250272b45e7e0982f85ead27a63f5",
+  "tree_sha": "4d1d56fe0ea4c55ce99ea776f93a59efb9b9421e",
+  "archived_source_commit_matches_tag": true,
+  "push_return_code": 0,
+  "force": false,
+  "automatic_write_retries": 0,
+  "source_files_changed": false
+}

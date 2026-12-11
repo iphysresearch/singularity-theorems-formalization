@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "status": "BOTH_LIVE_MISSIONS_PROVED",
+  "status": "PUBLISHED_AND_VERIFIED",
   "server_checked_at": "2026-12-11T11:07:35.066512+00:00",
   "manifest_directory": "projects",
   "mission_i": {
@@ -27,9 +27,22 @@
   },
   "final_receipt": "verification/prove2me/20261211-final/FINAL_READBACK.json",
   "production_sources_unchanged": 820,
-  "github_publication_receipt_pending": true,
-  "zenodo_publication_receipt_pending": true,
+  "github_publication_receipt_pending": false,
+  "zenodo_publication_receipt_pending": false,
   "zenodo_deposition_id": 25089525,
   "zenodo_reserved_doi": "10.5281/zenodo.25089525",
-  "zenodo_state": "draft; DOI reserved, not yet published"
+  "zenodo_state": "done",
+  "source_acceptance_status": "BOTH_LIVE_MISSIONS_PROVED",
+  "github_published": true,
+  "zenodo_published": true,
+  "zenodo_doi": "10.5281/zenodo.25089525",
+  "zenodo_record_url": "https://zenodo.org/records/25089525",
+  "source_version_tag": "v0.1.0",
+  "immutable_source_commit": "e165d388c21250272b45e7e0982f85ead27a63f5",
+  "immutable_source_tree_sha": "4d1d56fe0ea4c55ce99ea776f93a59efb9b9421e",
+  "github_first_publication_commit": "296e941e35030634271b942860d707cbd9042ee6",
+  "source_archive_file_count": 5896,
+  "publication_receipts": "releases/v0.1.0",
+  "publication_checked_at": "2026-12-11T12:50:38.687605+00:00",
+  "metadata_commit_scope": "Post-publication receipts and documentation only; immutable source tag/archive and all mathematical Lean files are unchanged."
 }

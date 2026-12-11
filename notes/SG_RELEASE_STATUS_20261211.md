@@ -1,3 +1,3 @@
-# Final version 0.1.0
+# Version 0.1.0 published
 
-Both live missions and all goals/milestones are Proved. Mission II has nine proved original references and 451 proved dependency nodes. The final source tree preserves all 820 production modules and complete accepted solutions. See `projects/`, `verification/prove2me/`, and the root `PUBLICATION_STATUS.json`. GitHub/Zenodo publication receipts are tracked separately from mathematical and platform acceptance.
+GitHub source and tag v0.1.0 are public. Zenodo record 25089525 is published: https://doi.org/10.5281/zenodo.25089525 . Both mission structures remain unchanged and all goals/milestones are Proved. Exact source provenance and publication checks are in ../../releases/v0.1.0/README.md . The immutable 5896-file source archive is preserved; later main-branch updates are publication documentation only.
