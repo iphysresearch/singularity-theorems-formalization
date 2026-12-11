@@ -1,0 +1,12 @@
+{
+  "key": "resource_II_1",
+  "method": "POST",
+  "path": "/missions/abbb63f4-088c-4f77-bbf3-c1f53956315d/resources",
+  "body": {
+    "title": "Singularity Theorems Formalization 0.1.0 — Zenodo software archive",
+    "url": "https://doi.org/10.5281/zenodo.25089525",
+    "type": "other",
+    "description": "He Wang, Singularity Theorems Formalization, version 0.1.0. International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: 0000-0002-1353-391X; hewang@ucas.ac.cn. Software, theorem/dependency manifests and exact verification receipts for the two related missions. Source code and documentation: Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software release contains no PDF. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Every theorem retains its original hypotheses."
+  },
+  "at": "2026-12-11T13:18:23.845600+00:00"
+}

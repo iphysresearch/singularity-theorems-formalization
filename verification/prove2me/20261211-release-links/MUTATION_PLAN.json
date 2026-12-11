@@ -1,0 +1,585 @@
+{
+  "status": "PLANNED_METADATA_ONLY",
+  "github_version_url": "https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0",
+  "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25089525",
+  "release_version": "0.1.0",
+  "sole_author": "He Wang",
+  "affiliation": "International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China",
+  "orcid": "0000-0002-1353-391X",
+  "email": "hewang@ucas.ac.cn",
+  "source_license": "Apache-2.0",
+  "pdf_license_exception": "CC BY 4.0; no PDF uploaded",
+  "definitions": 9,
+  "theorems": 15,
+  "mission_description_updates": 2,
+  "source_updates": 24,
+  "new_resources": 4,
+  "reviewed_proposal_descriptions": "Historical immutable proposal wrappers are not patched; only supported live-mission descriptions are edited.",
+  "source_endpoint_for_both_entity_kinds": "PATCH /theorems/:id; definitions read back through /definitions/:id",
+  "objects": [
+    {
+      "label": "I",
+      "id": "0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+      "kind": "definition",
+      "read_path": "/definitions/0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+      "before_file": "0a5c08d5-7e49-56c1-a36b-c1a119e91222_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.expansion, lines 31–32. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L31-L32. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ThetaBridge.lean#L31-L32 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ThetaBridge.lean#L31-L32"
+    },
+    {
+      "label": "I",
+      "id": "fad13857-29a8-54d1-87da-98703ec18b55",
+      "kind": "theorem",
+      "read_path": "/theorems/fad13857-29a8-54d1-87da-98703ec18b55",
+      "before_file": "fad13857-29a8-54d1-87da-98703ec18b55_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/BudgetFocusing.lean, SingularityLab.Scalar.deriv_neg_of_pos, lines 83–124. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/BudgetFocusing.lean#L83-L124. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/BudgetFocusing.lean#L83-L124 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/BudgetFocusing.lean#L83-L124"
+    },
+    {
+      "label": "I",
+      "id": "d372306d-9dc2-5122-8955-64a8cd85a233",
+      "kind": "theorem",
+      "read_path": "/theorems/d372306d-9dc2-5122-8955-64a8cd85a233",
+      "before_file": "d372306d-9dc2-5122-8955-64a8cd85a233_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/BudgetFocusing.lean, SingularityLab.Scalar.budget_focusing, lines 176–215. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/BudgetFocusing.lean#L176-L215. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/BudgetFocusing.lean#L176-L215 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/BudgetFocusing.lean#L176-L215"
+    },
+    {
+      "label": "I",
+      "id": "4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+      "kind": "theorem",
+      "read_path": "/theorems/4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+      "before_file": "4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ClassicalLimit.lean, SingularityLab.Scalar.classical_focusing, lines 48–55. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ClassicalLimit.lean#L48-L55. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ClassicalLimit.lean#L48-L55 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ClassicalLimit.lean#L48-L55"
+    },
+    {
+      "label": "I",
+      "id": "01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+      "kind": "theorem",
+      "read_path": "/theorems/01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+      "before_file": "01a51fd5-865e-56aa-bf3a-51977ba4f9bf_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/BudgetFocusing.lean, SingularityLab.Scalar.budget_focusing_first_zero, lines 230–273. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/BudgetFocusing.lean#L230-L273. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/BudgetFocusing.lean#L230-L273 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/BudgetFocusing.lean#L230-L273"
+    },
+    {
+      "label": "I",
+      "id": "39aa5952-a278-5aa5-aca7-5438850eeda0",
+      "kind": "theorem",
+      "read_path": "/theorems/39aa5952-a278-5aa5-aca7-5438850eeda0",
+      "before_file": "39aa5952-a278-5aa5-aca7-5438850eeda0_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.scalar_raychaudhuri_iff, lines 54–71. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L54-L71. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ThetaBridge.lean#L54-L71 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ThetaBridge.lean#L54-L71"
+    },
+    {
+      "label": "I",
+      "id": "0c6506cd-0c03-5269-bba5-249e515c1877",
+      "kind": "theorem",
+      "read_path": "/theorems/0c6506cd-0c03-5269-bba5-249e515c1877",
+      "before_file": "0c6506cd-0c03-5269-bba5-249e515c1877_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.budget_focusing_theta_blowup, lines 135–157. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L135-L157. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ThetaBridge.lean#L135-L157 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ThetaBridge.lean#L135-L157"
+    },
+    {
+      "label": "II",
+      "id": "4c967d1b-2637-5c0d-b73c-4874419c80ae",
+      "kind": "definition",
+      "read_path": "/definitions/4c967d1b-2637-5c0d-b73c-4874419c80ae",
+      "before_file": "4c967d1b-2637-5c0d-b73c-4874419c80ae_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2Defs.lean, retained declarations within lines 32–89. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2Defs.lean#L32-L89. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2Defs.lean#L32-L89 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2Defs.lean#L32-L89"
+    },
+    {
+      "label": "II",
+      "id": "45536d34-5a62-5869-ac64-f4cdec545a11",
+      "kind": "definition",
+      "read_path": "/definitions/45536d34-5a62-5869-ac64-f4cdec545a11",
+      "before_file": "45536d34-5a62-5869-ac64-f4cdec545a11_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2SpacetimeDefs.lean, retained declarations within lines 43–105. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2SpacetimeDefs.lean#L43-L105. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2SpacetimeDefs.lean#L43-L105 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2SpacetimeDefs.lean#L43-L105"
+    },
+    {
+      "label": "II",
+      "id": "cd3fdb30-e75e-55b0-8145-0e786e20da4f",
+      "kind": "definition",
+      "read_path": "/definitions/cd3fdb30-e75e-55b0-8145-0e786e20da4f",
+      "before_file": "cd3fdb30-e75e-55b0-8145-0e786e20da4f_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HPCurveEndpointDictionary.lean, retained declarations within lines 58–88. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HPCurveEndpointDictionary.lean#L58-L88. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HPCurveEndpointDictionary.lean#L58-L88 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HPCurveEndpointDictionary.lean#L58-L88"
+    },
+    {
+      "label": "II",
+      "id": "71f5a069-6460-584a-890d-473cb53e47e3",
+      "kind": "definition",
+      "read_path": "/definitions/71f5a069-6460-584a-890d-473cb53e47e3",
+      "before_file": "71f5a069-6460-584a-890d-473cb53e47e3_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HPGenericAntisym.lean, retained declarations within lines 28–132. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HPGenericAntisym.lean#L28-L132. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HPGenericAntisym.lean#L28-L132 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HPGenericAntisym.lean#L28-L132"
+    },
+    {
+      "label": "II",
+      "id": "fd3da4aa-a66d-52f7-a644-350a66118a44",
+      "kind": "definition",
+      "read_path": "/definitions/fd3da4aa-a66d-52f7-a644-350a66118a44",
+      "before_file": "fd3da4aa-a66d-52f7-a644-350a66118a44_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HPUnitRicci.lean, retained declarations within lines 61–65. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HPUnitRicci.lean#L61-L65. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HPUnitRicci.lean#L61-L65 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HPUnitRicci.lean#L61-L65"
+    },
+    {
+      "label": "II",
+      "id": "7c3c2214-208a-5a62-a1f1-a33af4c275b6",
+      "kind": "definition",
+      "read_path": "/definitions/7c3c2214-208a-5a62-a1f1-a33af4c275b6",
+      "before_file": "7c3c2214-208a-5a62-a1f1-a33af4c275b6_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970Statement.lean, retained declarations within lines 25–94. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970Statement.lean#L25-L94. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970Statement.lean#L25-L94 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970Statement.lean#L25-L94"
+    },
+    {
+      "label": "II",
+      "id": "e4a58284-118e-5cfa-9eb3-19c491480cd2",
+      "kind": "definition",
+      "read_path": "/definitions/e4a58284-118e-5cfa-9eb3-19c491480cd2",
+      "before_file": "e4a58284-118e-5cfa-9eb3-19c491480cd2_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2PointConeFrameInvariant.lean, retained declarations within lines 126–131. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2PointConeFrameInvariant.lean#L126-L131. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2PointConeFrameInvariant.lean#L126-L131 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2PointConeFrameInvariant.lean#L126-L131"
+    },
+    {
+      "label": "II",
+      "id": "d2ff697d-2e87-5cfb-ac42-98503aa9781f",
+      "kind": "definition",
+      "read_path": "/definitions/d2ff697d-2e87-5cfb-ac42-98503aa9781f",
+      "before_file": "d2ff697d-2e87-5cfb-ac42-98503aa9781f_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970GeometricInitial.lean, retained declarations within lines 24–29. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970GeometricInitial.lean#L24-L29. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970GeometricInitial.lean#L24-L29 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970GeometricInitial.lean#L24-L29"
+    },
+    {
+      "label": "II",
+      "id": "e4253de0-85bc-517b-b72d-3f86a3f760d9",
+      "kind": "theorem",
+      "read_path": "/theorems/e4253de0-85bc-517b-b72d-3f86a3f760d9",
+      "before_file": "e4253de0-85bc-517b-b72d-3f86a3f760d9_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970CausalCoreProof.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_noCompactCausalDisconnection_of_HP, lines 29–39. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970CausalCoreProof.lean#L29-L39. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970CausalCoreProof.lean#L29-L39 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970CausalCoreProof.lean#L29-L39"
+    },
+    {
+      "label": "II",
+      "id": "2421a7ce-5364-5e36-aaa1-c18ac58244b7",
+      "kind": "theorem",
+      "read_path": "/theorems/2421a7ce-5364-5e36-aaa1-c18ac58244b7",
+      "before_file": "2421a7ce-5364-5e36-aaa1-c18ac58244b7_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970CausalCoreProof.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore, lines 56–63. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970CausalCoreProof.lean#L56-L63. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970CausalCoreProof.lean#L56-L63 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970CausalCoreProof.lean#L56-L63"
+    },
+    {
+      "label": "II",
+      "id": "e1f65353-f77b-53e7-815f-5e991a934658",
+      "kind": "theorem",
+      "read_path": "/theorems/e1f65353-f77b-53e7-815f-5e991a934658",
+      "before_file": "e1f65353-f77b-53e7-815f-5e991a934658_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970RicciProof.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_ricci, lines 22–32. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970RicciProof.lean#L22-L32. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970RicciProof.lean#L22-L32 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970RicciProof.lean#L22-L32"
+    },
+    {
+      "label": "II",
+      "id": "b0583485-81b9-5d19-b079-21424aa15cda",
+      "kind": "theorem",
+      "read_path": "/theorems/b0583485-81b9-5d19-b079-21424aa15cda",
+      "before_file": "b0583485-81b9-5d19-b079-21424aa15cda_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970GeometricInitial.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2HP1970AreaInitial_iff, lines 33–38. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970GeometricInitial.lean#L33-L38. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970GeometricInitial.lean#L33-L38 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970GeometricInitial.lean#L33-L38"
+    },
+    {
+      "label": "II",
+      "id": "e604a9fd-5e65-5f64-ac0e-dd9b9adf7743",
+      "kind": "theorem",
+      "read_path": "/theorems/e604a9fd-5e65-5f64-ac0e-dd9b9adf7743",
+      "before_file": "e604a9fd-5e65-5f64-ac0e-dd9b9adf7743_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore_primaryCurves, lines 61–71. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L61-L71. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L61-L71 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L61-L71"
+    },
+    {
+      "label": "II",
+      "id": "9f357f90-975b-5935-8ad2-9b5ef54ef07d",
+      "kind": "theorem",
+      "read_path": "/theorems/9f357f90-975b-5935-8ad2-9b5ef54ef07d",
+      "before_file": "9f357f90-975b-5935-8ad2-9b5ef54ef07d_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves, lines 102–111. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L102-L111. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L102-L111 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L102-L111"
+    },
+    {
+      "label": "II",
+      "id": "1f337633-eec3-5195-b535-08af58358fbe",
+      "kind": "theorem",
+      "read_path": "/theorems/1f337633-eec3-5195-b535-08af58358fbe",
+      "before_file": "1f337633-eec3-5195-b535-08af58358fbe_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_pastCone_primaryCurves, lines 113–122. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L113-L122. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L113-L122 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L113-L122"
+    },
+    {
+      "label": "II",
+      "id": "b3bb1226-dfa0-5f19-aeef-344afd693ac4",
+      "kind": "theorem",
+      "read_path": "/theorems/b3bb1226-dfa0-5f19-aeef-344afd693ac4",
+      "before_file": "b3bb1226-dfa0-5f19-aeef-344afd693ac4_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_compactSpacelikeHypersurface_primaryCurves, lines 124–133. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L124-L133. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L124-L133 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L124-L133"
+    },
+    {
+      "label": "II",
+      "id": "485605f4-9cac-5597-83f1-d2bce671e2f3",
+      "kind": "theorem",
+      "read_path": "/theorems/485605f4-9cac-5597-83f1-d2bce671e2f3",
+      "before_file": "485605f4-9cac-5597-83f1-d2bce671e2f3_before.json",
+      "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_geometric_primaryCurves, lines 73–86. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L73-L86. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L73-L86 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+      "file_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L73-L86"
+    }
+  ],
+  "descriptions": {
+    "I": {
+      "live_id": "17332fdb-654e-43e7-9b1f-e11b0c8f01fd",
+      "description": "# Singularity Theorems I: C∞ Lorentzian Geometry and Focusing\n\nPart I of the Singularity Theorems series develops analytic focusing foundations and smooth Lorentzian geometry. The live mission retains exactly seven published references: one scalar expansion definition and six scalar theorems. All six theorem nodes are Proved with accepted proof submissions, all seven references are confirmed, and the mission's five goals and one milestone are Proved.\n\nThe six results concern derivative negativity, finite-interval budget focusing, classical scalar focusing, the first zero and its derivative bound, a scalar Raychaudhuri equivalence, and budget-forced expansion divergence. Their written regularity and nonvanishing hypotheses remain authoritative. Confirming this batch does not assert transfer of every smooth geometric result in the repository or turn a scalar zero into a global incompleteness theorem.\n\nThis is Part I of a paired series with [Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces](https://prove2.me/missions/abbb63f4-088c-4f77-bbf3-c1f53956315d). Both missions share the published version 0.1.0 source release. Their stated regularity and compatibility assumptions remain authoritative.\n\nThis Project organizes the analytic and geometric ingredients of Lorentzian focusing in Lean: scalar comparison estimates, matrix ordinary differential equations, Riccati and Raychaudhuri identities, Jacobi fields, index forms, conjugate points, and focal-point interfaces. It is intended as a reusable account of the proof chain from explicit differential and integral inequalities to the corresponding geometric conclusions.\n\nOne representative analytic result concerns a real function initially equal to one with derivative −κ. Under the stated derivative regularity, a nonnegative continuous comparison coefficient, and an integral budget strictly below κ, a sufficiently long finite interval forces a zero. The matrix and spacetime modules supply further bridges using their own frame, Jacobi, curvature, initial-value, and domain hypotheses. A scalar zero, a determinant zero, a conjugate point, and a focal point are separate conclusions; their geometric identifications are made by specific declarations.\n\nThe smooth layer shares some infrastructure with the C² Project. The title does not replace the regularity assumptions in a Lean declaration. Control examples are displayed with their exact proved properties and are kept separate from hypotheses asserting the existence of a geometric or physical witness. In particular, a control model is not automatically an Einstein–matter solution.\n\nThe source and theorem/dependency manifests determine the precise scope. Statements must be read with all of their explicit arguments, including derivative, interval, dimension, frame, curvature, and compatibility assumptions. This Project by itself does not identify local focusing with global geodesic incompleteness, construct arbitrary Einstein initial data or a maximal globally hyperbolic development, or establish strong or weak cosmic censorship.\n\nPublished release **0.1.0**: [GitHub v0.1.0 source, theorem manifests and dependency inventories](https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0); [Zenodo software archive, DOI 10.5281/zenodo.25089525](https://doi.org/10.5281/zenodo.25089525). The immutable source tag points to commit e165d388c21250272b45e7e0982f85ead27a63f5. The environment remains pinned to Lean 4.33.1 and Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474. All 820 production source files match frozen development baseline 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7. The original export commit 71bfd054da07a745863f0e1afdb08415dc7d9966 passed the independent 22-step isolated cold production build and full-root fresh kernel replay. That historical receipt remains bound to its original export; later proof-transplant and metadata checks have their own receipts. See [the published verification and publication records](https://github.com/iphysresearch/singularity-theorems-formalization/blob/main/releases/v0.1.0/README.md).\n\nHe Wang is the sole author of this formalization. Affiliation: International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: https://orcid.org/0000-0002-1353-391X. Contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences.\n\nProject-owned source code, scripts, manifests, verification records, repository documentation, and historical manuscript Markdown/plain-text sources are licensed under Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software release contains no PDF. A future PDF deposit will use a separate linked CC BY 4.0 publication/supplement record. Third-party dependencies and reference materials retain their original licenses.\n\nSource verification: the original isolated 820-module cold build and full-root fresh kernel replay are bound to export commit 71bfd054da07a745863f0e1afdb08415dc7d9966. Subsequent source-byte equality and platform acceptance are recorded separately; no single new full-fresh replay of changed metadata or archive bytes is claimed.",
+      "unchanged_exposition_paragraphs": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    "II": {
+      "live_id": "abbb63f4-088c-4f77-bbf3-c1f53956315d",
+      "description": "# Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces\n\nPart II of the Singularity Theorems series presents actual C² Lorentzian causal geometry on the source's smooth underlying atlas. The live mission retains exactly 17 published references: eight key definition bundles and nine Proved theorem nodes, with two main goals and seven milestones. Its complete proof closure contains 460 Proved theorem nodes: those nine targets and 451 separately published supporting results. The definition context consists of 166 platform bundles: 45 original context bundles and 121 additional proof-context bundles. The eight displayed definitions are a subset of that context.\n\nThe two main goals are the primary-curve Hawking–Penrose causal-core contradiction and the geometric finite affine-endpoint theorem. The milestones cover absence of compact causal disconnection, the typed causal core, the typed Ricci/Jacobi endpoint theorem, the all-frame area/Jacobi dictionary, and the closed-trapped-surface, reconverging-past-cone and compact-spacelike-hypersurface specializations. Those three branches are specializations of the total endpoint theorem.\n\nVerification status: all nine original targets and all 451 supporting theorem nodes are Proved. The final server readback accepted all 460 complete proof submissions and matched their returned Lean source bytes. Local source-type, definition-value and standard-axiom checks retain their explicit multi-run receipts. Both mission goals and all seven milestones are Proved. This status does not remove any quantified hypothesis from the theorem statements.\n\nThe data records contain the actual chartwise metric, time orientation, embedded carriers and expansions. Named Statement definitions are transparent propositions containing their hypotheses and conclusions; they are not assumed causal-core or incompleteness fields of a spacetime. The endpoint conclusion retains the actual maximal affine domain and permits either an unattained finite upper endpoint or an unattained finite lower endpoint. Neither an arbitrary global-core provider nor a noncompact Cauchy surface is inserted into these goals.\n\nThis is Part II of a paired series with [Singularity Theorems I: C∞ Lorentzian Geometry and Focusing](https://prove2.me/missions/17332fdb-654e-43e7-9b1f-e11b0c8f01fd). Both live missions are public and Proved; their original item, goal and milestone structures are retained.\n\nThis Project organizes C² Lorentzian causal geometry in Lean, from local normal and focal geometry to global causal contradiction and finite affine-endpoint statements. Its modules study normalized null directions over embedded carriers, compactness and uniform expansion estimates, focal and post-focal constructions, future and past trapped sets, and the development of near-maximal curves into a single maximal affine geodesic. The actual parameter domain is retained throughout these interfaces.\n\nThe causal-core declaration establishes the absence of compact causal disconnection under chronology and the stated all-maximal-causal-geodesic conjugacy hypothesis. The associated future and past trapped-set branches use their separately defined causal predicates. These hypotheses are part of the theorem; the result does not assert that an arbitrary spacetime satisfies them.\n\nThe Ricci endpoint declaration is formulated for a connected, four-dimensional spacetime satisfying chronology, its defined Ricci-convergence condition, causal genericity, and one of three typed initial alternatives. Those alternatives are an embedded future-trapped surface, a past-cone Jacobi/expansion reconvergence predicate testing the prescribed null initial vectors, or an embedded compact spacelike hypersurface. Its conclusion exhibits a maximal causal geodesic with an actual parameter domain and a finite upper or lower affine endpoint that is not attained in that domain. The all-ray Jacobi/expansion cone predicate must be distinguished from any additional equivalence with an informal geometric reconvergence condition.\n\nEvery theorem retains its own curve class, time orientation, regularity, carrier, chart, and same-spacetime requirements. A noncompact Cauchy surface is not inserted as a general premise of this Project's causal core. Geometric entrance conditions and independent control witnesses are recorded separately; neither an independent witness nor a local focusing estimate is silently substituted for the full global hypotheses. The Project does not assert unrestricted Hawking–Penrose applicability, an Einstein–matter existence theorem, arbitrary Einstein initial data, a maximal globally hyperbolic development, or strong or weak cosmic censorship.\n\nPublished release **0.1.0**: [GitHub v0.1.0 source, theorem manifests and dependency inventories](https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0); [Zenodo software archive, DOI 10.5281/zenodo.25089525](https://doi.org/10.5281/zenodo.25089525). The immutable source tag points to commit e165d388c21250272b45e7e0982f85ead27a63f5. The environment remains pinned to Lean 4.33.1 and Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474. All 820 production source files match frozen development baseline 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7. The original export commit 71bfd054da07a745863f0e1afdb08415dc7d9966 passed the independent 22-step isolated cold production build and full-root fresh kernel replay. That historical receipt remains bound to its original export; later proof-transplant and metadata checks have their own receipts. See [the published verification and publication records](https://github.com/iphysresearch/singularity-theorems-formalization/blob/main/releases/v0.1.0/README.md).\n\nHe Wang is the sole author of this formalization. Affiliation: International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: https://orcid.org/0000-0002-1353-391X. Contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences.\n\nProject-owned source code, scripts, manifests, verification records, repository documentation, and historical manuscript Markdown/plain-text sources are licensed under Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software release contains no PDF. A future PDF deposit will use a separate linked CC BY 4.0 publication/supplement record. Third-party dependencies and reference materials retain their original licenses.\n\nSource verification: the original isolated 820-module cold build and full-root fresh kernel replay are bound to export commit 71bfd054da07a745863f0e1afdb08415dc7d9966. Subsequent source-byte equality and platform acceptance are recorded separately; no single new full-fresh replay of changed metadata or archive bytes is claimed.",
+      "unchanged_exposition_paragraphs": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11
+      ]
+    }
+  },
+  "actions": [
+    {
+      "key": "description_I",
+      "method": "PATCH",
+      "path": "/missions/17332fdb-654e-43e7-9b1f-e11b0c8f01fd",
+      "body": {
+        "description": "# Singularity Theorems I: C∞ Lorentzian Geometry and Focusing\n\nPart I of the Singularity Theorems series develops analytic focusing foundations and smooth Lorentzian geometry. The live mission retains exactly seven published references: one scalar expansion definition and six scalar theorems. All six theorem nodes are Proved with accepted proof submissions, all seven references are confirmed, and the mission's five goals and one milestone are Proved.\n\nThe six results concern derivative negativity, finite-interval budget focusing, classical scalar focusing, the first zero and its derivative bound, a scalar Raychaudhuri equivalence, and budget-forced expansion divergence. Their written regularity and nonvanishing hypotheses remain authoritative. Confirming this batch does not assert transfer of every smooth geometric result in the repository or turn a scalar zero into a global incompleteness theorem.\n\nThis is Part I of a paired series with [Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces](https://prove2.me/missions/abbb63f4-088c-4f77-bbf3-c1f53956315d). Both missions share the published version 0.1.0 source release. Their stated regularity and compatibility assumptions remain authoritative.\n\nThis Project organizes the analytic and geometric ingredients of Lorentzian focusing in Lean: scalar comparison estimates, matrix ordinary differential equations, Riccati and Raychaudhuri identities, Jacobi fields, index forms, conjugate points, and focal-point interfaces. It is intended as a reusable account of the proof chain from explicit differential and integral inequalities to the corresponding geometric conclusions.\n\nOne representative analytic result concerns a real function initially equal to one with derivative −κ. Under the stated derivative regularity, a nonnegative continuous comparison coefficient, and an integral budget strictly below κ, a sufficiently long finite interval forces a zero. The matrix and spacetime modules supply further bridges using their own frame, Jacobi, curvature, initial-value, and domain hypotheses. A scalar zero, a determinant zero, a conjugate point, and a focal point are separate conclusions; their geometric identifications are made by specific declarations.\n\nThe smooth layer shares some infrastructure with the C² Project. The title does not replace the regularity assumptions in a Lean declaration. Control examples are displayed with their exact proved properties and are kept separate from hypotheses asserting the existence of a geometric or physical witness. In particular, a control model is not automatically an Einstein–matter solution.\n\nThe source and theorem/dependency manifests determine the precise scope. Statements must be read with all of their explicit arguments, including derivative, interval, dimension, frame, curvature, and compatibility assumptions. This Project by itself does not identify local focusing with global geodesic incompleteness, construct arbitrary Einstein initial data or a maximal globally hyperbolic development, or establish strong or weak cosmic censorship.\n\nPublished release **0.1.0**: [GitHub v0.1.0 source, theorem manifests and dependency inventories](https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0); [Zenodo software archive, DOI 10.5281/zenodo.25089525](https://doi.org/10.5281/zenodo.25089525). The immutable source tag points to commit e165d388c21250272b45e7e0982f85ead27a63f5. The environment remains pinned to Lean 4.33.1 and Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474. All 820 production source files match frozen development baseline 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7. The original export commit 71bfd054da07a745863f0e1afdb08415dc7d9966 passed the independent 22-step isolated cold production build and full-root fresh kernel replay. That historical receipt remains bound to its original export; later proof-transplant and metadata checks have their own receipts. See [the published verification and publication records](https://github.com/iphysresearch/singularity-theorems-formalization/blob/main/releases/v0.1.0/README.md).\n\nHe Wang is the sole author of this formalization. Affiliation: International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: https://orcid.org/0000-0002-1353-391X. Contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences.\n\nProject-owned source code, scripts, manifests, verification records, repository documentation, and historical manuscript Markdown/plain-text sources are licensed under Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software release contains no PDF. A future PDF deposit will use a separate linked CC BY 4.0 publication/supplement record. Third-party dependencies and reference materials retain their original licenses.\n\nSource verification: the original isolated 820-module cold build and full-root fresh kernel replay are bound to export commit 71bfd054da07a745863f0e1afdb08415dc7d9966. Subsequent source-byte equality and platform acceptance are recorded separately; no single new full-fresh replay of changed metadata or archive bytes is claimed."
+      },
+      "baseline_file": "I_live_before.json"
+    },
+    {
+      "key": "source_0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+      "method": "PATCH",
+      "path": "/theorems/0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.expansion, lines 31–32. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L31-L32. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ThetaBridge.lean#L31-L32 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "0a5c08d5-7e49-56c1-a36b-c1a119e91222_before.json"
+    },
+    {
+      "key": "source_fad13857-29a8-54d1-87da-98703ec18b55",
+      "method": "PATCH",
+      "path": "/theorems/fad13857-29a8-54d1-87da-98703ec18b55",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/BudgetFocusing.lean, SingularityLab.Scalar.deriv_neg_of_pos, lines 83–124. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/BudgetFocusing.lean#L83-L124. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/BudgetFocusing.lean#L83-L124 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "fad13857-29a8-54d1-87da-98703ec18b55_before.json"
+    },
+    {
+      "key": "source_d372306d-9dc2-5122-8955-64a8cd85a233",
+      "method": "PATCH",
+      "path": "/theorems/d372306d-9dc2-5122-8955-64a8cd85a233",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/BudgetFocusing.lean, SingularityLab.Scalar.budget_focusing, lines 176–215. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/BudgetFocusing.lean#L176-L215. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/BudgetFocusing.lean#L176-L215 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "d372306d-9dc2-5122-8955-64a8cd85a233_before.json"
+    },
+    {
+      "key": "source_4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+      "method": "PATCH",
+      "path": "/theorems/4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ClassicalLimit.lean, SingularityLab.Scalar.classical_focusing, lines 48–55. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ClassicalLimit.lean#L48-L55. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ClassicalLimit.lean#L48-L55 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d_before.json"
+    },
+    {
+      "key": "source_01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+      "method": "PATCH",
+      "path": "/theorems/01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/BudgetFocusing.lean, SingularityLab.Scalar.budget_focusing_first_zero, lines 230–273. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/BudgetFocusing.lean#L230-L273. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/BudgetFocusing.lean#L230-L273 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "01a51fd5-865e-56aa-bf3a-51977ba4f9bf_before.json"
+    },
+    {
+      "key": "source_39aa5952-a278-5aa5-aca7-5438850eeda0",
+      "method": "PATCH",
+      "path": "/theorems/39aa5952-a278-5aa5-aca7-5438850eeda0",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.scalar_raychaudhuri_iff, lines 54–71. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L54-L71. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ThetaBridge.lean#L54-L71 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "39aa5952-a278-5aa5-aca7-5438850eeda0_before.json"
+    },
+    {
+      "key": "source_0c6506cd-0c03-5269-bba5-249e515c1877",
+      "method": "PATCH",
+      "path": "/theorems/0c6506cd-0c03-5269-bba5-249e515c1877",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.budget_focusing_theta_blowup, lines 135–157. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L135-L157. The exact Lean statement and proof are supplied to Prove2Me.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Scalar/ThetaBridge.lean#L135-L157 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "0c6506cd-0c03-5269-bba5-249e515c1877_before.json"
+    },
+    {
+      "key": "resource_I_0",
+      "method": "POST",
+      "path": "/missions/17332fdb-654e-43e7-9b1f-e11b0c8f01fd/resources",
+      "body": {
+        "title": "Singularity Theorems Formalization v0.1.0 — source and manifests",
+        "url": "https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0",
+        "type": "code",
+        "description": "He Wang, Singularity Theorems Formalization, version 0.1.0. International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: 0000-0002-1353-391X; hewang@ucas.ac.cn. Software, theorem/dependency manifests and exact verification receipts for the two related missions. Source code and documentation: Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software release contains no PDF. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Every theorem retains its original hypotheses."
+      }
+    },
+    {
+      "key": "resource_I_1",
+      "method": "POST",
+      "path": "/missions/17332fdb-654e-43e7-9b1f-e11b0c8f01fd/resources",
+      "body": {
+        "title": "Singularity Theorems Formalization 0.1.0 — Zenodo software archive",
+        "url": "https://doi.org/10.5281/zenodo.25089525",
+        "type": "other",
+        "description": "He Wang, Singularity Theorems Formalization, version 0.1.0. International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: 0000-0002-1353-391X; hewang@ucas.ac.cn. Software, theorem/dependency manifests and exact verification receipts for the two related missions. Source code and documentation: Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software release contains no PDF. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Every theorem retains its original hypotheses."
+      }
+    },
+    {
+      "key": "description_II",
+      "method": "PATCH",
+      "path": "/missions/abbb63f4-088c-4f77-bbf3-c1f53956315d",
+      "body": {
+        "description": "# Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces\n\nPart II of the Singularity Theorems series presents actual C² Lorentzian causal geometry on the source's smooth underlying atlas. The live mission retains exactly 17 published references: eight key definition bundles and nine Proved theorem nodes, with two main goals and seven milestones. Its complete proof closure contains 460 Proved theorem nodes: those nine targets and 451 separately published supporting results. The definition context consists of 166 platform bundles: 45 original context bundles and 121 additional proof-context bundles. The eight displayed definitions are a subset of that context.\n\nThe two main goals are the primary-curve Hawking–Penrose causal-core contradiction and the geometric finite affine-endpoint theorem. The milestones cover absence of compact causal disconnection, the typed causal core, the typed Ricci/Jacobi endpoint theorem, the all-frame area/Jacobi dictionary, and the closed-trapped-surface, reconverging-past-cone and compact-spacelike-hypersurface specializations. Those three branches are specializations of the total endpoint theorem.\n\nVerification status: all nine original targets and all 451 supporting theorem nodes are Proved. The final server readback accepted all 460 complete proof submissions and matched their returned Lean source bytes. Local source-type, definition-value and standard-axiom checks retain their explicit multi-run receipts. Both mission goals and all seven milestones are Proved. This status does not remove any quantified hypothesis from the theorem statements.\n\nThe data records contain the actual chartwise metric, time orientation, embedded carriers and expansions. Named Statement definitions are transparent propositions containing their hypotheses and conclusions; they are not assumed causal-core or incompleteness fields of a spacetime. The endpoint conclusion retains the actual maximal affine domain and permits either an unattained finite upper endpoint or an unattained finite lower endpoint. Neither an arbitrary global-core provider nor a noncompact Cauchy surface is inserted into these goals.\n\nThis is Part II of a paired series with [Singularity Theorems I: C∞ Lorentzian Geometry and Focusing](https://prove2.me/missions/17332fdb-654e-43e7-9b1f-e11b0c8f01fd). Both live missions are public and Proved; their original item, goal and milestone structures are retained.\n\nThis Project organizes C² Lorentzian causal geometry in Lean, from local normal and focal geometry to global causal contradiction and finite affine-endpoint statements. Its modules study normalized null directions over embedded carriers, compactness and uniform expansion estimates, focal and post-focal constructions, future and past trapped sets, and the development of near-maximal curves into a single maximal affine geodesic. The actual parameter domain is retained throughout these interfaces.\n\nThe causal-core declaration establishes the absence of compact causal disconnection under chronology and the stated all-maximal-causal-geodesic conjugacy hypothesis. The associated future and past trapped-set branches use their separately defined causal predicates. These hypotheses are part of the theorem; the result does not assert that an arbitrary spacetime satisfies them.\n\nThe Ricci endpoint declaration is formulated for a connected, four-dimensional spacetime satisfying chronology, its defined Ricci-convergence condition, causal genericity, and one of three typed initial alternatives. Those alternatives are an embedded future-trapped surface, a past-cone Jacobi/expansion reconvergence predicate testing the prescribed null initial vectors, or an embedded compact spacelike hypersurface. Its conclusion exhibits a maximal causal geodesic with an actual parameter domain and a finite upper or lower affine endpoint that is not attained in that domain. The all-ray Jacobi/expansion cone predicate must be distinguished from any additional equivalence with an informal geometric reconvergence condition.\n\nEvery theorem retains its own curve class, time orientation, regularity, carrier, chart, and same-spacetime requirements. A noncompact Cauchy surface is not inserted as a general premise of this Project's causal core. Geometric entrance conditions and independent control witnesses are recorded separately; neither an independent witness nor a local focusing estimate is silently substituted for the full global hypotheses. The Project does not assert unrestricted Hawking–Penrose applicability, an Einstein–matter existence theorem, arbitrary Einstein initial data, a maximal globally hyperbolic development, or strong or weak cosmic censorship.\n\nPublished release **0.1.0**: [GitHub v0.1.0 source, theorem manifests and dependency inventories](https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0); [Zenodo software archive, DOI 10.5281/zenodo.25089525](https://doi.org/10.5281/zenodo.25089525). The immutable source tag points to commit e165d388c21250272b45e7e0982f85ead27a63f5. The environment remains pinned to Lean 4.33.1 and Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474. All 820 production source files match frozen development baseline 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7. The original export commit 71bfd054da07a745863f0e1afdb08415dc7d9966 passed the independent 22-step isolated cold production build and full-root fresh kernel replay. That historical receipt remains bound to its original export; later proof-transplant and metadata checks have their own receipts. See [the published verification and publication records](https://github.com/iphysresearch/singularity-theorems-formalization/blob/main/releases/v0.1.0/README.md).\n\nHe Wang is the sole author of this formalization. Affiliation: International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: https://orcid.org/0000-0002-1353-391X. Contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences.\n\nProject-owned source code, scripts, manifests, verification records, repository documentation, and historical manuscript Markdown/plain-text sources are licensed under Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software release contains no PDF. A future PDF deposit will use a separate linked CC BY 4.0 publication/supplement record. Third-party dependencies and reference materials retain their original licenses.\n\nSource verification: the original isolated 820-module cold build and full-root fresh kernel replay are bound to export commit 71bfd054da07a745863f0e1afdb08415dc7d9966. Subsequent source-byte equality and platform acceptance are recorded separately; no single new full-fresh replay of changed metadata or archive bytes is claimed."
+      },
+      "baseline_file": "II_live_before.json"
+    },
+    {
+      "key": "source_4c967d1b-2637-5c0d-b73c-4874419c80ae",
+      "method": "PATCH",
+      "path": "/theorems/4c967d1b-2637-5c0d-b73c-4874419c80ae",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2Defs.lean, retained declarations within lines 32–89. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2Defs.lean#L32-L89. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2Defs.lean#L32-L89 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "4c967d1b-2637-5c0d-b73c-4874419c80ae_before.json"
+    },
+    {
+      "key": "source_45536d34-5a62-5869-ac64-f4cdec545a11",
+      "method": "PATCH",
+      "path": "/theorems/45536d34-5a62-5869-ac64-f4cdec545a11",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2SpacetimeDefs.lean, retained declarations within lines 43–105. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2SpacetimeDefs.lean#L43-L105. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2SpacetimeDefs.lean#L43-L105 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "45536d34-5a62-5869-ac64-f4cdec545a11_before.json"
+    },
+    {
+      "key": "source_cd3fdb30-e75e-55b0-8145-0e786e20da4f",
+      "method": "PATCH",
+      "path": "/theorems/cd3fdb30-e75e-55b0-8145-0e786e20da4f",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HPCurveEndpointDictionary.lean, retained declarations within lines 58–88. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HPCurveEndpointDictionary.lean#L58-L88. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HPCurveEndpointDictionary.lean#L58-L88 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "cd3fdb30-e75e-55b0-8145-0e786e20da4f_before.json"
+    },
+    {
+      "key": "source_71f5a069-6460-584a-890d-473cb53e47e3",
+      "method": "PATCH",
+      "path": "/theorems/71f5a069-6460-584a-890d-473cb53e47e3",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HPGenericAntisym.lean, retained declarations within lines 28–132. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HPGenericAntisym.lean#L28-L132. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HPGenericAntisym.lean#L28-L132 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "71f5a069-6460-584a-890d-473cb53e47e3_before.json"
+    },
+    {
+      "key": "source_fd3da4aa-a66d-52f7-a644-350a66118a44",
+      "method": "PATCH",
+      "path": "/theorems/fd3da4aa-a66d-52f7-a644-350a66118a44",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HPUnitRicci.lean, retained declarations within lines 61–65. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HPUnitRicci.lean#L61-L65. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HPUnitRicci.lean#L61-L65 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "fd3da4aa-a66d-52f7-a644-350a66118a44_before.json"
+    },
+    {
+      "key": "source_7c3c2214-208a-5a62-a1f1-a33af4c275b6",
+      "method": "PATCH",
+      "path": "/theorems/7c3c2214-208a-5a62-a1f1-a33af4c275b6",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970Statement.lean, retained declarations within lines 25–94. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970Statement.lean#L25-L94. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970Statement.lean#L25-L94 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "7c3c2214-208a-5a62-a1f1-a33af4c275b6_before.json"
+    },
+    {
+      "key": "source_e4a58284-118e-5cfa-9eb3-19c491480cd2",
+      "method": "PATCH",
+      "path": "/theorems/e4a58284-118e-5cfa-9eb3-19c491480cd2",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2PointConeFrameInvariant.lean, retained declarations within lines 126–131. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2PointConeFrameInvariant.lean#L126-L131. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2PointConeFrameInvariant.lean#L126-L131 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "e4a58284-118e-5cfa-9eb3-19c491480cd2_before.json"
+    },
+    {
+      "key": "source_d2ff697d-2e87-5cfb-ac42-98503aa9781f",
+      "method": "PATCH",
+      "path": "/theorems/d2ff697d-2e87-5cfb-ac42-98503aa9781f",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970GeometricInitial.lean, retained declarations within lines 24–29. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970GeometricInitial.lean#L24-L29. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970GeometricInitial.lean#L24-L29 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "d2ff697d-2e87-5cfb-ac42-98503aa9781f_before.json"
+    },
+    {
+      "key": "source_e4253de0-85bc-517b-b72d-3f86a3f760d9",
+      "method": "PATCH",
+      "path": "/theorems/e4253de0-85bc-517b-b72d-3f86a3f760d9",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970CausalCoreProof.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_noCompactCausalDisconnection_of_HP, lines 29–39. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970CausalCoreProof.lean#L29-L39. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970CausalCoreProof.lean#L29-L39 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "e4253de0-85bc-517b-b72d-3f86a3f760d9_before.json"
+    },
+    {
+      "key": "source_2421a7ce-5364-5e36-aaa1-c18ac58244b7",
+      "method": "PATCH",
+      "path": "/theorems/2421a7ce-5364-5e36-aaa1-c18ac58244b7",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970CausalCoreProof.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore, lines 56–63. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970CausalCoreProof.lean#L56-L63. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970CausalCoreProof.lean#L56-L63 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "2421a7ce-5364-5e36-aaa1-c18ac58244b7_before.json"
+    },
+    {
+      "key": "source_e1f65353-f77b-53e7-815f-5e991a934658",
+      "method": "PATCH",
+      "path": "/theorems/e1f65353-f77b-53e7-815f-5e991a934658",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970RicciProof.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_ricci, lines 22–32. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970RicciProof.lean#L22-L32. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970RicciProof.lean#L22-L32 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "e1f65353-f77b-53e7-815f-5e991a934658_before.json"
+    },
+    {
+      "key": "source_b0583485-81b9-5d19-b079-21424aa15cda",
+      "method": "PATCH",
+      "path": "/theorems/b0583485-81b9-5d19-b079-21424aa15cda",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970GeometricInitial.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2HP1970AreaInitial_iff, lines 33–38. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970GeometricInitial.lean#L33-L38. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970GeometricInitial.lean#L33-L38 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "b0583485-81b9-5d19-b079-21424aa15cda_before.json"
+    },
+    {
+      "key": "source_e604a9fd-5e65-5f64-ac0e-dd9b9adf7743",
+      "method": "PATCH",
+      "path": "/theorems/e604a9fd-5e65-5f64-ac0e-dd9b9adf7743",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore_primaryCurves, lines 61–71. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L61-L71. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L61-L71 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "e604a9fd-5e65-5f64-ac0e-dd9b9adf7743_before.json"
+    },
+    {
+      "key": "source_9f357f90-975b-5935-8ad2-9b5ef54ef07d",
+      "method": "PATCH",
+      "path": "/theorems/9f357f90-975b-5935-8ad2-9b5ef54ef07d",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves, lines 102–111. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L102-L111. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L102-L111 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "9f357f90-975b-5935-8ad2-9b5ef54ef07d_before.json"
+    },
+    {
+      "key": "source_1f337633-eec3-5195-b535-08af58358fbe",
+      "method": "PATCH",
+      "path": "/theorems/1f337633-eec3-5195-b535-08af58358fbe",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_pastCone_primaryCurves, lines 113–122. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L113-L122. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L113-L122 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "1f337633-eec3-5195-b535-08af58358fbe_before.json"
+    },
+    {
+      "key": "source_b3bb1226-dfa0-5f19-aeef-344afd693ac4",
+      "method": "PATCH",
+      "path": "/theorems/b3bb1226-dfa0-5f19-aeef-344afd693ac4",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_compactSpacelikeHypersurface_primaryCurves, lines 124–133. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L124-L133. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L124-L133 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "b3bb1226-dfa0-5f19-aeef-344afd693ac4_before.json"
+    },
+    {
+      "key": "source_485605f4-9cac-5597-83f1-d2bce671e2f3",
+      "method": "PATCH",
+      "path": "/theorems/485605f4-9cac-5597-83f1-d2bce671e2f3",
+      "body": {
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_geometric_primaryCurves, lines 73–86. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L73-L86. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L73-L86 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release)."
+      },
+      "baseline_file": "485605f4-9cac-5597-83f1-d2bce671e2f3_before.json"
+    },
+    {
+      "key": "resource_II_0",
+      "method": "POST",
+      "path": "/missions/abbb63f4-088c-4f77-bbf3-c1f53956315d/resources",
+      "body": {
+        "title": "Singularity Theorems Formalization v0.1.0 — source and manifests",
+        "url": "https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0",
+        "type": "code",
+        "description": "He Wang, Singularity Theorems Formalization, version 0.1.0. International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: 0000-0002-1353-391X; hewang@ucas.ac.cn. Software, theorem/dependency manifests and exact verification receipts for the two related missions. Source code and documentation: Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software release contains no PDF. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Every theorem retains its original hypotheses."
+      }
+    },
+    {
+      "key": "resource_II_1",
+      "method": "POST",
+      "path": "/missions/abbb63f4-088c-4f77-bbf3-c1f53956315d/resources",
+      "body": {
+        "title": "Singularity Theorems Formalization 0.1.0 — Zenodo software archive",
+        "url": "https://doi.org/10.5281/zenodo.25089525",
+        "type": "other",
+        "description": "He Wang, Singularity Theorems Formalization, version 0.1.0. International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: 0000-0002-1353-391X; hewang@ucas.ac.cn. Software, theorem/dependency manifests and exact verification receipts for the two related missions. Source code and documentation: Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software release contains no PDF. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Every theorem retains its original hypotheses."
+      }
+    }
+  ],
+  "baseline_sha256": {
+    "485605f4-9cac-5597-83f1-d2bce671e2f3_before.json": "27c4a7d252b0d13e5acba38aea027597dba6035cc4e317ce5e6320cec50a6571",
+    "71f5a069-6460-584a-890d-473cb53e47e3_before.json": "0b2c0a5ffeb1181edce86fa22c1a336956faef072137bc99ec6cad313f8d9d55",
+    "2421a7ce-5364-5e36-aaa1-c18ac58244b7_before.json": "8def6637c5e57a8487aa263ff69e5f37c1e8ae2bbe1b0f1700a772486a3fcb30",
+    "II_live_milestones_before.json": "e1cb0908f0b7a49668a1bde843685dcd756d2c7a26ebdeaf887dacd472dc452d",
+    "4c967d1b-2637-5c0d-b73c-4874419c80ae_before.json": "293282af7f39691b847780b09ed01005de1fb309506cd3926df8f179b4731af1",
+    "1f337633-eec3-5195-b535-08af58358fbe_before.json": "f6d249be64609a638c27a8f9a09dbd4de1587756eef85f8afbc644d7a028b51d",
+    "I_live_milestones_before.json": "0b0366b3d9ec70370241db7303e0c22fc1e5ffeed10c3ad6795e4ff16f8c4b1c",
+    "45536d34-5a62-5869-ac64-f4cdec545a11_before.json": "6d513e42795436a2b3c6dec6403e6e84e30074b93b9e08e9fda3986ff0f23e45",
+    "4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d_before.json": "72e29ea349bff0d8d442f9a2bcca53a4672a3e4c2d3ba228096eca7e4978cc4b",
+    "7c3c2214-208a-5a62-a1f1-a33af4c275b6_before.json": "2192addf921c5cdb7b2934e1bf3e8b6b1410ce8001a384a4246bf08961229dcf",
+    "d372306d-9dc2-5122-8955-64a8cd85a233_before.json": "a40da17aebbbbaf9e97cb4b4d6004a75dcb8aaafc60e5f0d4befdeb0f19d5d60",
+    "9f357f90-975b-5935-8ad2-9b5ef54ef07d_before.json": "ab2036674d61900dc6b76d0fa8cbf019a40fba172aa268ccafa4bd5ddbc7e7b9",
+    "II_proposal_before.json": "066e17701ea73355640336da9a365c7b357992caec8a07e06b88619e32ab6a01",
+    "I_resources_before.json": "40d85a87824757a85f2005a1c819803792c266505a2f522512af636835da27db",
+    "I_proposal_milestones_before.json": "7bf6a844661cb8da450824f94801cca20a584ecc88ad675b595e76ab6aaffacc",
+    "e4253de0-85bc-517b-b72d-3f86a3f760d9_before.json": "27dcd7d9d96f0d90509e2318b212ce7a7cb1bdcae326c411d857d5851973dde2",
+    "fad13857-29a8-54d1-87da-98703ec18b55_before.json": "cca7700f7e09bb2f314b8f6c020e11db4bf2e9f8968d09b29e6fdcca67d172d0",
+    "e604a9fd-5e65-5f64-ac0e-dd9b9adf7743_before.json": "446cc9c1bbcebc4722830cb36de7e44a79876d4e0471fe589690883b48bfb29a",
+    "01a51fd5-865e-56aa-bf3a-51977ba4f9bf_before.json": "fc8153378f94ca2340c6272ec39b415da54203e0130d5a91f7308c9bf9910a94",
+    "II_live_before.json": "16495a062df3b8abcfc8455ab5c7f7b58b2f30e1cb21afc73689e3f8f360530e",
+    "II_proposal_milestones_before.json": "3824ccd2e9ae1f2ec1a7d59acadaa3c9b55c3d0e12d14ef7fc50460cfecfa204",
+    "fd3da4aa-a66d-52f7-a644-350a66118a44_before.json": "147cb7fdae19d07a3ae2ba4f0196432462c4c829cf53f7ba3bb565773d16937d",
+    "I_proposal_before.json": "ff6fda11f5384288e8a93437cd6bd25653c65e8580692b65a924113febd8931f",
+    "e4a58284-118e-5cfa-9eb3-19c491480cd2_before.json": "1ecd842456069e12f3ca95927fbdcdaab48f778b8eb47c9c686c2d8d7098de7d",
+    "b0583485-81b9-5d19-b079-21424aa15cda_before.json": "642c0e9de0b04b78106fcd24e00264cca11e9b3519815eb29646cd25f726e0f7",
+    "I_live_before.json": "a528875a40967aee63beb5f2fca76548aaceaae4cc0611fd99903f4046f16722",
+    "39aa5952-a278-5aa5-aca7-5438850eeda0_before.json": "72ab8dd46b1623144b359a2921fca34026630a9c13c931099f2827e002f119a4",
+    "II_resources_before.json": "4663ff5e9abb4ec06a0faea8600e6ab42d14cbdfc6f42640ac3ada5863282f40",
+    "e1f65353-f77b-53e7-815f-5e991a934658_before.json": "eb9e92fb349eb6a4f4cc37ebb053b35b24f33dea7ca242a3f6dde4b5252d4fcb",
+    "d2ff697d-2e87-5cfb-ac42-98503aa9781f_before.json": "2d6a070740f0c30f9f146bc8601a05dac37942e37694a48f60d781b5f1c603d0",
+    "b3bb1226-dfa0-5f19-aeef-344afd693ac4_before.json": "54865227867773d6addd4056f9e9eae18cf8b65c6a99082a4ad3db11f030ed37",
+    "0c6506cd-0c03-5269-bba5-249e515c1877_before.json": "455b0c3ff244b8d39dd7ec01bd8c5d51d0f0086cb60fdffe3725e03a23888882",
+    "0a5c08d5-7e49-56c1-a36b-c1a119e91222_before.json": "896ef0788ce827efdf180038a133e2919b8781564baefe83e243815200c15604",
+    "cd3fdb30-e75e-55b0-8145-0e786e20da4f_before.json": "9da3e1ae16cd106ea1b7db4698a5fdd26046c3d5a20ffea3b5a30bfe25380b91"
+  },
+  "mathematical_source_changes": 0,
+  "mission_item_goal_milestone_writes": 0,
+  "proof_submission_writes": 0
+}

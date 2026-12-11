@@ -1,0 +1,23 @@
+{
+  "repository": "iphysresearch/singularity-theorems-formalization",
+  "description": "Lean 4 formalizations of singularity theorems: smooth Lorentzian focusing and C² Hawking–Penrose causal geometry, with theorem manifests and verified proofs.",
+  "homepage": "https://doi.org/10.5281/zenodo.25089525",
+  "topics": [
+    "singularity-theorems",
+    "lean4",
+    "mathlib",
+    "formal-verification",
+    "general-relativity",
+    "lorentzian-geometry",
+    "differential-geometry",
+    "hawking-penrose",
+    "geodesic-incompleteness",
+    "mathematical-physics"
+  ],
+  "allowed_write_fields": [
+    "description",
+    "homepage",
+    "topics"
+  ],
+  "mathematical_claim_scope": "Descriptions of existing formalizations and accepted proof artifacts; no new mathematical result, assumption change, MGHD or cosmic-censorship claim."
+}

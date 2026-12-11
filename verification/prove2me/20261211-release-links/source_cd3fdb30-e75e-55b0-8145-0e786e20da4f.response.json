@@ -1,0 +1,23 @@
+{
+  "http_status": 200,
+  "response": {
+    "theorem_id": "cd3fdb30-e75e-55b0-8145-0e786e20da4f",
+    "theorem_name": "SingularityLab_C2Context_Geometry_C2HPCurveEndpointDictionary",
+    "theorem_title": "Primary causal endpoints, horismos and future or past trapped sets",
+    "status": "Definition",
+    "formal_statement": "",
+    "natural_language_statement": "Causal and chronological endpoint relations are formed from the actual primary continuous-causal and smooth-timelike curve predicates. Their future and past horismos sets determine the corresponding trapped-set predicates.\n\nTrapped sets retain nonemptiness, closedness, achronality and compactness of the appropriate horismos. Chronology and achronality use the same primary endpoint relations and the same spacetime orientation.",
+    "created_at": "2026-12-11T02:21:39.868314+00:00",
+    "vote_count": 0,
+    "tags": [
+      "c2-causal-geometry",
+      "definition-context",
+      "singularity-theorems-formalization"
+    ],
+    "definition": "import Mathlib\nimport Definitions.Def_SingularityLab_C2Context_Geometry_SG32Spec\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2HPCurveClassLocal\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2Q3Spec\n\n\n\nset_option autoImplicit false\nset_option maxSynthPendingDepth 2\nset_option linter.unusedSectionVars false\nnamespace SingularityLab.Geometry\nopen Set Filter Topology\nvariable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\nvariable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]\n  [ChartedSpace E X]\n  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]\nnamespace LorentzSpacetimeC2\nvariable {S : LorentzSpacetimeC2 E X}\n\n\n\n\n\nvariable (S)\n\n/-- Original smooth timelike endpoint chronology, with actual nonzero future\nvelocity INCLUDING both endpoints. No finite-PW conclusion appears here. -/\ndef C2HPChronEndpoint (x y : X) : Prop :=\n  ∃ (σ : ℝ → X) (a b : ℝ), S.C2SmoothTLPiece σ a b ∧ σ a = x ∧ σ b = y\n\n/-- PRIMARY HP continuous limiting causal curve endpoint relation. The actual\ncurve lives on a closed connected compact interval; a=b genuinely allows the\nsingleton reflexive case. No finite-PW endpoint assertion is a field. -/\ndef C2HPCausEndpoint (x y : X) : Prop :=\n  ∃ (c : ℝ → X) (a b : ℝ), a ≤ b ∧ S.C2HPCausalCurveOn c (Icc a b) ∧\n    c a = x ∧ c b = y\n\ndef C2HPIsChronological : Prop := ∀ x : X, ¬ S.C2HPChronEndpoint x x\n\ndef C2HPIsAchronal (Z : Set X) : Prop :=\n  ∀ ⦃x⦄, x ∈ Z → ∀ ⦃y⦄, y ∈ Z → ¬ S.C2HPChronEndpoint x y\n\n\n\n\ndef C2HPEFut (Z : Set X) : Set X :=\n  {y | (∃ x ∈ Z, S.C2HPCausEndpoint x y) ∧ ¬ ∃ x ∈ Z, S.C2HPChronEndpoint x y}\n\ndef C2HPEPast (Z : Set X) : Set X :=\n  {x | (∃ y ∈ Z, S.C2HPCausEndpoint x y) ∧ ¬ ∃ y ∈ Z, S.C2HPChronEndpoint x y}\n\ndef C2HPIsFutureTrapped (Z : Set X) : Prop :=\n  Z.Nonempty ∧ S.C2HPIsAchronal Z ∧ IsClosed Z ∧ IsCompact (S.C2HPEFut Z)\n\ndef C2HPIsPastTrapped (Z : Set X) : Prop :=\n  Z.Nonempty ∧ S.C2HPIsAchronal Z ∧ IsClosed Z ∧ IsCompact (S.C2HPEPast Z)\n\nvariable {S}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nend LorentzSpacetimeC2\nend SingularityLab.Geometry\n",
+    "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HPCurveEndpointDictionary.lean, retained declarations within lines 58–88. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HPCurveEndpointDictionary.lean#L58-L88. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HPCurveEndpointDictionary.lean#L58-L88 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+    "deprecated_at": null,
+    "deprecated_by": null
+  },
+  "at": "2026-12-11T13:17:44.907252+00:00"
+}

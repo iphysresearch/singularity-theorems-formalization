@@ -2,12 +2,12 @@
 
 Lean formalizations of Lorentzian focusing and causal geometry, by **He Wang**. Version **0.1.0**.
 
-Published as [v0.1.0](https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0) and archived at [Zenodo DOI 10.5281/zenodo.25089525](https://doi.org/10.5281/zenodo.25089525). [Final publication receipts](releases/v0.1.0/README.md) record the exact source/tag, GitHub tree, public record and verification scope. The version tag and archive preserve the original 5896-file source snapshot; later main-branch changes here only add publication records.
+Published as [v0.1.0](https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0) and archived at [Zenodo DOI 10.5281/zenodo.25089525](https://doi.org/10.5281/zenodo.25089525). [Final publication receipts](releases/v0.1.0/README.md) record the exact source/tag, GitHub tree, public record and verification scope. The version tag and archive preserve the original 5896-file source snapshot; later main-branch changes are limited to publication records and repository documentation.
 
-| Related project | Platform references | Final live status |
-| --- | --- | --- |
-| [Singularity Theorems I: C∞ Lorentzian Geometry and Focusing](projects/mission-i/README.md) | 6 proved theorems + 1 definition | Proved; 5 goals and 1 milestone complete |
-| [Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces](projects/mission-ii/README.md) | 9 proved theorems + 8 definitions | Proved; 2 goals and 7 milestones complete |
+| Official live mission | Platform references | Final live status | Theorem manifest |
+| --- | --- | --- | --- |
+| [Singularity Theorems I: C∞ Lorentzian Geometry and Focusing](https://prove2.me/missions/17332fdb-654e-43e7-9b1f-e11b0c8f01fd) | 6 proved theorems + 1 definition | Proved; 5 goals and 1 milestone complete | [Part I manifest](projects/mission-i/README.md) |
+| [Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces](https://prove2.me/missions/abbb63f4-088c-4f77-bbf3-c1f53956315d) | 9 proved theorems + 8 definitions | Proved; 2 goals and 7 milestones complete | [Part II manifest](projects/mission-ii/README.md) |
 
 Mission II also has 451 separately listed proved dependency nodes. These supporting results do not add mission assumptions or visible mission items. Each declaration retains its complete quantified hypotheses. The broader source inventories include accessors, local results, controls and conditional results; their counts are not a novelty claim.
 
@@ -23,6 +23,7 @@ lake env lean -DautoImplicit=false SingularityLab/Scalar/BudgetFocusing.lean
 
 ## Theorems, exact platform proofs and evidence
 
+- [Mission release-link receipts and three-platform metadata audit](verification/prove2me/20261211-release-links/README.md): the official mission introductions, 24 visible source citations and four resources reference v0.1.0 and the Zenodo DOI; authorship, version and licensing agree, with statements and mission structures preserved.
 - [Current mission manifests](projects/README.md) preserve the original 7/17 reference structures, with theorem IDs, actual submissions, complete accepted solution hashes and dependency edges.
 - [Platform source layout](platform/README.md): 167 definition modules, 466 proof-bearing mirrors and 466 accepted solutions. The 466 problem templates are isolated statement interfaces and contain explicit placeholders; they are never production imports or complete proofs.
 - [Final server acceptance](verification/prove2me/README.md): all 460 C² submissions were `ACCEPTED`, all original nine targets were `Proved`, and both live missions and their goals/milestones were `Proved` in the final 2026-12-11 readback.

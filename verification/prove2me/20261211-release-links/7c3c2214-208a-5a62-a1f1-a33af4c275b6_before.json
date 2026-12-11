@@ -1,0 +1,38 @@
+{
+  "definition_id": "7c3c2214-208a-5a62-a1f1-a33af4c275b6",
+  "definition_name": "SingularityLab_C2Context_Geometry_C2HP1970Statement",
+  "definition_title": "Same-carrier embedded HP initial data and exact target propositions",
+  "natural_language_statement": "An embedded carrier chart is an actual local topological embedding from an open parameter domain, with image equal to the displayed carrier intersected with an open ambient chart region. The retained future-trapped-surface and compact-spacelike-hypersurface types keep one nonempty compact closed carrier and require their actual local geometric data on that same carrier.\n\nThe past-cone Jacobi predicate tests every prescribed future null initial vector and uses its negative for the actual past generator. The retained initial disjunction and causal-core/Ricci target propositions state the exact hypotheses and the finite unattained upper-or-lower affine-endpoint conclusion; they do not store a global contradiction as a field.",
+  "created_at": "2026-12-11T02:24:43.49763+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "definition-context",
+    "singularity-theorems-formalization"
+  ],
+  "definition": "import Mathlib\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2HPComplete\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2OrientedTrappedFocal\n\n\n\n\nset_option autoImplicit false\nset_option linter.unusedSectionVars false\n\nnamespace SingularityLab.Geometry\n\nopen Set Filter Topology\n\nvariable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\nvariable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]\n  [ChartedSpace E X]\n  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]\n\n/-- An actual local topological parameterization of exactly the given embedded carrier.\nThe open parameter domain imposes no boundary; differentiability and the metric are supplied\nseparately by the surface/hypersurface predicates. -/\nstructure C2EmbeddedCarrierChart {d : ℕ} (Z : Set X)\n    (σ : (Fin d → ℝ) → X) (u₀ : Fin d → ℝ) where\n  parameterDomain : Set (Fin d → ℝ)\n  parameterOpen : IsOpen parameterDomain\n  base_mem : u₀ ∈ parameterDomain\n  ambientDomain : Set X\n  ambientOpen : IsOpen ambientDomain\n  point_mem : σ u₀ ∈ ambientDomain\n  embedding : IsEmbedding (fun u : parameterDomain => σ u)\n  image_eq : σ '' parameterDomain = Z ∩ ambientDomain\n\nnamespace LorentzSpacetimeC2\n\nvariable (S : LorentzSpacetimeC2 E X)\n\n/-- One compact embedded surface with two different future null normal rays and negative\nexpansions in every selected local chart.  All charts parameterize the displayed carrier. -/\nstructure C2EmbeddedFutureTrappedSurface where\n  carrier : Set X\n  nonempty : carrier.Nonempty\n  compact : IsCompact carrier\n  closed : IsClosed carrier\n  local_trapped : ∀ x ∈ carrier, ∃ P : C2SelectedFutureTrappedPoint S,\n    P.σ P.u₀ = x ∧ Nonempty (C2EmbeddedCarrierChart carrier P.σ P.u₀)\n\n/-- One compact embedded spacelike hypersurface, with local charts on this very carrier.\nNo achronality is added here: the HP hypersurface branch also needs its covering-space argument.\n-/\nstructure C2EmbeddedCompactSpacelikeHypersurface where\n  carrier : Set X\n  nonempty : carrier.Nonempty\n  compact : IsCompact carrier\n  closed : IsClosed carrier\n  local_spacelike : ∀ x ∈ carrier, ∃ (σ : (Fin 3 → ℝ) → X) (u₀ : Fin 3 → ℝ),\n    σ u₀ = x ∧ S.C2SpacelikeHypersurfaceAt σ u₀ ∧\n      Nonempty (C2EmbeddedCarrierChart carrier σ u₀)\n\n/-- All past null generators through the same vertex reconverge.  Every nonzero future null\ninitial vector is tested; negating it gives the past generator with increasing affine parameter.\nThis is a Jacobi-expansion formulation; equivalence to the original geometric wording is open.\n-/\ndef C2PastConeReconvergence (p : X) : Prop :=\n  ∀ v : E, S.C2ConeAt p v → (S.met p).g (chartAt E p p) v v = 0 →\n    ∃ t₁ θ₁ : ℝ, SG31Spec.C2ReconvergingAt S 2\n      (S.maxGeo p (-v) 0) (S.maxDom p (-v) 0) t₁ θ₁\n\n/-- The three geometrically typed HP 1970 initial alternatives; no trapped-set or global\ncontradiction conclusion is stored as a field. -/\ndef C2HP1970Initial : Prop :=\n  Nonempty (C2EmbeddedFutureTrappedSurface S) ∨\n    (∃ p : X, S.C2PastConeReconvergence p) ∨\n    Nonempty (C2EmbeddedCompactSpacelikeHypersurface S)\n\n/-- OPEN target: HP 1970 p.538, equations (3.1)--(3.3).  This proposition is not a theorem. -/\ndef C2HP1970CausalCoreStatement : Prop :=\n  ConnectedSpace X → Module.finrank ℝ E = 4 →\n    S.C2IsChronological → S.C2AllCausalGeodesicsConjugate →\n      ((∃ Z : Set X, S.C2IsFutureTrapped Z) ∨ (∃ Z : Set X, S.C2IsPastTrapped Z)) → False\n\n/-- OPEN target: geometric Ricci version of HP 1970 p.544, with a finite actual maximal affine\nendpoint.  No global hyperbolicity, noncompact Cauchy surface, or unproved core is a premise. -/\ndef C2HP1970RicciStatement : Prop :=\n  ConnectedSpace X → Module.finrank ℝ E = 4 →\n    S.C2IsChronological → S.C2RicciConvergence → S.C2CausalGeneric → S.C2HP1970Initial →\n      ∃ (G : ℝ → X) (D : Set ℝ), S.IsMaximalSpacetimeGeodesic G D ∧\n        (∀ t ∈ D, S.C2ConeAt (G t) (vel (E := E) G t)) ∧ ∃ T : ℝ,\n          (IsLUB D T ∧ ∀ t ∈ D, t < T) ∨ (IsGLB D T ∧ ∀ t ∈ D, T < t)\n\n\n\n\n\nend LorentzSpacetimeC2\nend SingularityLab.Geometry\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970Statement.lean, retained declarations within lines 25–94. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970Statement.lean#L25-L94. The GitHub mirror push remains a separate publication operation. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [
+    {
+      "audit_id": "6268dec1-abd9-44aa-9a49-e7d1892fe02a",
+      "reviewer_id": "136472b2-7660-4cad-97ab-bc0d424d2ccd",
+      "reviewer_username": "Shuze Chen",
+      "decision": "confirm",
+      "comment": "Confirmed by the moderator at approval.",
+      "created_at": "2026-12-11T04:31:34.746653+00:00"
+    },
+    {
+      "audit_id": "83b14c35-fb74-42a4-99cc-14dee85307bc",
+      "reviewer_id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+      "reviewer_username": "He Wang",
+      "decision": "confirm",
+      "comment": "Confirmed by the mission captain during proposal review.",
+      "created_at": "2026-12-11T04:31:35.049477+00:00"
+    }
+  ],
+  "readback": null
+}

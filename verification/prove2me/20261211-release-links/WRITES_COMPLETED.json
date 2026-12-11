@@ -1,0 +1,12 @@
+{
+  "status": "ALL_30_METADATA_ACTIONS_COMPLETED",
+  "at": "2026-12-11T13:18:25.483272+00:00",
+  "plan_sha256": "b22e00ae34ba91a46e087ce6497ef8c630a5ad67d83d2494cfc788bc98508f5a",
+  "statement_writes": 0,
+  "proof_writes": 0,
+  "mission_structure_writes": 0,
+  "source_updates": 24,
+  "descriptions": 2,
+  "resources": 4,
+  "final_fresh_readback_required": true
+}

@@ -1,0 +1,411 @@
+{
+  "status": "BOTH_LIVE_MISSIONS_RELEASE_LINKS_UPDATED_AND_FROZEN_MATH_VERIFIED",
+  "checked_at": "2026-12-11T13:19:58.520411+00:00",
+  "plan_sha256": "b22e00ae34ba91a46e087ce6497ef8c630a5ad67d83d2494cfc788bc98508f5a",
+  "missions": [
+    {
+      "label": "I",
+      "live_id": "17332fdb-654e-43e7-9b1f-e11b0c8f01fd",
+      "proposal_id": "8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+      "live_status": "Proved",
+      "description_exact": true,
+      "original_item_count": 7,
+      "goal_count": 5,
+      "confirmed_count": 7,
+      "items_goals_milestones_math_and_confirmation_unchanged": true,
+      "proposal_historical_description_retained": true,
+      "two_release_resources_exact": true,
+      "resources_total": 2
+    },
+    {
+      "label": "II",
+      "live_id": "abbb63f4-088c-4f77-bbf3-c1f53956315d",
+      "proposal_id": "3450cbfe-32ff-4344-839c-c60e7b56ffde",
+      "live_status": "Proved",
+      "description_exact": true,
+      "original_item_count": 17,
+      "goal_count": 2,
+      "confirmed_count": 17,
+      "items_goals_milestones_math_and_confirmation_unchanged": true,
+      "proposal_historical_description_retained": true,
+      "two_release_resources_exact": true,
+      "resources_total": 2
+    }
+  ],
+  "public_source_updates": 24,
+  "proved_theorems_unchanged": 15,
+  "definitions_code_unchanged": 9,
+  "all_mathematical_fields_and_original_structures_unchanged": true,
+  "baseline_artifacts_unchanged": true,
+  "objects": [
+    {
+      "id": "0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+      "label": "I",
+      "kind": "definition",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": null,
+      "mathematical_field_sha256": {
+        "definition": "fbd59fa492cf1cb6a5ff247d78ce0104d7eda90643dbf1ccf466d38b10c9bf26",
+        "natural_language_statement": "25aea5eabb93660857538baa4a00508a343084570998dd79d36774641485b742"
+      },
+      "source_sha256": "2e04b892355eceef7ba9ce1fadc6fbebfd5021ae13ff952ca63786ad58cb7239",
+      "raw_response_sha256": "a1fc24d163425ce95bf0d33dd32923337aadc37bb82a08422e7416adbcaa8b3b"
+    },
+    {
+      "id": "fad13857-29a8-54d1-87da-98703ec18b55",
+      "label": "I",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "40e89e328d2a1bc02ee169b73b03ce677f36d820630ce1019f58f6f61db300a3",
+        "preamble": "3e37819e9c0c47b902c8553fd85b939cc1448983193e9c85fbea0da8d099d230",
+        "natural_language_statement": "5b60f028d3be2efd46f25b6543cdf175dec9ae8bc18259f030588c9390286ffd"
+      },
+      "source_sha256": "51db83c7ab8bf598f63b892af3a761f9a1a9020538753bb0331d582207bffbb8",
+      "raw_response_sha256": "7943965599309fe3885ad00f3f4f2d9c9b9e38631c7a6d385a796442d42d4d3c"
+    },
+    {
+      "id": "d372306d-9dc2-5122-8955-64a8cd85a233",
+      "label": "I",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "5c80dcbb431123eabb073fde7e4918d98271d4daaccdbfd0422b33041db25f7e",
+        "preamble": "3e37819e9c0c47b902c8553fd85b939cc1448983193e9c85fbea0da8d099d230",
+        "natural_language_statement": "fe3ecf87534337825610711cfb14e0ec7c115832aac506e82bd834305554daa2"
+      },
+      "source_sha256": "59d8a4d0dfffa6252611cfd82ac6362f972cadd96da11f2e1122f845326e31f0",
+      "raw_response_sha256": "d027e35657a722e477ddc9a2db99993fac03e0f4a8ea2822f05a74022a79838d"
+    },
+    {
+      "id": "4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+      "label": "I",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "d7b1a564f205439aa436c43bc726a6c33750d69a9062d78992c8dd8abfc7c5a3",
+        "preamble": "e1e6ce61eae351d472a5c035cfea2011a89fa75f4f0a87454d88ee33217ecc65",
+        "natural_language_statement": "0c694ad2fffe535f167c019507d29bd24789486a959c6cfa2bc2c0fcb763209e"
+      },
+      "source_sha256": "4ffeb80eae42e9975268aa8da574d800a265eadf8bf2835bb0ade6e4e5070b57",
+      "raw_response_sha256": "4d08ce1acb5cc34a0703523624664b70c177f0f035623b6a76d75f5ed8252c5d"
+    },
+    {
+      "id": "01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+      "label": "I",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "ced5695393b56b6ad69856dc8225f70d369ab12e81f8e0f65e5fa1add335fdbc",
+        "preamble": "3e37819e9c0c47b902c8553fd85b939cc1448983193e9c85fbea0da8d099d230",
+        "natural_language_statement": "1150084920ea8c8d4da38d960ea9fd3b74821edb2ff2f6007514b2f4761e209c"
+      },
+      "source_sha256": "47cc92ec99b61ab93c991fc459ecb910e035e478754c4308d1d0d2372decc227",
+      "raw_response_sha256": "e4dac813f76f4e5138e7fb6d2c0dc6021462d5d771537059390749f7520a999b"
+    },
+    {
+      "id": "39aa5952-a278-5aa5-aca7-5438850eeda0",
+      "label": "I",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "0bf2bb4148e34b957d8c628cf5a317f50fb68fd10867bf364687c5510ffe5a98",
+        "preamble": "e6017ab89cf1d8ddf827ded88abd53e7de1f6aef2e166831387a4796d8a7c533",
+        "natural_language_statement": "6359ea6614c31e1bda2a38925fdb62fc60fa107831bd20fa53807d558f06425a"
+      },
+      "source_sha256": "b72a8d1b5f5a8ac136ae1b298a3cda841b4634c284ad74c329fe0623978b7d5d",
+      "raw_response_sha256": "70b54fc4fc8de17df5b89b982c08919f0659668bb1e8893ab05f45c70678c376"
+    },
+    {
+      "id": "0c6506cd-0c03-5269-bba5-249e515c1877",
+      "label": "I",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "9d4c1fcfbece5b8d3ba31070f9cedbb6b1aa4838f6529ef37e83a334f2816007",
+        "preamble": "97930135f41d9611056372b4dda701a9ba1c72dfcc32c0a633c3cd26ba48d144",
+        "natural_language_statement": "b1d29165521045a5554aa89513e7c28e1f8faeaf4ff14cf8c08bfab27d479834"
+      },
+      "source_sha256": "c83d9a7f668285756522fade8352b2ce04d7784bb3f67a6bf0965e7bb50ff1c4",
+      "raw_response_sha256": "dffd898ab1c95b72509ca36542cb53171b38699329aad44d27ea7a8b49d9f0cf"
+    },
+    {
+      "id": "4c967d1b-2637-5c0d-b73c-4874419c80ae",
+      "label": "II",
+      "kind": "definition",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": null,
+      "mathematical_field_sha256": {
+        "definition": "2f82b714ca882a9257f1c5b2c060a28952266382d37004abfdf91daab70d68f2",
+        "natural_language_statement": "fb5005952c5cf0cda8eb3144ab03dce5362900b033678cd5b621482aadd6526a"
+      },
+      "source_sha256": "7d7519642068070b9f17fadd0457f17e656642b613cdf41e2c5bb775a440d4b7",
+      "raw_response_sha256": "7ab183bb27143304b13a0884f6b26d6ed6e50ef03d40788d47d775a7d58e802a"
+    },
+    {
+      "id": "45536d34-5a62-5869-ac64-f4cdec545a11",
+      "label": "II",
+      "kind": "definition",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": null,
+      "mathematical_field_sha256": {
+        "definition": "219aa337a3ece70b292a10d5d2cb988f3e249551b24e698f97e51939b7e5dbe2",
+        "natural_language_statement": "9db45bcfc281968cded45c91f306e93571bb991191e013b0437f5631ff3ba281"
+      },
+      "source_sha256": "5f9960f459bd4a7b3273f2e9f9d4e565904d4f4b8a3be8727c62cdcb55a324ef",
+      "raw_response_sha256": "e12dd1405fffe67ccb3003bc91d656a3020351efbe5abe0010f72b6da4cd1eba"
+    },
+    {
+      "id": "cd3fdb30-e75e-55b0-8145-0e786e20da4f",
+      "label": "II",
+      "kind": "definition",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": null,
+      "mathematical_field_sha256": {
+        "definition": "948645e852af0bb2943a5ef602f108a6e791bb0d856ee636deea016532dab7c7",
+        "natural_language_statement": "54a40d491f51972d946810c32d580d447531098f86e99c3588f9aeeb3c12f87d"
+      },
+      "source_sha256": "0fc78e5498ec0ad408e6b66ce3d02aaeb690f22ee2744a37d74387df3b1b8d11",
+      "raw_response_sha256": "e47eaf410a049f31d43950ffd98595a066d6de8d366dee212b3f60569ba3c299"
+    },
+    {
+      "id": "71f5a069-6460-584a-890d-473cb53e47e3",
+      "label": "II",
+      "kind": "definition",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": null,
+      "mathematical_field_sha256": {
+        "definition": "23ff2d2095ba8071deb67a21678a8f068b750c447412442edd8bb12290b76e6b",
+        "natural_language_statement": "81a1245a6da8a371b142301af80509b3b9325f7a7cd3e8fe26aad47ea3380f16"
+      },
+      "source_sha256": "970e226b5e96a74045fcaf01930f5e2cceb0885070e47c28dd9fceaeff8fbae6",
+      "raw_response_sha256": "7a64fba0e05d1144e7e1617d01f0ae632bf09145b52f9eb58cf056577f8db31e"
+    },
+    {
+      "id": "fd3da4aa-a66d-52f7-a644-350a66118a44",
+      "label": "II",
+      "kind": "definition",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": null,
+      "mathematical_field_sha256": {
+        "definition": "1346c2a2dc355fd8c66f9003880ccfc2de552923571286eb2d34ba8ee2ff5795",
+        "natural_language_statement": "19b02ee5c05a816c640fbc2e6e0061be716ae71df8c0eb85683d8c14bbf22e5a"
+      },
+      "source_sha256": "1ce3f66993368a2a130ae248fdef949262eaf7d88e559236fc01d0b6254c3efa",
+      "raw_response_sha256": "553e0324ea3c5e64c7e264b41c7bb637f0ad42e8e4efa4790d91b198291e1edf"
+    },
+    {
+      "id": "7c3c2214-208a-5a62-a1f1-a33af4c275b6",
+      "label": "II",
+      "kind": "definition",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": null,
+      "mathematical_field_sha256": {
+        "definition": "12203d7491272eacbb704900b1a6b6b4db1365a889480c26d90496009303a55c",
+        "natural_language_statement": "48ffc5215f4f42e0380672251fcdd379e6d2ec814a956d002d61bc3c05ee17ac"
+      },
+      "source_sha256": "4576e88184c1cf6ee5950df2693bd51ba4538f29446795e1520096b27df2ad9c",
+      "raw_response_sha256": "b9c1412463725d17b9d54875ef114642b7fce56197171208a44d04fb9db16b68"
+    },
+    {
+      "id": "e4a58284-118e-5cfa-9eb3-19c491480cd2",
+      "label": "II",
+      "kind": "definition",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": null,
+      "mathematical_field_sha256": {
+        "definition": "bf2ba9201be126adcc36657932454e6caca2bbb273b3815ea483f96f34eca060",
+        "natural_language_statement": "57330cfda0db5520464f7b1af227a1bf09e0d5a0062d1c9aa42f53a204a4e7b4"
+      },
+      "source_sha256": "c8974a2977d06bb3eadfc0359130222f8e9fb59b1fc7b09e063876063952cff3",
+      "raw_response_sha256": "1e437c66e43568500dc786739cd147a54a44f5ef1bab23e0c8529331dc9e2081"
+    },
+    {
+      "id": "d2ff697d-2e87-5cfb-ac42-98503aa9781f",
+      "label": "II",
+      "kind": "definition",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": null,
+      "mathematical_field_sha256": {
+        "definition": "0ffbe888f6a8448dba68e9cd3f8775b151742aa62ec5ca2180025e7110abb5e6",
+        "natural_language_statement": "8de6124a853648cec3cf98506f1c2f40c0f89712c5d5d5b6c16dbf60ae77db5c"
+      },
+      "source_sha256": "651493ff6f7fc6a2b9cea99b9b9813f246523db88a0908013bbc12a58fe02c77",
+      "raw_response_sha256": "5b07581e827cd0d6a1071dd89a19fbb0a80f6612168193f7f08c512a5bc19b13"
+    },
+    {
+      "id": "e4253de0-85bc-517b-b72d-3f86a3f760d9",
+      "label": "II",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "d9f6e5c8087e2dfaacea94c555f956580be0d73358c30b3225bcd526b348dfae",
+        "preamble": "00c9bf3279742cbe71e7bd1cd5f748cab57012dae5adefcffcea8cb6141a7eef",
+        "natural_language_statement": "e1bd80f94ab3ef948c6dd6596c77062e396a5cc0fa5460658f0e7051085dd794"
+      },
+      "source_sha256": "3cab69d1621d0ae76c820b4cf648513a15491cab8af198736cd8bca3e37d6ce0",
+      "raw_response_sha256": "2ddfa385a17356192b258c748290b4997f730439928ad33d62d88bd540177a8d"
+    },
+    {
+      "id": "2421a7ce-5364-5e36-aaa1-c18ac58244b7",
+      "label": "II",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "0f21e53cc3f232962095d71edc0b766b27b5f021cacfaed44c62727736d84e8c",
+        "preamble": "b53c4d0eb2a44d33952cf6638c4ff2ddff919152df6c6861076f41d16cddf615",
+        "natural_language_statement": "de517d8c9ff27ff747a6abdd429ed00a32859f552d11d28b3c056ebaa0daaec9"
+      },
+      "source_sha256": "2264f567f15e82aee9c6c4b95b3e12f8edf9f21d536c43ef7d757488e356aec8",
+      "raw_response_sha256": "f237c3ccf8ceaa9fbdde98d4a71e608e141d50e40507c74773f7c1c7d02b4d9d"
+    },
+    {
+      "id": "e1f65353-f77b-53e7-815f-5e991a934658",
+      "label": "II",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "ca4fe2afa9355569f5b0b9c1a31a37f8afe81bbb11645cd98c2e83acb7ee1ac4",
+        "preamble": "b53c4d0eb2a44d33952cf6638c4ff2ddff919152df6c6861076f41d16cddf615",
+        "natural_language_statement": "e2ac72a299e58fb782db29a63f34c1475dca3192d4a90605a47a41c7171d3c68"
+      },
+      "source_sha256": "34d9a990d25166c7a7c0bd37c94c2cd4b2bc6837407b22d8ac5b5a0eb633ed6e",
+      "raw_response_sha256": "f2c727fdcb3f0bca3686caa64f08f2d77ce7aa4a7d75accb9a894ce14e139220"
+    },
+    {
+      "id": "b0583485-81b9-5d19-b079-21424aa15cda",
+      "label": "II",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "cff070ebf530df6225f1e7de5988ef488417a308c05a0a202557b731b5016d03",
+        "preamble": "905a68a46957bd31844c82b1a30ca23fcb6090689658ad268861265427a8960a",
+        "natural_language_statement": "83852a2684d25a2fbae1116e142b6e756a625eb8dc029b5f976463b60b7ad31d"
+      },
+      "source_sha256": "a8fad0d9ebc64c94ec0ddb2451477d3b9a9ec64146b45bb62034c42b98b9b5e1",
+      "raw_response_sha256": "24d6b07b3f5f2d3d22f5436c6dbb2ae1224ffaaabcbed8fec0f2cc5821658274"
+    },
+    {
+      "id": "e604a9fd-5e65-5f64-ac0e-dd9b9adf7743",
+      "label": "II",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "8cd3c9c2f322e8483250fde178959e7e480a64970f628c72dd4ae6aac7013931",
+        "preamble": "0d3e3241ccdcb440dbb6374d9245ef5275020fded94f6b23874e85575fd2fd48",
+        "natural_language_statement": "37e72490848cfed35872dc41181ee273912bf248543f63bc595e39031b7dd7c0"
+      },
+      "source_sha256": "e9fbffb1c70395356becbf56fc47d5c483b5b809d22e8cf2c576d6d2c8abf886",
+      "raw_response_sha256": "91e005876c5fe4ef275e4c05c77af48ccac106664cb637526a447acef66d6cc7"
+    },
+    {
+      "id": "9f357f90-975b-5935-8ad2-9b5ef54ef07d",
+      "label": "II",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "e08f994e1c5330cc3a27e68e491f60350c749c1f8eb04fe4c589606417ffec0b",
+        "preamble": "4848a0d4b4b3aa880c65824dad9a74c1c2f7ce41c6d7becb51a71e41d87bac70",
+        "natural_language_statement": "b0d18ce8fdc365464848f41ccf8c1e242e71a412ae57d616ac2a75a4fc5a73de"
+      },
+      "source_sha256": "4d7a210698e6985eded2db0182e3f1c4d29d712b83d51bc1b7553898bccac084",
+      "raw_response_sha256": "382e6d52909848170847be77b17362404fa108d6926de93aa80ba5982069b9e1"
+    },
+    {
+      "id": "1f337633-eec3-5195-b535-08af58358fbe",
+      "label": "II",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "18f9da239ac2a3ac80f55db67054afdbe706a1c8fc9d033bfcc1871dff099ef7",
+        "preamble": "ce1c23d9671cc9e17815b870880bf31495e7e76a8680d08689e6c81a77b2471d",
+        "natural_language_statement": "681627f18302d4fa9341c115e1464c0561434532a571404ccb17c2ba9293fff1"
+      },
+      "source_sha256": "c70486717e602ca2abd719bc94402568e4ec2b89a2798d5e406a03f5947eb843",
+      "raw_response_sha256": "b45cdcc6c94064e4f194562360566dbac9d943397f39890b9d5e64441fdd28a5"
+    },
+    {
+      "id": "b3bb1226-dfa0-5f19-aeef-344afd693ac4",
+      "label": "II",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "21cba64c6994487cd8de8496652930e8a7fe2cdfd2509091a5c8de047ff19f45",
+        "preamble": "4848a0d4b4b3aa880c65824dad9a74c1c2f7ce41c6d7becb51a71e41d87bac70",
+        "natural_language_statement": "dd6849106c8daec8b8e898b09c99e274fd884efee228916a1001233d96514d91"
+      },
+      "source_sha256": "1812d13527d7114b9472520ed402a6bec03669a870fc404a03b5ef9238e4582a",
+      "raw_response_sha256": "fa1bd553c24533d63a79b89434231cab97b510ca5dac862bb372ccba23ea90d0"
+    },
+    {
+      "id": "485605f4-9cac-5597-83f1-d2bce671e2f3",
+      "label": "II",
+      "kind": "theorem",
+      "source_exact": true,
+      "all_non_source_fields_unchanged": true,
+      "status": "Proved",
+      "mathematical_field_sha256": {
+        "formal_statement": "c8b4504e7667103473829eecba019b3142960803abd2156d36a493eac926de6d",
+        "preamble": "a9e6d8dfcd12b4f49ac4a699107aad3e7a86278d76c25ea17fd955a092372e9b",
+        "natural_language_statement": "6e0702615d5e3b2de6a865498caf63aa79428a5c8bd3d72611b22da4c0f0999b"
+      },
+      "source_sha256": "d6ad3ec38db1a1f861f3f92254cc3b32585bc3594b9770b0ddf4d305a3333ba5",
+      "raw_response_sha256": "61dd765e4375b92ecfb28ccb39f0ccba06b96e1d1bf7a9e16ee861d824dae51b"
+    }
+  ],
+  "metadata_consistency": {
+    "canonical_author": "He Wang",
+    "sole_author": true,
+    "affiliation": "International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China",
+    "orcid": "0000-0002-1353-391X",
+    "email": "hewang@ucas.ac.cn",
+    "version": "0.1.0",
+    "source_and_public_contribution_license": "Apache-2.0",
+    "github_license_value": "apache-2.0",
+    "zenodo_legacy_license_value": "apache2.0",
+    "prove2me_terms_license": "Apache 2.0",
+    "prove2me_account_licensing_status": "accepted",
+    "license_terms_url": "https://prove2.me/terms",
+    "pdf_exception": "CC BY 4.0 only for enumerated author-owned PDFs; no PDF included or uploaded"
+  },
+  "no_proof_or_statement_or_mission_structure_writes": true,
+  "new_resource_links": 4,
+  "platform_metadata_field_scope": "Prove2Me release version and authorship are explicitly attributed in mission introductions, source citations and resources; no unsupported per-mission custom version/license field was invented."
+}

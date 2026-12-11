@@ -1,0 +1,38 @@
+{
+  "definition_id": "71f5a069-6460-584a-890d-473cb53e47e3",
+  "definition_name": "SingularityLab_C2Context_Geometry_C2HPGenericAntisym",
+  "definition_title": "The actual double-antisymmetrized HP causal genericity tensor",
+  "natural_language_statement": "The genericity tensor is formed from the actual metric and lowered curvature by independent half-weight antisymmetrizations in its first and last index pairs. Their combination has the normalized factor $1/4$.\n\nThe pointwise nonvanishing predicate and its all-maximal-causal-geodesic version use that actual tensor, with the generic point required to belong to the displayed geodesic's own parameter domain.",
+  "created_at": "2026-12-11T02:22:08.516434+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "definition-context",
+    "singularity-theorems-formalization"
+  ],
+  "definition": "import Mathlib\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2HPConvention\n\n\n\n\nset_option autoImplicit false\nset_option maxSynthPendingDepth 2\nset_option linter.unusedSectionVars false\n\nnamespace SingularityLab.Geometry\n\nopen Set SG31Spec\n\nnamespace HPConvention\n\nvariable {A : Type*}\n\n/-- Independent half-weight antisymmetrization in the first and last pairs.\nThe operation is metric-independent and is defined on an arbitrary raw F. -/\nnoncomputable def doubleAntisym (F : A → A → A → A → ℝ) (a b e f : A) : ℝ :=\n  (F a b e f - F b a e f - F a b f e + F b a f e) / 4\n\n\n\nend HPConvention\n\nvariable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n  [FiniteDimensional ℝ E]\n\nnamespace LorentzMetricC2\n\nvariable (M : LorentzMetricC2 E) {x : E}\n\n/-- Actual unantisymmetrized product k_a R_bcde k_f k^c k^d.\nThe free slots are a,b,e,f.  Both contracted slots are the same actual T. -/\nnoncomputable def hpGenericRaw (x T a b e f : E) : ℝ :=\n  M.hpG x T a * M.hpLoweredRiem x b T T e * M.hpG x T f\n\n/-- The actual normalized tensor in HP 1970 (3.10), obtained by applying the\nindependent generic double-antisymmetrization operation to the raw product. -/\nnoncomputable def hpGenericAntisym (x T a b e f : E) : ℝ :=\n  HPConvention.doubleAntisym (M.hpGenericRaw x T) a b e f\n\n\n\n\n\n\n\n\n\n\n\n/-- There is a real evaluation of the original normalized tensor which is nonzero. -/\ndef HPIsGenericVecAntisym (x T : E) : Prop :=\n  ∃ a b e f : E, M.hpGenericAntisym x T a b e f ≠ 0\n\n\n\n\n\nend LorentzMetricC2\n\nvariable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]\n  [ChartedSpace E X]\n  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]\n\nnamespace LorentzSpacetimeC2\n\nvariable (S : LorentzSpacetimeC2 E X)\n\n/-- Actual preferred-chart reading of the raw, normalized HP tensor. -/\ndef C2HPIsGenericAtAntisym (p : X) (v : E) : Prop :=\n  (S.met p).HPIsGenericVecAntisym (chartAt E p p) v\n\n\n\n/-- Original maximal causal geodesic quantifiers applied to the actual\nnormalized HP tensor: every actual maximal G/D has a legal generic point.\nThis is not a selected line, a complete-test family, or a Ricci positivity field. -/\ndef C2HPCausalGenericAntisym : Prop :=\n  ∀ (G : ℝ → X) (D : Set ℝ), S.IsMaximalSpacetimeGeodesic G D →\n    (∀ t ∈ D, S.C2ConeAt (G t) (vel (E := E) G t)) →\n    ∃ t ∈ D, S.C2HPIsGenericAtAntisym (G t) (vel G t)\n\n\n\nend LorentzSpacetimeC2\nend SingularityLab.Geometry\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HPGenericAntisym.lean, retained declarations within lines 28–132. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HPGenericAntisym.lean#L28-L132. The GitHub mirror push remains a separate publication operation. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [
+    {
+      "audit_id": "ee63f103-e505-4949-8916-b9d56f19af9e",
+      "reviewer_id": "136472b2-7660-4cad-97ab-bc0d424d2ccd",
+      "reviewer_username": "Shuze Chen",
+      "decision": "confirm",
+      "comment": "Confirmed by the moderator at approval.",
+      "created_at": "2026-12-11T04:31:34.746653+00:00"
+    },
+    {
+      "audit_id": "32b4b2db-6114-4ed5-9584-5131fe0e0e9e",
+      "reviewer_id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+      "reviewer_username": "He Wang",
+      "decision": "confirm",
+      "comment": "Confirmed by the mission captain during proposal review.",
+      "created_at": "2026-12-11T04:31:35.049477+00:00"
+    }
+  ],
+  "readback": null
+}

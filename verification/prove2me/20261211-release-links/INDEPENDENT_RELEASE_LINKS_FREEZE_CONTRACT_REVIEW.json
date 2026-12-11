@@ -1,0 +1,149 @@
+{
+  "status": "READY_FOR_CURRENT_WRITE_PLAN_REVIEW_NOT_POST_WRITE_ACCEPTANCE",
+  "reviewed_at": "2026-12-11T13:07:13.207135+00:00",
+  "review_scope": "Offline current mission/proposal snapshots plus immutable publication metadata; no API/Lean/credential reads",
+  "current_before_snapshots": {
+    "II_live_before.json": {
+      "sha256": "16495a062df3b8abcfc8455ab5c7f7b58b2f30e1cb21afc73689e3f8f360530e",
+      "id": "abbb63f4-088c-4f77-bbf3-c1f53956315d",
+      "status": "Proved",
+      "name": "Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces",
+      "visible_items": null,
+      "goals": 2
+    },
+    "II_proposal_before.json": {
+      "sha256": "066e17701ea73355640336da9a365c7b357992caec8a07e06b88619e32ab6a01",
+      "id": "3450cbfe-32ff-4344-839c-c60e7b56ffde",
+      "status": "Reviewed",
+      "name": "Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces",
+      "visible_items": 17,
+      "goals": null
+    },
+    "I_live_before.json": {
+      "sha256": "a528875a40967aee63beb5f2fca76548aaceaae4cc0611fd99903f4046f16722",
+      "id": "17332fdb-654e-43e7-9b1f-e11b0c8f01fd",
+      "status": "Proved",
+      "name": "Singularity Theorems I: C∞ Lorentzian Geometry and Focusing",
+      "visible_items": null,
+      "goals": 5
+    },
+    "I_proposal_before.json": {
+      "sha256": "ff6fda11f5384288e8a93437cd6bd25653c65e8580692b65a924113febd8931f",
+      "id": "8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+      "status": "Reviewed",
+      "name": "Singularity Theorems I: C∞ Lorentzian Geometry and Focusing",
+      "visible_items": 7,
+      "goals": null
+    }
+  },
+  "metadata_authority": {
+    "version": "0.1.0",
+    "sole_author": "He Wang",
+    "affiliation": "International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China",
+    "orcid": "0000-0002-1353-391X",
+    "email": "hewang@ucas.ac.cn",
+    "code_license": "Apache-2.0",
+    "pdf_exception": "Only separately enumerated author-owned PDFs use CC BY 4.0; current source archive has no PDF.",
+    "github_immutable_version_url": "https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0",
+    "zenodo_doi": "10.5281/zenodo.25089525",
+    "zenodo_url": "https://doi.org/10.5281/zenodo.25089525",
+    "metadata_file_sha256": {
+      "CITATION.cff": "9e2e7fc976323f895212c1ed7893fd652b36c385e906e7c9fff356b1a52dc6be",
+      ".zenodo.json": "46af30a494153f0dce0b3e43bc8fb8db67c6e9074ab5c0714a61e7026e404484",
+      "PUBLICATION_STATUS.json": "27ff2441ac8b0c77beb173c0d885db5bd025611cb74d798b33d476d31ffd4df6"
+    }
+  },
+  "mutation_contract_recommendation": {
+    "mission_and_proposal_allowlist": [
+      "description, independently for each live mission and its proposal, if the current documented endpoint permits that status"
+    ],
+    "optional_source_only_allowlist": [
+      "source on each of the 24 visible proposal references and source on its separately fetched public theorem/definition, only through a documented source-only edit route and preserving all confirmation/review/proof state"
+    ],
+    "optional_live_resource_additions": "Add/reuse release-code and DOI resources through the documented resource API; resources are separate from theorem/goal/milestone structure. Preserve pre-existing resource records and avoid duplicates.",
+    "all_other_fields_frozen": true,
+    "timestamp_exception": "Enumerate actual server-managed changed timestamp paths; do not recursively strip arbitrary names or hide unanticipated changes.",
+    "proposal_frozen_fields": [
+      "id",
+      "name",
+      "mission_type",
+      "fields",
+      "env",
+      "visibility",
+      "status",
+      "reviews",
+      "release_pending",
+      "mission_id",
+      "campaign",
+      "goal_item_ids",
+      "item_order",
+      "items order/IDs/kind/role/linked public IDs",
+      "milestone_title",
+      "milestone_description",
+      "confirmed_at",
+      "pre_confirmed",
+      "pre_confirmed_at",
+      "item_count",
+      "confirmed_count",
+      "last_confirmed_at",
+      "formal_statement",
+      "natural_language_statement",
+      "definition",
+      "tags",
+      "status"
+    ],
+    "public_theorem_frozen_fields": [
+      "theorem_id",
+      "theorem_name",
+      "theorem_title",
+      "formal_statement exact UTF-8 bytes",
+      "preamble exact UTF-8 bytes",
+      "natural_language_statement exact UTF-8 bytes",
+      "mathlib_rev",
+      "status",
+      "visibility",
+      "tags",
+      "audits",
+      "deprecation state",
+      "accepted proof/submission records"
+    ],
+    "public_definition_frozen_fields": [
+      "definition_id",
+      "definition_name",
+      "definition_title",
+      "definition exact UTF-8 bytes",
+      "natural_language_statement exact UTF-8 bytes",
+      "mathlib_rev",
+      "visibility",
+      "tags",
+      "audits",
+      "deprecation state"
+    ],
+    "live_frozen_fields": [
+      "id",
+      "name",
+      "mission_type",
+      "fields",
+      "visibility",
+      "status",
+      "creator",
+      "goals complete nested data and order",
+      "milestones complete nested data and order; titles/specs/theorem links/completed unchanged"
+    ]
+  },
+  "required_final_evidence": [
+    "Fresh separate proposal and live description readbacks, not an assumption of propagation",
+    "Complete before/after proposal item vectors and all 24 public reference objects if any source is modified",
+    "Fresh milestones/goals and both live Proved statuses",
+    "Exact payload/readback match for each authorized changed field",
+    "No change in formal/preamble/definition/natural statements, context revision or accepted proof records",
+    "Keep all unrelated original receipts and publication source/tag/archive byte-identical"
+  ],
+  "publication_claim_boundaries": [
+    "Both missions are Proved; do not replace exact quantified assumptions with unrestricted singularity claims.",
+    "Original full fresh kernel checks and later multi-run proof-transplant evidence retain their own bindings; do not claim a new single fresh rebuild.",
+    "Source availability is now public; old pending-authentication source text may be updated only within explicitly authorized source metadata.",
+    "No MGHD, new Einstein-matter initial data, SCC/WCCC or classical HP assumption weakening claims."
+  ],
+  "findings": []
+}

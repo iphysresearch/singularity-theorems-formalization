@@ -1,0 +1,40 @@
+{
+  "theorem_id": "9f357f90-975b-5935-8ad2-9b5ef54ef07d",
+  "theorem_name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves",
+  "theorem_title": "Closed trapped surface branch: a finite affine endpoint",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves\n    (D : C2EmbeddedFutureTrappedSurface S)\n    (hconn : ConnectedSpace X) (hdim : Module.finrank ℝ E = 4)\n    (hchr : S.C2HPIsChronological) (hRic : S.C2HPUnitTimelikeRicci)\n    (hgen : S.C2HPCausalGenericAntisym) :\n    ∃ (G : ℝ → X) (D : Set ℝ), S.IsMaximalSpacetimeGeodesic G D ∧\n      (∀ t ∈ D, S.C2ConeAt (G t) (vel (E := E) G t)) ∧ ∃ T : ℝ,\n        (IsLUB D T ∧ ∀ t ∈ D, t < T) ∨ (IsGLB D T ∧ ∀ t ∈ D, T < t) := by sorry",
+  "natural_language_statement": "Assume connectedness, dimension four, chronology in the actual primary Hawking–Penrose curve class, the original unit-timelike Ricci condition `C2HPUnitTimelikeRicci`, and actual double-antisymmetrized causal genericity `C2HPCausalGenericAntisym` along every maximal affine causal geodesic. The formal definitions retain their source sign conventions, frames and same-spacetime requirements.\n\nLet the input be one actual `C2EmbeddedFutureTrappedSurface S` in that same spacetime, retaining its compact embedded carrier and strictly negative null expansions.\n\nThe conclusion is an actual maximal affine causal geodesic $G$ on its own domain $D$ and a finite real number $T$ such that\n$$ (\\sup D=T\\;\\land\\;\\forall t\\in D,\\ t<T)\\quad\\text{or}\\quad(\\inf D=T\\;\\land\\;\\forall t\\in D,\\ T<t). $$\nThus the finite endpoint is not attained in $D$. The statement retains $D$ and both endpoint directions. It does not require $D=\\mathbb R$ or assert a necessarily future endpoint.\n\nThe underlying carrier has the source's smooth atlas, is Hausdorff and second-countable, and is modeled on a finite-dimensional real normed space. The Lorentz metric has the actual C² regularity encoded by `LorentzSpacetimeC2`; these are not arbitrary proposition-valued replacement assumptions.\n\nThis platform item supplies the exact source theorem statement with its actual, separately published definition context. The original source proof is retained in the frozen project; its full platform proof transplant is separate. Open/Proved status on the platform must be read independently of statement confirmation.",
+  "created_at": "2026-12-11T02:32:46.640606+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\nimport Definitions.Def_SingularityLab_C2Context_Geometry_Along\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2HP1970Statement\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2HPCurveEndpointDictionary\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2HPDefs\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2HPGenericAntisym\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2HPUnitRicci\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2SpacetimeDefs\n\nset_option autoImplicit false\nset_option maxSynthPendingDepth 2\nset_option linter.unusedSectionVars false\nopen Set Filter Topology\nopen SingularityLab.Geometry\nopen SingularityLab.Geometry.LorentzSpacetimeC2\nvariable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\nvariable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]\n  [ChartedSpace E X]\n  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]\nvariable {S : LorentzSpacetimeC2 E X}\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HP1970PrimaryCurves.lean, SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves, lines 102–111. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L102-L111. The exact source-backed statement and complete accepted proof are published on the platform.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2HP1970PrimaryCurves.lean#L102-L111 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [
+    {
+      "audit_id": "ff9ad279-cb8a-43e2-a819-aa06bec34c8f",
+      "reviewer_id": "136472b2-7660-4cad-97ab-bc0d424d2ccd",
+      "reviewer_username": "Shuze Chen",
+      "decision": "confirm",
+      "comment": "Confirmed by the moderator at approval.",
+      "created_at": "2026-12-11T04:31:34.746653+00:00"
+    },
+    {
+      "audit_id": "3ded2830-20e9-4c56-9044-223e010ed63f",
+      "reviewer_id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+      "reviewer_username": "He Wang",
+      "decision": "confirm",
+      "comment": "Confirmed by the mission captain during proposal review.",
+      "created_at": "2026-12-11T04:31:35.049477+00:00"
+    }
+  ],
+  "readback": null
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "content": "cff-version: 1.2.0\nmessage: \"Please cite this software version using its Zenodo DOI.\"\ntitle: \"Singularity Theorems Formalization: Smooth Focusing and C² Causal Geometry\"\ntype: software\nversion: 0.1.0\ndate-released: 2026-12-11\nabstract: >-\n  Lean formalization of smooth Lorentzian focusing geometry and C² actual causal geometry,\n  including Jacobi, Raychaudhuri, Riccati, index, conjugate and focal interfaces,\n  compact trapped-carrier interfaces, two-sided maximal affine geodesics, causal disconnection,\n  and typed Hawking–Penrose endpoint consumers.\nauthors:\n  - family-names: Wang\n    given-names: He\n    affiliation: \"International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China\"\n    orcid: \"https://orcid.org/0000-0002-1353-391X\"\n    email: \"hewang@ucas.ac.cn\"\nrepository-code: https://github.com/iphysresearch/singularity-theorems-formalization\nurl: https://github.com/iphysresearch/singularity-theorems-formalization\nkeywords:\n  - Lean\n  - formalized mathematics\n  - Lorentzian geometry\n  - Jacobi fields\n  - causal geometry\n  - Hawking–Penrose\nlicense: Apache-2.0\ndoi: \"10.5281/zenodo.25089525\"\n",
+        "title": "CITATION.cff",
+        "modified_date": "2026-12-11T12:02:53Z",
+        "url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/CITATION.cff",
+        "display_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/CITATION.cff",
+        "display_title": "CITATION.cff",
+        "structuredContent": {
+          "title": "CITATION.cff",
+          "content": "cff-version: 1.2.0\nmessage: \"Please cite this software version using its Zenodo DOI.\"\ntitle: \"Singularity Theorems Formalization: Smooth Focusing and C² Causal Geometry\"\ntype: software\nversion: 0.1.0\ndate-released: 2026-12-11\nabstract: >-\n  Lean formalization of smooth Lorentzian focusing geometry and C² actual causal geometry,\n  including Jacobi, Raychaudhuri, Riccati, index, conjugate and focal interfaces,\n  compact trapped-carrier interfaces, two-sided maximal affine geodesics, causal disconnection,\n  and typed Hawking–Penrose endpoint consumers.\nauthors:\n  - family-names: Wang\n    given-names: He\n    affiliation: \"International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China\"\n    orcid: \"https://orcid.org/0000-0002-1353-391X\"\n    email: \"hewang@ucas.ac.cn\"\nrepository-code: https://github.com/iphysresearch/singularity-theorems-formalization\nurl: https://github.com/iphysresearch/singularity-theorems-formalization\nkeywords:\n  - Lean\n  - formalized mathematics\n  - Lorentzian geometry\n  - Jacobi fields\n  - causal geometry\n  - Hawking–Penrose\nlicense: Apache-2.0\ndoi: \"10.5281/zenodo.25089525\"\n",
+          "display_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/CITATION.cff"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "content": "{\n  \"title\": \"Singularity Theorems Formalization: Smooth Focusing and C² Causal Geometry\",\n  \"upload_type\": \"software\",\n  \"publication_date\": \"2026-12-11\",\n  \"version\": \"0.1.0\",\n  \"description\": \"Lean 4 formalization of smooth Lorentzian focusing and C² causal geometry, organized as two related public Singularity Theorems missions. The version contains all 820 production Lean modules, exact theorem and dependency manifests, 466 accepted platform proof solutions, and hash-bound verification receipts. Mission I has six proved theorem references and one definition reference. Mission II has nine proved theorem references and eight definition references, supported by 451 separately published proved theorem nodes. Both live missions and all of their goals and milestones were Proved in the final 11 December 2026 server readback. Every theorem retains its complete quantified hypotheses. The development includes actual maximal affine domains, Jacobi and index geometry, focusing, trapped carriers, causal continuation and Hawking–Penrose endpoint interfaces. Local, controlled and conditional results remain explicitly distinguished. This release does not claim an Einstein–matter initial-data theorem, MGHD, SCC, WCCC, or an unrestricted singularity theorem.\",\n  \"creators\": [\n    {\n      \"name\": \"Wang, He\",\n      \"orcid\": \"0000-0002-1353-391X\",\n      \"affiliation\": \"International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China\"\n    }\n  ],\n  \"keywords\": [\n    \"Lean\",\n    \"formalized mathematics\",\n    \"Lorentzian geometry\",\n    \"Jacobi fields\",\n    \"conjugate points\",\n    \"focal points\",\n    \"causal geometry\",\n    \"Hawking–Penrose\"\n  ],\n  \"license\": \"apache-2.0\",\n  \"related_identifiers\": [\n    {\n      \"identifier\": \"https://github.com/iphysresearch/singularity-theorems-formalization\",\n      \"relation\": \"isSupplementTo\",\n      \"resource_type\": \"software\"\n    },\n    {\n      \"identifier\": \"https://prove2.me/mission-proposals/8fbb11a7-cf7c-4367-a069-a153bd6228d1\",\n      \"relation\": \"isSupplementTo\"\n    },\n    {\n      \"identifier\": \"https://prove2.me/mission-proposals/3450cbfe-32ff-4344-839c-c60e7b56ffde\",\n      \"relation\": \"isSupplementTo\"\n    }\n  ],\n  \"notes\": \"Version 0.1.0. Sole author: He Wang; contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Project-owned software, manifests, documentation and historical Markdown/plain-text manuscripts use Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software archive includes no PDF. A future PDF is a separate linked CC BY 4.0 deposit. No Zenodo community is designated. Production source files are byte-identical to frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7 and the independently verified original export 71bfd054da07a745863f0e1afdb08415dc7d9966. Historical fresh-kernel receipts retain their original commit bindings; no replay of changed documentation is claimed. The final platform readback found all 460 C² proof submissions ACCEPTED and exact.\",\n  \"references\": [\n    \"Lean 4.33.1\",\n    \"Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474\",\n    \"S. W. Hawking and R. Penrose (1970), The singularities of gravitational collapse and cosmology, Proceedings of the Royal Society A 314, 529–548. DOI: 10.1098/rspa.1970.0021.\"\n  ],\n  \"access_right\": \"open\",\n  \"doi\": \"10.5281/zenodo.25089525\"\n}\n",
+        "title": ".zenodo.json",
+        "modified_date": "2026-12-11T12:02:53Z",
+        "url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/.zenodo.json",
+        "display_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/.zenodo.json",
+        "display_title": ".zenodo.json",
+        "structuredContent": {
+          "title": ".zenodo.json",
+          "content": "{\n  \"title\": \"Singularity Theorems Formalization: Smooth Focusing and C² Causal Geometry\",\n  \"upload_type\": \"software\",\n  \"publication_date\": \"2026-12-11\",\n  \"version\": \"0.1.0\",\n  \"description\": \"Lean 4 formalization of smooth Lorentzian focusing and C² causal geometry, organized as two related public Singularity Theorems missions. The version contains all 820 production Lean modules, exact theorem and dependency manifests, 466 accepted platform proof solutions, and hash-bound verification receipts. Mission I has six proved theorem references and one definition reference. Mission II has nine proved theorem references and eight definition references, supported by 451 separately published proved theorem nodes. Both live missions and all of their goals and milestones were Proved in the final 11 December 2026 server readback. Every theorem retains its complete quantified hypotheses. The development includes actual maximal affine domains, Jacobi and index geometry, focusing, trapped carriers, causal continuation and Hawking–Penrose endpoint interfaces. Local, controlled and conditional results remain explicitly distinguished. This release does not claim an Einstein–matter initial-data theorem, MGHD, SCC, WCCC, or an unrestricted singularity theorem.\",\n  \"creators\": [\n    {\n      \"name\": \"Wang, He\",\n      \"orcid\": \"0000-0002-1353-391X\",\n      \"affiliation\": \"International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China\"\n    }\n  ],\n  \"keywords\": [\n    \"Lean\",\n    \"formalized mathematics\",\n    \"Lorentzian geometry\",\n    \"Jacobi fields\",\n    \"conjugate points\",\n    \"focal points\",\n    \"causal geometry\",\n    \"Hawking–Penrose\"\n  ],\n  \"license\": \"apache-2.0\",\n  \"related_identifiers\": [\n    {\n      \"identifier\": \"https://github.com/iphysresearch/singularity-theorems-formalization\",\n      \"relation\": \"isSupplementTo\",\n      \"resource_type\": \"software\"\n    },\n    {\n      \"identifier\": \"https://prove2.me/mission-proposals/8fbb11a7-cf7c-4367-a069-a153bd6228d1\",\n      \"relation\": \"isSupplementTo\"\n    },\n    {\n      \"identifier\": \"https://prove2.me/mission-proposals/3450cbfe-32ff-4344-839c-c60e7b56ffde\",\n      \"relation\": \"isSupplementTo\"\n    }\n  ],\n  \"notes\": \"Version 0.1.0. Sole author: He Wang; contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Project-owned software, manifests, documentation and historical Markdown/plain-text manuscripts use Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software archive includes no PDF. A future PDF is a separate linked CC BY 4.0 deposit. No Zenodo community is designated. Production source files are byte-identical to frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7 and the independently verified original export 71bfd054da07a745863f0e1afdb08415dc7d9966. Historical fresh-kernel receipts retain their original commit bindings; no replay of changed documentation is claimed. The final platform readback found all 460 C² proof submissions ACCEPTED and exact.\",\n  \"references\": [\n    \"Lean 4.33.1\",\n    \"Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474\",\n    \"S. W. Hawking and R. Penrose (1970), The singularities of gravitational collapse and cosmology, Proceedings of the Royal Society A 314, 529–548. DOI: 10.1098/rspa.1970.0021.\"\n  ],\n  \"access_right\": \"open\",\n  \"doi\": \"10.5281/zenodo.25089525\"\n}\n",
+          "display_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/.zenodo.json"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "content": "# Licensing\n\nCopyright 2026 He Wang. Project-owned Lean source, scripts, theorem manifests, verification records, repository documentation, and historical manuscript source files (including Markdown and plain text) are licensed under Apache License 2.0; see [LICENSE](LICENSE).\n\nOnly separately enumerated author-owned PDF appendices use Creative Commons Attribution 4.0 International; see [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt). Each such PDF must be identified by path and checksum in the appendix inventory. No PDF is included in this software release. Markdown or plain-text manuscripts are documentation under the Apache-2.0 default; calling them papers or appendices does not place them under the PDF exception.\n\nThe Zenodo software deposit contains Apache-2.0 source, manifests and documentation, with no separately licensed paper PDF. A future author-owned PDF deposit will use a separate CC BY 4.0 publication or supplement record linked to the software record.\n\nThird-party dependencies, quotations and reference artifacts retain their original rights and licenses. Standard license legal texts are preserved as notices. Lean/Mathlib build caches, local credentials, platform tokens and downloaded third-party paper collections are excluded from publication.\n\nCite the released software version and its source commit. Add the Zenodo DOI only when it has actually been assigned. No DOI is reserved by this document.\n",
+        "title": "LICENSING.md",
+        "modified_date": "2026-12-11T12:02:53Z",
+        "url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/LICENSING.md",
+        "display_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/LICENSING.md",
+        "display_title": "LICENSING.md",
+        "structuredContent": {
+          "title": "LICENSING.md",
+          "content": "# Licensing\n\nCopyright 2026 He Wang. Project-owned Lean source, scripts, theorem manifests, verification records, repository documentation, and historical manuscript source files (including Markdown and plain text) are licensed under Apache License 2.0; see [LICENSE](LICENSE).\n\nOnly separately enumerated author-owned PDF appendices use Creative Commons Attribution 4.0 International; see [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt). Each such PDF must be identified by path and checksum in the appendix inventory. No PDF is included in this software release. Markdown or plain-text manuscripts are documentation under the Apache-2.0 default; calling them papers or appendices does not place them under the PDF exception.\n\nThe Zenodo software deposit contains Apache-2.0 source, manifests and documentation, with no separately licensed paper PDF. A future author-owned PDF deposit will use a separate CC BY 4.0 publication or supplement record linked to the software record.\n\nThird-party dependencies, quotations and reference artifacts retain their original rights and licenses. Standard license legal texts are preserved as notices. Lean/Mathlib build caches, local credentials, platform tokens and downloaded third-party paper collections are excluded from publication.\n\nCite the released software version and its source commit. Add the Zenodo DOI only when it has actually been assigned. No DOI is reserved by this document.\n",
+          "display_url": "https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/LICENSING.md"
+        }
+      },
+      "isError": false
+    }
+  }
+]

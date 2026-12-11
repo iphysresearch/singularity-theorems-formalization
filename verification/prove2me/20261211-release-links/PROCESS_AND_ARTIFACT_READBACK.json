@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-12-11T21:24:53.605136+08:00",
+  "verification_process": {
+    "tool": "functions.exec/tools.write_stdin",
+    "session_id": 60818,
+    "observed_exit_code": 0,
+    "observed_final_output_empty": true
+  },
+  "artifacts": {
+    "MUTATION_PLAN.json": "b22e00ae34ba91a46e087ce6497ef8c630a5ad67d83d2494cfc788bc98508f5a",
+    "INDEPENDENT_PLAN_REVIEW.json": "aadc8c46d970c06d9aab54ad30a78e4920ebbef586cbbbac39592097e44a8471",
+    "STATE.json": "3bb965e4c458c47a5be1ffe2fd3c07954738ddc785d4220bf3d490f0a2a78ae1",
+    "WRITES_COMPLETED.json": "43789bdf1c724624c58f4febf4956eb2e75bcf9fc3bbcbbc8be31e8666812616",
+    "verify_r1.log": "286756ef865d4fc62f7950c645abb9caef2fd16a502f17524e547a61308d8428",
+    "apply_r1.log": "e126ba55247cb930b1dd9252d624969ba30168a7754d825c8794528283b1cacd",
+    "apply_r2.log": "b15c3c41e5bf56dc578af5436cbf7a730d48b8c27d992fdd10baac104e30a69c",
+    "final_readback_r1/FINAL_READBACK.json": "75c117ee3a3139aeac8c1cfb869194c047e88a3ab8e6608d45e4f87b35982a03",
+    "METADATA_CONSISTENCY.md": "6769b6bd0ec8e97a08b28ee20afa9d48e0c25aaca55fa1c6e6544e9fa90e21e2"
+  }
+}

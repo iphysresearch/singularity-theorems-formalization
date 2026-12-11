@@ -3,7 +3,7 @@
   "status": "EXACT_CURRENT_PUBLICATION_FILE_CLASS_MAP",
   "license_default": "Apache-2.0",
   "pdf_exception": "Only separately enumerated author-owned PDFs use CC BY 4.0. This software snapshot contains no PDF.",
-  "file_count": 5910,
+  "file_count": 6094,
   "classes": {
     "repository_metadata_configuration_or_documentation": 11,
     "license_legal_text_or_scope_notice": 4,
@@ -15,7 +15,7 @@
     "current_mission_manifest_or_documentation": 14,
     "postpublication_receipt_or_release_documentation": 14,
     "project_script": 307,
-    "verification_record_or_historical_evidence": 2200
+    "verification_record_or_historical_evidence": 2384
   },
   "files": [
     {
@@ -28830,6 +28830,926 @@
     },
     {
       "path": "verification/prove2me/20261211-final/final_mission_II.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/01a51fd5-865e-56aa-bf3a-51977ba4f9bf_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/0a5c08d5-7e49-56c1-a36b-c1a119e91222_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/0c6506cd-0c03-5269-bba5-249e515c1877_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/1f337633-eec3-5195-b535-08af58358fbe_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/2421a7ce-5364-5e36-aaa1-c18ac58244b7_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/39aa5952-a278-5aa5-aca7-5438850eeda0_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/45536d34-5a62-5869-ac64-f4cdec545a11_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/485605f4-9cac-5597-83f1-d2bce671e2f3_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/4c967d1b-2637-5c0d-b73c-4874419c80ae_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/71f5a069-6460-584a-890d-473cb53e47e3_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/7c3c2214-208a-5a62-a1f1-a33af4c275b6_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/9f357f90-975b-5935-8ad2-9b5ef54ef07d_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/CLOSEOUT.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/DEFINITION_UNIFIED_ROUTE_BEFORE.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/GITHUB_METADATA_BEFORE.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/HANDOFF_READBACK.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/II_description_planned.md",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/II_live_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/II_live_milestones_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/II_proposal_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/II_proposal_milestones_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/II_resources_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/INDEPENDENT_FINAL_REVIEW.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/INDEPENDENT_METADATA_SUMMARY_ADDENDUM.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/INDEPENDENT_PLAN_REVIEW.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/INDEPENDENT_RELEASE_LINKS_FREEZE_CONTRACT_REVIEW.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/I_description_planned.md",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/I_live_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/I_live_milestones_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/I_proposal_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/I_proposal_milestones_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/I_resources_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/METADATA_CONSISTENCY.md",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/MUTATION_PLAN.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/PROCESS_AND_ARTIFACT_READBACK.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/PROVE2ME_LICENSING_BEFORE.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/README.md",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/RECEIPT_INDEX.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/SHA256SUMS",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/STATE.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/WRITES_COMPLETED.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/ZENODO_METADATA_BEFORE.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/b0583485-81b9-5d19-b079-21424aa15cda_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/b3bb1226-dfa0-5f19-aeef-344afd693ac4_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/cd3fdb30-e75e-55b0-8145-0e786e20da4f_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/d2ff697d-2e87-5cfb-ac42-98503aa9781f_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/d372306d-9dc2-5122-8955-64a8cd85a233_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/description_I.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/description_I.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/description_I.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/description_II.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/description_II.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/description_II.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/e1f65353-f77b-53e7-815f-5e991a934658_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/e4253de0-85bc-517b-b72d-3f86a3f760d9_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/e4a58284-118e-5cfa-9eb3-19c491480cd2_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/e604a9fd-5e65-5f64-ac0e-dd9b9adf7743_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/fad13857-29a8-54d1-87da-98703ec18b55_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/fd3da4aa-a66d-52f7-a644-350a66118a44_before.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/01a51fd5-865e-56aa-bf3a-51977ba4f9bf.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/0a5c08d5-7e49-56c1-a36b-c1a119e91222.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/0c6506cd-0c03-5269-bba5-249e515c1877.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/1f337633-eec3-5195-b535-08af58358fbe.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/2421a7ce-5364-5e36-aaa1-c18ac58244b7.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/39aa5952-a278-5aa5-aca7-5438850eeda0.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/45536d34-5a62-5869-ac64-f4cdec545a11.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/485605f4-9cac-5597-83f1-d2bce671e2f3.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/4c967d1b-2637-5c0d-b73c-4874419c80ae.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/71f5a069-6460-584a-890d-473cb53e47e3.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/7c3c2214-208a-5a62-a1f1-a33af4c275b6.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/9f357f90-975b-5935-8ad2-9b5ef54ef07d.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/FINAL_READBACK.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/II_live.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/II_live_milestones.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/II_proposal.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/II_proposal_milestones.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/II_resources.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/I_live.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/I_live_milestones.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/I_proposal.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/I_proposal_milestones.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/I_resources.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/b0583485-81b9-5d19-b079-21424aa15cda.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/b3bb1226-dfa0-5f19-aeef-344afd693ac4.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/cd3fdb30-e75e-55b0-8145-0e786e20da4f.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/d2ff697d-2e87-5cfb-ac42-98503aa9781f.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/d372306d-9dc2-5122-8955-64a8cd85a233.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/e1f65353-f77b-53e7-815f-5e991a934658.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/e4253de0-85bc-517b-b72d-3f86a3f760d9.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/e4a58284-118e-5cfa-9eb3-19c491480cd2.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/e604a9fd-5e65-5f64-ac0e-dd9b9adf7743.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/fad13857-29a8-54d1-87da-98703ec18b55.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/final_readback_r1/fd3da4aa-a66d-52f7-a644-350a66118a44.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/github-about/ABOUT_FRESH_AFTER.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/github-about/ABOUT_FRESH_BEFORE.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/github-about/ABOUT_PLAN.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/github-about/ABOUT_WRITE_RECEIPT.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/github-about/ABOUT_description_homepage_RESPONSE.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_II_0.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_II_0.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_II_0.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_II_1.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_II_1.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_II_1.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_I_0.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_I_0.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_I_0.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_I_1.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_I_1.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/resource_I_1.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_01a51fd5-865e-56aa-bf3a-51977ba4f9bf.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_01a51fd5-865e-56aa-bf3a-51977ba4f9bf.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_01a51fd5-865e-56aa-bf3a-51977ba4f9bf.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_0a5c08d5-7e49-56c1-a36b-c1a119e91222.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_0a5c08d5-7e49-56c1-a36b-c1a119e91222.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_0a5c08d5-7e49-56c1-a36b-c1a119e91222.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_0c6506cd-0c03-5269-bba5-249e515c1877.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_0c6506cd-0c03-5269-bba5-249e515c1877.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_0c6506cd-0c03-5269-bba5-249e515c1877.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_1f337633-eec3-5195-b535-08af58358fbe.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_1f337633-eec3-5195-b535-08af58358fbe.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_1f337633-eec3-5195-b535-08af58358fbe.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_2421a7ce-5364-5e36-aaa1-c18ac58244b7.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_2421a7ce-5364-5e36-aaa1-c18ac58244b7.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_2421a7ce-5364-5e36-aaa1-c18ac58244b7.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_39aa5952-a278-5aa5-aca7-5438850eeda0.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_39aa5952-a278-5aa5-aca7-5438850eeda0.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_39aa5952-a278-5aa5-aca7-5438850eeda0.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_45536d34-5a62-5869-ac64-f4cdec545a11.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_45536d34-5a62-5869-ac64-f4cdec545a11.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_45536d34-5a62-5869-ac64-f4cdec545a11.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_485605f4-9cac-5597-83f1-d2bce671e2f3.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_485605f4-9cac-5597-83f1-d2bce671e2f3.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_485605f4-9cac-5597-83f1-d2bce671e2f3.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_4c967d1b-2637-5c0d-b73c-4874419c80ae.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_4c967d1b-2637-5c0d-b73c-4874419c80ae.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_4c967d1b-2637-5c0d-b73c-4874419c80ae.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_71f5a069-6460-584a-890d-473cb53e47e3.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_71f5a069-6460-584a-890d-473cb53e47e3.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_71f5a069-6460-584a-890d-473cb53e47e3.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_7c3c2214-208a-5a62-a1f1-a33af4c275b6.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_7c3c2214-208a-5a62-a1f1-a33af4c275b6.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_7c3c2214-208a-5a62-a1f1-a33af4c275b6.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_9f357f90-975b-5935-8ad2-9b5ef54ef07d.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_9f357f90-975b-5935-8ad2-9b5ef54ef07d.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_9f357f90-975b-5935-8ad2-9b5ef54ef07d.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_b0583485-81b9-5d19-b079-21424aa15cda.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_b0583485-81b9-5d19-b079-21424aa15cda.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_b0583485-81b9-5d19-b079-21424aa15cda.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_b3bb1226-dfa0-5f19-aeef-344afd693ac4.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_b3bb1226-dfa0-5f19-aeef-344afd693ac4.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_b3bb1226-dfa0-5f19-aeef-344afd693ac4.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_cd3fdb30-e75e-55b0-8145-0e786e20da4f.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_cd3fdb30-e75e-55b0-8145-0e786e20da4f.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_cd3fdb30-e75e-55b0-8145-0e786e20da4f.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_d2ff697d-2e87-5cfb-ac42-98503aa9781f.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_d2ff697d-2e87-5cfb-ac42-98503aa9781f.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_d2ff697d-2e87-5cfb-ac42-98503aa9781f.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_d372306d-9dc2-5122-8955-64a8cd85a233.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_d372306d-9dc2-5122-8955-64a8cd85a233.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_d372306d-9dc2-5122-8955-64a8cd85a233.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e1f65353-f77b-53e7-815f-5e991a934658.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e1f65353-f77b-53e7-815f-5e991a934658.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e1f65353-f77b-53e7-815f-5e991a934658.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e4253de0-85bc-517b-b72d-3f86a3f760d9.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e4253de0-85bc-517b-b72d-3f86a3f760d9.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e4253de0-85bc-517b-b72d-3f86a3f760d9.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e4a58284-118e-5cfa-9eb3-19c491480cd2.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e4a58284-118e-5cfa-9eb3-19c491480cd2.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e4a58284-118e-5cfa-9eb3-19c491480cd2.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e604a9fd-5e65-5f64-ac0e-dd9b9adf7743.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e604a9fd-5e65-5f64-ac0e-dd9b9adf7743.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_e604a9fd-5e65-5f64-ac0e-dd9b9adf7743.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_fad13857-29a8-54d1-87da-98703ec18b55.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_fad13857-29a8-54d1-87da-98703ec18b55.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_fad13857-29a8-54d1-87da-98703ec18b55.response.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_fd3da4aa-a66d-52f7-a644-350a66118a44.pending.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_fd3da4aa-a66d-52f7-a644-350a66118a44.readback.json",
+      "class": "verification_record_or_historical_evidence",
+      "projectLicenseScope": "Apache-2.0"
+    },
+    {
+      "path": "verification/prove2me/20261211-release-links/source_fd3da4aa-a66d-52f7-a644-350a66118a44.response.json",
       "class": "verification_record_or_historical_evidence",
       "projectLicenseScope": "Apache-2.0"
     },

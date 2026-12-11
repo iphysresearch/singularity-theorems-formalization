@@ -1,0 +1,38 @@
+{
+  "definition_id": "fd3da4aa-a66d-52f7-a644-350a66118a44",
+  "definition_name": "SingularityLab_C2Context_Geometry_C2HPUnitRicci",
+  "definition_title": "The original unit-timelike Hawking–Penrose Ricci condition",
+  "natural_language_statement": "At every spacetime point, every unit timelike vector in the Hawking–Penrose convention satisfies\n$$g_{\\mathrm{HP}}(v,v)=1\\quad\\Longrightarrow\\quad\\operatorname{Ric}_{\\mathrm{HP}}(v,v)\\le0.$$\nThe quantifier has no future-orientation restriction and uses the actual metric and Ricci tensors in the retained convention layer.\n\nThis bundle defines that original-unit predicate for use in the geometric endpoint statements.",
+  "created_at": "2026-12-11T02:22:58.545618+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "definition-context",
+    "singularity-theorems-formalization"
+  ],
+  "definition": "import Mathlib\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2HPConvention\n\n\n\n\nset_option autoImplicit false\nset_option maxSynthPendingDepth 2\nset_option linter.unusedSectionVars false\n\nnamespace SingularityLab.Geometry\n\nopen Set Filter Topology ContinuousLinearMap\n\nvariable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n  [FiniteDimensional ℝ E]\n\nnamespace LorentzMetricC2\n\nvariable (M : LorentzMetricC2 E) {x : E}\n\n\n\n\n\nend LorentzMetricC2\n\nvariable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]\n  [ChartedSpace E X]\n  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]\n\nnamespace LorentzSpacetimeC2\n\nvariable (S : LorentzSpacetimeC2 E X)\n\n/-- The original HP p539 unit-timelike premise, with NO orientation restriction.\nThe HP metric and HP Ricci are the actual constructions from C2HPConvention. -/\ndef C2HPUnitTimelikeRicci : Prop :=\n  ∀ (p : X) (v : E), (S.met p).hpG (chartAt E p p) v v = 1 →\n    (S.met p).hpRicci (chartAt E p p) v v ≤ 0\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nend LorentzSpacetimeC2\nend SingularityLab.Geometry\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2HPUnitRicci.lean, retained declarations within lines 61–65. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2HPUnitRicci.lean#L61-L65. The GitHub mirror push remains a separate publication operation. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [
+    {
+      "audit_id": "ff5ded46-91e9-42e4-893d-e67581b17478",
+      "reviewer_id": "136472b2-7660-4cad-97ab-bc0d424d2ccd",
+      "reviewer_username": "Shuze Chen",
+      "decision": "confirm",
+      "comment": "Confirmed by the moderator at approval.",
+      "created_at": "2026-12-11T04:31:34.746653+00:00"
+    },
+    {
+      "audit_id": "9dd9b165-a2f5-416c-9655-7defa3c1c4d9",
+      "reviewer_id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+      "reviewer_username": "He Wang",
+      "decision": "confirm",
+      "comment": "Confirmed by the mission captain during proposal review.",
+      "created_at": "2026-12-11T04:31:35.049477+00:00"
+    }
+  ],
+  "readback": null
+}

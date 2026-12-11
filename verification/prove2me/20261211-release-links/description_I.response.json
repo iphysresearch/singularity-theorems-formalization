@@ -1,0 +1,77 @@
+{
+  "http_status": 200,
+  "response": {
+    "id": "17332fdb-654e-43e7-9b1f-e11b0c8f01fd",
+    "name": "Singularity Theorems I: C∞ Lorentzian Geometry and Focusing",
+    "description": "# Singularity Theorems I: C∞ Lorentzian Geometry and Focusing\n\nPart I of the Singularity Theorems series develops analytic focusing foundations and smooth Lorentzian geometry. The live mission retains exactly seven published references: one scalar expansion definition and six scalar theorems. All six theorem nodes are Proved with accepted proof submissions, all seven references are confirmed, and the mission's five goals and one milestone are Proved.\n\nThe six results concern derivative negativity, finite-interval budget focusing, classical scalar focusing, the first zero and its derivative bound, a scalar Raychaudhuri equivalence, and budget-forced expansion divergence. Their written regularity and nonvanishing hypotheses remain authoritative. Confirming this batch does not assert transfer of every smooth geometric result in the repository or turn a scalar zero into a global incompleteness theorem.\n\nThis is Part I of a paired series with [Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces](https://prove2.me/missions/abbb63f4-088c-4f77-bbf3-c1f53956315d). Both missions share the published version 0.1.0 source release. Their stated regularity and compatibility assumptions remain authoritative.\n\nThis Project organizes the analytic and geometric ingredients of Lorentzian focusing in Lean: scalar comparison estimates, matrix ordinary differential equations, Riccati and Raychaudhuri identities, Jacobi fields, index forms, conjugate points, and focal-point interfaces. It is intended as a reusable account of the proof chain from explicit differential and integral inequalities to the corresponding geometric conclusions.\n\nOne representative analytic result concerns a real function initially equal to one with derivative −κ. Under the stated derivative regularity, a nonnegative continuous comparison coefficient, and an integral budget strictly below κ, a sufficiently long finite interval forces a zero. The matrix and spacetime modules supply further bridges using their own frame, Jacobi, curvature, initial-value, and domain hypotheses. A scalar zero, a determinant zero, a conjugate point, and a focal point are separate conclusions; their geometric identifications are made by specific declarations.\n\nThe smooth layer shares some infrastructure with the C² Project. The title does not replace the regularity assumptions in a Lean declaration. Control examples are displayed with their exact proved properties and are kept separate from hypotheses asserting the existence of a geometric or physical witness. In particular, a control model is not automatically an Einstein–matter solution.\n\nThe source and theorem/dependency manifests determine the precise scope. Statements must be read with all of their explicit arguments, including derivative, interval, dimension, frame, curvature, and compatibility assumptions. This Project by itself does not identify local focusing with global geodesic incompleteness, construct arbitrary Einstein initial data or a maximal globally hyperbolic development, or establish strong or weak cosmic censorship.\n\nPublished release **0.1.0**: [GitHub v0.1.0 source, theorem manifests and dependency inventories](https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0); [Zenodo software archive, DOI 10.5281/zenodo.25089525](https://doi.org/10.5281/zenodo.25089525). The immutable source tag points to commit e165d388c21250272b45e7e0982f85ead27a63f5. The environment remains pinned to Lean 4.33.1 and Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474. All 820 production source files match frozen development baseline 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7. The original export commit 71bfd054da07a745863f0e1afdb08415dc7d9966 passed the independent 22-step isolated cold production build and full-root fresh kernel replay. That historical receipt remains bound to its original export; later proof-transplant and metadata checks have their own receipts. See [the published verification and publication records](https://github.com/iphysresearch/singularity-theorems-formalization/blob/main/releases/v0.1.0/README.md).\n\nHe Wang is the sole author of this formalization. Affiliation: International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. ORCID: https://orcid.org/0000-0002-1353-391X. Contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences.\n\nProject-owned source code, scripts, manifests, verification records, repository documentation, and historical manuscript Markdown/plain-text sources are licensed under Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software release contains no PDF. A future PDF deposit will use a separate linked CC BY 4.0 publication/supplement record. Third-party dependencies and reference materials retain their original licenses.\n\nSource verification: the original isolated 820-module cold build and full-root fresh kernel replay are bound to export commit 71bfd054da07a745863f0e1afdb08415dc7d9966. Subsequent source-byte equality and platform acceptance are recorded separately; no single new full-fresh replay of changed metadata or archive bytes is claimed.",
+    "created_at": "2026-12-11T04:31:33.759144+00:00",
+    "status": "Proved",
+    "mission_type": "Textbook",
+    "visibility": "public",
+    "release_requested_at": null,
+    "fields": [
+      {
+        "id": "7d463ec3-5469-48c2-8c10-6ee07e62d0f4",
+        "slug": "differential-geometry",
+        "name": "Differential Geometry"
+      },
+      {
+        "id": "fd39a6e9-e60e-4330-b517-c96a86a572c5",
+        "slug": "mathematical-physics",
+        "name": "Mathematical Physics"
+      }
+    ],
+    "creator": {
+      "id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+      "username": "He Wang"
+    },
+    "goals": [
+      {
+        "theorem_id": "d372306d-9dc2-5122-8955-64a8cd85a233",
+        "theorem_name": "SingularityLab.Scalar.budget_focusing",
+        "theorem_title": "Finite-interval budget focusing",
+        "formal_statement": "theorem SingularityLab.Scalar.budget_focusing\n    (hW : ∀ t, HasDerivAt W (W' t) t) (hW' : ∀ t, HasDerivAt W' (W'' t) t)\n    (hW''c : Continuous W'')\n    (ha_cont : ContinuousOn a (Icc 0 T)) (ha_nonneg : ∀ t ∈ Icc 0 T, 0 ≤ a t)\n    (hW0 : W 0 = 1) (hW'0 : W' 0 = -κ)\n    (hcmp : ∀ t ∈ Icc 0 T, 0 < W t → W'' t ≤ a t * W t)\n    (hbudget : ∫ t in (0)..T, a t < κ) (hlen : 1 ≤ (κ - ∫ t in (0)..T, a t) * T) :\n    ∃ t ∈ Ioc 0 T, W t = 0 := by sorry",
+        "natural_language_statement": "Let $W,W',W'',a:\\mathbb R\\to\\mathbb R$ be real functions, with genuine first and second derivatives and continuous $W''$. Let $a$ be continuous and nonnegative on $[0,T]$. Suppose $W(0)=1$, $W'(0)=-\\kappa$, and $W''(t)\\le a(t)W(t)$ wherever $W(t)>0$ on that interval. Write $A=\\int_0^T a(t)\\,dt$. The budget and length conditions\n$$A<\\kappa,\\qquad 1\\le(\\kappa-A)T$$\nforce a zero: $W(t)=0$ for some $t\\in(0,T]$. Positivity of $T$ and $\\kappa$ follows from these hypotheses rather than being assumed separately. The theorem concerns a real scalar comparison problem, not a global singularity theorem.",
+        "status": "Proved",
+        "deprecated_at": null
+      },
+      {
+        "theorem_id": "4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+        "theorem_name": "SingularityLab.Scalar.classical_focusing",
+        "theorem_title": "Classical scalar focusing from initial contraction",
+        "formal_statement": "theorem SingularityLab.Scalar.classical_focusing\n    (hW : ∀ t, HasDerivAt W (W' t) t) (hW' : ∀ t, HasDerivAt W' (W'' t) t)\n    (hW''c : Continuous W'')\n    (hκ : 0 < κ) (hW0 : W 0 = 1) (hW'0 : W' 0 = -κ)\n    (hconc : ∀ t ∈ Icc 0 κ⁻¹, 0 < W t → W'' t ≤ 0) :\n    ∃ t ∈ Ioc 0 κ⁻¹, W t = 0 := by sorry",
+        "natural_language_statement": "Let $W:\\mathbb R\\to\\mathbb R$ have genuine first and second derivatives $W'$ and $W''$, with $W''$ continuous. Suppose $\\kappa>0$, $W(0)=1$, $W'(0)=-\\kappa$, and $W''(t)\\le0$ wherever $t\\in[0,1/\\kappa]$ and $W(t)>0$. Then\n$$\\exists t\\in(0,1/\\kappa]\\quad W(t)=0.$$\nThis is the zero-budget case of finite-interval scalar focusing. No global causal, Einstein equation, or geodesic-incompleteness conclusion is part of the statement.",
+        "status": "Proved",
+        "deprecated_at": null
+      },
+      {
+        "theorem_id": "01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+        "theorem_name": "SingularityLab.Scalar.budget_focusing_first_zero",
+        "theorem_title": "First zero and transverse derivative bound under a finite comparison budget",
+        "formal_statement": "theorem SingularityLab.Scalar.budget_focusing_first_zero\n    (hW : ∀ t, HasDerivAt W (W' t) t) (hW' : ∀ t, HasDerivAt W' (W'' t) t)\n    (hW''c : Continuous W'')\n    (ha_cont : ContinuousOn a (Icc 0 T)) (ha_nonneg : ∀ t ∈ Icc 0 T, 0 ≤ a t)\n    (hW0 : W 0 = 1) (hW'0 : W' 0 = -κ)\n    (hcmp : ∀ t ∈ Icc 0 T, 0 < W t → W'' t ≤ a t * W t)\n    (hbudget : ∫ t in (0)..T, a t < κ) (hlen : 1 ≤ (κ - ∫ t in (0)..T, a t) * T) :\n    ∃ t₀ ∈ Ioc 0 T, W t₀ = 0 ∧ (∀ s ∈ Ico 0 t₀, 0 < W s) ∧\n      W' t₀ ≤ -(κ - ∫ s in (0)..T, a s) := by sorry",
+        "natural_language_statement": "Let $W,W',W'',a:\\mathbb R\\to\\mathbb R$ be real functions; the displayed $W'$ and $W''$ are genuine derivatives, and $W''$ is continuous. Let $a$ be continuous and nonnegative on $[0,T]$, with $W(0)=1$, $W'(0)=-\\kappa$, and $W''(t)\\le a(t)W(t)$ whenever $t\\in[0,T]$ and $W(t)>0$. Write $A=\\int_0^T a(s)\\,ds$. Assume $A<\\kappa$ and $1\\le(\\kappa-A)T$. Then there is $t_0\\in(0,T]$ satisfying\n$$W(t_0)=0,\\qquad W(s)>0\\ (0\\le s<t_0),\\qquad W'(t_0)\\le-(\\kappa-A)<0.$$\nThe theorem refines zero existence to a first zero with a transverse derivative bound. It is a scalar analytic statement, with no geodesic or global causal conclusion.",
+        "status": "Proved",
+        "deprecated_at": null
+      },
+      {
+        "theorem_id": "39aa5952-a278-5aa5-aca7-5438850eeda0",
+        "theorem_name": "SingularityLab.Scalar.scalar_raychaudhuri_iff",
+        "theorem_title": "Scalar Raychaudhuri equation and amplitude equation are equivalent",
+        "formal_statement": "theorem SingularityLab.Scalar.scalar_raychaudhuri_iff (hd : d ≠ 0)\n    (hW : HasDerivAt W (W' t) t) (hW' : HasDerivAt W' (W'' t) t) (hWt : W t ≠ 0)\n    (σsq R : ℝ) :\n    deriv (expansion d W W') t = -(expansion d W W' t ^ 2 / d) - σsq - R ↔\n      W'' t = -((R + σsq) / d) * W t := by sorry",
+        "natural_language_statement": "Let $d\\ne0$, let $W,W',W'':\\mathbb R\\to\\mathbb R$, and fix $t\\in\\mathbb R$. Assume that $W$ has derivative $W'(t)$ at $t$, that $W'$ has derivative $W''(t)$ at $t$, and that $W(t)\\ne0$. Define $\\theta(s)=dW'(s)/W(s)$ and let $\\sigma^2,R\\in\\mathbb R$ be arbitrary real numbers. Then\n$$\\theta'(t)=-\\frac{\\theta(t)^2}{d}-\\sigma^2-R\\quad\\Longleftrightarrow\\quad W''(t)=-\\frac{R+\\sigma^2}{d}W(t).$$\nHere $\\sigma^2$ is a variable name, not an implicit nonnegativity hypothesis. The result is an equivalence of scalar equations; it does not derive Raychaudhuri's equation from a spacetime connection or curvature tensor.",
+        "status": "Proved",
+        "deprecated_at": null
+      },
+      {
+        "theorem_id": "0c6506cd-0c03-5269-bba5-249e515c1877",
+        "theorem_name": "SingularityLab.Scalar.budget_focusing_theta_blowup",
+        "theorem_title": "Expansion diverges to minus infinity at the first budget-forced zero",
+        "formal_statement": "theorem SingularityLab.Scalar.budget_focusing_theta_blowup (hd : 0 < d)\n    (hW : ∀ t, HasDerivAt W (W' t) t) (hW' : ∀ t, HasDerivAt W' (W'' t) t)\n    (hW''c : Continuous W'')\n    (ha_cont : ContinuousOn a (Icc 0 T)) (ha_nonneg : ∀ t ∈ Icc 0 T, 0 ≤ a t)\n    (hW0 : W 0 = 1) (hW'0 : W' 0 = -κ)\n    (hcmp : ∀ t ∈ Icc 0 T, 0 < W t → W'' t ≤ a t * W t)\n    (hbudget : ∫ t in (0)..T, a t < κ) (hlen : 1 ≤ (κ - ∫ t in (0)..T, a t) * T) :\n    ∃ t₀ ∈ Ioc 0 T, W t₀ = 0 ∧ (∀ s ∈ Ico 0 t₀, 0 < W s) ∧\n      Tendsto (expansion d W W') (𝓝[<] t₀) atBot := by sorry",
+        "natural_language_statement": "Let $d>0$ and let $W,W',W'',a:\\mathbb R\\to\\mathbb R$ satisfy the genuine derivative, continuity, initial-value and comparison hypotheses of finite-interval budget focusing: $W(0)=1$, $W'(0)=-\\kappa$, and $W''\\le aW$ on the positive-amplitude part of $[0,T]$, where $a\\ge0$ is continuous. Write $A=\\int_0^T a(s)\\,ds$ and assume $A<\\kappa$ and $1\\le(\\kappa-A)T$. For $\\theta=dW'/W$, there exists a first zero $t_0\\in(0,T]$ with\n$$W(t_0)=0,\\qquad W(s)>0\\ (0\\le s<t_0),\\qquad \\lim_{t\\to t_0^-}\\theta(t)=-\\infty.$$\nThis is scalar expansion blow-up. Identifying it with a geometric focal event needs additional geometric hypotheses, and it is not by itself geodesic incompleteness.",
+        "status": "Proved",
+        "deprecated_at": null
+      }
+    ]
+  },
+  "at": "2026-12-11T13:17:06.107275+00:00"
+}

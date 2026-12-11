@@ -1,0 +1,91 @@
+{
+  "status": "COMPLETE",
+  "completed_at": "2026-12-11T21:26:25.749245+08:00",
+  "task": "Add published GitHub v0.1.0 and Zenodo DOI links to both live Prove2Me missions; preserve all mathematics and mission structure",
+  "live_missions": [
+    {
+      "label": "I",
+      "live_id": "17332fdb-654e-43e7-9b1f-e11b0c8f01fd",
+      "proposal_id": "8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+      "live_status": "Proved",
+      "description_exact": true,
+      "original_item_count": 7,
+      "goal_count": 5,
+      "confirmed_count": 7,
+      "items_goals_milestones_math_and_confirmation_unchanged": true,
+      "proposal_historical_description_retained": true,
+      "two_release_resources_exact": true,
+      "resources_total": 2
+    },
+    {
+      "label": "II",
+      "live_id": "abbb63f4-088c-4f77-bbf3-c1f53956315d",
+      "proposal_id": "3450cbfe-32ff-4344-839c-c60e7b56ffde",
+      "live_status": "Proved",
+      "description_exact": true,
+      "original_item_count": 17,
+      "goal_count": 2,
+      "confirmed_count": 17,
+      "items_goals_milestones_math_and_confirmation_unchanged": true,
+      "proposal_historical_description_retained": true,
+      "two_release_resources_exact": true,
+      "resources_total": 2
+    }
+  ],
+  "release": {
+    "github": "https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0",
+    "zenodo_doi": "https://doi.org/10.5281/zenodo.25089525",
+    "version": "0.1.0",
+    "tagged_source_commit": "e165d388c21250272b45e7e0982f85ead27a63f5"
+  },
+  "metadata_consistency": {
+    "canonical_author": "He Wang",
+    "sole_author": true,
+    "affiliation": "International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China",
+    "orcid": "0000-0002-1353-391X",
+    "email": "hewang@ucas.ac.cn",
+    "version": "0.1.0",
+    "source_and_public_contribution_license": "Apache-2.0",
+    "github_license_value": "apache-2.0",
+    "zenodo_legacy_license_value": "apache2.0",
+    "prove2me_terms_license": "Apache 2.0",
+    "prove2me_account_licensing_status": "accepted",
+    "license_terms_url": "https://prove2.me/terms",
+    "pdf_exception": "CC BY 4.0 only for enumerated author-owned PDFs; no PDF included or uploaded"
+  },
+  "successful_actions": 30,
+  "source_only_updates": 24,
+  "new_resources": 4,
+  "no_pending_action": true,
+  "proved_theorems_unchanged": 15,
+  "definitions_unchanged": 9,
+  "all_mathematical_fields_and_mission_structures_unchanged": true,
+  "independent_review_status": "PASS",
+  "independent_summary_review_status": "PASS",
+  "verification_process_observed_exit_code": 0,
+  "artifacts_sha256": {
+    "MUTATION_PLAN.json": "b22e00ae34ba91a46e087ce6497ef8c630a5ad67d83d2494cfc788bc98508f5a",
+    "INDEPENDENT_PLAN_REVIEW.json": "aadc8c46d970c06d9aab54ad30a78e4920ebbef586cbbbac39592097e44a8471",
+    "STATE.json": "3bb965e4c458c47a5be1ffe2fd3c07954738ddc785d4220bf3d490f0a2a78ae1",
+    "WRITES_COMPLETED.json": "43789bdf1c724624c58f4febf4956eb2e75bcf9fc3bbcbbc8be31e8666812616",
+    "final_readback_r1/FINAL_READBACK.json": "75c117ee3a3139aeac8c1cfb869194c047e88a3ab8e6608d45e4f87b35982a03",
+    "INDEPENDENT_FINAL_REVIEW.json": "5c474c6889b77a81ea974b97defb1607d52c19175d4d3d71b5d1d1b026d9b6c4",
+    "INDEPENDENT_METADATA_SUMMARY_ADDENDUM.json": "750754862532e5a0e55a4aedc138fe0b9e7dde7a15ec0f9732fc7486ec650ec3",
+    "METADATA_CONSISTENCY.md": "6769b6bd0ec8e97a08b28ee20afa9d48e0c25aaca55fa1c6e6544e9fa90e21e2",
+    "PROCESS_AND_ARTIFACT_READBACK.json": "6e86995d7052ec7827e1dc6adeac88d47d4af322c4d31a67266f30fe86f6c375",
+    "README.md": "0aad5c8722e0aff5348a2b4d6564a85e380daaf58a57fe3a65f2bc526a47451e"
+  },
+  "local_original_development_tree": {
+    "branch": "singularity-lab",
+    "head": "071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7",
+    "tracked_status": "M README.md\n M notes/CROSS_PROJECT_LOG.md\n M notes/SG_HANDOFF.md\n M notes/SG_PROGRESS.md",
+    "existing_unknown_untracked_files_preserved": true
+  },
+  "limits": [
+    "Only the 24 displayed public references received source metadata updates; separately published supporting theorems were not targeted.",
+    "Historical reviewed-proposal introductions were preserved; live mission introductions were updated.",
+    "No GitHub or Zenodo write; published tag, source archive and release version remain unchanged.",
+    "No proof source mutation or new Lean build/kernel replay; historical source-bound verification is not recharacterized."
+  ],
+  "remaining_obligations": []
+}

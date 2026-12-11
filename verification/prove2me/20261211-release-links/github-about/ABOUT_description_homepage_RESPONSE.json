@@ -1,0 +1,12 @@
+{
+  "http_status": 403,
+  "method": "PATCH",
+  "url": "https://api.github.com/repos/iphysresearch/singularity-theorems-formalization",
+  "body": {
+    "message": "Resource not accessible by personal access token",
+    "documentation_url": "https://docs.github.com/rest/repos/repos#update-a-repository",
+    "status": "403"
+  },
+  "accepted_github_permissions": "administration=write",
+  "at": "2026-12-11T21:32:11.878374+08:00"
+}

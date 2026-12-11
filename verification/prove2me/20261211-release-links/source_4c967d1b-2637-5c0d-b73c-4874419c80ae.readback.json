@@ -1,0 +1,38 @@
+{
+  "definition_id": "4c967d1b-2637-5c0d-b73c-4874419c80ae",
+  "definition_name": "SingularityLab_C2Context_Geometry_C2Defs",
+  "definition_title": "C² Lorentz metric, connection, curvature and affine geodesics",
+  "natural_language_statement": "A C² Lorentz metric consists of an open coordinate domain and a twice continuously differentiable field of Lorentzian continuous bilinear forms on that domain. Its actual inverse-metric and differentiated-metric expressions define the Christoffel connection, covariant derivative, Riemann curvature and Ricci contraction.\n\nThe affine geodesic predicate records the actual first and second derivative equations on its parameter set. These are geometric definitions, with their domain and regularity conditions retained in the original types.",
+  "created_at": "2026-12-11T02:02:44.382451+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "definition-context",
+    "singularity-theorems-formalization"
+  ],
+  "definition": "import Mathlib\nimport Definitions.Def_SingularityLab_C2Context_Geometry_LeviCivita\n\n\n\n\nset_option maxSynthPendingDepth 2\nset_option linter.unusedSectionVars false\n\nnamespace SingularityLab.Geometry\n\nopen ContinuousLinearMap Filter Topology Set\n\nvariable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]\n\n/-- A `C²` Lorentz metric on an open coordinate domain `U ⊆ E` (coordinate-local model).\nThe only fields are the domain, the metric field, its `C²` regularity and the signature. -/\nstructure LorentzMetricC2 (E : Type*) [NormedAddCommGroup E] [NormedSpace ℝ E] where\n  /-- the coordinate domain -/\n  U : Set E\n  isOpen_U : IsOpen U\n  /-- the metric field -/\n  g : E → E →L[ℝ] E →L[ℝ] ℝ\n  /-- exactly `C²` regularity on `U` -/\n  c2 : ContDiffOn ℝ 2 g U\n  lorentz : ∀ x ∈ U, IsLorentzian (g x)\n\nnamespace LorentzMetricC2\n\nvariable [FiniteDimensional ℝ E] (M : LorentzMetricC2 E)\n\n/-- **Christoffel map** constructed from the metric (Koszul formula and the inverse of `g x`):\n`Γ x u v = (g x)⁻¹ (koszul (Dg x) u v)`. -/\nnoncomputable def Γ (x : E) : E →L[ℝ] E →L[ℝ] E :=\n  compL ℝ E (E →L[ℝ] ℝ) E (M.g x).inverse ∘L koszulL (fderiv ℝ M.g x)\n\n\n\n/-- Riemann tensor of the constructed connection (frozen convention\n`R(X,Y)Z = ∇_X∇_Y Z − ∇_Y∇_X Z − ∇_[X,Y] Z`), pointwise coordinate formula. -/\nnoncomputable def riem (x u v w : E) : E :=\n  fderiv ℝ M.Γ x u v w - fderiv ℝ M.Γ x v u w + M.Γ x u (M.Γ x v w) - M.Γ x v (M.Γ x u w)\n\n/-- `u ↦ riem x u v w` as an actual linear map. -/\nnoncomputable def riemOp (x v w : E) : E →ₗ[ℝ] E where\n  toFun u := M.riem x u v w\n  map_add' u u' := by\n    simp only [riem, map_add, _root_.add_apply]\n    abel\n  map_smul' c u := by\n    simp only [riem, map_smul, _root_.smul_apply, RingHom.id_apply, smul_sub, smul_add]\n\n\n\n/-- **Ricci tensor** `Ric(v,w) = tr (u ↦ R(u,v)w)` (Mathlib's `LinearMap.trace`). -/\nnoncomputable def ricci (x v w : E) : ℝ := LinearMap.trace ℝ E (M.riemOp x v w)\n\n/-- Covariant derivative of a vector field `V` along a curve `γ`. -/\nnoncomputable def covD (γ V : ℝ → E) (t : ℝ) : E := deriv V t + M.Γ (γ t) (deriv γ t) (V t)\n\n/-- **Geodesic** on a nonempty open connected parameter interval `I`: `γ(I) ⊆ U`, the actual\nvelocity `deriv γ` is a derivative of `γ`, and `(deriv γ)' = −Γ(γ)(γ', γ')` on `I`. -/\nstructure IsGeodesic (γ : ℝ → E) (I : Set ℝ) : Prop where\n  isOpen : IsOpen I\n  isPreconnected : IsPreconnected I\n  nonempty : I.Nonempty\n  mem_U : ∀ t ∈ I, γ t ∈ M.U\n  hasDerivAt : ∀ t ∈ I, HasDerivAt γ (deriv γ t) t\n  hasDerivAt_deriv : ∀ t ∈ I, HasDerivAt (deriv γ) (-M.Γ (γ t) (deriv γ t) (deriv γ t)) t\n\n/-- The actual first-order geodesic spray on `E × E`: `(x, v) ↦ (v, −Γ x v v)`. -/\nnoncomputable def geodesicField (q : E × E) : E × E := (q.2, -M.Γ q.1 q.2 q.2)\n\nend LorentzMetricC2\n\n\n\nend SingularityLab.Geometry\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2Defs.lean, retained declarations within lines 32–89. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; verified original source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2Defs.lean#L32-L89. Exact definitions and the necessary proved construction helpers are supplied in this bundle. This is definition/statement context, not the full proof transfer of the mission goals.\n\nPublished software citation: He Wang, Singularity Theorems Formalization, version 0.1.0. GitHub v0.1.0: https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0 . Versioned declaration source: https://github.com/iphysresearch/singularity-theorems-formalization/blob/v0.1.0/SingularityLab/Geometry/C2Defs.lean#L32-L89 . Zenodo DOI: https://doi.org/10.5281/zenodo.25089525 . ORCID: 0000-0002-1353-391X. License: Apache-2.0 for source code and documentation; CC BY 4.0 only for separately enumerated author-owned PDF appendices (none included in this software release).",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [
+    {
+      "audit_id": "ec8c6247-3163-4d64-99ac-5fe2fa1a6d29",
+      "reviewer_id": "136472b2-7660-4cad-97ab-bc0d424d2ccd",
+      "reviewer_username": "Shuze Chen",
+      "decision": "confirm",
+      "comment": "Confirmed by the moderator at approval.",
+      "created_at": "2026-12-11T04:31:34.746653+00:00"
+    },
+    {
+      "audit_id": "350480c2-701d-424b-aeac-231c36589873",
+      "reviewer_id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+      "reviewer_username": "He Wang",
+      "decision": "confirm",
+      "comment": "Confirmed by the mission captain during proposal review.",
+      "created_at": "2026-12-11T04:31:35.049477+00:00"
+    }
+  ],
+  "readback": null
+}

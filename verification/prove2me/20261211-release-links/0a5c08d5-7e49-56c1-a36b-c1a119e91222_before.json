@@ -1,0 +1,39 @@
+{
+  "definition_id": "0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+  "definition_name": "SingularityLab_Scalar_ThetaExpansion",
+  "definition_title": "Scalar expansion associated with an amplitude",
+  "natural_language_statement": "For real $d$ and functions $W,W':\\mathbb R\\to\\mathbb R$, define the scalar expansion by\n$$\\operatorname{expansion}(d,W,W')(t)=\\frac{d\\,W'(t)}{W(t)}.$$\nThis is a total real-valued Lean definition using real division. Statements that use it as a logarithmic derivative separately impose $W(t)\\ne0$ (or positivity) and genuine derivative assumptions; the definition itself imposes no geometric interpretation.",
+  "created_at": "2026-12-10T18:42:54.161102+00:00",
+  "vote_count": 0,
+  "tags": [
+    "cinf-focusing",
+    "differential-equations",
+    "scalar-focusing",
+    "singularity-theorems-formalization"
+  ],
+  "definition": "import Mathlib\n\n\n/-!\n# SG-01 §2.3: scalar θ/W bridge\n\nOn the region `W > 0` put `θ = d W' / W` (`d > 0`; in the geometric reading `d = n - 1` for a\ntimelike and `d = n - 2` for a null congruence in `n` spacetime dimensions).  From genuine\nsecond-order differentiability we prove the Riccati identity\n\n`θ' + θ² / d = d W'' / W`.\n\nWith the frozen focusing convention `θ' = -θ²/d - ‖σ‖² - ℛ` (`ℛ` a Ricci focusing coefficient,\n`‖σ‖² ≥ 0` the shear square) this is equivalent to `W'' = -((ℛ + ‖σ‖²)/d) W`.\n\n**Status of the geometric bridge.**  Everything in this file is an identity / implication between\n*scalar* equations.  The Raychaudhuri equation enters only as an explicit hypothesis on real\nfunctions `σsq`, `R`; it is *not* derived here from a connection, a geodesic congruence or a\ncurvature tensor (no such objects exist in this project yet, see `notes/SG_00_ENV.md`).\nStatus: \"scalar identity proved; geometric bridge pending\" (SG-02).\n\nThe blow-up `θ → -∞` at the first zero of `W` proved here is a statement about scalar functions.\nOnly after a bridge identifying `W` with the geometric Jacobi/volume amplitude of a congruence, with\nthe appropriate boundary conditions, may it be read as a caustic or focal point.  Even then it is\n**not** geodesic incompleteness: an individual geodesic can be continued through a caustic.\n-/\n\nnamespace SingularityLab.Scalar\n\nopen Set Filter Topology intervalIntegral\n\n/-- The expansion `θ = d W' / W` associated with a Jacobi-type amplitude `W`. -/\nnoncomputable def expansion (d : ℝ) (W W' : ℝ → ℝ) (t : ℝ) : ℝ := d * W' t / W t\n\nsection Bridge\n\nvariable {d : ℝ} {W W' W'' : ℝ → ℝ} {t : ℝ}\n\n\n\n\n\n\n\n\n\n\n\nend Bridge\n\nsection Focusing\n\nvariable {d T κ : ℝ} {W W' W'' a σsq R : ℝ → ℝ}\n\n\n\n\n\nend Focusing\n\nend SingularityLab.Scalar\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.expansion, lines 31–32. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L31-L32. GitHub mirror push is pending authentication. The exact Lean statement and proof are supplied to Prove2Me.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [
+    {
+      "audit_id": "3ccb572f-f774-42ed-beb1-0127e1e51e1f",
+      "reviewer_id": "136472b2-7660-4cad-97ab-bc0d424d2ccd",
+      "reviewer_username": "Shuze Chen",
+      "decision": "confirm",
+      "comment": "Confirmed by the moderator at approval.",
+      "created_at": "2026-12-11T04:31:33.721722+00:00"
+    },
+    {
+      "audit_id": "756415bf-3bf4-4d91-a480-19b63289e96c",
+      "reviewer_id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+      "reviewer_username": "He Wang",
+      "decision": "confirm",
+      "comment": "Confirmed by the mission captain during proposal review.",
+      "created_at": "2026-12-11T04:31:33.96931+00:00"
+    }
+  ],
+  "readback": null
+}

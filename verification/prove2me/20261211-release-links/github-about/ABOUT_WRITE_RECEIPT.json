@@ -1,0 +1,39 @@
+{
+  "status": "PERMISSION_BLOCKED",
+  "recorded_at": "2026-12-11T21:32:12.227629+08:00",
+  "plan_sha256": "52d81374f0121aedd87157dae3d01d7b27bcc6403a2ee84c28e81e047be9f903",
+  "requested": {
+    "description": "Lean 4 formalizations of singularity theorems: smooth Lorentzian focusing and C² Hawking–Penrose causal geometry, with theorem manifests and verified proofs.",
+    "homepage": "https://doi.org/10.5281/zenodo.25089525",
+    "topics": [
+      "singularity-theorems",
+      "lean4",
+      "mathlib",
+      "formal-verification",
+      "general-relativity",
+      "lorentzian-geometry",
+      "differential-geometry",
+      "hawking-penrose",
+      "geodesic-incompleteness",
+      "mathematical-physics"
+    ]
+  },
+  "actual": {
+    "description": null,
+    "homepage": null,
+    "topics": []
+  },
+  "actions": [
+    {
+      "label": "description_homepage",
+      "method": "PATCH",
+      "http_status": 403
+    }
+  ],
+  "all_three_fields_applied": false,
+  "protected_repository_settings_unchanged": true,
+  "automatic_write_retries": 0,
+  "unknown_write_outcome": false,
+  "permission_documentation": "https://docs.github.com/en/rest/repos/repos#update-a-repository",
+  "required_fine_grained_permission": "Administration: write"
+}
