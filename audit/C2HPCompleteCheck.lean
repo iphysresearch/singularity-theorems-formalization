@@ -1,0 +1,11 @@
+import SingularityLab.Geometry.C2HPComplete
+
+open SingularityLab.Geometry
+
+#check @LorentzSpacetimeC2.C2SpacelikeHypersurfaceAt
+#check @LorentzSpacetimeC2.C2CompactSpacelikeHypersurfaceLocal
+#check @LorentzSpacetimeC2.C2HPTrappingDataComplete
+#check @LorentzSpacetimeC2.C2HPGlobalCoreComplete
+#check @LorentzSpacetimeC2.c2_hawking_penrose_complete_of_global_core
+
+#print axioms LorentzSpacetimeC2.c2_hawking_penrose_complete_of_global_core

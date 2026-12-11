@@ -1,0 +1,134 @@
+{
+  "sourceCommit": "71bfd054da07a745863f0e1afdb08415dc7d9966",
+  "nodes": [
+    {
+      "name": "SingularityLab.Scalar.budget_focusing_first_zero",
+      "publish_write_pending": false,
+      "job_id": "b5c6b5ae-139c-487f-89c2-183c575b9fb2",
+      "publish_job": {
+        "id": "b5c6b5ae-139c-487f-89c2-183c575b9fb2",
+        "kind": "problem",
+        "theorem_name": "SingularityLab.Scalar.budget_focusing_first_zero",
+        "theorem_title": "First zero and transverse derivative bound under a finite comparison budget",
+        "formal_statement": "theorem SingularityLab.Scalar.budget_focusing_first_zero\n    (hW : ∀ t, HasDerivAt W (W' t) t) (hW' : ∀ t, HasDerivAt W' (W'' t) t)\n    (hW''c : Continuous W'')\n    (ha_cont : ContinuousOn a (Icc 0 T)) (ha_nonneg : ∀ t ∈ Icc 0 T, 0 ≤ a t)\n    (hW0 : W 0 = 1) (hW'0 : W' 0 = -κ)\n    (hcmp : ∀ t ∈ Icc 0 T, 0 < W t → W'' t ≤ a t * W t)\n    (hbudget : ∫ t in (0)..T, a t < κ) (hlen : 1 ≤ (κ - ∫ t in (0)..T, a t) * T) :\n    ∃ t₀ ∈ Ioc 0 T, W t₀ = 0 ∧ (∀ s ∈ Ico 0 t₀, 0 < W s) ∧\n      W' t₀ ≤ -(κ - ∫ s in (0)..T, a s) := by sorry",
+        "natural_language_statement": "Let $W,W',W'',a:\\mathbb R\\to\\mathbb R$ be real functions; the displayed $W'$ and $W''$ are genuine derivatives, and $W''$ is continuous. Let $a$ be continuous and nonnegative on $[0,T]$, with $W(0)=1$, $W'(0)=-\\kappa$, and $W''(t)\\le a(t)W(t)$ whenever $t\\in[0,T]$ and $W(t)>0$. Write $A=\\int_0^T a(s)\\,ds$. Assume $A<\\kappa$ and $1\\le(\\kappa-A)T$. Then there is $t_0\\in(0,T]$ satisfying\n$$W(t_0)=0,\\qquad W(s)>0\\ (0\\le s<t_0),\\qquad W'(t_0)\\le-(\\kappa-A)<0.$$\nThe theorem refines zero existence to a first zero with a transverse derivative bound. It is a scalar analytic statement, with no geodesic or global causal conclusion.",
+        "definitions": "import Mathlib\n\n\n/-!\n# SG-01: finite-interval budget focusing lemma (scalar layer)\n\nFrozen contract (`notes/SG_00_01_CC.md` §2).  Let `W : ℝ → ℝ` be `C²`, with genuine derivatives\n`W'`, `W''` supplied as `HasDerivAt` data and `W''` continuous, and let `a` be continuous and\nnonnegative on `[0,T]`.  Assume\n\n* `W 0 = 1`, `W' 0 = -κ`;\n* `W'' t ≤ a t * W t` for every `t ∈ [0,T]` with `0 < W t`;\n* `A := ∫₀ᵀ a < κ` and `1 ≤ (κ - A) * T`.\n\nThen `W` vanishes somewhere in `(0,T]` (`budget_focusing`).\n\nThe proof does **not** assume that `W` is decreasing or bounded by `1`; this is established by a\nbootstrap (`deriv_neg_of_pos`): on any `[0,τ] ⊆ [0,T]` where `W > 0`, the first time `t₁` at which\n`W'` would lose its negative sign has `W ≤ 1` on `[0,t₁]`, hence `W'' ≤ a` there, and integrating\ngives `W' t₁ ≤ -κ + A < 0`, a contradiction.\n\nThis is a statement about a single real function.  It is *not* a geodesic-incompleteness statement.\nA geometric reading of a zero of `W` as a caustic of a congruence requires a bridge that is not yet\nbuilt (see `ThetaBridge`).\n-/\n\nnamespace SingularityLab.Scalar\n\nopen Set Filter Topology MeasureTheory intervalIntegral\n\nsection Budget\n\nvariable {W W' W'' a : ℝ → ℝ} {T κ : ℝ}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nend Budget\n\nsection ContDiff\n\nvariable {W a : ℝ → ℝ} {T κ : ℝ}\n\n\n\n\n\nend ContDiff\n\nend SingularityLab.Scalar\n\nopen Set Filter Topology MeasureTheory intervalIntegral\nvariable {W W' W'' a : ℝ → ℝ} {T κ : ℝ}\n",
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/BudgetFocusing.lean, SingularityLab.Scalar.budget_focusing_first_zero, lines 230–273. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/BudgetFocusing.lean#L230-L273. GitHub mirror push is pending authentication. The exact Lean statement and proof are supplied to Prove2Me.",
+        "tags": [
+          "singularity-theorems-formalization",
+          "cinf-focusing",
+          "scalar-focusing",
+          "differential-equations"
+        ],
+        "visibility": "public",
+        "status": "PUBLISHED",
+        "error_message": "",
+        "theorem_id": "01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+        "created_at": "2026-12-10T18:43:01.284075+00:00",
+        "updated_at": "2026-12-10T18:43:11.456674+00:00"
+      },
+      "theorem_id": "01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+      "proof_write_pending": false,
+      "submission_id": "e90d52d7-3181-4261-8d05-e3dbc34e2647",
+      "solution_sha256": "61aff1facfb9334be5833e4b946dbc47835e991747bb89abd16cc843cd9be312",
+      "verification": {
+        "id": "e90d52d7-3181-4261-8d05-e3dbc34e2647",
+        "theorem_id": "01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+        "user_id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+        "status": "ACCEPTED",
+        "error_message": "",
+        "file_path": "01a51fd5-865e-56aa-bf3a-51977ba4f9bf/ee0666cd-bad6-413b-97b4-eb8ea58d507b/e90d52d7-3181-4261-8d05-e3dbc34e2647.lean",
+        "created_at": "2026-12-10T18:43:14.36369+00:00",
+        "updated_at": "2026-12-10T18:44:03.241855+00:00"
+      },
+      "readback": "Proved",
+      "url": "https://prove2.me/theorems/01a51fd5-865e-56aa-bf3a-51977ba4f9bf"
+    },
+    {
+      "name": "SingularityLab.Scalar.scalar_raychaudhuri_iff",
+      "publish_write_pending": false,
+      "job_id": "6515c8d0-c9a3-40a9-8fe9-e3d4ad16085b",
+      "publish_job": {
+        "id": "6515c8d0-c9a3-40a9-8fe9-e3d4ad16085b",
+        "kind": "problem",
+        "theorem_name": "SingularityLab.Scalar.scalar_raychaudhuri_iff",
+        "theorem_title": "Scalar Raychaudhuri equation and amplitude equation are equivalent",
+        "formal_statement": "theorem SingularityLab.Scalar.scalar_raychaudhuri_iff (hd : d ≠ 0)\n    (hW : HasDerivAt W (W' t) t) (hW' : HasDerivAt W' (W'' t) t) (hWt : W t ≠ 0)\n    (σsq R : ℝ) :\n    deriv (expansion d W W') t = -(expansion d W W' t ^ 2 / d) - σsq - R ↔\n      W'' t = -((R + σsq) / d) * W t := by sorry",
+        "natural_language_statement": "Let $d\\ne0$, let $W,W',W'':\\mathbb R\\to\\mathbb R$, and fix $t\\in\\mathbb R$. Assume that $W$ has derivative $W'(t)$ at $t$, that $W'$ has derivative $W''(t)$ at $t$, and that $W(t)\\ne0$. Define $\\theta(s)=dW'(s)/W(s)$ and let $\\sigma^2,R\\in\\mathbb R$ be arbitrary real numbers. Then\n$$\\theta'(t)=-\\frac{\\theta(t)^2}{d}-\\sigma^2-R\\quad\\Longleftrightarrow\\quad W''(t)=-\\frac{R+\\sigma^2}{d}W(t).$$\nHere $\\sigma^2$ is a variable name, not an implicit nonnegativity hypothesis. The result is an equivalence of scalar equations; it does not derive Raychaudhuri's equation from a spacetime connection or curvature tensor.",
+        "definitions": "import Mathlib\nimport Definitions.Def_SingularityLab_Scalar_ThetaExpansion\n\n\n/-!\n# SG-01 §2.3: scalar θ/W bridge\n\nOn the region `W > 0` put `θ = d W' / W` (`d > 0`; in the geometric reading `d = n - 1` for a\ntimelike and `d = n - 2` for a null congruence in `n` spacetime dimensions).  From genuine\nsecond-order differentiability we prove the Riccati identity\n\n`θ' + θ² / d = d W'' / W`.\n\nWith the frozen focusing convention `θ' = -θ²/d - ‖σ‖² - ℛ` (`ℛ` a Ricci focusing coefficient,\n`‖σ‖² ≥ 0` the shear square) this is equivalent to `W'' = -((ℛ + ‖σ‖²)/d) W`.\n\n**Status of the geometric bridge.**  Everything in this file is an identity / implication between\n*scalar* equations.  The Raychaudhuri equation enters only as an explicit hypothesis on real\nfunctions `σsq`, `R`; it is *not* derived here from a connection, a geodesic congruence or a\ncurvature tensor (no such objects exist in this project yet, see `notes/SG_00_ENV.md`).\nStatus: \"scalar identity proved; geometric bridge pending\" (SG-02).\n\nThe blow-up `θ → -∞` at the first zero of `W` proved here is a statement about scalar functions.\nOnly after a bridge identifying `W` with the geometric Jacobi/volume amplitude of a congruence, with\nthe appropriate boundary conditions, may it be read as a caustic or focal point.  Even then it is\n**not** geodesic incompleteness: an individual geodesic can be continued through a caustic.\n-/\n\nnamespace SingularityLab.Scalar\n\nopen Set Filter Topology intervalIntegral\n\n\n\nsection Bridge\n\nvariable {d : ℝ} {W W' W'' : ℝ → ℝ} {t : ℝ}\n\n\n\n\n\n\n\n\n\n\n\nend Bridge\n\nsection Focusing\n\nvariable {d T κ : ℝ} {W W' W'' a σsq R : ℝ → ℝ}\n\n\n\n\n\nend Focusing\n\nend SingularityLab.Scalar\n\nopen Set Filter Topology MeasureTheory intervalIntegral\nopen SingularityLab.Scalar\nvariable {d : ℝ} {W W' W'' : ℝ → ℝ} {t : ℝ}\n",
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.scalar_raychaudhuri_iff, lines 54–71. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L54-L71. GitHub mirror push is pending authentication. The exact Lean statement and proof are supplied to Prove2Me.",
+        "tags": [
+          "singularity-theorems-formalization",
+          "cinf-focusing",
+          "scalar-focusing",
+          "differential-equations"
+        ],
+        "visibility": "public",
+        "status": "PUBLISHED",
+        "error_message": "",
+        "theorem_id": "39aa5952-a278-5aa5-aca7-5438850eeda0",
+        "created_at": "2026-12-10T18:44:09.727904+00:00",
+        "updated_at": "2026-12-10T18:44:31.386254+00:00"
+      },
+      "theorem_id": "39aa5952-a278-5aa5-aca7-5438850eeda0",
+      "proof_write_pending": false,
+      "submission_id": "f4a24b92-35cb-4c65-aff1-45330b56e0c3",
+      "solution_sha256": "7a388ef027768679389e01a215848466e25a40f62996b08bcaa0128c8172c704",
+      "verification": {
+        "id": "f4a24b92-35cb-4c65-aff1-45330b56e0c3",
+        "theorem_id": "39aa5952-a278-5aa5-aca7-5438850eeda0",
+        "user_id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+        "status": "ACCEPTED",
+        "error_message": "",
+        "file_path": "39aa5952-a278-5aa5-aca7-5438850eeda0/ee0666cd-bad6-413b-97b4-eb8ea58d507b/f4a24b92-35cb-4c65-aff1-45330b56e0c3.lean",
+        "created_at": "2026-12-10T18:44:34.370292+00:00",
+        "updated_at": "2026-12-10T18:45:18.550094+00:00"
+      },
+      "readback": "Proved",
+      "url": "https://prove2.me/theorems/39aa5952-a278-5aa5-aca7-5438850eeda0"
+    },
+    {
+      "name": "SingularityLab.Scalar.budget_focusing_theta_blowup",
+      "publish_write_pending": false,
+      "job_id": "0cdc5be9-9930-42a4-8220-395a2f277be2",
+      "publish_job": {
+        "id": "0cdc5be9-9930-42a4-8220-395a2f277be2",
+        "kind": "problem",
+        "theorem_name": "SingularityLab.Scalar.budget_focusing_theta_blowup",
+        "theorem_title": "Expansion diverges to minus infinity at the first budget-forced zero",
+        "formal_statement": "theorem SingularityLab.Scalar.budget_focusing_theta_blowup (hd : 0 < d)\n    (hW : ∀ t, HasDerivAt W (W' t) t) (hW' : ∀ t, HasDerivAt W' (W'' t) t)\n    (hW''c : Continuous W'')\n    (ha_cont : ContinuousOn a (Icc 0 T)) (ha_nonneg : ∀ t ∈ Icc 0 T, 0 ≤ a t)\n    (hW0 : W 0 = 1) (hW'0 : W' 0 = -κ)\n    (hcmp : ∀ t ∈ Icc 0 T, 0 < W t → W'' t ≤ a t * W t)\n    (hbudget : ∫ t in (0)..T, a t < κ) (hlen : 1 ≤ (κ - ∫ t in (0)..T, a t) * T) :\n    ∃ t₀ ∈ Ioc 0 T, W t₀ = 0 ∧ (∀ s ∈ Ico 0 t₀, 0 < W s) ∧\n      Tendsto (expansion d W W') (𝓝[<] t₀) atBot := by sorry",
+        "natural_language_statement": "Let $d>0$ and let $W,W',W'',a:\\mathbb R\\to\\mathbb R$ satisfy the genuine derivative, continuity, initial-value and comparison hypotheses of finite-interval budget focusing: $W(0)=1$, $W'(0)=-\\kappa$, and $W''\\le aW$ on the positive-amplitude part of $[0,T]$, where $a\\ge0$ is continuous. Write $A=\\int_0^T a(s)\\,ds$ and assume $A<\\kappa$ and $1\\le(\\kappa-A)T$. For $\\theta=dW'/W$, there exists a first zero $t_0\\in(0,T]$ with\n$$W(t_0)=0,\\qquad W(s)>0\\ (0\\le s<t_0),\\qquad \\lim_{t\\to t_0^-}\\theta(t)=-\\infty.$$\nThis is scalar expansion blow-up. Identifying it with a geometric focal event needs additional geometric hypotheses, and it is not by itself geodesic incompleteness.",
+        "definitions": "import Mathlib\nimport Definitions.Def_SingularityLab_Scalar_ThetaExpansion\n\n\n/-!\n# SG-01 §2.3: scalar θ/W bridge\n\nOn the region `W > 0` put `θ = d W' / W` (`d > 0`; in the geometric reading `d = n - 1` for a\ntimelike and `d = n - 2` for a null congruence in `n` spacetime dimensions).  From genuine\nsecond-order differentiability we prove the Riccati identity\n\n`θ' + θ² / d = d W'' / W`.\n\nWith the frozen focusing convention `θ' = -θ²/d - ‖σ‖² - ℛ` (`ℛ` a Ricci focusing coefficient,\n`‖σ‖² ≥ 0` the shear square) this is equivalent to `W'' = -((ℛ + ‖σ‖²)/d) W`.\n\n**Status of the geometric bridge.**  Everything in this file is an identity / implication between\n*scalar* equations.  The Raychaudhuri equation enters only as an explicit hypothesis on real\nfunctions `σsq`, `R`; it is *not* derived here from a connection, a geodesic congruence or a\ncurvature tensor (no such objects exist in this project yet, see `notes/SG_00_ENV.md`).\nStatus: \"scalar identity proved; geometric bridge pending\" (SG-02).\n\nThe blow-up `θ → -∞` at the first zero of `W` proved here is a statement about scalar functions.\nOnly after a bridge identifying `W` with the geometric Jacobi/volume amplitude of a congruence, with\nthe appropriate boundary conditions, may it be read as a caustic or focal point.  Even then it is\n**not** geodesic incompleteness: an individual geodesic can be continued through a caustic.\n-/\n\nnamespace SingularityLab.Scalar\n\nopen Set Filter Topology intervalIntegral\n\n\n\nsection Bridge\n\nvariable {d : ℝ} {W W' W'' : ℝ → ℝ} {t : ℝ}\n\n\n\n\n\n\n\n\n\n\n\nend Bridge\n\nsection Focusing\n\nvariable {d T κ : ℝ} {W W' W'' a σsq R : ℝ → ℝ}\n\n\n\n\n\nend Focusing\n\nend SingularityLab.Scalar\n\nopen Set Filter Topology MeasureTheory intervalIntegral\nopen SingularityLab.Scalar\nvariable {d T κ : ℝ} {W W' W'' a σsq R : ℝ → ℝ}\n",
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.budget_focusing_theta_blowup, lines 135–157. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L135-L157. GitHub mirror push is pending authentication. The exact Lean statement and proof are supplied to Prove2Me.",
+        "tags": [
+          "singularity-theorems-formalization",
+          "cinf-focusing",
+          "scalar-focusing",
+          "differential-equations"
+        ],
+        "visibility": "public",
+        "status": "PUBLISHED",
+        "error_message": "",
+        "theorem_id": "0c6506cd-0c03-5269-bba5-249e515c1877",
+        "created_at": "2026-12-10T18:45:24.19879+00:00",
+        "updated_at": "2026-12-10T18:45:33.692183+00:00"
+      },
+      "theorem_id": "0c6506cd-0c03-5269-bba5-249e515c1877",
+      "proof_write_pending": false,
+      "submission_id": "48762c67-2770-4950-a428-8737a36272aa",
+      "solution_sha256": "9778b504adf1cd6057fe8e56258cede04c7b343bb2d9cf64c5e45f52fe54935e",
+      "verification": {
+        "id": "48762c67-2770-4950-a428-8737a36272aa",
+        "theorem_id": "0c6506cd-0c03-5269-bba5-249e515c1877",
+        "user_id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+        "status": "ACCEPTED",
+        "error_message": "",
+        "file_path": "0c6506cd-0c03-5269-bba5-249e515c1877/ee0666cd-bad6-413b-97b4-eb8ea58d507b/48762c67-2770-4950-a428-8737a36272aa.lean",
+        "created_at": "2026-12-10T18:45:37.518956+00:00",
+        "updated_at": "2026-12-10T18:46:30.18729+00:00"
+      },
+      "readback": "Proved",
+      "url": "https://prove2.me/theorems/0c6506cd-0c03-5269-bba5-249e515c1877"
+    }
+  ]
+}

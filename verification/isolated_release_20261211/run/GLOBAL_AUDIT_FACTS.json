@@ -1,0 +1,10 @@
+{
+  "actual_global_log_sha256": "5404a0346c8db17d44d1f8c76a4f824c78ae8f648f223ea4e017d4d2518ba9d9",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "constants": 16860,
+  "public": 12999
+}

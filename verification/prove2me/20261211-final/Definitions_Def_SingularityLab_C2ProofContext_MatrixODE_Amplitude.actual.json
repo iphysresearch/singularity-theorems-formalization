@@ -1,0 +1,22 @@
+{
+  "definition_id": "2e218669-0314-5e28-ad95-afe17ae68e7a",
+  "definition_name": "SingularityLab_C2ProofContext_MatrixODE_Amplitude",
+  "definition_title": "Singularity Theorems II: Amplitude construction context",
+  "natural_language_statement": "This supplementary bundle retains the actual source definitions and the genuinely proved construction helpers from `SingularityLab.MatrixODE.Amplitude`. It extends the already published definition context of Singularity Theorems II, preserving every source hypothesis, binder scope, domain and normalization in the accompanying Lean declarations. Construction helpers have their real proofs here; no theorem stub or global causal-core assumption is used. The nine mission headline proofs remain separate theorem nodes.\n\nThe retained source declaration catalogue is: `SingularityLab.MatrixODE.amplitude`, `SingularityLab.MatrixODE.detRatio`.",
+  "created_at": "2026-12-11T09:18:58.889368+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "definition-context",
+    "full-proof-transfer",
+    "singularity-theorems-formalization"
+  ],
+  "definition": "import Mathlib\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Riccati\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.MatrixODE\nend SingularityLab.MatrixODE\nnamespace SingularityLab.Scalar\nend SingularityLab.Scalar\nnamespace SingularityLab.MatrixODE.HasMDerivAt\nend SingularityLab.MatrixODE.HasMDerivAt\n\n\n\n\nset_option linter.unusedSectionVars false\n\nnamespace SingularityLab.MatrixODE\n\nopen Matrix Finset Filter Topology Set\n\nvariable {d : ℕ}\n\n/-- `det A(t) / det A(t₀)`. -/\nnoncomputable def detRatio (A : ℝ → Matrix (Fin d) (Fin d) ℝ) (t₀ t : ℝ) : ℝ :=\n  (A t).det / (A t₀).det\n\n/-- Volume amplitude `W = exp(log r / d)` (equal to `r^{1/d}` on the branch `r > 0`). -/\nnoncomputable def amplitude (d : ℕ) (A : ℝ → Matrix (Fin d) (Fin d) ℝ) (t₀ t : ℝ) : ℝ :=\n  Real.exp (Real.log (detRatio A t₀ t) / d)\n\nvariable {A P K : ℝ → Matrix (Fin d) (Fin d) ℝ} {t₀ t : ℝ}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nend SingularityLab.MatrixODE\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/MatrixODE/Amplitude.lean, retained whole commands within lines 33–39. Intended publication-snapshot source link: https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/MatrixODE/Amplitude.lean#L33-L39. The GitHub mirror push is a separate publication operation.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

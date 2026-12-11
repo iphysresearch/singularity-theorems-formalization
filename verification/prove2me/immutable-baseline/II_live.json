@@ -1,0 +1,6 @@
+{
+  "http_status": 405,
+  "response": {
+    "message": "non-JSON HTTP response"
+  }
+}

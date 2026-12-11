@@ -1,0 +1,204 @@
+import SingularityLab.Geometry.RadialWarpNullClocks
+import Mathlib.Analysis.Calculus.ContDiff.Deriv
+
+/-!
+NOTCOMPILED, 2026-11-25. Candidate RadialWarpNormalizedClocks.
+Actual q=0 extension of the normalized timelike clock density. Every estimate
+is derived from the actual warp bounds; no uniform estimate is an input.
+-/
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+namespace SingularityLab.Geometry.RadialWarp
+open Set Filter Topology
+
+noncomputable def normalizedClockDensity (a : ℝ → ℝ) (q t : ℝ) : ℝ :=
+  nullClockDensity a t * Real.sqrt (1 + q ^ 2) / Real.sqrt (1 + a t ^ 2 * q ^ 2)
+
+private theorem normalizedClockScalar_estimates (A q : ℝ)
+    (hA1 : 1 ≤ A) (hAupper : A ≤ Real.sqrt 2) :
+    1 ≤ Real.sqrt 2 * A * Real.sqrt (1 + q ^ 2) / Real.sqrt (1 + A ^ 2 * q ^ 2) ∧
+      Real.sqrt 2 * A * Real.sqrt (1 + q ^ 2) / Real.sqrt (1 + A ^ 2 * q ^ 2) ≤ 2 ∧
+      0 ≤ Real.sqrt 2 * A -
+        Real.sqrt 2 * A * Real.sqrt (1 + q ^ 2) / Real.sqrt (1 + A ^ 2 * q ^ 2) ∧
+      Real.sqrt 2 * A -
+        Real.sqrt 2 * A * Real.sqrt (1 + q ^ 2) / Real.sqrt (1 + A ^ 2 * q ^ 2) ≤ q ^ 2 := by
+  let C := Real.sqrt 2 * A
+  let U := Real.sqrt (1 + q ^ 2)
+  let V := Real.sqrt (1 + A ^ 2 * q ^ 2)
+  change 1 ≤ C * U / V ∧ C * U / V ≤ 2 ∧ 0 ≤ C - C * U / V ∧ C - C * U / V ≤ q ^ 2
+  have hA0 : 0 ≤ A := le_trans zero_le_one hA1
+  have hs1 : (1 : ℝ) ≤ Real.sqrt 2 := by
+    nlinarith [Real.sqrt_nonneg (2 : ℝ), Real.sq_sqrt (show (0 : ℝ) ≤ 2 by norm_num)]
+  have hAsq1 : 1 ≤ A ^ 2 := by
+    simpa only [one_pow] using (sq_le_sq₀ (show (0 : ℝ) ≤ 1 by norm_num) hA0).mpr hA1
+  have hAsq2 : A ^ 2 ≤ 2 := by
+    calc
+      A ^ 2 ≤ (Real.sqrt 2) ^ 2 := (sq_le_sq₀ hA0 (Real.sqrt_nonneg 2)).mpr hAupper
+      _ = 2 := Real.sq_sqrt (by norm_num)
+  have hB : 0 ≤ A ^ 2 * q ^ 2 := mul_nonneg (sq_nonneg A) (sq_nonneg q)
+  have hUpos : 0 < U := Real.sqrt_pos.mpr (by nlinarith [sq_nonneg q])
+  have hVpos : 0 < V := Real.sqrt_pos.mpr (by linarith)
+  have hUsq : U ^ 2 = 1 + q ^ 2 := Real.sq_sqrt (by nlinarith [sq_nonneg q])
+  have hVsq : V ^ 2 = 1 + A ^ 2 * q ^ 2 := Real.sq_sqrt (by linarith)
+  have hU1 : 1 ≤ U := by
+    simpa only [U, Real.sqrt_one] using Real.sqrt_le_sqrt (show (1 : ℝ) ≤ 1 + q ^ 2 by nlinarith [sq_nonneg q])
+  have hV1 : 1 ≤ V := by
+    simpa only [V, Real.sqrt_one] using Real.sqrt_le_sqrt (show (1 : ℝ) ≤ 1 + A ^ 2 * q ^ 2 by linarith)
+  have hUV : U ≤ V := by
+    apply Real.sqrt_le_sqrt
+    have hm := mul_le_mul_of_nonneg_right hAsq1 (sq_nonneg q)
+    nlinarith
+  have hVAU : V ≤ A * U := by
+    apply (sq_le_sq₀ hVpos.le (mul_nonneg hA0 hUpos.le)).mp
+    rw [mul_pow, hUsq, hVsq]
+    nlinarith
+  have hVCU : V ≤ C * U := hVAU.trans (by
+    have hm := mul_le_mul_of_nonneg_right hs1 (mul_nonneg hA0 hUpos.le)
+    simpa only [C, one_mul, mul_assoc] using hm)
+  have hC0 : 0 ≤ C := mul_nonneg (Real.sqrt_nonneg 2) hA0
+  have hC2 : C ≤ 2 := by
+    calc
+      C ≤ Real.sqrt 2 * Real.sqrt 2 := mul_le_mul_of_nonneg_left hAupper (Real.sqrt_nonneg 2)
+      _ = 2 := by nlinarith [Real.sq_sqrt (show (0 : ℝ) ≤ 2 by norm_num)]
+  have hlow : 1 ≤ C * U / V := (le_div_iff₀ hVpos).mpr (by simpa only [one_mul] using hVCU)
+  have hleC : C * U / V ≤ C :=
+    (div_le_iff₀ hVpos).mpr (mul_le_mul_of_nonneg_left hUV hC0)
+  have hsum : 0 < V + U := add_pos hVpos hUpos
+  have hden : 0 < V * (V + U) := mul_pos hVpos hsum
+  have hVU : 1 ≤ V * U := one_le_mul_of_one_le_of_one_le hV1 hU1
+  have hden2 : 2 ≤ V * (V + U) := by nlinarith [hVsq]
+  have hrootdiff : V - U = ((A ^ 2 - 1) * q ^ 2) / (V + U) := by
+    apply (eq_div_iff hsum.ne').mpr
+    calc
+      (V - U) * (V + U) = V ^ 2 - U ^ 2 := by ring
+      _ = (A ^ 2 - 1) * q ^ 2 := by rw [hVsq, hUsq]; ring
+  have hrat : C - C * U / V = C * ((A ^ 2 - 1) * q ^ 2) / (V * (V + U)) := by
+    calc
+      C - C * U / V = C * (V - U) / V := by field_simp [hVpos.ne'] <;> ring
+      _ = _ := by rw [hrootdiff]; field_simp [hVpos.ne', hsum.ne'] <;> ring
+  have hcoef : C * (A ^ 2 - 1) ≤ 2 := by
+    calc
+      C * (A ^ 2 - 1) ≤ 2 * 1 := mul_le_mul hC2 (by linarith) (by linarith) (by norm_num)
+      _ = 2 := by norm_num
+  have herr : C - C * U / V ≤ q ^ 2 := by
+    rw [hrat]
+    apply (div_le_iff₀ hden).mpr
+    calc
+      C * ((A ^ 2 - 1) * q ^ 2) = (C * (A ^ 2 - 1)) * q ^ 2 := by ring
+      _ ≤ 2 * q ^ 2 := mul_le_mul_of_nonneg_right hcoef (sq_nonneg q)
+      _ = q ^ 2 * 2 := by ring
+      _ ≤ q ^ 2 * (V * (V + U)) := mul_le_mul_of_nonneg_left hden2 (sq_nonneg q)
+  exact ⟨hlow, hleC.trans hC2, sub_nonneg.mpr hleC, herr⟩
+
+theorem normalizedClockDensity_estimates {a : ℝ → ℝ}
+    (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2) (q t : ℝ) :
+    1 ≤ normalizedClockDensity a q t ∧ normalizedClockDensity a q t ≤ 2 ∧
+      0 ≤ nullClockDensity a t - normalizedClockDensity a q t ∧
+      nullClockDensity a t - normalizedClockDensity a q t ≤ q ^ 2 := by
+  simpa only [normalizedClockDensity, nullClockDensity] using
+    normalizedClockScalar_estimates (a t) q (hlower t) (hupper t)
+
+theorem normalizedClockDensity_lower {a : ℝ → ℝ}
+    (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2) (q t : ℝ) :
+    1 ≤ normalizedClockDensity a q t := (normalizedClockDensity_estimates hlower hupper q t).1
+
+theorem normalizedClockDensity_pos {a : ℝ → ℝ}
+    (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2) (q t : ℝ) :
+    0 < normalizedClockDensity a q t :=
+  lt_of_lt_of_le zero_lt_one (normalizedClockDensity_lower hlower hupper q t)
+
+theorem normalizedClockDensity_upper {a : ℝ → ℝ}
+    (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2) (q t : ℝ) :
+    normalizedClockDensity a q t ≤ 2 := (normalizedClockDensity_estimates hlower hupper q t).2.1
+
+theorem normalizedClockDensity_error {a : ℝ → ℝ}
+    (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2) (q t : ℝ) :
+    0 ≤ nullClockDensity a t - normalizedClockDensity a q t ∧
+      nullClockDensity a t - normalizedClockDensity a q t ≤ q ^ 2 :=
+  (normalizedClockDensity_estimates hlower hupper q t).2.2
+
+theorem normalizedClockDensity_zero_parameter (a : ℝ → ℝ) (t : ℝ) :
+    normalizedClockDensity a 0 t = nullClockDensity a t := by simp [normalizedClockDensity]
+
+theorem normalizedClockDensity_contDiff {a : ℝ → ℝ}
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (q : ℝ) :
+    ContDiff ℝ (⊤ : ℕ∞) (normalizedClockDensity a q) := by
+  have hrad : ∀ t, 0 < 1 + a t ^ 2 * q ^ 2 := by
+    intro t
+    nlinarith [mul_nonneg (sq_nonneg (a t)) (sq_nonneg q)]
+  have hden := (contDiff_const.add ((ha.pow 2).mul contDiff_const)).sqrt (fun t => (hrad t).ne')
+  unfold normalizedClockDensity nullClockDensity
+  exact ((contDiff_const.mul ha).mul contDiff_const).div hden
+    (fun t => (Real.sqrt_pos.mpr (hrad t)).ne')
+
+noncomputable def normalizedAffineClock (a : ℝ → ℝ) (q : ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hlower : ∀ t, 1 ≤ a t)
+    (hupper : ∀ t, a t ≤ Real.sqrt 2) : ℝ ≃ₜ ℝ :=
+  BounceWindow.integralClockHomeo (normalizedClockDensity a q)
+    (normalizedClockDensity_contDiff ha q).continuous (normalizedClockDensity_pos hlower hupper q)
+    1 one_pos (by simpa only [one_mul] using normalizedClockDensity_lower hlower hupper q)
+
+noncomputable def normalizedTime (a : ℝ → ℝ) (q : ℝ)
+    (ha : ContDiff ℝ (⊤ : ℕ∞) a) (hlower : ∀ t, 1 ≤ a t)
+    (hupper : ∀ t, a t ≤ Real.sqrt 2) : ℝ → ℝ :=
+  (normalizedAffineClock a q ha hlower hupper).symm
+
+variable {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a)
+  (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2) (q : ℝ)
+
+theorem normalizedAffineClock_apply (t : ℝ) :
+    normalizedAffineClock a q ha hlower hupper t =
+      BounceWindow.integralClock (normalizedClockDensity a q) t := rfl
+
+theorem normalizedAffineClock_hasDerivAt (t : ℝ) :
+    HasDerivAt (normalizedAffineClock a q ha hlower hupper : ℝ → ℝ)
+      (normalizedClockDensity a q t) t :=
+  BounceWindow.integralClock_hasDerivAt (normalizedClockDensity_contDiff ha q).continuous t
+
+theorem normalizedTime_hasDerivAt (s : ℝ) :
+    HasDerivAt (normalizedTime a q ha hlower hupper)
+      (normalizedClockDensity a q (normalizedTime a q ha hlower hupper s))⁻¹ s :=
+  BounceWindow.integralClockHomeo_symm_hasDerivAt (normalizedClockDensity a q)
+    (normalizedClockDensity_contDiff ha q).continuous (normalizedClockDensity_pos hlower hupper q)
+    1 one_pos (by simpa only [one_mul] using normalizedClockDensity_lower hlower hupper q) s
+
+theorem normalizedAffineClock_contDiff :
+    ContDiff ℝ (⊤ : ℕ∞) (normalizedAffineClock a q ha hlower hupper : ℝ → ℝ) := by
+  apply contDiff_infty_iff_deriv.mpr
+  have hd : deriv (normalizedAffineClock a q ha hlower hupper : ℝ → ℝ) =
+      normalizedClockDensity a q :=
+    funext fun t => (normalizedAffineClock_hasDerivAt ha hlower hupper q t).deriv
+  exact ⟨fun t => (normalizedAffineClock_hasDerivAt ha hlower hupper q t).differentiableAt,
+    by rw [hd]; exact normalizedClockDensity_contDiff ha q⟩
+
+theorem normalizedTime_contDiff :
+    ContDiff ℝ (⊤ : ℕ∞) (normalizedTime a q ha hlower hupper) :=
+  (normalizedAffineClock a q ha hlower hupper).contDiff_symm_deriv
+    (fun t => (normalizedClockDensity_pos hlower hupper q t).ne')
+    (normalizedAffineClock_hasDerivAt ha hlower hupper q)
+    (normalizedAffineClock_contDiff ha hlower hupper q)
+
+theorem normalizedAffineClock_zero : normalizedAffineClock a q ha hlower hupper 0 = 0 := by
+  change BounceWindow.integralClock (normalizedClockDensity a q) 0 = 0
+  simp [BounceWindow.integralClock]
+
+theorem normalizedTime_zero : normalizedTime a q ha hlower hupper 0 = 0 := by
+  have h := (normalizedAffineClock a q ha hlower hupper).symm_apply_apply (0 : ℝ)
+  rw [normalizedAffineClock_zero ha hlower hupper q] at h
+  exact h
+
+theorem normalizedAffineClock_zero_parameter :
+    normalizedAffineClock a 0 ha hlower hupper = nullAffineClock a ha hlower := by
+  have hρ : normalizedClockDensity a 0 = nullClockDensity a :=
+    funext (normalizedClockDensity_zero_parameter a)
+  ext t
+  change BounceWindow.integralClock (normalizedClockDensity a 0) t =
+    BounceWindow.integralClock (nullClockDensity a) t
+  rw [hρ]
+
+theorem normalizedTime_zero_parameter :
+    normalizedTime a 0 ha hlower hupper = nullTime a ha hlower := by
+  unfold normalizedTime nullTime
+  rw [normalizedAffineClock_zero_parameter ha hlower hupper]
+
+end SingularityLab.Geometry.RadialWarp

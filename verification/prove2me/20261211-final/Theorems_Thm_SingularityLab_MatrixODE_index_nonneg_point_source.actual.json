@@ -1,0 +1,23 @@
+{
+  "theorem_id": "baf7bf93-7257-584b-ae86-13ecfe76b9d4",
+  "theorem_name": "SingularityLab.MatrixODE.index_nonneg_point_source",
+  "theorem_title": "index nonneg point source",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.MatrixODE.index_nonneg_point_source (hSo : IsOpen S) (hSc : IsPreconnected S) (hab : a ≤ b)\n    (hsub : Icc a b ⊆ S)\n    (hA : ∀ t ∈ S, HasMDerivAt A (P t) t) (hP : ∀ t ∈ S, HasMDerivAt P (-(K t * A t)) t)\n    (hK : ∀ t ∈ S, (K t)ᵀ = K t) (hKc : ∀ t ∈ Icc a b, ContinuousAt K t)\n    (hAa : A a = 0) (hPa : P a = 1) (hdet : ∀ t ∈ Ioc a b, (A t).det ≠ 0)\n    (hV : ∀ t ∈ Icc a b, HasVDerivAt V (V' t) t) (hV'c : ∀ t ∈ Icc a b, ContinuousAt V' t)\n    (hVa : V a = 0) (hVb : V b = 0) : 0 ≤ indexForm K V V' a b := by sorry",
+  "natural_language_statement": "**Non-negativity of the index form without conjugate points** (point source at `a`):\nif the point-source Jacobi tensor (`A(a) = 0`, `A'(a) = I`, zero Wronskian) is invertible on\n`(a,b]`, then `I(V) ≥ 0` for every test field with `V(a) = V(b) = 0`.\n\nThis supporting theorem retains the frozen source's complete quantified statement and all of its hypotheses. It is a proof dependency of the C² singularity-theorem development, rather than an additional mission assumption.\n\nExact quantified source type:\n```lean\n∀ {d : ℕ} {V : ℝ → Fin d → ℝ} {A P K : ℝ → Matrix (Fin d) (Fin d) ℝ} {S : Set ℝ} {V' : ℝ → Fin d → ℝ} {a b : ℝ},\n  IsOpen S →\n    IsPreconnected S →\n      a ≤ b →\n        Set.Icc a b ⊆ S →\n          (∀ t ∈ S, SingularityLab.MatrixODE.HasMDerivAt A (P t) t) →\n            (∀ t ∈ S, SingularityLab.MatrixODE.HasMDerivAt P (-(K t * A t)) t) →\n              (∀ t ∈ S, (K t).transpose = K t) →\n                (∀ t ∈ Set.Icc a b, ContinuousAt K t) →\n                  A a = 0 →\n                    P a = 1 →\n                      (∀ t ∈ Set.Ioc a b, (A t).det ≠ 0) →\n                        (∀ t ∈ Set.Icc a b, SingularityLab.MatrixODE.HasVDerivAt V (V' t) t) →\n                          (∀ t ∈ Set.Icc a b, ContinuousAt V' t) →\n                            V a = 0 → V b = 0 → 0 ≤ SingularityLab.MatrixODE.indexForm K V V' a b\n```",
+  "created_at": "2026-12-11T09:22:31.833706+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\nimport Definitions.Def_SingularityLab_C2Context_MatrixODE_Riccati\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Amplitude\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Calculus\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_IndexForm\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Riccati\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.MatrixODE\nend SingularityLab.MatrixODE\nnamespace SingularityLab.Scalar\nend SingularityLab.Scalar\nnamespace SingularityLab.MatrixODE.HasMDerivAt\nend SingularityLab.MatrixODE.HasMDerivAt\nset_option linter.unusedSectionVars false\nnamespace SingularityLab.MatrixODE\nend SingularityLab.MatrixODE\nopen SingularityLab\nopen SingularityLab.MatrixODE\nopen Matrix Finset Filter Topology Set MeasureTheory intervalIntegral\nvariable {d : ℕ}\nvariable {V W : ℝ → Fin d → ℝ} {V' W' : Fin d → ℝ} {t : ℝ}\nvariable {A P K : ℝ → Matrix (Fin d) (Fin d) ℝ}\nvariable {S : Set ℝ} {V' : ℝ → Fin d → ℝ} {a b : ℝ}\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/MatrixODE/IndexForm.lean, SingularityLab.MatrixODE.index_nonneg_point_source, lines 230–287. The exact source statement and its genuine source proof are transferred without adding hypotheses. Intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/MatrixODE/IndexForm.lean#L230-L287. GitHub mirror push has not been confirmed and is tracked separately.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

@@ -1,0 +1,775 @@
+import Mathlib
+import Definitions.Def_SingularityLab_C2Context_Geometry_Along
+import Definitions.Def_SingularityLab_C2Context_Geometry_AlongODE
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2AlongDefs
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2CausalDefs
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2Chart
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2ChartDefs
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2CompactBase
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2CompactProp
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2ConjDefs
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2Defs
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2DirectionSphereBundle
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2ExampleDefs
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2FlowDefs
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2Geodesic
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2HP1970Statement
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2HPComplete
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2HPDefs
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2HPGlobalBridge
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2HalfDefs
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2Metric
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2NormalDirectionCompactCover
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2NullDirectionTransition
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2OrientedTrappedFocal
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2Q3Spec
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2RadialDefs
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2Spacetime
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2SpacetimeDefs
+import Definitions.Def_SingularityLab_C2Context_Geometry_C2TwoChartDefs
+import Definitions.Def_SingularityLab_C2Context_Geometry_LeviCivita
+import Definitions.Def_SingularityLab_C2Context_Geometry_Lorentz
+import Definitions.Def_SingularityLab_C2Context_Geometry_Minkowski
+import Definitions.Def_SingularityLab_C2Context_Geometry_SG31Spec
+import Definitions.Def_SingularityLab_C2Context_Geometry_SG32Spec
+import Definitions.Def_SingularityLab_C2Context_Geometry_Spacetime
+import Definitions.Def_SingularityLab_C2Context_MatrixODE_Riccati
+import Definitions.Def_SingularityLab_C2ProofContext_Analysis_C1FlowVar
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_Along
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2Along
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2AlongDefs
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2AlongLocal
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2BoundaryLocalNull
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CausalCone
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CausalCoreHelpers
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CausalDefs
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CausalHorizonBase
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CausalLengthBase
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CausalMain
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CausalPW
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CausalPiece
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CausalRadial
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CausalSets
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2ChartCorrectionPhase
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2ChartNormalCompatibility
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2ChartNullDirections
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CompactChartBall
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CompactNormalDirections
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CompactNullDevelopment
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CompactProp
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2ConjDefs
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2ConjIndex
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2CornerTimelike
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2DirectionSphereBundle
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2EmbeddedCarrierShrink
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2EmbeddedChartRead
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2EmbeddedTangent
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2ExpDefs
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2ExpansionFrameInvariant
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2FiniteCausalCover
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2FixedScaleFocalInput
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2FixedScaleNormalData
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2FlowDefs
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2FutureGeodesicChain
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2GSegReverse
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2GlobalDirectionScale
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2GlobalSurfaceExpansion
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2HPDefs
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2LengthInside
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2LocalExpansionRead
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2NonlinearChartSplice
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2NonlinearJunctionRepair
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2NullDefs
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2PastCausalRay
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2PastChainDevelopment
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2PastGeodesicChain
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2PastRayAppend
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2PostFocalAssemblyHelpers
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2Q3Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2RadialDefs
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2RadialFamily
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2RadialGSeg
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2RadialTime
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2SelectedNullNormalization
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2SelectedNullRayClassification
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2Spacetime
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2TangentMaxGeoContinuity
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2ThreeBlockGrid
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2ThreeBlockRaw
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2TimeReverse
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2TrappedFocalEvent
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2TrappedReduce
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2UniformChartBall
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_C2UniformChartRepair
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_ChartCausal
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_ChartChange
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_Curvature
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_Curve
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_ExpMap
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_Frame
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_GeodesicFlow
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_LeviCivita
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_LocalCausal
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_LocalCausalChart
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_LocalNormal
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_Lorentz
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_NullNormalPair
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_NullSurface
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG22Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG23Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG24Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG25Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG26Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG27Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG28Sat
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG28Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG29Reparam
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG29Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG30Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG31Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG32Bridge
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG32Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG33Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG34Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG35Chart
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG35Head
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG35Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG36Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG38Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG39Main
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG39Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_SG40Spec
+import Definitions.Def_SingularityLab_C2ProofContext_Geometry_Spacetime
+import Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Amplitude
+import Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Calculus
+import Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_IndexForm
+import Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_PlateauAverage
+import Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Riccati
+import Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_TidalVanish
+import Theorems.Thm_SingularityLab_Geometry_LorentzSpacetimeC2_c2_initial_normal_of_endpoint_mem_efut_spacelike
+import Theorems.Thm_SingularityLab_Geometry_LorentzSpacetimeC2_exists_c2_future_null_maxGeo_to_efut
+
+namespace SingularityLab
+end SingularityLab
+namespace SingularityLab.Analysis
+end SingularityLab.Analysis
+namespace SingularityLab.Geometry
+end SingularityLab.Geometry
+namespace SingularityLab.MatrixODE
+end SingularityLab.MatrixODE
+namespace SingularityLab.Scalar
+end SingularityLab.Scalar
+namespace SingularityLab.Analysis.LocalFlowData
+end SingularityLab.Analysis.LocalFlowData
+namespace SingularityLab.Geometry.C1Along
+end SingularityLab.Geometry.C1Along
+namespace SingularityLab.Geometry.C2AtlasScaleCover
+end SingularityLab.Geometry.C2AtlasScaleCover
+namespace SingularityLab.Geometry.C2ChartBall
+end SingularityLab.Geometry.C2ChartBall
+namespace SingularityLab.Geometry.C2EmbeddedCarrierChart
+end SingularityLab.Geometry.C2EmbeddedCarrierChart
+namespace SingularityLab.Geometry.FormAlg
+end SingularityLab.Geometry.FormAlg
+namespace SingularityLab.Geometry.HalfSpace
+end SingularityLab.Geometry.HalfSpace
+namespace SingularityLab.Geometry.IsLorentzian
+end SingularityLab.Geometry.IsLorentzian
+namespace SingularityLab.Geometry.LorentzMetric
+end SingularityLab.Geometry.LorentzMetric
+namespace SingularityLab.Geometry.LorentzMetricC2
+end SingularityLab.Geometry.LorentzMetricC2
+namespace SingularityLab.Geometry.LorentzSpacetime
+end SingularityLab.Geometry.LorentzSpacetime
+namespace SingularityLab.Geometry.LorentzSpacetimeC2
+end SingularityLab.Geometry.LorentzSpacetimeC2
+namespace SingularityLab.Geometry.Minkowski
+end SingularityLab.Geometry.Minkowski
+namespace SingularityLab.Geometry.PW
+end SingularityLab.Geometry.PW
+namespace SingularityLab.Geometry.PWC2
+end SingularityLab.Geometry.PWC2
+namespace SingularityLab.Geometry.PlaneWave
+end SingularityLab.Geometry.PlaneWave
+namespace SingularityLab.Geometry.SG22Spec
+end SingularityLab.Geometry.SG22Spec
+namespace SingularityLab.Geometry.SG23Spec
+end SingularityLab.Geometry.SG23Spec
+namespace SingularityLab.Geometry.SG24Spec
+end SingularityLab.Geometry.SG24Spec
+namespace SingularityLab.Geometry.SG25Spec
+end SingularityLab.Geometry.SG25Spec
+namespace SingularityLab.Geometry.SG26Spec
+end SingularityLab.Geometry.SG26Spec
+namespace SingularityLab.Geometry.SG27Cone
+end SingularityLab.Geometry.SG27Cone
+namespace SingularityLab.Geometry.SG27Spec
+end SingularityLab.Geometry.SG27Spec
+namespace SingularityLab.Geometry.SG28Spec
+end SingularityLab.Geometry.SG28Spec
+namespace SingularityLab.Geometry.SG29RSpec
+end SingularityLab.Geometry.SG29RSpec
+namespace SingularityLab.Geometry.SG29Spec
+end SingularityLab.Geometry.SG29Spec
+namespace SingularityLab.Geometry.SG30Spec
+end SingularityLab.Geometry.SG30Spec
+namespace SingularityLab.Geometry.SG31Spec
+end SingularityLab.Geometry.SG31Spec
+namespace SingularityLab.Geometry.SG32Spec
+end SingularityLab.Geometry.SG32Spec
+namespace SingularityLab.Geometry.SG33Spec
+end SingularityLab.Geometry.SG33Spec
+namespace SingularityLab.Geometry.SG34Spec
+end SingularityLab.Geometry.SG34Spec
+namespace SingularityLab.Geometry.SG35Chart
+end SingularityLab.Geometry.SG35Chart
+namespace SingularityLab.Geometry.SG35Spec
+end SingularityLab.Geometry.SG35Spec
+namespace SingularityLab.Geometry.SG36Spec
+end SingularityLab.Geometry.SG36Spec
+namespace SingularityLab.Geometry.SG37Spec
+end SingularityLab.Geometry.SG37Spec
+namespace SingularityLab.Geometry.SG38Spec
+end SingularityLab.Geometry.SG38Spec
+namespace SingularityLab.Geometry.SG39Spec
+end SingularityLab.Geometry.SG39Spec
+namespace SingularityLab.Geometry.SG40Spec
+end SingularityLab.Geometry.SG40Spec
+namespace SingularityLab.Geometry.StrictC2
+end SingularityLab.Geometry.StrictC2
+namespace SingularityLab.Geometry.TwoChart
+end SingularityLab.Geometry.TwoChart
+namespace SingularityLab.MatrixODE.ForwardHalfPlateauAverage
+end SingularityLab.MatrixODE.ForwardHalfPlateauAverage
+namespace SingularityLab.MatrixODE.HasMDerivAt
+end SingularityLab.MatrixODE.HasMDerivAt
+namespace SingularityLab.MatrixODE.HasVDerivAt
+end SingularityLab.MatrixODE.HasVDerivAt
+namespace SingularityLab.MatrixODE.PlateauAverageNonneg
+end SingularityLab.MatrixODE.PlateauAverageNonneg
+namespace SingularityLab.MatrixODE.TwoSidedHalfPlateauAverage
+end SingularityLab.MatrixODE.TwoSidedHalfPlateauAverage
+namespace SingularityLab.Geometry.C2AtlasScaleCover.mk
+end SingularityLab.Geometry.C2AtlasScaleCover.mk
+namespace SingularityLab.Geometry.C2EmbeddedCarrierChart.mk
+end SingularityLab.Geometry.C2EmbeddedCarrierChart.mk
+namespace SingularityLab.Geometry.LorentzMetric.ChartMap
+end SingularityLab.Geometry.LorentzMetric.ChartMap
+namespace SingularityLab.Geometry.LorentzMetric.HypersurfacePatch
+end SingularityLab.Geometry.LorentzMetric.HypersurfacePatch
+namespace SingularityLab.Geometry.LorentzMetric.IsFocalTensor
+end SingularityLab.Geometry.LorentzMetric.IsFocalTensor
+namespace SingularityLab.Geometry.LorentzMetric.IsGeodesic
+end SingularityLab.Geometry.LorentzMetric.IsGeodesic
+namespace SingularityLab.Geometry.LorentzMetric.IsGeodesicVariation
+end SingularityLab.Geometry.LorentzMetric.IsGeodesicVariation
+namespace SingularityLab.Geometry.LorentzMetric.IsJacobiField
+end SingularityLab.Geometry.LorentzMetric.IsJacobiField
+namespace SingularityLab.Geometry.LorentzMetric.IsNullFrame
+end SingularityLab.Geometry.LorentzMetric.IsNullFrame
+namespace SingularityLab.Geometry.LorentzMetric.IsTimelikeFrame
+end SingularityLab.Geometry.LorentzMetric.IsTimelikeFrame
+namespace SingularityLab.Geometry.LorentzMetric.IsVariation
+end SingularityLab.Geometry.LorentzMetric.IsVariation
+namespace SingularityLab.Geometry.LorentzMetric.NullNormalPatch
+end SingularityLab.Geometry.LorentzMetric.NullNormalPatch
+namespace SingularityLab.Geometry.LorentzMetric.UNData
+end SingularityLab.Geometry.LorentzMetric.UNData
+namespace SingularityLab.Geometry.LorentzMetric.mk
+end SingularityLab.Geometry.LorentzMetric.mk
+namespace SingularityLab.Geometry.LorentzMetricC2.ChartMapC3
+end SingularityLab.Geometry.LorentzMetricC2.ChartMapC3
+namespace SingularityLab.Geometry.LorentzMetricC2.IsC1PhaseFlow
+end SingularityLab.Geometry.LorentzMetricC2.IsC1PhaseFlow
+namespace SingularityLab.Geometry.LorentzMetricC2.IsGeodesic
+end SingularityLab.Geometry.LorentzMetricC2.IsGeodesic
+namespace SingularityLab.Geometry.LorentzMetricC2.IsJacobiField
+end SingularityLab.Geometry.LorentzMetricC2.IsJacobiField
+namespace SingularityLab.Geometry.LorentzMetricC2.mk
+end SingularityLab.Geometry.LorentzMetricC2.mk
+namespace SingularityLab.Geometry.LorentzSpacetime.AllInextCausalGeodesicsConjugate
+end SingularityLab.Geometry.LorentzSpacetime.AllInextCausalGeodesicsConjugate
+namespace SingularityLab.Geometry.LorentzSpacetime.C1At
+end SingularityLab.Geometry.LorentzSpacetime.C1At
+namespace SingularityLab.Geometry.LorentzSpacetime.CCone
+end SingularityLab.Geometry.LorentzSpacetime.CCone
+namespace SingularityLab.Geometry.LorentzSpacetime.CLIn
+end SingularityLab.Geometry.LorentzSpacetime.CLIn
+namespace SingularityLab.Geometry.LorentzSpacetime.Caus
+end SingularityLab.Geometry.LorentzSpacetime.Caus
+namespace SingularityLab.Geometry.LorentzSpacetime.CausLen
+end SingularityLab.Geometry.LorentzSpacetime.CausLen
+namespace SingularityLab.Geometry.LorentzSpacetime.CausalCover
+end SingularityLab.Geometry.LorentzSpacetime.CausalCover
+namespace SingularityLab.Geometry.LorentzSpacetime.Chain
+end SingularityLab.Geometry.LorentzSpacetime.Chain
+namespace SingularityLab.Geometry.LorentzSpacetime.ChartC
+end SingularityLab.Geometry.LorentzSpacetime.ChartC
+namespace SingularityLab.Geometry.LorentzSpacetime.ChartPiece
+end SingularityLab.Geometry.LorentzSpacetime.ChartPiece
+namespace SingularityLab.Geometry.LorentzSpacetime.ChartT
+end SingularityLab.Geometry.LorentzSpacetime.ChartT
+namespace SingularityLab.Geometry.LorentzSpacetime.ChartVarAt
+end SingularityLab.Geometry.LorentzSpacetime.ChartVarAt
+namespace SingularityLab.Geometry.LorentzSpacetime.Chron
+end SingularityLab.Geometry.LorentzSpacetime.Chron
+namespace SingularityLab.Geometry.LorentzSpacetime.GSeg
+end SingularityLab.Geometry.LorentzSpacetime.GSeg
+namespace SingularityLab.Geometry.LorentzSpacetime.HyperData
+end SingularityLab.Geometry.LorentzSpacetime.HyperData
+namespace SingularityLab.Geometry.LorentzSpacetime.HypersurfacePatch
+end SingularityLab.Geometry.LorentzSpacetime.HypersurfacePatch
+namespace SingularityLab.Geometry.LorentzSpacetime.IsAchronal
+end SingularityLab.Geometry.LorentzSpacetime.IsAchronal
+namespace SingularityLab.Geometry.LorentzSpacetime.IsCausalCurve
+end SingularityLab.Geometry.LorentzSpacetime.IsCausalCurve
+namespace SingularityLab.Geometry.LorentzSpacetime.IsCausallyComplete
+end SingularityLab.Geometry.LorentzSpacetime.IsCausallyComplete
+namespace SingularityLab.Geometry.LorentzSpacetime.IsJacobiAlong
+end SingularityLab.Geometry.LorentzSpacetime.IsJacobiAlong
+namespace SingularityLab.Geometry.LorentzSpacetime.IsMaximalSpacetimeGeodesic
+end SingularityLab.Geometry.LorentzSpacetime.IsMaximalSpacetimeGeodesic
+namespace SingularityLab.Geometry.LorentzSpacetime.IsNullFrameAlong
+end SingularityLab.Geometry.LorentzSpacetime.IsNullFrameAlong
+namespace SingularityLab.Geometry.LorentzSpacetime.IsParallelAlong
+end SingularityLab.Geometry.LorentzSpacetime.IsParallelAlong
+namespace SingularityLab.Geometry.LorentzSpacetime.IsPastInextCausal
+end SingularityLab.Geometry.LorentzSpacetime.IsPastInextCausal
+namespace SingularityLab.Geometry.LorentzSpacetime.IsPastInextTimelike
+end SingularityLab.Geometry.LorentzSpacetime.IsPastInextTimelike
+namespace SingularityLab.Geometry.LorentzSpacetime.IsPiece
+end SingularityLab.Geometry.LorentzSpacetime.IsPiece
+namespace SingularityLab.Geometry.LorentzSpacetime.IsSpacetimeGeodesic
+end SingularityLab.Geometry.LorentzSpacetime.IsSpacetimeGeodesic
+namespace SingularityLab.Geometry.LorentzSpacetime.IsTimelikeCurve
+end SingularityLab.Geometry.LorentzSpacetime.IsTimelikeCurve
+namespace SingularityLab.Geometry.LorentzSpacetime.IsTimelikeFrameAlong
+end SingularityLab.Geometry.LorentzSpacetime.IsTimelikeFrameAlong
+namespace SingularityLab.Geometry.LorentzSpacetime.JacobiAt
+end SingularityLab.Geometry.LorentzSpacetime.JacobiAt
+namespace SingularityLab.Geometry.LorentzSpacetime.LCChart
+end SingularityLab.Geometry.LorentzSpacetime.LCChart
+namespace SingularityLab.Geometry.LorentzSpacetime.NoPastEnd
+end SingularityLab.Geometry.LorentzSpacetime.NoPastEnd
+namespace SingularityLab.Geometry.LorentzSpacetime.NullHalfLinePlateauAverage
+end SingularityLab.Geometry.LorentzSpacetime.NullHalfLinePlateauAverage
+namespace SingularityLab.Geometry.LorentzSpacetime.NullRicciConvergence
+end SingularityLab.Geometry.LorentzSpacetime.NullRicciConvergence
+namespace SingularityLab.Geometry.LorentzSpacetime.PW
+end SingularityLab.Geometry.LorentzSpacetime.PW
+namespace SingularityLab.Geometry.LorentzSpacetime.ParallelAt
+end SingularityLab.Geometry.LorentzSpacetime.ParallelAt
+namespace SingularityLab.Geometry.LorentzSpacetime.PastRay
+end SingularityLab.Geometry.LorentzSpacetime.PastRay
+namespace SingularityLab.Geometry.LorentzSpacetime.RicciConvergence
+end SingularityLab.Geometry.LorentzSpacetime.RicciConvergence
+namespace SingularityLab.Geometry.LorentzSpacetime.ScreenData
+end SingularityLab.Geometry.LorentzSpacetime.ScreenData
+namespace SingularityLab.Geometry.LorentzSpacetime.SpacelikePatch
+end SingularityLab.Geometry.LorentzSpacetime.SpacelikePatch
+namespace SingularityLab.Geometry.LorentzSpacetime.StronglyCausalAt
+end SingularityLab.Geometry.LorentzSpacetime.StronglyCausalAt
+namespace SingularityLab.Geometry.LorentzSpacetime.SurfaceJacobiData
+end SingularityLab.Geometry.LorentzSpacetime.SurfaceJacobiData
+namespace SingularityLab.Geometry.LorentzSpacetime.TCone
+end SingularityLab.Geometry.LorentzSpacetime.TCone
+namespace SingularityLab.Geometry.LorentzSpacetime.TL
+end SingularityLab.Geometry.LorentzSpacetime.TL
+namespace SingularityLab.Geometry.LorentzSpacetime.TLs
+end SingularityLab.Geometry.LorentzSpacetime.TLs
+namespace SingularityLab.Geometry.LorentzSpacetime.TimelikePlateauAverage
+end SingularityLab.Geometry.LorentzSpacetime.TimelikePlateauAverage
+namespace SingularityLab.Geometry.LorentzSpacetime.TimelikeRicciConvergence
+end SingularityLab.Geometry.LorentzSpacetime.TimelikeRicciConvergence
+namespace SingularityLab.Geometry.LorentzSpacetime.mk
+end SingularityLab.Geometry.LorentzSpacetime.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.AlongDiffAt
+end SingularityLab.Geometry.LorentzSpacetimeC2.AlongDiffAt
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2AllCausalGeodesicsConjugate
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2AllCausalGeodesicsConjugate
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundaryArcChart
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundaryArcChart
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundarySuffixDevelopment
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundarySuffixDevelopment
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2CLIn
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2CLIn
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2Caus
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2Caus
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalCover
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalCover
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalDisconnectionBy
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalDisconnectionBy
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalDisconnectionWitness
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalDisconnectionWitness
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2Chron
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2Chron
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2CompactSurfaceSupport
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2CompactSurfaceSupport
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2ConeAt
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2ConeAt
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedFutureTrappedSurface
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedFutureTrappedSurface
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2FocalTimeCertificate
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2FocalTimeCertificate
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2FutureChain
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2FutureChain
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2GSeg
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2GSeg
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2HPGlobalBridge
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2HPGlobalBridge
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2HPGlobalCore
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2HPGlobalCore
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2HPGlobalCoreComplete
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2HPGlobalCoreComplete
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2IsAchronal
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2IsAchronal
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2IsFutureTrapped
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2IsFutureTrapped
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2IsPastInextCausal
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2IsPastInextCausal
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2IsPastInextTimelike
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2IsPastInextTimelike
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2IsPastTrapped
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2IsPastTrapped
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2LocalChart
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2LocalChart
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2NoPastEnd
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2NoPastEnd
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2NullCongruenceFamily
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2NullCongruenceFamily
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2PastCausalRay
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2PastCausalRay
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2PastChain
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2PastChain
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2PastTimelikeRay
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2PastTimelikeRay
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2Q4CompactnessData
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2Q4CompactnessData
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2RegularCarrierPatch
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2RegularCarrierPatch
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2SelectedFutureNullPair
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2SelectedFutureNullPair
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2SelectedFutureTrappedPoint
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2SelectedFutureTrappedPoint
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2StronglyCausal
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2StronglyCausal
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2TL
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2TL
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2TLs
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2TLs
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2TrappedFocalDichotomy
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2TrappedFocalDichotomy
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2TrappedSurfaceData
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2TrappedSurfaceData
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.CCPiece
+end SingularityLab.Geometry.LorentzSpacetimeC2.CCPiece
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.CausIn
+end SingularityLab.Geometry.LorentzSpacetimeC2.CausIn
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.ChronIn
+end SingularityLab.Geometry.LorentzSpacetimeC2.ChronIn
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.IsJacobiAlong
+end SingularityLab.Geometry.LorentzSpacetimeC2.IsJacobiAlong
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.IsMaximalSpacetimeGeodesic
+end SingularityLab.Geometry.LorentzSpacetimeC2.IsMaximalSpacetimeGeodesic
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.IsNullFrameAlong
+end SingularityLab.Geometry.LorentzSpacetimeC2.IsNullFrameAlong
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.IsPWFutureCausalC2
+end SingularityLab.Geometry.LorentzSpacetimeC2.IsPWFutureCausalC2
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.IsPWFutureTimelikeC2
+end SingularityLab.Geometry.LorentzSpacetimeC2.IsPWFutureTimelikeC2
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.IsParallelAlong
+end SingularityLab.Geometry.LorentzSpacetimeC2.IsParallelAlong
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.IsSpacetimeGeodesic
+end SingularityLab.Geometry.LorentzSpacetimeC2.IsSpacetimeGeodesic
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.IsTimelikeFrameAlong
+end SingularityLab.Geometry.LorentzSpacetimeC2.IsTimelikeFrameAlong
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.JacobiAt
+end SingularityLab.Geometry.LorentzSpacetimeC2.JacobiAt
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.LocRep
+end SingularityLab.Geometry.LorentzSpacetimeC2.LocRep
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.ParallelAt
+end SingularityLab.Geometry.LorentzSpacetimeC2.ParallelAt
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.TLPiece
+end SingularityLab.Geometry.LorentzSpacetimeC2.TLPiece
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.coneC
+end SingularityLab.Geometry.LorentzSpacetimeC2.coneC
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.coneT
+end SingularityLab.Geometry.LorentzSpacetimeC2.coneT
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.mk
+namespace SingularityLab.Geometry.SG32Spec.IsNullNormalSurfaceAt
+end SingularityLab.Geometry.SG32Spec.IsNullNormalSurfaceAt
+namespace SingularityLab.Geometry.SG40Spec.GluedData
+end SingularityLab.Geometry.SG40Spec.GluedData
+namespace SingularityLab.Geometry.TwoChart.Carrier
+end SingularityLab.Geometry.TwoChart.Carrier
+namespace SingularityLab.Geometry.LorentzMetric.ChartMap.fderiv_pullback_g
+end SingularityLab.Geometry.LorentzMetric.ChartMap.fderiv_pullback_g
+namespace SingularityLab.Geometry.LorentzMetric.ChartMap.mk
+end SingularityLab.Geometry.LorentzMetric.ChartMap.mk
+namespace SingularityLab.Geometry.LorentzMetric.HypersurfacePatch.mk
+end SingularityLab.Geometry.LorentzMetric.HypersurfacePatch.mk
+namespace SingularityLab.Geometry.LorentzMetric.NullNormalPatch.mk
+end SingularityLab.Geometry.LorentzMetric.NullNormalPatch.mk
+namespace SingularityLab.Geometry.LorentzMetric.UNData.mk
+end SingularityLab.Geometry.LorentzMetric.UNData.mk
+namespace SingularityLab.Geometry.LorentzMetricC2.ChartMapC3.mk
+end SingularityLab.Geometry.LorentzMetricC2.ChartMapC3.mk
+namespace SingularityLab.Geometry.LorentzSpacetime.CausalCover.mk
+end SingularityLab.Geometry.LorentzSpacetime.CausalCover.mk
+namespace SingularityLab.Geometry.LorentzSpacetime.Chain.mk
+end SingularityLab.Geometry.LorentzSpacetime.Chain.mk
+namespace SingularityLab.Geometry.LorentzSpacetime.GSeg.mk
+end SingularityLab.Geometry.LorentzSpacetime.GSeg.mk
+namespace SingularityLab.Geometry.LorentzSpacetime.LCChart.mk
+end SingularityLab.Geometry.LorentzSpacetime.LCChart.mk
+namespace SingularityLab.Geometry.LorentzSpacetime.SpacelikePatch.mk
+end SingularityLab.Geometry.LorentzSpacetime.SpacelikePatch.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundaryArcChart.Realization
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundaryArcChart.Realization
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundaryArcChart.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundaryArcChart.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundarySuffixDevelopment.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundarySuffixDevelopment.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalCover.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalCover.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalDisconnectionWitness.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalDisconnectionWitness.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2CompactSurfaceSupport.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2CompactSurfaceSupport.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedFutureTrappedSurface.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedFutureTrappedSurface.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2FocalTimeCertificate.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2FocalTimeCertificate.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2FutureChain.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2FutureChain.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2GSeg.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2GSeg.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2LocalChart.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2LocalChart.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2NullCongruenceFamily.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2NullCongruenceFamily.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2PastChain.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2PastChain.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2Q4CompactnessData.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2Q4CompactnessData.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2RegularCarrierPatch.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2RegularCarrierPatch.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2SelectedFutureNullPair.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2SelectedFutureNullPair.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2SelectedFutureTrappedPoint.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2SelectedFutureTrappedPoint.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2TrappedSurfaceData.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2TrappedSurfaceData.mk
+namespace SingularityLab.Geometry.TwoChart.Carrier.mk
+end SingularityLab.Geometry.TwoChart.Carrier.mk
+namespace SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundaryArcChart.Realization.mk
+end SingularityLab.Geometry.LorentzSpacetimeC2.C2BoundaryArcChart.Realization.mk
+
+section
+
+
+
+
+set_option maxSynthPendingDepth 2
+set_option linter.unusedSectionVars false
+
+namespace SingularityLab.Geometry
+
+open ContinuousLinearMap Filter Topology Set Manifold
+
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
+
+namespace LorentzMetricC2
+
+variable {M : LorentzMetricC2 E}
+
+
+
+
+
+end LorentzMetricC2
+
+variable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]
+  [ChartedSpace E X] [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]
+
+namespace LorentzSpacetimeC2
+
+variable (S : LorentzSpacetimeC2 E X)
+
+
+
+
+
+
+
+
+
+private theorem maxGeo_spec (p : X) (v : E) (t₀ : ℝ) :
+    t₀ ∈ S.maxDom p v t₀ ∧ S.maxGeo p v t₀ t₀ = p ∧ vel (E := E) (S.maxGeo p v t₀) t₀ = v ∧
+    S.IsMaximalSpacetimeGeodesic (S.maxGeo p v t₀) (S.maxDom p v t₀) ∧
+    ∀ (γ' : ℝ → X) (J : Set ℝ), S.IsSpacetimeGeodesic γ' J → t₀ ∈ J → γ' t₀ = p →
+      vel (E := E) γ' t₀ = v → J ⊆ S.maxDom p v t₀ ∧ EqOn γ' (S.maxGeo p v t₀) J :=
+  (Classical.choose_spec (Classical.choose_spec (S.exists_maximal_spacetimeGeodesic p v t₀))).2
+
+
+
+
+
+end LorentzSpacetimeC2
+
+end SingularityLab.Geometry
+
+end
+
+section
+
+
+
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+set_option linter.unusedSectionVars false
+namespace SingularityLab.Geometry
+open ContinuousLinearMap Set Filter Topology SG32Spec
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
+
+private theorem c2_exists_not_perp_spacelike_hyperplane {F' : Type*} [NormedAddCommGroup F'] [NormedSpace ℝ F']
+    [FiniteDimensional ℝ F'] (hF : Module.finrank ℝ F' = 3) (hE : Module.finrank ℝ E = 4)
+    {b : E →L[ℝ] E →L[ℝ] ℝ} (hb : IsLorentzian b) (D : F' →L[ℝ] E)
+    (hsp : ∀ u, u ≠ 0 → 0 < b (D u) (D u)) {v : E} (hv : b v v = 0) (hv0 : v ≠ 0) :
+    ∃ w, b v (D w) ≠ 0 := by
+  classical
+  by_contra hno
+  push Not at hno
+  apply hv0
+  have hinj : Function.Injective D := by
+    intro u₁ u₂ h
+    by_contra hne
+    have := hsp (u₁ - u₂) (sub_ne_zero.2 hne)
+    simp [map_sub, h] at this
+  set W : Submodule ℝ E := LinearMap.range (D : F' →ₗ[ℝ] E)
+  have hW : Module.finrank ℝ W = 3 := by
+    rw [LinearMap.finrank_range_of_inj hinj, hF]
+  have hvW : v ∉ W := by
+    rintro ⟨u, hu⟩
+    have hu0 : u ≠ 0 := fun h => hv0 (by rw [← hu, h]; simp)
+    have := hsp u hu0
+    simp only [ContinuousLinearMap.coe_coe] at hu
+    rw [hu, hv] at this
+    exact lt_irrefl _ this
+  have hinf : W ⊓ Submodule.span ℝ {v} = ⊥ := by
+    rw [Submodule.eq_bot_iff]
+    intro z ⟨hzW, hzv⟩
+    obtain ⟨c, rfl⟩ := Submodule.mem_span_singleton.1 hzv
+    by_contra hc
+    have hc0 : c ≠ 0 := fun h => hc (by simp [h])
+    exact hvW (by simpa [hc0] using W.smul_mem c⁻¹ hzW)
+  have hsup : W ⊔ Submodule.span ℝ {v} = ⊤ := by
+    apply Submodule.eq_top_of_finrank_eq
+    have h1 := Submodule.finrank_sup_add_finrank_inf_eq W (Submodule.span ℝ {v})
+    rw [hinf, finrank_bot, add_zero, hW, finrank_span_singleton hv0] at h1
+    rw [h1, hE]
+  refine hb.eq_zero_of_forall fun z => ?_
+  have hz : z ∈ W ⊔ Submodule.span ℝ {v} := by rw [hsup]; exact Submodule.mem_top
+  obtain ⟨y, hy, x, hx, rfl⟩ := Submodule.mem_sup.1 hz
+  obtain ⟨u, rfl⟩ := hy
+  obtain ⟨c, rfl⟩ := Submodule.mem_span_singleton.1 hx
+  simp only [map_add, map_smul, smul_eq_mul, ContinuousLinearMap.coe_coe, hno u, hv, mul_zero,
+    zero_add]
+
+
+variable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]
+  [ChartedSpace E X]
+  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]
+namespace LorentzSpacetimeC2
+variable {S : LorentzSpacetimeC2 E X}
+
+/-- The pure three-plane lemma instantiated in the ACTUAL metric and actual
+tangent map of an actual C² spacelike hypersurface at its base. -/
+private theorem c2_exists_not_perp_spacelike_hypersurface (hdim : Module.finrank ℝ E = 4)
+    {σ : (Fin 3 → ℝ) → X} {u₀ : Fin 3 → ℝ}
+    (hσ : S.C2SpacelikeHypersurfaceAt σ u₀) {v : E}
+    (hnull : gBase S σ u₀ v v = 0) (hne : v ≠ 0) :
+    ∃ w : Fin 3 → ℝ, gBase S σ u₀ v (surfTan σ u₀ w) ≠ 0 := by
+  let p : X := σ u₀
+  have hU : chartAt E p p ∈ (S.met p).U :=
+    S.metric_mem_U (chart_mem_atlas E p) (mem_chart_source E p)
+  have hb : IsLorentzian (gBase S σ u₀) := (S.met p).lorentz _ hU
+  exact c2_exists_not_perp_spacelike_hyperplane
+    (F' := Fin 3 → ℝ) (by simp) hdim hb
+    (fderiv ℝ (surfRead (E := E) σ u₀) u₀) hσ.2.2 hnull hne
+
+end LorentzSpacetimeC2
+end SingularityLab.Geometry
+
+end
+
+section
+
+
+
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+set_option linter.unusedSectionVars false
+namespace SingularityLab.Geometry
+open Set Filter Topology SG32Spec
+variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
+variable {X : Type*} [TopologicalSpace X] [T2Space X] [SecondCountableTopology X]
+  [ChartedSpace E X]
+  [HasGroupoid X (contDiffGroupoid (⊤ : ℕ∞) (modelWithCornersSelf ℝ E))]
+namespace LorentzSpacetimeC2
+variable {S : LorentzSpacetimeC2 E X}
+
+/-- Every actual future-horismos point belongs to the SAME hypersurface carrier.
+The proof uses neither strong causality, curvature nor affine completeness. -/
+private theorem C2EmbeddedCompactSpacelikeHypersurface.__p2m_sourceProof_60b5af21cdc4e9de
+    (D : C2EmbeddedCompactSpacelikeHypersurface S) (hdim : Module.finrank ℝ E = 4) :
+    S.C2EFut D.carrier ⊆ D.carrier := by
+  intro y hy
+  by_contra hyD
+  obtain ⟨p, hp, v, T, hvne, hvfuture, hvnull, hT, hTd, hygeo⟩ :=
+    exists_c2_future_null_maxGeo_to_efut hy hyD
+  obtain ⟨σ, u₀, hbase, hσ, ⟨C⟩⟩ := D.local_spacelike p hp
+  have hnull : gBase S σ u₀ v v = 0 := by
+    simpa only [gBase, hbase] using hvnull
+  have hfuture : S.IsFutureVecC2 (σ u₀) v := by
+    rw [hbase]
+    exact hvfuture
+  have hTd' : T ∈ S.maxDom (σ u₀) v 0 := by
+    simpa only [hbase] using hTd
+  have hE : S.maxGeo (σ u₀) v 0 T ∈ S.C2EFut D.carrier := by
+    rw [hbase, ← hygeo]
+    exact hy
+  obtain ⟨h0, hG0, hGv, hG, _⟩ := S.maxGeo_spec (σ u₀) v 0
+  have hseg : Icc (0 : ℝ) T ⊆ S.maxDom (σ u₀) v 0 :=
+    hG.1.2.1.Icc_subset h0 hTd'
+  have hnormal := c2_initial_normal_of_endpoint_mem_efut_spacelike C
+    hσ.1 hσ.2.1 hσ.2.2 hnull hfuture hT hseg hE
+  obtain ⟨w, hw⟩ := c2_exists_not_perp_spacelike_hypersurface hdim hσ hnull hvne
+  exact hw (hnormal w)
+
+
+
+
+
+
+
+
+
+
+
+
+
+end LorentzSpacetimeC2
+end SingularityLab.Geometry
+
+end
+
+-- The complete source proof above determines this closed type.
+theorem solution : type_of% (@SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface.__p2m_sourceProof_60b5af21cdc4e9de) := @SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface.__p2m_sourceProof_60b5af21cdc4e9de

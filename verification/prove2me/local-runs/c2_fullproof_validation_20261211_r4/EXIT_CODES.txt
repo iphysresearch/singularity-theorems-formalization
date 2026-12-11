@@ -1,0 +1,5 @@
+stage_exact_payloads exit=0 expected=0 OK
+immutable_cache_bindings exit=0 expected=0 OK
+compile_definition_values exit=0 expected=0 OK
+compile_mirrors exit=0 expected=0 OK
+compile_solutions exit=1 expected=0 UNEXPECTED

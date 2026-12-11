@@ -1,0 +1,29 @@
+[
+  {
+    "name": "SingularityLab.Scalar.budget_focusing_first_zero",
+    "theorem_id": "01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+    "status": "Proved",
+    "public": true,
+    "metadata_exact_match": true,
+    "returned_proof_sha256": "61aff1facfb9334be5833e4b946dbc47835e991747bb89abd16cc843cd9be312",
+    "exact_uploaded_bytes_match": true
+  },
+  {
+    "name": "SingularityLab.Scalar.scalar_raychaudhuri_iff",
+    "theorem_id": "39aa5952-a278-5aa5-aca7-5438850eeda0",
+    "status": "Proved",
+    "public": true,
+    "metadata_exact_match": true,
+    "returned_proof_sha256": "7a388ef027768679389e01a215848466e25a40f62996b08bcaa0128c8172c704",
+    "exact_uploaded_bytes_match": true
+  },
+  {
+    "name": "SingularityLab.Scalar.budget_focusing_theta_blowup",
+    "theorem_id": "0c6506cd-0c03-5269-bba5-249e515c1877",
+    "status": "Proved",
+    "public": true,
+    "metadata_exact_match": true,
+    "returned_proof_sha256": "9778b504adf1cd6057fe8e56258cede04c7b343bb2d9cf64c5e45f52fe54935e",
+    "exact_uploaded_bytes_match": true
+  }
+]

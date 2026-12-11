@@ -1,0 +1,515 @@
+[
+  {
+    "project": "C∞",
+    "description": "Finite-interval scalar focusing under an integral comparison budget; genuine derivative and interval hypotheses.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 215,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Scalar.BudgetFocusing",
+    "name": "SingularityLab.Scalar.budget_focusing",
+    "startLine": 176,
+    "type": "∀ {W W' W'' a : ℝ → ℝ} {T κ : ℝ},\n  (∀ (t : ℝ), HasDerivAt W (W' t) t) →\n    (∀ (t : ℝ), HasDerivAt W' (W'' t) t) →\n      Continuous W'' →\n        ContinuousOn a (Set.Icc 0 T) →\n          (∀ t ∈ Set.Icc 0 T, 0 ≤ a t) →\n            W 0 = 1 →\n              W' 0 = -κ →\n                (∀ t ∈ Set.Icc 0 T, 0 < W t → W'' t ≤ a t * W t) →\n                  ∫ (t : ℝ) in 0..T, a t < κ → 1 ≤ (κ - ∫ (t : ℝ) in 0..T, a t) * T → ∃ t ∈ Set.Ioc 0 T, W t = 0",
+    "typeDeps": [],
+    "userName": "SingularityLab.Scalar.budget_focusing",
+    "valueDeps": [
+      "SingularityLab.Scalar.le_of_pos"
+    ]
+  },
+  {
+    "project": "C∞",
+    "description": "A first zero and transversal derivative bound under the same scalar budget assumptions.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 273,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Scalar.BudgetFocusing",
+    "name": "SingularityLab.Scalar.budget_focusing_first_zero",
+    "startLine": 230,
+    "type": "∀ {W W' W'' a : ℝ → ℝ} {T κ : ℝ},\n  (∀ (t : ℝ), HasDerivAt W (W' t) t) →\n    (∀ (t : ℝ), HasDerivAt W' (W'' t) t) →\n      Continuous W'' →\n        ContinuousOn a (Set.Icc 0 T) →\n          (∀ t ∈ Set.Icc 0 T, 0 ≤ a t) →\n            W 0 = 1 →\n              W' 0 = -κ →\n                (∀ t ∈ Set.Icc 0 T, 0 < W t → W'' t ≤ a t * W t) →\n                  ∫ (t : ℝ) in 0..T, a t < κ →\n                    1 ≤ (κ - ∫ (t : ℝ) in 0..T, a t) * T →\n                      ∃ t₀ ∈ Set.Ioc 0 T,\n                        W t₀ = 0 ∧ (∀ s ∈ Set.Ico 0 t₀, 0 < W s) ∧ W' t₀ ≤ -(κ - ∫ (s : ℝ) in 0..T, a s)",
+    "typeDeps": [],
+    "userName": "SingularityLab.Scalar.budget_focusing_first_zero",
+    "valueDeps": [
+      "SingularityLab.Scalar.budget_focusing",
+      "SingularityLab.Scalar.deriv_le_budget"
+    ]
+  },
+  {
+    "project": "C∞",
+    "description": "Classical scalar concavity specialization with an initial negative derivative.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 55,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Scalar.ClassicalLimit",
+    "name": "SingularityLab.Scalar.classical_focusing",
+    "startLine": 48,
+    "type": "∀ {W W' W'' : ℝ → ℝ} {κ : ℝ},\n  (∀ (t : ℝ), HasDerivAt W (W' t) t) →\n    (∀ (t : ℝ), HasDerivAt W' (W'' t) t) →\n      Continuous W'' →\n        0 < κ → W 0 = 1 → W' 0 = -κ → (∀ t ∈ Set.Icc 0 κ⁻¹, 0 < W t → W'' t ≤ 0) → ∃ t ∈ Set.Ioc 0 κ⁻¹, W t = 0",
+    "typeDeps": [],
+    "userName": "SingularityLab.Scalar.classical_focusing",
+    "valueDeps": [
+      "SingularityLab.Scalar.classical_focusing_of_le"
+    ]
+  },
+  {
+    "project": "C∞",
+    "description": "Scalar identity; the actual geometric Raychaudhuri identification is a separate bridge.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 71,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Scalar.ThetaBridge",
+    "name": "SingularityLab.Scalar.scalar_raychaudhuri_iff",
+    "startLine": 54,
+    "type": "∀ {d : ℝ} {W W' W'' : ℝ → ℝ} {t : ℝ},\n  d ≠ 0 →\n    HasDerivAt W (W' t) t →\n      HasDerivAt W' (W'' t) t →\n        W t ≠ 0 →\n          ∀ (σsq R : ℝ),\n            deriv (SingularityLab.Scalar.expansion d W W') t =\n                -(SingularityLab.Scalar.expansion d W W' t ^ 2 / d) - σsq - R ↔\n              W'' t = -((R + σsq) / d) * W t",
+    "typeDeps": [
+      "SingularityLab.Scalar.expansion"
+    ],
+    "userName": "SingularityLab.Scalar.scalar_raychaudhuri_iff",
+    "valueDeps": [
+      "SingularityLab.Scalar.expansion",
+      "SingularityLab.Scalar.hasDerivAt_expansion"
+    ]
+  },
+  {
+    "project": "C∞",
+    "description": "General consumer of the defined same-spacetime goal package; the package is an explicit premise.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 71,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Geometry.P07PlusGoalWitness",
+    "name": "SingularityLab.Geometry.P07PlusSpec.p07Plus_goal_finite_endpoint",
+    "startLine": 64,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  {X : Type u_2} [inst_3 : TopologicalSpace X] [inst_4 : T2Space X] [inst_5 : SecondCountableTopology X]\n  [inst_6 : ChartedSpace E X] [inst_7 : HasGroupoid X (contDiffGroupoid (↑⊤) (modelWithCornersSelf ℝ E))]\n  [inst_8 : Fact (Module.finrank ℝ E = 4)] (S : SingularityLab.Geometry.LorentzSpacetime E X),\n  SingularityLab.Geometry.P07PlusSpec.P07PlusGoalPackage S →\n    ∃ G D,\n      S.IsMaximalSpacetimeGeodesic G D ∧\n        (∀ t ∈ D, S.CCone (G t) (SingularityLab.Geometry.vel G t)) ∧\n          ∃ T, (IsLUB D T ∧ ∀ t ∈ D, t < T) ∨ IsGLB D T ∧ ∀ t ∈ D, T < t",
+    "typeDeps": [
+      "SingularityLab.Geometry.vel",
+      "SingularityLab.Geometry.LorentzSpacetime.IsMaximalSpacetimeGeodesic",
+      "SingularityLab.Geometry.P07PlusSpec.P07PlusGoalPackage",
+      "SingularityLab.Geometry.LorentzSpacetime.CCone",
+      "SingularityLab.Geometry.LorentzSpacetime"
+    ],
+    "userName": "SingularityLab.Geometry.P07PlusSpec.p07Plus_goal_finite_endpoint",
+    "valueDeps": [
+      "SingularityLab.Geometry.P07PlusSpec.p07Plus_goal_incomplete",
+      "SingularityLab.Geometry.P07PlusSpec.P07PlusGoalPackage",
+      "SingularityLab.Geometry.LorentzSpacetime.exists_incomplete_end",
+      "SingularityLab.Geometry.LorentzSpacetime"
+    ]
+  },
+  {
+    "project": "C∞",
+    "description": "Closed positive inhabitant of the defined P07PlusGoalWitness on one actual smooth window spacetime.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 35,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Geometry.BounceWindowGoalWitness",
+    "name": "SingularityLab.Geometry.BounceWindow.actual_goalWitness",
+    "startLine": 33,
+    "type": "SingularityLab.Geometry.P07PlusSpec.P07PlusGoalWitness",
+    "typeDeps": [
+      "SingularityLab.Geometry.P07PlusSpec.P07PlusGoalWitness"
+    ],
+    "userName": "SingularityLab.Geometry.BounceWindow.actual_goalWitness",
+    "valueDeps": [
+      "SingularityLab.Geometry.BounceWindow.spacetime",
+      "SingularityLab.Geometry.BounceWindow.windowHasGroupoid",
+      "SingularityLab.Geometry.BounceWindow.windowT2Space",
+      "SingularityLab.Geometry.BounceWindow.spacetime_goalPackage",
+      "SingularityLab.Geometry.BounceWindow.windowSecondCountable",
+      "SingularityLab.Geometry.P07PlusSpec.P07PlusGoalPackage",
+      "SingularityLab.Geometry.instFactEqNatFinrankRealE4OfNat",
+      "SingularityLab.Geometry.BounceWindow.windowTopologicalSpace",
+      "SingularityLab.Geometry.BounceWindow.windowChartedSpace",
+      "SingularityLab.Geometry.LorentzSpacetime",
+      "SingularityLab.Geometry.Minkowski.E4",
+      "SingularityLab.Geometry.BounceWindow.Window"
+    ]
+  },
+  {
+    "project": "C∞",
+    "description": "A maximal causal geodesic and a finite unattained upper or lower endpoint in that same concrete spacetime.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 44,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Geometry.BounceWindowGoalWitness",
+    "name": "SingularityLab.Geometry.BounceWindow.spacetime_incomplete_endpoint",
+    "startLine": 40,
+    "type": "∃ G D,\n  SingularityLab.Geometry.BounceWindow.spacetime.IsMaximalSpacetimeGeodesic G D ∧\n    (∀ t ∈ D, SingularityLab.Geometry.BounceWindow.spacetime.CCone (G t) (SingularityLab.Geometry.vel G t)) ∧\n      ∃ T, (IsLUB D T ∧ ∀ t ∈ D, t < T) ∨ IsGLB D T ∧ ∀ t ∈ D, T < t",
+    "typeDeps": [
+      "SingularityLab.Geometry.vel",
+      "SingularityLab.Geometry.LorentzSpacetime.IsMaximalSpacetimeGeodesic",
+      "SingularityLab.Geometry.BounceWindow.spacetime",
+      "SingularityLab.Geometry.BounceWindow.windowHasGroupoid",
+      "SingularityLab.Geometry.BounceWindow.windowT2Space",
+      "SingularityLab.Geometry.BounceWindow.windowSecondCountable",
+      "SingularityLab.Geometry.instFactEqNatFinrankRealE4OfNat",
+      "SingularityLab.Geometry.LorentzSpacetime.CCone",
+      "SingularityLab.Geometry.BounceWindow.windowTopologicalSpace",
+      "SingularityLab.Geometry.BounceWindow.windowChartedSpace",
+      "SingularityLab.Geometry.Minkowski.E4",
+      "SingularityLab.Geometry.BounceWindow.Window"
+    ],
+    "userName": "SingularityLab.Geometry.BounceWindow.spacetime_incomplete_endpoint",
+    "valueDeps": [
+      "SingularityLab.Geometry.BounceWindow.spacetime",
+      "SingularityLab.Geometry.BounceWindow.windowHasGroupoid",
+      "SingularityLab.Geometry.P07PlusSpec.p07Plus_goal_finite_endpoint",
+      "SingularityLab.Geometry.BounceWindow.windowT2Space",
+      "SingularityLab.Geometry.BounceWindow.spacetime_goalPackage",
+      "SingularityLab.Geometry.BounceWindow.windowSecondCountable",
+      "SingularityLab.Geometry.instFactEqNatFinrankRealE4OfNat",
+      "SingularityLab.Geometry.BounceWindow.windowTopologicalSpace",
+      "SingularityLab.Geometry.BounceWindow.windowChartedSpace",
+      "SingularityLab.Geometry.Minkowski.E4",
+      "SingularityLab.Geometry.BounceWindow.Window"
+    ]
+  },
+  {
+    "project": "C²",
+    "description": "No compact causal disconnection under chronology and the stated all-maximal-geodesic conjugacy hypothesis.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 39,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Geometry.C2HP1970CausalCoreProof",
+    "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_noCompactCausalDisconnection_of_HP",
+    "startLine": 29,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  {X : Type u_2} [inst_3 : TopologicalSpace X] [inst_4 : T2Space X] [inst_5 : SecondCountableTopology X]\n  [inst_6 : ChartedSpace E X] [inst_7 : HasGroupoid X (contDiffGroupoid (↑⊤) (modelWithCornersSelf ℝ E))]\n  {S : SingularityLab.Geometry.LorentzSpacetimeC2 E X},\n  S.C2IsChronological → S.C2AllCausalGeodesicsConjugate → S.C2NoCompactCausalDisconnection",
+    "typeDeps": [
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2NoCompactCausalDisconnection",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2IsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2AllCausalGeodesicsConjugate",
+      "SingularityLab.Geometry.LorentzSpacetimeC2"
+    ],
+    "userName": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_noCompactCausalDisconnection_of_HP",
+    "valueDeps": [
+      "SingularityLab.Geometry.vel",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_twoSided_vertex_maximum_of_disconnection",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.IsMaximalSpacetimeGeodesic",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalDisconnectionBy",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_stronglyCausal_of_HP",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2IsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2ConeAt",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2AllCausalGeodesicsConjugate.no_twoSided_vertex_maximum",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.properTimeC2",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2AllCausalGeodesicsConjugate",
+      "SingularityLab.Geometry.LorentzSpacetimeC2",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2TL"
+    ]
+  },
+  {
+    "project": "C²",
+    "description": "Primary-curve formulation of the causal core, with the actual time directions and curve classes.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 71,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Geometry.C2HP1970PrimaryCurves",
+    "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore_primaryCurves",
+    "startLine": 61,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  {X : Type u_2} [inst_3 : TopologicalSpace X] [inst_4 : T2Space X] [inst_5 : SecondCountableTopology X]\n  [inst_6 : ChartedSpace E X] [inst_7 : HasGroupoid X (contDiffGroupoid (↑⊤) (modelWithCornersSelf ℝ E))]\n  {S : SingularityLab.Geometry.LorentzSpacetimeC2 E X},\n  ConnectedSpace X →\n    Module.finrank ℝ E = 4 →\n      S.C2HPIsChronological →\n        S.C2AllCausalGeodesicsConjugate → ((∃ Z, S.C2HPIsFutureTrapped Z) ∨ ∃ Z, S.C2HPIsPastTrapped Z) → False",
+    "typeDeps": [
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsFutureTrapped",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsPastTrapped",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2AllCausalGeodesicsConjugate",
+      "SingularityLab.Geometry.LorentzSpacetimeC2"
+    ],
+    "userName": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore_primaryCurves",
+    "valueDeps": [
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2IsPastTrapped",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsFutureTrapped",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2IsFutureTrapped",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2IsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsPastTrapped",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hpIsPastTrapped_iff",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hpIsChronological_iff",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hpIsFutureTrapped_iff",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2AllCausalGeodesicsConjugate",
+      "SingularityLab.Geometry.LorentzSpacetimeC2"
+    ]
+  },
+  {
+    "project": "C²",
+    "description": "Closed trapped-surface branch with all stated curvature, genericity, causal and embedded-carrier hypotheses.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 111,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Geometry.C2HP1970PrimaryCurves",
+    "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves",
+    "startLine": 102,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  {X : Type u_2} [inst_3 : TopologicalSpace X] [inst_4 : T2Space X] [inst_5 : SecondCountableTopology X]\n  [inst_6 : ChartedSpace E X] [inst_7 : HasGroupoid X (contDiffGroupoid (↑⊤) (modelWithCornersSelf ℝ E))]\n  {S : SingularityLab.Geometry.LorentzSpacetimeC2 E X} (D : S.C2EmbeddedFutureTrappedSurface),\n  ConnectedSpace X →\n    Module.finrank ℝ E = 4 →\n      S.C2HPIsChronological →\n        S.C2HPUnitTimelikeRicci →\n          S.C2HPCausalGenericAntisym →\n            ∃ G D,\n              S.IsMaximalSpacetimeGeodesic G D ∧\n                (∀ t ∈ D, S.C2ConeAt (G t) (SingularityLab.Geometry.vel G t)) ∧\n                  ∃ T, (IsLUB D T ∧ ∀ t ∈ D, t < T) ∨ IsGLB D T ∧ ∀ t ∈ D, T < t",
+    "typeDeps": [
+      "SingularityLab.Geometry.vel",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.IsMaximalSpacetimeGeodesic",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPCausalGenericAntisym",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2ConeAt",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPUnitTimelikeRicci",
+      "SingularityLab.Geometry.LorentzSpacetimeC2",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedFutureTrappedSurface"
+    ],
+    "userName": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves",
+    "valueDeps": [
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2PastConeAreaReconvergenceAllFrames",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPCausalGenericAntisym",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPUnitTimelikeRicci",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_geometric_primaryCurves",
+      "SingularityLab.Geometry.LorentzSpacetimeC2",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedFutureTrappedSurface"
+    ]
+  },
+  {
+    "project": "C²",
+    "description": "Past-cone branch using its typed all-ray Jacobi/expansion reconvergence condition.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 122,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Geometry.C2HP1970PrimaryCurves",
+    "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_pastCone_primaryCurves",
+    "startLine": 113,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  {X : Type u_2} [inst_3 : TopologicalSpace X] [inst_4 : T2Space X] [inst_5 : SecondCountableTopology X]\n  [inst_6 : ChartedSpace E X] [inst_7 : HasGroupoid X (contDiffGroupoid (↑⊤) (modelWithCornersSelf ℝ E))]\n  {S : SingularityLab.Geometry.LorentzSpacetimeC2 E X} {p : X},\n  S.C2PastConeAreaReconvergenceAllFrames p →\n    ConnectedSpace X →\n      Module.finrank ℝ E = 4 →\n        S.C2HPIsChronological →\n          S.C2HPUnitTimelikeRicci →\n            S.C2HPCausalGenericAntisym →\n              ∃ G D,\n                S.IsMaximalSpacetimeGeodesic G D ∧\n                  (∀ t ∈ D, S.C2ConeAt (G t) (SingularityLab.Geometry.vel G t)) ∧\n                    ∃ T, (IsLUB D T ∧ ∀ t ∈ D, t < T) ∨ IsGLB D T ∧ ∀ t ∈ D, T < t",
+    "typeDeps": [
+      "SingularityLab.Geometry.vel",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2PastConeAreaReconvergenceAllFrames",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.IsMaximalSpacetimeGeodesic",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPCausalGenericAntisym",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2ConeAt",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPUnitTimelikeRicci",
+      "SingularityLab.Geometry.LorentzSpacetimeC2"
+    ],
+    "userName": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_pastCone_primaryCurves",
+    "valueDeps": [
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2PastConeAreaReconvergenceAllFrames",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPCausalGenericAntisym",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPUnitTimelikeRicci",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_geometric_primaryCurves",
+      "SingularityLab.Geometry.LorentzSpacetimeC2",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedFutureTrappedSurface"
+    ]
+  },
+  {
+    "project": "C²",
+    "description": "Compact embedded spacelike-hypersurface branch on the actual carrier.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 133,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Geometry.C2HP1970PrimaryCurves",
+    "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_compactSpacelikeHypersurface_primaryCurves",
+    "startLine": 124,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  {X : Type u_2} [inst_3 : TopologicalSpace X] [inst_4 : T2Space X] [inst_5 : SecondCountableTopology X]\n  [inst_6 : ChartedSpace E X] [inst_7 : HasGroupoid X (contDiffGroupoid (↑⊤) (modelWithCornersSelf ℝ E))]\n  {S : SingularityLab.Geometry.LorentzSpacetimeC2 E X} (D : S.C2EmbeddedCompactSpacelikeHypersurface),\n  ConnectedSpace X →\n    Module.finrank ℝ E = 4 →\n      S.C2HPIsChronological →\n        S.C2HPUnitTimelikeRicci →\n          S.C2HPCausalGenericAntisym →\n            ∃ G D,\n              S.IsMaximalSpacetimeGeodesic G D ∧\n                (∀ t ∈ D, S.C2ConeAt (G t) (SingularityLab.Geometry.vel G t)) ∧\n                  ∃ T, (IsLUB D T ∧ ∀ t ∈ D, t < T) ∨ IsGLB D T ∧ ∀ t ∈ D, T < t",
+    "typeDeps": [
+      "SingularityLab.Geometry.vel",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.IsMaximalSpacetimeGeodesic",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPCausalGenericAntisym",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2ConeAt",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPUnitTimelikeRicci",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface",
+      "SingularityLab.Geometry.LorentzSpacetimeC2"
+    ],
+    "userName": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_compactSpacelikeHypersurface_primaryCurves",
+    "valueDeps": [
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2PastConeAreaReconvergenceAllFrames",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPCausalGenericAntisym",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPUnitTimelikeRicci",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_geometric_primaryCurves",
+      "SingularityLab.Geometry.LorentzSpacetimeC2",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedFutureTrappedSurface"
+    ]
+  },
+  {
+    "project": "C²",
+    "description": "Combined typed geometric endpoint statement; actual maximal domain is retained.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 86,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Geometry.C2HP1970PrimaryCurves",
+    "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_geometric_primaryCurves",
+    "startLine": 73,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  {X : Type u_2} [inst_3 : TopologicalSpace X] [inst_4 : T2Space X] [inst_5 : SecondCountableTopology X]\n  [inst_6 : ChartedSpace E X] [inst_7 : HasGroupoid X (contDiffGroupoid (↑⊤) (modelWithCornersSelf ℝ E))]\n  {S : SingularityLab.Geometry.LorentzSpacetimeC2 E X},\n  ConnectedSpace X →\n    Module.finrank ℝ E = 4 →\n      S.C2HPIsChronological →\n        S.C2HPUnitTimelikeRicci →\n          S.C2HPCausalGenericAntisym →\n            S.C2HP1970AreaInitial →\n              ∃ G D,\n                S.IsMaximalSpacetimeGeodesic G D ∧\n                  (∀ t ∈ D, S.C2ConeAt (G t) (SingularityLab.Geometry.vel G t)) ∧\n                    ∃ T, (IsLUB D T ∧ ∀ t ∈ D, t < T) ∨ IsGLB D T ∧ ∀ t ∈ D, T < t",
+    "typeDeps": [
+      "SingularityLab.Geometry.vel",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.IsMaximalSpacetimeGeodesic",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPCausalGenericAntisym",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HP1970AreaInitial",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2ConeAt",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPUnitTimelikeRicci",
+      "SingularityLab.Geometry.LorentzSpacetimeC2"
+    ],
+    "userName": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_geometric_primaryCurves",
+    "valueDeps": [
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_geometric_ricci",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalGeneric",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hpUnitTimelikeRicci_iff",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hpCausalGenericAntisym_iff",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2IsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPCausalGenericAntisym",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HP1970AreaInitial",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hpIsChronological_iff",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPUnitTimelikeRicci",
+      "SingularityLab.Geometry.LorentzSpacetimeC2",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2RicciConvergence"
+    ]
+  },
+  {
+    "project": "C²",
+    "description": "Ricci-form interface. Read the defining C2HP1970RicciStatement and its explicit geometric alternatives.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 32,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Geometry.C2HP1970RicciProof",
+    "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_ricci",
+    "startLine": 22,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  {X : Type u_2} [inst_3 : TopologicalSpace X] [inst_4 : T2Space X] [inst_5 : SecondCountableTopology X]\n  [inst_6 : ChartedSpace E X] [inst_7 : HasGroupoid X (contDiffGroupoid (↑⊤) (modelWithCornersSelf ℝ E))]\n  {S : SingularityLab.Geometry.LorentzSpacetimeC2 E X}, S.C2HP1970RicciStatement",
+    "typeDeps": [
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HP1970RicciStatement",
+      "SingularityLab.Geometry.LorentzSpacetimeC2"
+    ],
+    "userName": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_ricci",
+    "valueDeps": [
+      "SingularityLab.Geometry.vel",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.IsMaximalSpacetimeGeodesic",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2CausalGeneric",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2ConeAt",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedFutureTrappedSurface.hp_finite_affine_endpoint",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedFutureTrappedSurface",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2RicciConvergence",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2IsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2EmbeddedCompactSpacelikeHypersurface.hp_finite_affine_endpoint",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HP1970Initial",
+      "SingularityLab.Geometry.LorentzSpacetimeC2",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2PastConeReconvergence.hp_finite_affine_endpoint",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2PastConeReconvergence"
+    ]
+  },
+  {
+    "project": "C²",
+    "description": "Separate tidal criterion and nonempty initial-data consumer; its hypotheses are not a classical-Ricci weakening claim.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endLine": 116,
+    "isInstance": false,
+    "isPrivate": false,
+    "kind": "theorem",
+    "module": "SingularityLab.Geometry.C2TidalHPBranchTotal",
+    "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_tidalHP_existsInitial_finiteAffineEndpoint",
+    "startLine": 107,
+    "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  {X : Type u_2} [inst_3 : TopologicalSpace X] [inst_4 : T2Space X] [inst_5 : SecondCountableTopology X]\n  [inst_6 : ChartedSpace E X] [inst_7 : HasGroupoid X (contDiffGroupoid (↑⊤) (modelWithCornersSelf ℝ E))]\n  [Fact (Module.finrank ℝ E = 4)] {S : SingularityLab.Geometry.LorentzSpacetimeC2 E X},\n  ConnectedSpace X →\n    S.C2HPIsChronological →\n      S.C2HPCausalGenericAntisym →\n        ∀ {χ : ℝ → ℝ} {ω : ℝ},\n          ContDiff ℝ (↑⊤) χ →\n            χ 0 = 0 →\n              χ 1 = 0 →\n                (∃ I, S.C2TidalHPN I χ ω) →\n                  ∃ G D,\n                    S.IsMaximalSpacetimeGeodesic G D ∧\n                      (∀ t ∈ D, S.C2ConeAt (G t) (SingularityLab.Geometry.vel G t)) ∧\n                        ∃ T, (IsLUB D T ∧ ∀ t ∈ D, t < T) ∨ IsGLB D T ∧ ∀ t ∈ D, T < t",
+    "typeDeps": [
+      "SingularityLab.Geometry.vel",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.IsMaximalSpacetimeGeodesic",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2TidalHPN",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPCausalGenericAntisym",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2ConeAt",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2TidalHPInitial",
+      "SingularityLab.Geometry.LorentzSpacetimeC2"
+    ],
+    "userName": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_tidalHP_existsInitial_finiteAffineEndpoint",
+    "valueDeps": [
+      "SingularityLab.Geometry.vel",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.IsMaximalSpacetimeGeodesic",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2TidalHPN",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPIsChronological",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2HPCausalGenericAntisym",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2ConeAt",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.c2_tidalHP_finiteAffineEndpoint",
+      "SingularityLab.Geometry.LorentzSpacetimeC2.C2TidalHPInitial",
+      "SingularityLab.Geometry.LorentzSpacetimeC2"
+    ]
+  }
+]

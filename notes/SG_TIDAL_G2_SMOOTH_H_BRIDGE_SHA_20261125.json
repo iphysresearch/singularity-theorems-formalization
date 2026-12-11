@@ -1,0 +1,222 @@
+{
+  "status": "SEALED_MATHEMATICAL_DRAFT_NOTCOMPILED_SAME_S_SMOOTH_H_FIXED",
+  "sealed_at": "2026-11-25T15:41:27.490283+08:00",
+  "base_HEAD_read_only": "3cdde830715171a6fdc10e32ffb8980b32165839",
+  "compile_or_validator_run": false,
+  "production_modified": false,
+  "actual_Lean_types_or_axioms_not_claimed": true,
+  "source": {
+    "path": "notes/SG_TIDAL_G2_SMOOTH_H_BRIDGE_20261125.lean.txt",
+    "sha256": "17db6ccdb613bbbd6fd77530c2d33b2a22cc162fa0236e4b7b735b5901e130d3",
+    "lines": 290,
+    "intended_public_count": 23,
+    "private_helper_count": 1
+  },
+  "api": {
+    "path": "notes/SG_TIDAL_G2_SMOOTH_H_BRIDGE_API_20261125.md",
+    "sha256": "bb6621c310add0f12a0259364b35940ef00d88758a0f7c67e3acca2aaf3cb232"
+  },
+  "intended_declarations": [
+    {
+      "name": "SingularityLab.Geometry.LorentzMetric.toC2_tidalFormC2",
+      "line": 28,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzMetric.toC2_genTensorC2",
+      "line": 34,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzMetric.toC2_isGenericVecC2_iff",
+      "line": 38,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetime.toC2_isGenericAtC2_iff",
+      "line": 53,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetime.toC2_ccone_iff",
+      "line": 59,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetime.toC2_causalGeneric_iff",
+      "line": 63,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetime.toC2_hpCausalGenericAntisym_iff_smooth",
+      "line": 81,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.RestrictedSlice.l2Coordinates",
+      "line": 94,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.RestrictedSlice.smoothParameterDomain",
+      "line": 97,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.RestrictedSlice.smoothGraphCoordinates",
+      "line": 100,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.RestrictedSlice.smoothParameterDomain_isOpen",
+      "line": 103,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.RestrictedSlice.smoothGraphCoordinates_contDiffOn",
+      "line": 107,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.RestrictedSlice.smoothGraphCoordinates_fderiv",
+      "line": 112,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.RestrictedSlice.smoothGraphCoordinates_spacelike",
+      "line": 121,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.RestrictedSlice.smoothGraphCoordinates_mem_V",
+      "line": 152,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.RestrictedSlice.smoothChart_symm_coordinates",
+      "line": 158,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.RestrictedSlice.smoothSpacelikePatch",
+      "line": 166,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.RestrictedSlice.unitSlice_smooth_isCompactSpacelikeHypersurface",
+      "line": 225,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.smoothH_actualRestrictedGateNonempty",
+      "line": 256,
+      "private": true,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime_smoothChronological",
+      "line": 264,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime_smoothCausalGeneric",
+      "line": 268,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime_smoothCompactHypersurface",
+      "line": 272,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime_smoothHPTrapping",
+      "line": 280,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    },
+    {
+      "name": "SingularityLab.Geometry.RadialWarp.ControlledTube.Gate.gateSpacetime_HFixed",
+      "line": 286,
+      "private": false,
+      "status": "NOTCOMPILED_INTENDED_DECLARATION"
+    }
+  ],
+  "actual_dependency_sha256": {
+    "CLAUDE.md": "ea9fcd082f607da16d1a24f25b14363a9091ec518cad0c3ee17f542ff6be3c74",
+    "notes/SG_TIDAL_G2_SMOOTH_H_BRIDGE_OBLIGATIONS_20261125.md": "db66f1d7f025f5d14f19245a294cd68ee3f599a3d03275f430a14e0090427e09",
+    "SingularityLab/Geometry/P07PlusSpec.lean": "b26d46d1bdff89e241c6686f33a14dbcdf65b7508ed4aafe61fae4f0156c474e",
+    "SingularityLab/Geometry/ClassicalFocusing.lean": "63b914ae2d89c394b2a5b370e90460c603cdcee1a2b6ab3f5a6fb71f02f43b30",
+    "SingularityLab/Geometry/SG31Spec.lean": "f89aa6bed00b66baaca837be8d4cdf3aa1766572f944f1278a7389ac6321f61e",
+    "SingularityLab/Geometry/SG31Generic.lean": "b222773925c2ada6ff4d0ac3f8b57cd5afb2220a274eb8a781c938597693e488",
+    "SingularityLab/Geometry/C2HPGenericAntisym.lean": "9852d35a32bad7f1794056db7638f4c76b2f90fdc8f66ad151a9a82c5d0e8c2c",
+    "SingularityLab/Geometry/C2HPDefs.lean": "6a7afd66071a7e2e90f2cbaa8a738b277fc53479e7e1af40ec10506eaf9d7f12",
+    "SingularityLab/Geometry/C2Bridge.lean": "6bddea1368c1eb8c027e84a4793903915f3f3171d9f8b6d52bf24da563c63a9c",
+    "SingularityLab/Geometry/C2SpacetimeBridgeDefs.lean": "cd57f5a57a033fa5d5c876684b33e88182c3456a462422269bc8c74bc2ec7d86",
+    "SingularityLab/Geometry/C2SpacetimeBridge.lean": "b10bf0f48b7c174d9526fc8fb74159346ed8d9981295d57bec14b12c817c03d1",
+    "SingularityLab/Geometry/C2CausalSmoothBridge.lean": "b9f72db654760b032520c2f1e85ac386b80d00e66e9b31b1db9310063dc011d1",
+    "SingularityLab/Geometry/C2Along.lean": "13fc76d67b29ed76b168461abdbd3a7b24ff98a3410f14303ac17466aa68cf4d",
+    "SingularityLab/Geometry/CausalCurve.lean": "3c9d1ff580ddaaf86e58d2469dd1b1d3b2029abe7d4f10ba10e50edaf6856a8b",
+    "SingularityLab/Geometry/OpenMetricSpacetime.lean": "0b1a247cb662d3f377dbee7a981eb3fac5ad79e16296b6e09b7ae7c27fee0928",
+    "SingularityLab/Geometry/OpenMetricCoordinates.lean": "fdcec89c511a8d06088ea5d04ff1a6956675242b24fabcfc8614f68ba9411718",
+    "SingularityLab/Geometry/MetricDomainRestriction.lean": "9585b15ea875b98b036aa927438d2c1b16ec638b2512dbaf1f30e58f2e028685",
+    "SingularityLab/Geometry/SpacelikePatch.lean": "ecd8f75d412abc547891b2ee1b96760a1da7fb726d9a42d9a4666c8109fa50d9",
+    "SingularityLab/Geometry/CompactHypersurface.lean": "54ab45b61425b3dcc8a7ee63c8fbe3b5832f1b373c6f5f36b6d332e9b7c597bc",
+    "SingularityLab/Geometry/ClassicalHP.lean": "674132abfdd4fe7f4159bf5ea97744a132ee19dd1c741cd00fbddecbb1dec5d3",
+    "SingularityLab/Geometry/SphereRawGraph.lean": "86e15df77c4db321fc32358f2cdf4b823cebc5c54758e0460c2d05a9e40192fe",
+    "SingularityLab/Geometry/SphereRawDifferential.lean": "36bd78dcf8f7d4b8755d25bc8605ed68d24be58c93f8b54c37508406756e24b5",
+    "SingularityLab/Geometry/RadialWarpTubeSlice.lean": "b355f21d46a5d1e5fadcaaedae419b3e24afd4c7c120cfab67a65ee0c660d6a4",
+    "SingularityLab/Geometry/RadialWarpRestrictedSphereGraph.lean": "3cfa20f596074303e6408e6abe9527ff38121e9246048a1d1685800f888fd134",
+    "SingularityLab/Geometry/RadialWarpRestrictedEmbeddedSlice.lean": "f450c994116e6d23788ecf3788d458f79887f60d9c22d13ff2dd2d2d715a9e42",
+    "SingularityLab/Geometry/RadialWarpControlledRestriction.lean": "03610501d914928e29461d2d63de1b83f029cb60ddf688540e8456bf2dcb5770",
+    "SingularityLab/Geometry/RadialWarpGateComponent.lean": "02a94c21a0bb47e13d368cd865f83c91c532b34cfc3c1d5ad3a784b8532d7f70",
+    "SingularityLab/Geometry/RadialWarpGateGeometry.lean": "2a68980b51435206a155009b09c21368d1e7233320c7fe0914dba93f5ae7ee26",
+    "SingularityLab/Geometry/C2TidalHPBranchTotal.lean": "19fb471820acd4152e79c5ec107388a525738cd956606df1173806ec2e06996f",
+    ".lake/packages/mathlib/Mathlib/Analysis/InnerProductSpace/PiL2.lean": "1f9827b2db67213c725a2dcc3fec52a87772966d1fbd3fc6857a019dbd7a6053",
+    ".lake/packages/mathlib/Mathlib/Analysis/Calculus/ContDiff/Basic.lean": "4eb7b1ed75a57a692eb135aa44194a83bf68476245fa2add60deea976133e712",
+    ".lake/packages/mathlib/Mathlib/Analysis/Calculus/FDeriv/Equiv.lean": "1906171d4903bbfa691ff5d637afd97ea4d538554cbf9423b3f8c05cdd3a43c5",
+    "lean-toolchain": "7bc3447cbd72d5618fae8359a8f2eb94d86b4ad25dde7ce79df2a283247262e3",
+    "lake-manifest.json": "d9fd5e809a4b2c1511743c712227d2a32486ba3ac0fa782bc2cf44db60c8d16a"
+  },
+  "target": "forall epsilon : Real, P07PlusSpec.HFixed (Gate.gateSpacetime epsilon), no new hypothesis",
+  "mathematical_construction": {
+    "metric_generic_point_tensor_dictionary": "same actual g and Riem slot by slot",
+    "all_generic_dictionary": "same actual G/D, maximality, nonzero future cone, legal generic point",
+    "smooth_parameter_change": "actual EuclideanSpace L2 to Pi continuous-linear equivalence, no norm equality",
+    "old_smooth_patch": "actual inclusion-chart atlas/target, rawGraph infinity, chain derivative, actual metric positivity, hemisphere image, projection inverse",
+    "whole_compact_S3": "same actual unitSlice nonempty/compact plus all coordinate-sign patches",
+    "concrete_HFixed": "chronology plus ALL original smooth genericity plus original smooth compact-hypersurface trapping alternative"
+  },
+  "boundary": {
+    "general_C2_to_smooth_upgrade": "NOT CLAIMED",
+    "HFixed_in_production": "NOT YET ADDED OR COMPILED",
+    "ALL_prescribed_N": "OPEN",
+    "high_p_actual_TL_negative_matrix_stability": "OPEN",
+    "strict_G2_same_S_instance": "OPEN",
+    "G3_strict_inverse_failure": "OPEN",
+    "new_finalV": "OPEN",
+    "original_ABV": "COMPLETE preserved",
+    "Stage38_N": "FORMALLY FROZEN preserved"
+  },
+  "actions": "Only created the four listed notes artifacts; did not run Lean/lake/build/validator/source scanner or modify production/root/audit/scripts/HEAD/git/goal."
+}

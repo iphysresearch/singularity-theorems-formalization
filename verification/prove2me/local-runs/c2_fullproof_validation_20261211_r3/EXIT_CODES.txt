@@ -1,0 +1,4 @@
+stage_exact_payloads exit=0 expected=0 OK
+compile_definitions exit=0 expected=0 OK
+compile_definition_values exit=0 expected=0 OK
+compile_mirrors exit=1 expected=0 UNEXPECTED

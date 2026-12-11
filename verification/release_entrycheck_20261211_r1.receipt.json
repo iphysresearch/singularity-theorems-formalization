@@ -1,0 +1,16 @@
+{
+  "scope": "incremental existing-worktree check; NOT isolated/fresh verification",
+  "step_count": 33,
+  "success_count": 32,
+  "failures": [
+    {
+      "name": "CINF_Geodesic",
+      "rc": 1
+    }
+  ],
+  "source_identity": true,
+  "manifest_structure": true,
+  "root_build_jobs": 9526,
+  "root_build_rc": 0,
+  "warning_note": "Root build replays preexisting unused-variable linters; rc0. No claim of warning-free build."
+}

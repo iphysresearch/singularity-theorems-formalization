@@ -1,0 +1,23 @@
+{
+  "theorem_id": "9027bda4-8493-59e8-bac3-9d9b1efba51c",
+  "theorem_name": "SingularityLab.MatrixODE.matrix_budget_focusing",
+  "theorem_title": "matrix budget focusing",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.MatrixODE.matrix_budget_focusing {S : Set ℝ} (hSo : IsOpen S) (hSc : IsPreconnected S)\n    {t₁ κ : ℝ} {a : ℝ → ℝ} (hd : 0 < d) (hsub : Icc t₀ t₁ ⊆ S)\n    (hA : ∀ t ∈ S, HasMDerivAt A (P t) t) (hP : ∀ t ∈ S, HasMDerivAt P (-(K t * A t)) t)\n    (hK : ∀ t ∈ S, (K t)ᵀ = K t) (hKc : ContinuousOn (fun t => (K t).trace) (Icc t₀ t₁))\n    (h0 : (A t₀).det ≠ 0) (hW0 : wronskian (A t₀) (P t₀) = 0)\n    (hθ0 : theta (A t₀) (P t₀) = -(d * κ))\n    (ha_cont : ContinuousOn a (Icc t₀ t₁)) (ha_nonneg : ∀ t ∈ Icc t₀ t₁, 0 ≤ a t)\n    (hRic : ∀ t ∈ Icc t₀ t₁, -(d * a t) ≤ (K t).trace)\n    (hbudget : ∫ t in t₀..t₁, a t < κ) (hlen : 1 ≤ (κ - ∫ t in t₀..t₁, a t) * (t₁ - t₀)) :\n    ∃ t ∈ Ioc t₀ t₁, (A t).det = 0 := by sorry",
+  "natural_language_statement": "**Budget focusing for Jacobi matrix systems** (matrix layer; `K` symmetric, arbitrary).\nIf `A(t₀)` is invertible with zero Wronskian, `θ(t₀) = −dκ`, `tr K ≥ −d a` on `[t₀,t₁]` and the\nbudget conditions hold, then `det A` vanishes somewhere in `(t₀, t₁]`.\n\nThis supporting theorem retains the frozen source's complete quantified statement and all of its hypotheses. It is a proof dependency of the C² singularity-theorem development, rather than an additional mission assumption.\n\nExact quantified source type:\n```lean\n∀ {d : ℕ} {A P K : ℝ → Matrix (Fin d) (Fin d) ℝ} {t₀ : ℝ} {S : Set ℝ},\n  IsOpen S →\n    IsPreconnected S →\n      ∀ {t₁ κ : ℝ} {a : ℝ → ℝ},\n        0 < d →\n          Set.Icc t₀ t₁ ⊆ S →\n            (∀ t ∈ S, SingularityLab.MatrixODE.HasMDerivAt A (P t) t) →\n              (∀ t ∈ S, SingularityLab.MatrixODE.HasMDerivAt P (-(K t * A t)) t) →\n                (∀ t ∈ S, (K t).transpose = K t) →\n                  ContinuousOn (fun t => (K t).trace) (Set.Icc t₀ t₁) →\n                    (A t₀).det ≠ 0 →\n                      SingularityLab.MatrixODE.wronskian (A t₀) (P t₀) = 0 →\n                        SingularityLab.MatrixODE.theta (A t₀) (P t₀) = -(↑d * κ) →\n                          ContinuousOn a (Set.Icc t₀ t₁) →\n                            (∀ t ∈ Set.Icc t₀ t₁, 0 ≤ a t) →\n                              (∀ t ∈ Set.Icc t₀ t₁, -(↑d * a t) ≤ (K t).trace) →\n                                ∫ (t : ℝ) in t₀..t₁, a t < κ →\n                                  1 ≤ (κ - ∫ (t : ℝ) in t₀..t₁, a t) * (t₁ - t₀) → ∃ t ∈ Set.Ioc t₀ t₁, (A t).det = 0\n```",
+  "created_at": "2026-12-11T09:22:46.601477+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\nimport Definitions.Def_SingularityLab_C2Context_MatrixODE_Riccati\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Amplitude\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Calculus\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Riccati\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.MatrixODE\nend SingularityLab.MatrixODE\nnamespace SingularityLab.Scalar\nend SingularityLab.Scalar\nnamespace SingularityLab.MatrixODE.HasMDerivAt\nend SingularityLab.MatrixODE.HasMDerivAt\nset_option linter.unusedSectionVars false\nnamespace SingularityLab.MatrixODE\nend SingularityLab.MatrixODE\nopen SingularityLab\nopen SingularityLab.MatrixODE\nopen Matrix Finset Filter Topology Set\nvariable {d : ℕ}\nvariable {A P K : ℝ → Matrix (Fin d) (Fin d) ℝ} {t₀ t : ℝ}\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/MatrixODE/Amplitude.lean, SingularityLab.MatrixODE.matrix_budget_focusing, lines 116–189. The exact source statement and its genuine source proof are transferred without adding hypotheses. Intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/MatrixODE/Amplitude.lean#L116-L189. GitHub mirror push has not been confirmed and is tracked separately.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

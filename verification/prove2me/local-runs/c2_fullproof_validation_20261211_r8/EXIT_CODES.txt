@@ -1,0 +1,4 @@
+stage_exact_payloads exit=0 expected=0 OK
+immutable_cache_bindings exit=0 expected=0 OK
+copy_verified_definition_objects exit=0 expected=0 OK
+compile_statements exit=0 expected=0 OK

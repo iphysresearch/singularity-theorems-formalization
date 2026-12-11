@@ -1,0 +1,15 @@
+{
+  "phase": "readback-passed",
+  "name": "$C^2$ Actual Causal Geometry and Hawking–Penrose Interfaces",
+  "payload_sha256": "1a41c81b0a9bb6a3970c1be53e4e596f556d89796d8d2bffdb322eb5e80d324f",
+  "id": "3450cbfe-32ff-4344-839c-c60e7b56ffde",
+  "status": "Draft",
+  "visibility": "public",
+  "env": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "url": "https://prove2.me/mission-proposals/3450cbfe-32ff-4344-839c-c60e7b56ffde",
+  "item_count": 0,
+  "public_launch_completed": false,
+  "goal_item_ids": [],
+  "item_status": "C2 causal-core/endpoint transplant pending; no scalar-node substitution for headline dependencies",
+  "current_description_sha256": "b85f60a1995a6a3ef24f4c8d933e99a7580203e299b1a94f66e9f2218c3c333d"
+}

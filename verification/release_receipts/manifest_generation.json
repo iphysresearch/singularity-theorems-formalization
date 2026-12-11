@@ -1,0 +1,23 @@
+{
+  "sourceCommit": "071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7",
+  "declarationInventorySha256": "a7cdc53f86ea03f55ddd1d61aa3968bb17878e4a447b5009512236a679944077",
+  "moduleInventorySha256": "5a785cb5fe5210b8bd3bf7b72ecd4635de9c95a9daef232c703b52d6cda26097",
+  "productionModules": 820,
+  "declarationConstants": 13120,
+  "projects": {
+    "CINF": {
+      "entries": 20,
+      "closureModules": 228,
+      "publicSourceTheoremConstants": 3123,
+      "manifestSha256": "872f73a8346ee6019dd296c6edbe9f168b697f538d8e7e9638f8080505003abf"
+    },
+    "C2": {
+      "entries": 25,
+      "closureModules": 635,
+      "publicSourceTheoremConstants": 6395,
+      "manifestSha256": "3f6f0a40e9d7c1986bd4d836e2976a7070ddd44e4ed78a33e543afe819ce38fa"
+    }
+  },
+  "sharedClosureModules": 214,
+  "additionalRepositorySupportModules": 171
+}

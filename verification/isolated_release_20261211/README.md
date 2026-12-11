@@ -1,0 +1,5 @@
+# Portable isolated validation evidence
+
+These are byte-identical selected records from the successful 22-step isolated run of frozen export commit `71bfd054da07a745863f0e1afdb08415dc7d9966`. The receipt and report retain their original names, bytes, source binding and historical paths. COPY_PROVENANCE.json records each copied source path and checksum. Selected run manifests, source/control identities, toolchain facts, build/inventory/axiom summaries, fresh log and structural integrity report are included. Large raw object/dependency inventories and full build/global-audit logs remain in the original development run directory; this subset is not represented as that complete raw log archive.
+
+The controls are historical provenance and retain their original absolute paths. They are not advertised as a drop-in public rerun recipe. The public README describes building the library at its pinned dependencies. Subsequent metadata-only export commits preserve all 820 production source bytes. The full fresh receipt binds original commit71bfd, not newly altered metadata/archive bytes. No API action or public release is certified by this evidence.

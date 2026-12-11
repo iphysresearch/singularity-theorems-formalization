@@ -1,0 +1,36 @@
+{
+  "status": "INDEPENDENT_LIVE_MISSIONS_BOTH_PROVED_CONFIRMED",
+  "checked_at": "2026-12-11T11:08:19.320976+00:00",
+  "no_Lean_API_publisher_credentials_access": true,
+  "main_independent_review_sha256": "f6976443d9454d28d66bc2c1e50e84ad1a0db1a63367a5cdb8e13303bfc4c5bc",
+  "actual_final_reader_receipt_sha256": "d59e7907a26e3288adf4ed8cc4a4dbb79ec52a92d3faa848c37b992a2237bdf5",
+  "missions": [
+    {
+      "mission": "I",
+      "id": "17332fdb-654e-43e7-9b1f-e11b0c8f01fd",
+      "status": "Proved",
+      "goals_proved": 5,
+      "milestones_completed_proved": 1,
+      "live_response_sha256": "a528875a40967aee63beb5f2fca76548aaceaae4cc0611fd99903f4046f16722",
+      "live_milestones_response_sha256": "017a56c639c5ee7602400c60d54446e62ab689feab037ccbcef20375e38c61ef"
+    },
+    {
+      "mission": "II",
+      "id": "abbb63f4-088c-4f77-bbf3-c1f53956315d",
+      "status": "Proved",
+      "goals_proved": 2,
+      "milestones_completed_proved": 7,
+      "live_response_sha256": "16495a062df3b8abcfc8455ab5c7f7b58b2f30e1cb21afc73689e3f8f360530e",
+      "live_milestones_response_sha256": "1c8dcdc5ddb009e9b583f4a4dc5f7146ee5d826ff3e78cd3b77a9a85820b2c94"
+    }
+  ],
+  "all9_original_targets_proved": true,
+  "definitions_exact": 121,
+  "complete_proofs_exact": 460,
+  "fresh_submission_status_counts": {
+    "ACCEPTED": 460,
+    "SKETCH_ACCEPTED": 0
+  },
+  "old_publisher_file_count_unchanged": 6989,
+  "failures": []
+}

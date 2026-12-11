@@ -1,0 +1,3 @@
+prepare_interface_trees exit=0 expected=0 OK
+compile_server_interfaces exit=0 expected=0 OK
+strict_changed_proof_types_axioms exit=0 expected=0 OK

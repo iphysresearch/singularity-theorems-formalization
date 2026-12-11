@@ -1,0 +1,10 @@
+NOTCOMPILED. Notes-only seal, 2026-11-25 +08 r3.
+No Lean/lake/compiler/validator/project-scanner run. Root is sole compiler.
+418 lines / 30 public source declarations / 6 private helper theorems.
+Original 390/28 WIP and sealed 413/30 r2 remain preserved.
+27decf7b6bd6c2dc89a680964fe1469328655276d9dfaa9bef727744567bbb51  notes/SG_TIDAL_G2_GATE_INITIAL_EXTENSION_20261125_r3.lean.txt
+fcc8eda9668f5a71099e5e2c0ce25a4400ed23cd54e4d15bffe7268570beaa83  notes/SG_TIDAL_G2_GATE_INITIAL_EXTENSION_API_20261125_r3.md
+3b0cfb1417539d56e60bbca6c434ab6d1aaa1e7d92ab4a38d1e5a688823b5e70  notes/SG_TIDAL_G2_GATE_INITIAL_EXTENSION_20261125_r2.lean.txt
+b186a4d55b60cb681bbb8db55dd2a773a0a2d0ec2356d86d70172186a6454d23  notes/SG_TIDAL_G2_GATE_INITIAL_EXTENSION_20261125.lean.txt
+Readback: source r3 header, explicit hVV factor and hc2 substitution, explicit 0<0
+contradiction; API r3 inventory/remaining scope and this SHA file. No kernel receipt.

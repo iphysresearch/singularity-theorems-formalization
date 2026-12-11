@@ -1,0 +1,111 @@
+{
+  "http_status": 200,
+  "response": {
+    "mission_id": "abbb63f4-088c-4f77-bbf3-c1f53956315d",
+    "pagination": {
+      "limit": 20,
+      "offset": 0,
+      "total": 7
+    },
+    "milestones": [
+      {
+        "id": "279d17d2-24cb-44b0-9199-c7c8530b7ef8",
+        "title": "C² M1 — No compact causal disconnection under chronology and causal conjugacy",
+        "milestone_description": "On the same actual C² Lorentz spacetime, chronology and conjugate points on every maximal causal geodesic imply that no compact causal disconnection exists. These hypotheses construct the obstruction contradiction; a global causal-core result is not supplied as an assumption.",
+        "sort_order": 0,
+        "completed": false,
+        "theorem": {
+          "id": "e4253de0-85bc-517b-b72d-3f86a3f760d9",
+          "theorem_name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_noCompactCausalDisconnection_of_HP",
+          "status": "Open"
+        },
+        "created_by": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+        "created_at": "2026-12-11T04:31:34.941397+00:00"
+      },
+      {
+        "id": "c42f13e4-b6fa-4fd4-a41c-78e921fe28a1",
+        "title": "C² M2 — Hawking–Penrose causal core with typed future and past trapped sets",
+        "milestone_description": "Establish the typed p.538 causal-core statement: connectedness, dimension four, chronology, and conjugacy on every maximal causal geodesic contradict the existence of either a future trapped set or a past trapped set, with their actual compact future or past horismos.",
+        "sort_order": 1,
+        "completed": false,
+        "theorem": {
+          "id": "2421a7ce-5364-5e36-aaa1-c18ac58244b7",
+          "theorem_name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore",
+          "status": "Open"
+        },
+        "created_by": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+        "created_at": "2026-12-11T04:31:34.941397+00:00"
+      },
+      {
+        "id": "10caa0db-1ac4-4813-b319-97681d45f5aa",
+        "title": "C² M3 — Typed C² Ricci and Jacobi-input finite affine endpoint theorem",
+        "milestone_description": "Establish the exact typed C² Ricci endpoint statement for connected four-dimensional chronological spacetimes with causal Ricci convergence, causal genericity, and one of the three typed initial alternatives. Produce a maximal causal affine geodesic on its actual domain with an unattained finite upper or lower endpoint.",
+        "sort_order": 2,
+        "completed": false,
+        "theorem": {
+          "id": "e1f65353-f77b-53e7-815f-5e991a934658",
+          "theorem_name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_ricci",
+          "status": "Open"
+        },
+        "created_by": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+        "created_at": "2026-12-11T04:31:34.941397+00:00"
+      },
+      {
+        "id": "a553ec4b-3f8c-4f5c-a9a2-33f4aebceea7",
+        "title": "C² M4 — Dictionary between all-frame cone area and typed Jacobi initial alternatives",
+        "milestone_description": "In dimension four, prove equivalence of the actual geometric initial disjunction and the typed initial disjunction. In particular, the past-cone alternative uses the prescribed all-direction, all-frame area-reconvergence/Jacobi dictionary rather than a chosen ray.",
+        "sort_order": 3,
+        "completed": false,
+        "theorem": {
+          "id": "b0583485-81b9-5d19-b079-21424aa15cda",
+          "theorem_name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2HP1970AreaInitial_iff",
+          "status": "Open"
+        },
+        "created_by": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+        "created_at": "2026-12-11T04:31:34.941397+00:00"
+      },
+      {
+        "id": "be8ce8b9-4ee9-407b-af0d-a901541303d3",
+        "title": "C² M5 — Closed trapped surface branch: a finite affine endpoint",
+        "milestone_description": "Specialize the geometric endpoint theorem to an actual embedded future trapped surface in the same spacetime. Retain connectedness, dimension four, primary-curve chronology, original unit-timelike Ricci convergence and antisymmetric causal genericity, and retain both possible affine-endpoint directions.",
+        "sort_order": 4,
+        "completed": false,
+        "theorem": {
+          "id": "9f357f90-975b-5935-8ad2-9b5ef54ef07d",
+          "theorem_name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves",
+          "status": "Open"
+        },
+        "created_by": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+        "created_at": "2026-12-11T04:31:34.941397+00:00"
+      },
+      {
+        "id": "35a02311-e535-44f0-9d8e-c15746e1e7ad",
+        "title": "C² M6 — All-frame reconverging past light cone branch: a finite affine endpoint",
+        "milestone_description": "Specialize the geometric endpoint theorem to an actual past light cone satisfying the all-frame area-reconvergence predicate for all prescribed null initial directions. Retain the common chronology, curvature, genericity and dimension hypotheses, the actual maximal affine domain and the upper-or-lower endpoint disjunction.",
+        "sort_order": 5,
+        "completed": false,
+        "theorem": {
+          "id": "1f337633-eec3-5195-b535-08af58358fbe",
+          "theorem_name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_pastCone_primaryCurves",
+          "status": "Open"
+        },
+        "created_by": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+        "created_at": "2026-12-11T04:31:34.941397+00:00"
+      },
+      {
+        "id": "9856f30f-ea6e-482d-9e65-9a1a2ee84e04",
+        "title": "C² M7 — Compact spacelike hypersurface branch: a finite affine endpoint",
+        "milestone_description": "Specialize the geometric endpoint theorem to one actual embedded compact spacelike hypersurface in the same spacetime, retaining connectedness, dimension four, primary-curve chronology, the original unit-timelike Ricci and antisymmetric causal genericity hypotheses and the actual finite-endpoint conclusion.",
+        "sort_order": 6,
+        "completed": false,
+        "theorem": {
+          "id": "b3bb1226-dfa0-5f19-aeef-344afd693ac4",
+          "theorem_name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_compactSpacelikeHypersurface_primaryCurves",
+          "status": "Open"
+        },
+        "created_by": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+        "created_at": "2026-12-11T04:31:34.941397+00:00"
+      }
+    ]
+  }
+}

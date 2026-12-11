@@ -1,0 +1,133 @@
+{
+  "scope": "NOT_COMPILED_NOTES_ONLY_BYTES_READBACK",
+  "date": "2026-11-25",
+  "workspace": "/home/disk/lean-work/Prove2Me-SingularityLab",
+  "source_line_count": 246,
+  "syntactic_public_candidate_count": 26,
+  "syntactic_public_candidates": [
+    "Initial",
+    "K",
+    "base",
+    "velocity",
+    "W",
+    "metric_unit_slice_apply",
+    "W_perp_velocity",
+    "velocity_norm",
+    "norm0",
+    "E0",
+    "B",
+    "norm1",
+    "E1",
+    "screens",
+    "lift",
+    "W_continuous",
+    "E0_continuousAt",
+    "B_continuousAt",
+    "lift_continuousAt",
+    "screens_orthonormal",
+    "screens_perp_velocity",
+    "base_data",
+    "lift_base",
+    "exists_positive_screen_neighborhood",
+    "lift_mem_stateDomain",
+    "exists_actual_negative_screen_lift"
+  ],
+  "source_first_lines": [
+    "/-!",
+    "NOT COMPILED. Actual ct=0 two-screen Gram--Schmidt, followed by the actual",
+    "16-dimensional augmented initial lift. All positivity neighborhoods are outputs.",
+    "Prospective imports below name NOT COMPILED predecessor notes. No Lean/validator",
+    "was run. No unit-minus-one frame on the normalized timelike curve is asserted.",
+    "-/"
+  ],
+  "source_last_lines": [
+    "/-!",
+    "Remaining exact assembly obligations: normalized actual complete curves must be",
+    "shown to have these x,w and velocity, with actual same-parent metric dictionary;",
+    "actual parallel fields initialized by screens must be identified with ψ by the",
+    "augmented IVP uniqueness on the legal window. Restricting the parent factory to",
+    "the final gated carrier must retain the same coordinate Γ/Riem/velocity facts.",
+    "No ALL gate implication, ALL N, final G2 or unit-normalized TL frame is claimed.",
+    "-/",
+    "end SingularityLab.Geometry.RadialWarp.ControlledTube.ScreenInitial"
+  ],
+  "api_first_lines": [
+    "# Actual initial two-screen lift — NOT COMPILED",
+    "",
+    "2026-11-25. Notes-only mathematical candidate: **246 lines / 26 public syntactic candidates**, plus private elementary algebra/continuity helpers. [Source](SG_TIDAL_G2_SCREEN_INITIAL_20261125.lean.txt). Suggested production `Geometry/RadialWarpScreenInitial.lean`. No Lean/lake/build/compiler/validator operation, production/root/audit/scripts/HEAD/git/goal edit, or external message was performed. Counts and byte readbacks are not proof receipts.",
+    "",
+    "The exact actual `C1Flow`/`FlowSmooth` and compact-window APIs were already read for the immediately preceding reference-flow draft. This block reads the ALL-line assembly steps 5/8/9, actual `RadialWarpMetric`, actual `RadialWarpControlledSliceRicci.metric_inner_collar_germ`, actual canonical null-clock/kinematics/screen definitions, and the sealed initial-state and reference-stability notes. The prospective imports of `RadialWarpGateInitialO4Endpoints` and `RadialWarpReferenceFlowStability` are NOT COMPILED predecessors."
+  ],
+  "source_api_actual_readback": [
+    {
+      "path": "notes/SG_TIDAL_G2_SCREEN_INITIAL_20261125.lean.txt",
+      "readback_sha256": "bf0915d086090b89597c930d51cea6123cd45f6be2c8a101d1e432f8d70cac07",
+      "matches_recorded_bytes": true
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_SCREEN_INITIAL_API_20261125.md",
+      "readback_sha256": "95365d0e41e05a45ec236561d0b71cf4135cca502cdcc66a612de7999e8ee51c",
+      "matches_recorded_bytes": true
+    }
+  ],
+  "all_recorded_byte_digests": [
+    {
+      "path": "notes/SG_TIDAL_G2_SCREEN_INITIAL_20261125.lean.txt",
+      "bytes": 12506,
+      "sha256": "bf0915d086090b89597c930d51cea6123cd45f6be2c8a101d1e432f8d70cac07"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_SCREEN_INITIAL_API_20261125.md",
+      "bytes": 5457,
+      "sha256": "95365d0e41e05a45ec236561d0b71cf4135cca502cdcc66a612de7999e8ee51c"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_REFERENCE_FLOW_STABILITY_20261125.lean.txt",
+      "bytes": 18324,
+      "sha256": "807222b5cece073b90b3e0d2eb786a9087790900329b66e48bf9295843d423d4"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_GATE_INITIAL_O4_ENDPOINTS_20261125.lean.txt",
+      "bytes": 12213,
+      "sha256": "36cb42dbaf77cf7b27f03881806c9c3d9b3b3c22f85aa867aa485734139337b9"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_ALL_LINE_ASSEMBLY_20261125.md",
+      "bytes": 5363,
+      "sha256": "524b1644508170c3235598ac66a63419a32f502aa719880e73630add15910902"
+    },
+    {
+      "path": "SingularityLab/Geometry/RadialWarpMetric.lean",
+      "bytes": 7228,
+      "sha256": "e66d6440f5b7f375c7f203a193c6af2bdbd6640db8c733875b350c84e580c857"
+    },
+    {
+      "path": "SingularityLab/Geometry/RadialWarpControlledSliceRicci.lean",
+      "bytes": 4413,
+      "sha256": "d9df80bf49fc40961df5be7dff2eaad8ae491946c1ed96b0a4e70b19b3fb787b"
+    },
+    {
+      "path": "SingularityLab/Geometry/RadialWarpNullClocks.lean",
+      "bytes": 5298,
+      "sha256": "a37f44b7d0b145e7ff4a323289b121b0c397564cd51250d3383c810d8feb90f0"
+    },
+    {
+      "path": "SingularityLab/Geometry/RadialWarpNullKinematics.lean",
+      "bytes": 5754,
+      "sha256": "148e4de95dafa758a2275672c6bee09b30bc5e26c68d77cd58b372b724c4267e"
+    },
+    {
+      "path": "SingularityLab/Geometry/RadialWarpNullScreenPoint.lean",
+      "bytes": 7825,
+      "sha256": "fb914dd378dc8955ac61d1fa214d15bdb5fca255ed14e311cb2fed9c6c08f3e0"
+    },
+    {
+      "path": "SingularityLab/Geometry/RadialWarpNullScreenParallel.lean",
+      "bytes": 7891,
+      "sha256": "78eaa42fe32ab327fca3a3402209ec8359edd8dcb82b76326ff2abb5396c4439"
+    }
+  ],
+  "manifest_sha256": "368ed8e79e849ebaa10b01159d11740d6409bef8ffc65a43c5e7116d38d65cab",
+  "execution_statement": "This worker did not run Lean, lake, compiler, build, validator, production/root/audit/scripts/HEAD/git/goal operations, or external messages. These are byte records, not proof/compile/validation receipts.",
+  "remaining_status": "NOT COMPILED. Final gated-to-parent raw/velocity/Gamma/Riem dictionary, ALL-line normalized initial-data/cap separation, actual pack/family interval identification, ALL N, strict G2, smooth HFixed and final assembly remain OPEN."
+}

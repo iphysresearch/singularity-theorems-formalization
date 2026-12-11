@@ -1,0 +1,32 @@
+from pathlib import Path
+import importlib.util,json,hashlib,os,subprocess,sys
+sys.dont_write_bytecode=True
+def load(name,path):
+    text=Path(path).read_text();compile(text,str(path),'exec')
+    spec=importlib.util.spec_from_file_location(name,path)
+    mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod);return mod
+bound_paths=['scripts/sg_tidal_extended_final_verify.sh','scripts/sg_tidal_extended_final_support.py','scripts/sg_tidal_extended_final_integrity.py',__file__]
+pre_sha={p:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in bound_paths}
+s=load('extended_support','scripts/sg_tidal_extended_final_support.py')
+i=load('extended_integrity','scripts/sg_tidal_extended_final_integrity.py')
+subprocess.run(['bash','-n','scripts/sg_tidal_extended_final_verify.sh'],check=True)
+for key in ['STEPS','READINESS_REPORT','READINESS_ARTIFACTS','FINAL_CONSUMERS','POSITIVE_AUDITS','MATHEMATICAL_GATE','FROZEN_N_SOURCE','FROZEN_N_SHA256','LEGACY_VALIDATORS_SHA256','STEP_AUDIT_MAP','ROOT_DEPENDENCY_AUDIT']:
+    assert getattr(s,key)==getattr(i,key),key
+assert len(s.STEPS)==44 and len(set(s.STEPS))==44
+assert len(s.POSITIVE_AUDITS)==20 and len(s.FINAL_CONSUMERS)==14
+old=load('historical_integrity','scripts/sg_tidal_final_integrity.py')
+assert [step for step in s.STEPS if step in old.STEPS]==old.STEPS
+for path,sha in s.LEGACY_VALIDATORS_SHA256.items():
+    assert hashlib.sha256(Path(path).read_bytes()).hexdigest()==sha,path
+run=Path(os.environ['L'])
+raw=Path('logs/tidal_extended_dag_r1/command.log').read_bytes()
+with (run/'iso_extended_root_dependencies.log').open('xb') as h:h.write(raw)
+a=s._dag_parse(run);b=i._dag_parse(run);assert a==b
+actual={row['name'] for row in a['modules'] if row['name']=='SingularityLab' or row['name'].startswith('SingularityLab.')}
+assert actual==s.root_closure(Path.cwd())==i._dag_project_source_closure(Path.cwd())
+facts={'status':'BOUNDED_SYNTAX_PROTOCOL_AND_REAL_DAG_PARSE_ONLY_NOT_FINAL_V','steps':44,'positive_audits':20,'root_only_consumers':14,'real_module_count':len(a['modules']),'real_edge_count':len(a['edges']),'project_source_object_graph_count':len(actual),'source_dag_run':'tidal_extended_dag_r1','copied_real_log_sha256':hashlib.sha256(raw).hexdigest(),'runtime_object_pre_post_binding':'DEFERRED_TO_REAL_ISOLATED_FINAL_RUN','legacy_validators_unchanged':True}
+post_sha={p:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in bound_paths}
+assert pre_sha==post_sha
+facts.update({'loaded_scripts_and_probe_pre_sha256':pre_sha,'loaded_scripts_and_probe_post_sha256':post_sha,'readiness_artifacts':len(s.READINESS_ARTIFACTS)})
+with (run/'BOUNDED_FACTS.json').open('x') as h:json.dump(facts,h,indent=2);h.write('\n')
+print(json.dumps(facts))

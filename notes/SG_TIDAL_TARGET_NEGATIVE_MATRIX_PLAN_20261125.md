@@ -1,0 +1,18 @@
+# Fixed target negative-matrix continuation — partial notes-only block
+
+2026-11-25 +08. **NOT COMPILED; full matrix certificate remains PENDING.** Saved before prioritizing Stage25 actual-source review. No Lean/lake/validator/source scan or subagent was run, and no production/root/audit/scripts/HEAD/old files changed. HEAD read `0d2c2b81c570739711524a104d3003dda1a96cab`. This new draft is excluded from Stage24/25 receipts.
+
+Bounds draft `notes/SG_TIDAL_TARGET_NEGATIVE_MATRIX_BOUNDS_20261125.lean.txt`: 72 lines, SHA `c672fbb7dfc847f2cb48e681743b9bc40cec946c847106964d1c9336a313ac65`. References are source-hashed in the paired snapshot. It proposes fixed real trial `targetTrial(s)=rotatingCutoffTrial L(s-10)` and its fixed translated prime, L=ControlProfile.pulseLength=200π; actual dot-square bound≤2, actual r0(s)≤1/672400 for s≥9, product perturbation≤2/672400, the exact generic density identity for K-rId, exact interval shift and window length<802. It does not yet state or prove the final cMc<0 theorem.
+
+The actual trial Euclidean dot norm is `17/16+cos(2t)/2≤25/16<2`; this dot product is the one already present in the matrix index, not a new E4 norm. Cutoff∈[0,1] keeps the cutoff trial bound≤2. For s≥9, s²≥81 gives 100(1+s²)²≥672400 with a positive actual denominator, so r0≤1/672400. The exact perturbation sign is **plus**: `indexIntegrand(K-rId,W,P)=indexIntegrand(K,W,P)+r*(W dot W)`.
+
+Exact existing source APIs: `rotatingCutoffTrial_index_margin` (RotatingCutoffIndex) gives index on [-1,L+1] **<−3/4** for L=200π; `rotatingSixTrial_eq` and `rotatingSixTrialPrime_eq` (RotatingSixCertificate) identify the actual finite six-field and prime with the actual old trial using the same explicit rotatingSixCoefficients. `rotatingPulseK_plateau` (RotatingFinitePulse) is valid on [-2,L+2], which contains [-1,L+1]. `intervalIntegral.integral_comp_sub_right` (IntervalIntegral/Basic.lean:1050) is the exact unconditional shift identity `(∫s in a..b,f(s-d))=∫u in a-d..b-d,f(u)`; no fake integral or assumed translation law is introduced.
+
+Remaining prescribed certificate route:
+
+1. On s∈[9,L+11], u=s−10∈[-1,L+1], hence actual pulseK(L,u)=rotatingK(u). Actual target density on the prescribed shifted W,Wprime is old rotating density at u plus r0(s)*(W dot W).
+2. Prove continuity of every real density/cost on this finite interval from existing actual smooth trial/profile/r0. Use actual interval integral_add and integral_mono_on; the increment is ≤2/672400*(L+2)<1604/672400<1/4, with Real.pi_lt_four. Old margin then gives new index<−1/2<0.
+3. Show the whole-function unit-coordinate identity `tidalUnitParameter 9 (L+11) s = tidalUnitParameter (-1) (L+1) (s−10)` by actual algebra; both interval lengths are L+2. The same χ=tidalUnitRampCutoff L, ω=2(L+2), **same rotatingSixCoefficients** therefore give exactly targetTrial and targetTrialPrime. The phase offset remains the old offset2 after the interval is translated; no recomputed/Jacobi-dependent coefficients are needed.
+4. Consume actual tidalSixMatrix_quadratic with true targetK continuity to get the same cMc<0. Existing endpoint cutoff zeros give zero ends. Full finite-dimensional/physical lift compatibility and any actual conjugacy are separate; matrix negativity must not be labeled an actual-spacetime result.
+
+Only the first bounded script block is delivered now. Integral addition/margin transfer and final finite-six basis/matrix consumption are exact remaining proof obligations, not fields or claimed Lean theorems. G1 frame/gauge/quotient/affine and new global H/N/G2/V remain OPEN. Stage25 review has priority over expanding this draft.

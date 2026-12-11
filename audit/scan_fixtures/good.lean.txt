@@ -1,0 +1,4 @@
+/-- docs mention sorry, axiom, autoImplicit -/
+#print axioms Nat.add
+def k := "set_option autoImplicit true"
+example : True := trivial -- sorry

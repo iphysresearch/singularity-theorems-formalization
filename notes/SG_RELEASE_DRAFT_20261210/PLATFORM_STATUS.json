@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "status": "BOTH_LIVE_MISSIONS_PROVED",
+  "server_checked_at": "2026-12-11T11:07:35.066512+00:00",
+  "manifest_directory": "projects",
+  "mission_i": {
+    "references": 7,
+    "proved_theorems": 6,
+    "definition_references": 1,
+    "goals": 5,
+    "milestones": 1,
+    "status": "Proved"
+  },
+  "mission_ii": {
+    "references": 17,
+    "proved_theorems": 9,
+    "definition_references": 8,
+    "goals": 2,
+    "milestones": 7,
+    "status": "Proved",
+    "supporting_proved_theorems": 451
+  },
+  "c2_complete_proofs_exact": 460,
+  "c2_latest_submission_status_counts": {
+    "ACCEPTED": 460,
+    "SKETCH_ACCEPTED": 0
+  },
+  "final_receipt": "verification/prove2me/20261211-final/FINAL_READBACK.json",
+  "production_sources_unchanged": 820,
+  "github_publication_receipt_pending": true,
+  "zenodo_publication_receipt_pending": true
+}

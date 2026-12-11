@@ -1,0 +1,43 @@
+{
+  "name": "SingularityLab.Scalar.budget_focusing",
+  "publish_write_pending": false,
+  "job_id": "f2f76b8c-e15a-434f-9730-58071ff89387",
+  "publish_job": {
+    "id": "f2f76b8c-e15a-434f-9730-58071ff89387",
+    "kind": "problem",
+    "theorem_name": "SingularityLab.Scalar.budget_focusing",
+    "theorem_title": "Finite-interval budget focusing",
+    "formal_statement": "theorem SingularityLab.Scalar.budget_focusing\n    (hW : ∀ t, HasDerivAt W (W' t) t) (hW' : ∀ t, HasDerivAt W' (W'' t) t)\n    (hW''c : Continuous W'')\n    (ha_cont : ContinuousOn a (Icc 0 T)) (ha_nonneg : ∀ t ∈ Icc 0 T, 0 ≤ a t)\n    (hW0 : W 0 = 1) (hW'0 : W' 0 = -κ)\n    (hcmp : ∀ t ∈ Icc 0 T, 0 < W t → W'' t ≤ a t * W t)\n    (hbudget : ∫ t in (0)..T, a t < κ) (hlen : 1 ≤ (κ - ∫ t in (0)..T, a t) * T) :\n    ∃ t ∈ Ioc 0 T, W t = 0 := by sorry",
+    "natural_language_statement": "Let $W,W',W'',a:\\mathbb R\\to\\mathbb R$ be real functions, with genuine first and second derivatives and continuous $W''$. Let $a$ be continuous and nonnegative on $[0,T]$. Suppose $W(0)=1$, $W'(0)=-\\kappa$, and $W''(t)\\le a(t)W(t)$ wherever $W(t)>0$ on that interval. Write $A=\\int_0^T a(t)\\,dt$. The budget and length conditions\n$$A<\\kappa,\\qquad 1\\le(\\kappa-A)T$$\nforce a zero: $W(t)=0$ for some $t\\in(0,T]$. Positivity of $T$ and $\\kappa$ follows from these hypotheses rather than being assumed separately. The theorem concerns a real scalar comparison problem, not a global singularity theorem.",
+    "definitions": "import Mathlib\n\n\n/-!\n# SG-01: finite-interval budget focusing lemma (scalar layer)\n\nFrozen contract (`notes/SG_00_01_CC.md` §2).  Let `W : ℝ → ℝ` be `C²`, with genuine derivatives\n`W'`, `W''` supplied as `HasDerivAt` data and `W''` continuous, and let `a` be continuous and\nnonnegative on `[0,T]`.  Assume\n\n* `W 0 = 1`, `W' 0 = -κ`;\n* `W'' t ≤ a t * W t` for every `t ∈ [0,T]` with `0 < W t`;\n* `A := ∫₀ᵀ a < κ` and `1 ≤ (κ - A) * T`.\n\nThen `W` vanishes somewhere in `(0,T]` (`budget_focusing`).\n\nThe proof does **not** assume that `W` is decreasing or bounded by `1`; this is established by a\nbootstrap (`deriv_neg_of_pos`): on any `[0,τ] ⊆ [0,T]` where `W > 0`, the first time `t₁` at which\n`W'` would lose its negative sign has `W ≤ 1` on `[0,t₁]`, hence `W'' ≤ a` there, and integrating\ngives `W' t₁ ≤ -κ + A < 0`, a contradiction.\n\nThis is a statement about a single real function.  It is *not* a geodesic-incompleteness statement.\nA geometric reading of a zero of `W` as a caustic of a congruence requires a bridge that is not yet\nbuilt (see `ThetaBridge`).\n-/\n\nnamespace SingularityLab.Scalar\n\nopen Set Filter Topology MeasureTheory intervalIntegral\n\nsection Budget\n\nvariable {W W' W'' a : ℝ → ℝ} {T κ : ℝ}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nend Budget\n\nsection ContDiff\n\nvariable {W a : ℝ → ℝ} {T κ : ℝ}\n\n\n\n\n\nend ContDiff\n\nend SingularityLab.Scalar\n\nopen Set Filter Topology MeasureTheory intervalIntegral\nvariable {W W' W'' a : ℝ → ℝ} {T κ : ℝ}\n",
+    "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7, SingularityLab/Scalar/BudgetFocusing.lean, SingularityLab.Scalar.budget_focusing, lines {'declEnd': {'col': 10, 'line': 215, 'offset': 10988}, 'declStart': {'col': 0, 'line': 176, 'offset': 9051}, 'docstring': {'end': {'col': 84, 'line': 184, 'offset': 9592}, 'start': {'col': 0, 'line': 176, 'offset': 9051}}, 'kind': 'decl', 'nameText': 'budget_focusing', 'privateTok': None, 'valKind': 'simple', 'valStart': {'col': 27, 'line': 192, 'offset': 10035}}. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/BudgetFocusing.lean#L176-L215. GitHub mirror push is pending authentication. The exact Lean statement and proof are supplied to Prove2Me.",
+    "tags": [
+      "singularity-theorems-formalization",
+      "cinf-focusing",
+      "scalar-focusing",
+      "differential-equations"
+    ],
+    "visibility": "public",
+    "status": "PUBLISHED",
+    "error_message": "",
+    "theorem_id": "d372306d-9dc2-5122-8955-64a8cd85a233",
+    "created_at": "2026-12-10T17:41:42.153284+00:00",
+    "updated_at": "2026-12-10T17:42:26.772974+00:00"
+  },
+  "theorem_id": "d372306d-9dc2-5122-8955-64a8cd85a233",
+  "proof_write_pending": false,
+  "submission_id": "358d7f25-b2d4-46d9-bc88-c3f226c27749",
+  "solution_sha256": "3bfd6879fa78b15179792ee78bec0548f0bb8db7caaa79440a8299ad9cbcc39d",
+  "verification": {
+    "id": "358d7f25-b2d4-46d9-bc88-c3f226c27749",
+    "theorem_id": "d372306d-9dc2-5122-8955-64a8cd85a233",
+    "user_id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+    "status": "ACCEPTED",
+    "error_message": "",
+    "file_path": "d372306d-9dc2-5122-8955-64a8cd85a233/ee0666cd-bad6-413b-97b4-eb8ea58d507b/358d7f25-b2d4-46d9-bc88-c3f226c27749.lean",
+    "created_at": "2026-12-10T17:42:29.904985+00:00",
+    "updated_at": "2026-12-10T17:43:16.898949+00:00"
+  },
+  "readback": "Proved",
+  "url": "https://prove2.me/theorems/d372306d-9dc2-5122-8955-64a8cd85a233"
+}

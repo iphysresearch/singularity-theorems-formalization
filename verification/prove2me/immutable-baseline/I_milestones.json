@@ -1,0 +1,12 @@
+{
+  "proposal_id": "8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+  "milestones": [
+    {
+      "item_id": "0c185ad5-5627-4f13-8e16-7806d246802c",
+      "title": "Finite-budget derivative bootstrap",
+      "milestone_description": "Under the exact derivative regularity, initial contraction and finite comparison-budget hypotheses, positivity of the amplitude on the prescribed subinterval forces strict negativity of its derivative.",
+      "sort_order": 0,
+      "theorem_id": "fad13857-29a8-54d1-87da-98703ec18b55"
+    }
+  ]
+}

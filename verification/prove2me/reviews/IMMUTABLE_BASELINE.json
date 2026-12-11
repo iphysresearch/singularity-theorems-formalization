@@ -1,0 +1,73 @@
+{
+  "theorems": [
+    {
+      "id": "e4253de0-85bc-517b-b72d-3f86a3f760d9",
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_noCompactCausalDisconnection_of_HP",
+      "status": "Open",
+      "preamble_sha256": "00c9bf3279742cbe71e7bd1cd5f748cab57012dae5adefcffcea8cb6141a7eef",
+      "statement_sha256": "d9f6e5c8087e2dfaacea94c555f956580be0d73358c30b3225bcd526b348dfae"
+    },
+    {
+      "id": "2421a7ce-5364-5e36-aaa1-c18ac58244b7",
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore",
+      "status": "Open",
+      "preamble_sha256": "b53c4d0eb2a44d33952cf6638c4ff2ddff919152df6c6861076f41d16cddf615",
+      "statement_sha256": "0f21e53cc3f232962095d71edc0b766b27b5f021cacfaed44c62727736d84e8c"
+    },
+    {
+      "id": "e1f65353-f77b-53e7-815f-5e991a934658",
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_ricci",
+      "status": "Open",
+      "preamble_sha256": "b53c4d0eb2a44d33952cf6638c4ff2ddff919152df6c6861076f41d16cddf615",
+      "statement_sha256": "ca4fe2afa9355569f5b0b9c1a31a37f8afe81bbb11645cd98c2e83acb7ee1ac4"
+    },
+    {
+      "id": "b0583485-81b9-5d19-b079-21424aa15cda",
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2HP1970AreaInitial_iff",
+      "status": "Open",
+      "preamble_sha256": "905a68a46957bd31844c82b1a30ca23fcb6090689658ad268861265427a8960a",
+      "statement_sha256": "cff070ebf530df6225f1e7de5988ef488417a308c05a0a202557b731b5016d03"
+    },
+    {
+      "id": "e604a9fd-5e65-5f64-ac0e-dd9b9adf7743",
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore_primaryCurves",
+      "status": "Open",
+      "preamble_sha256": "0d3e3241ccdcb440dbb6374d9245ef5275020fded94f6b23874e85575fd2fd48",
+      "statement_sha256": "8cd3c9c2f322e8483250fde178959e7e480a64970f628c72dd4ae6aac7013931"
+    },
+    {
+      "id": "9f357f90-975b-5935-8ad2-9b5ef54ef07d",
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves",
+      "status": "Open",
+      "preamble_sha256": "4848a0d4b4b3aa880c65824dad9a74c1c2f7ce41c6d7becb51a71e41d87bac70",
+      "statement_sha256": "e08f994e1c5330cc3a27e68e491f60350c749c1f8eb04fe4c589606417ffec0b"
+    },
+    {
+      "id": "1f337633-eec3-5195-b535-08af58358fbe",
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_pastCone_primaryCurves",
+      "status": "Open",
+      "preamble_sha256": "ce1c23d9671cc9e17815b870880bf31495e7e76a8680d08689e6c81a77b2471d",
+      "statement_sha256": "18f9da239ac2a3ac80f55db67054afdbe706a1c8fc9d033bfcc1871dff099ef7"
+    },
+    {
+      "id": "b3bb1226-dfa0-5f19-aeef-344afd693ac4",
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_compactSpacelikeHypersurface_primaryCurves",
+      "status": "Open",
+      "preamble_sha256": "4848a0d4b4b3aa880c65824dad9a74c1c2f7ce41c6d7becb51a71e41d87bac70",
+      "statement_sha256": "21cba64c6994487cd8de8496652930e8a7fe2cdfd2509091a5c8de047ff19f45"
+    },
+    {
+      "id": "485605f4-9cac-5597-83f1-d2bce671e2f3",
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_geometric_primaryCurves",
+      "status": "Open",
+      "preamble_sha256": "a9e6d8dfcd12b4f49ac4a699107aad3e7a86278d76c25ea17fd955a092372e9b",
+      "statement_sha256": "c8b4504e7667103473829eecba019b3142960803abd2156d36a493eac926de6d"
+    }
+  ],
+  "mission_files": {
+    "I.json": "ff6fda11f5384288e8a93437cd6bd25653c65e8580692b65a924113febd8931f",
+    "II_milestones.json": "3824ccd2e9ae1f2ec1a7d59acadaa3c9b55c3d0e12d14ef7fc50460cfecfa204",
+    "II.json": "a327c456ff1ba81fd188d647ba949f4f51ff5fb744e1486453803157931a7de7",
+    "I_milestones.json": "7bf6a844661cb8da450824f94801cca20a584ecc88ad675b595e76ab6aaffacc"
+  }
+}

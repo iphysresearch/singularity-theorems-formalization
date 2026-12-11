@@ -1,0 +1,38 @@
+{
+  "status": "NOTCOMPILED_NOT_ROOTED_NOT_A_PROOF_RECEIPT",
+  "artifacts": [
+    {
+      "path": "notes/SG_TIDAL_G2_GATE_ACTUAL_SCREEN_WINDOW_20261125.lean.txt",
+      "sha256": "22989bffd4aa030f7d314cfc9f81c4b69c75622f46f3eb48fc570b4371498dd4",
+      "lines": 162,
+      "public_syntactic_names": [
+        "ActualCarrier",
+        "actualS",
+        "raw_vel",
+        "actual_gA",
+        "actual_riemA",
+        "actual_parallel_hasDerivAt",
+        "actual_tidalA_pack",
+        "exists_actual_parallel_pair",
+        "sixMatrix_congr_window",
+        "actual_pack_matches_family",
+        "actual_normalized_matrix_negative"
+      ],
+      "public_syntactic_count": 11
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_GATE_WHOLE_LINE_MIX_20261125.lean.txt",
+      "sha256": "2cdb51bd42abc40be1154f80f6da075fa4308a7b47fb1418e731a2dbd91f8a7c",
+      "lines": 139,
+      "public_syntactic_names": [
+        "exists_gate_two_screen_negative",
+        "exists_gate_wholeLineMix"
+      ],
+      "public_syntactic_count": 2
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_GATE_ALL_LINE_ASSEMBLY_API_20261125.md",
+      "sha256": "8158d2062bae09d61df436f2ed5baee350f3a569e6682d27b9b6280a537da4f6"
+    }
+  ]
+}

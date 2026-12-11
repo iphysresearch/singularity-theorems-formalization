@@ -1,0 +1,23 @@
+{
+  "theorem_id": "d39ebe06-3e75-5d0e-aebf-145a636cf366",
+  "theorem_name": "SingularityLab.Analysis.norm_le_sym",
+  "theorem_title": "norm le sym",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.Analysis.norm_le_sym {r r' : ℝ → G} {t₀ T δ K η : ℝ} (hT : 0 ≤ T) (hδ : 0 ≤ δ) (hK : 0 ≤ K)\n    (hη : 0 ≤ η)\n    (hd : ∀ t ∈ Icc (t₀ - T) (t₀ + T), HasDerivWithinAt r (r' t) (Icc (t₀ - T) (t₀ + T)) t)\n    (hb : ∀ t ∈ Icc (t₀ - T) (t₀ + T), ‖r' t‖ ≤ K * ‖r t‖ + η) (h0 : ‖r t₀‖ ≤ δ) :\n    ∀ t ∈ Icc (t₀ - T) (t₀ + T), ‖r t‖ ≤ (δ + η * T) * Real.exp (K * T) := by sorry",
+  "natural_language_statement": "**Two-sided Grönwall bound** on `[t₀−T, t₀+T]` (time reflection for the backward half).\n\nThis supporting theorem retains the frozen source's complete quantified statement and all of its hypotheses. It is a proof dependency of the C² singularity-theorem development, rather than an additional mission assumption.\n\nExact quantified source type:\n```lean\n∀ {G : Type u_1} [inst : NormedAddCommGroup G] [inst_1 : NormedSpace ℝ G] {r r' : ℝ → G} {t₀ T δ K η : ℝ},\n  0 ≤ T →\n    0 ≤ δ →\n      0 ≤ K →\n        0 ≤ η →\n          (∀ t ∈ Set.Icc (t₀ - T) (t₀ + T), HasDerivWithinAt r (r' t) (Set.Icc (t₀ - T) (t₀ + T)) t) →\n            (∀ t ∈ Set.Icc (t₀ - T) (t₀ + T), ‖r' t‖ ≤ K * ‖r t‖ + η) →\n              ‖r t₀‖ ≤ δ → ∀ t ∈ Set.Icc (t₀ - T) (t₀ + T), ‖r t‖ ≤ (δ + η * T) * Real.exp (K * T)\n```",
+  "created_at": "2026-12-11T09:19:53.640055+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\n\nnamespace SingularityLab.Analysis\nend SingularityLab.Analysis\nopen SingularityLab\nopen SingularityLab.Analysis\nopen Set Metric Filter Topology\nvariable {G : Type*} [NormedAddCommGroup G] [NormedSpace ℝ G]\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Analysis/C1FlowGronwall.lean, SingularityLab.Analysis.norm_le_sym, lines 60–86. The exact source statement and its genuine source proof are transferred without adding hypotheses. Intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Analysis/C1FlowGronwall.lean#L60-L86. GitHub mirror push has not been confirmed and is tracked separately.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

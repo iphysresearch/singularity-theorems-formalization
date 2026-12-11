@@ -1,0 +1,61 @@
+-- D3 notes-only production-root consumer candidate, NOT COMPILED.
+-- Promote only after the family/normal/base modules are actually in the root.
+import SingularityLab
+
+set_option autoImplicit false
+noncomputable section
+open Set MeasureTheory
+open SingularityLab.Geometry
+open SingularityLab.Geometry.RadialWarp
+open SingularityLab.Geometry.Minkowski (E4)
+
+#check G2Homothety.parameterDomain_nontrivial
+#check G2Homothety.spacetime_base
+#check G2Homothety.same_initial_carrier
+#check G2Homothety.same_initial_smooth_compact_hypersurface
+#check G2Homothety.original_H
+#check G2Homothety.all_maximal_HP_generic
+#check G2Homothety.wholeLineMix
+#check G2Homothety.curvature_N
+#check G2Homothety.negativeNullLine_actual_Ricci
+#check G2Homothety.negativeNullLine_ricci_integrable
+#check G2Homothety.negativeNullLine_totalRicci_exact
+#check G2Homothety.negativeNullLine_sixMatrix_exact
+#check G2Homothety.negativeNullLine_actual_conjugate_pair
+#check G2Homothety.family_strict_instance
+#check G2Homothety.normal_unique_rawGraph
+#check G2Homothety.parameter_eq_of_actual_initial_isometry_data
+#check G2Homothety.finite_actual_affine_endpoint
+
+example (p : ℝ) (hp : p∈G2Homothety.parameterDomain) :
+    P07PlusSpec.HFixed (G2Homothety.spacetime p) ∧
+    LorentzSpacetimeC2.C2TidalHPN (G2Homothety.spacetime p).toC2 (G2Homothety.initial p)
+      G2Strict.cutoff G2Strict.frequency := by
+  have h := G2Homothety.family_strict_instance p hp
+  exact ⟨h.1,h.2.1⟩
+
+example (p : ℝ) (hp : p∈G2Homothety.parameterDomain) :
+    ∃ (G : ℝ → G2Homothety.Carrier) (D : Set ℝ),
+      (G2Homothety.spacetime p).toC2.IsMaximalSpacetimeGeodesic G D ∧
+      (∀ t∈D,(G2Homothety.spacetime p).toC2.C2ConeAt (G t) (vel (E:=E4) G t)) ∧
+      ∃ T : ℝ,(IsLUB D T ∧ ∀ t∈D,t<T) ∨ (IsGLB D T ∧ ∀ t∈D,T<t) :=
+  G2Homothety.finite_actual_affine_endpoint p hp
+
+-- The complete negative test line has its own binder/type, separate from G/D.
+example (p : ℝ) (_hp : p∈G2Homothety.parameterDomain) :
+    P07PlusSpec.IsCompleteNullLine (G2Homothety.spacetime p) (G2Homothety.negativeNullLine p) ∧
+    Integrable ((G2Homothety.spacetime p).ricA (G2Homothety.negativeNullLine p)) ∧
+    (∫ s : ℝ,(G2Homothety.spacetime p).ricA (G2Homothety.negativeNullLine p) s)<0 :=
+  ⟨G2Homothety.negativeNullLine_test p,G2Homothety.negativeNullLine_ricci_integrable p,
+    G2Homothety.negativeNullLine_totalRicci_negative p⟩
+
+example (x : G2Homothety.Carrier) (hx : x∈G2Homothety.initialCarrier)
+    (p q : ℝ) (_hp : p∈G2Homothety.parameterDomain) (_hq : q∈G2Homothety.parameterDomain)
+    (hpq : p≠q) : G2Homothety.normalRicci p x≠G2Homothety.normalRicci q x := by
+  intro he
+  exact hpq (G2Homothety.parameter_eq_of_normalRicci_eq x hx he)
+
+#print axioms G2Homothety.family_strict_instance
+#print axioms G2Homothety.negativeNullLine_actual_conjugate_pair
+#print axioms G2Homothety.parameter_eq_of_actual_initial_isometry_data
+#print axioms G2Homothety.finite_actual_affine_endpoint

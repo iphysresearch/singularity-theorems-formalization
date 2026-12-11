@@ -1,0 +1,48 @@
+{
+  "title": "Singularity Theorems Formalization: Smooth Focusing and C² Causal Geometry",
+  "upload_type": "software",
+  "publication_date": "2026-12-11",
+  "version": "0.1.0",
+  "description": "Lean 4 formalization of smooth Lorentzian focusing and C² causal geometry, organized as two related public Singularity Theorems missions. The version contains all 820 production Lean modules, exact theorem and dependency manifests, 466 accepted platform proof solutions, and hash-bound verification receipts. Mission I has six proved theorem references and one definition reference. Mission II has nine proved theorem references and eight definition references, supported by 451 separately published proved theorem nodes. Both live missions and all of their goals and milestones were Proved in the final 11 December 2026 server readback. Every theorem retains its complete quantified hypotheses. The development includes actual maximal affine domains, Jacobi and index geometry, focusing, trapped carriers, causal continuation and Hawking–Penrose endpoint interfaces. Local, controlled and conditional results remain explicitly distinguished. This release does not claim an Einstein–matter initial-data theorem, MGHD, SCC, WCCC, or an unrestricted singularity theorem.",
+  "creators": [
+    {
+      "name": "Wang, He",
+      "orcid": "0000-0002-1353-391X",
+      "affiliation": "International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China"
+    }
+  ],
+  "keywords": [
+    "Lean",
+    "formalized mathematics",
+    "Lorentzian geometry",
+    "Jacobi fields",
+    "conjugate points",
+    "focal points",
+    "causal geometry",
+    "Hawking–Penrose"
+  ],
+  "license": "apache-2.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/iphysresearch/singularity-theorems-formalization",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://prove2.me/mission-proposals/8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://prove2.me/mission-proposals/3450cbfe-32ff-4344-839c-c60e7b56ffde",
+      "relation": "isSupplementTo"
+    }
+  ],
+  "notes": "Version 0.1.0. Sole author: He Wang; contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Project-owned software, manifests, documentation and historical Markdown/plain-text manuscripts use Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software archive includes no PDF. A future PDF is a separate linked CC BY 4.0 deposit. No Zenodo community is designated. Production source files are byte-identical to frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7 and the independently verified original export 71bfd054da07a745863f0e1afdb08415dc7d9966. Historical fresh-kernel receipts retain their original commit bindings; no replay of changed documentation is claimed. The final platform readback found all 460 C² proof submissions ACCEPTED and exact.",
+  "references": [
+    "Lean 4.33.1",
+    "Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474",
+    "S. W. Hawking and R. Penrose (1970), The singularities of gravitational collapse and cosmology, Proceedings of the Royal Society A 314, 529–548. DOI: 10.1098/rspa.1970.0021."
+  ],
+  "access_right": "open",
+  "doi": "10.5281/zenodo.25089525"
+}

@@ -1,0 +1,56 @@
+{
+  "pass": true,
+  "task_plan": "release/c2_fullproof_20261211/interface_validation_c2_fullproof_server_interfaces_20261211_r1/strict_changed.json",
+  "task_plan_sha256": "1b0b725516c4f203bdd0bbe13afb5a091f93c9e78f297adfd94e67ac94fd1edf",
+  "phase": "strict_changed",
+  "root": "release/c2_fullproof_20261211/interface_validation_c2_fullproof_server_interfaces_20261211_r1/proof_bearing",
+  "worker_count": 2,
+  "driver_pid": 3376560,
+  "parent_pid": 3376502,
+  "finished": 2,
+  "pending": [],
+  "results": [
+    {
+      "key": "Solutions.Sol_SingularityLab_Geometry_LorentzSpacetimeC2_tidalA_eq_zero_timelike_avg",
+      "argv": [
+        "lean",
+        "-DautoImplicit=false",
+        "--root=/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/interface_validation_c2_fullproof_server_interfaces_20261211_r1/proof_bearing",
+        "-o",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/interface_validation_c2_fullproof_server_interfaces_20261211_r1/proof_bearing/Solutions/Sol_SingularityLab_Geometry_LorentzSpacetimeC2_tidalA_eq_zero_timelike_avg.olean",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/interface_validation_c2_fullproof_server_interfaces_20261211_r1/proof_bearing/Solutions/Sol_SingularityLab_Geometry_LorentzSpacetimeC2_tidalA_eq_zero_timelike_avg.lean"
+      ],
+      "phase": "strict_changed",
+      "wrapper_pid": 3376560,
+      "parent_pid": 3376502,
+      "pid": 3376576,
+      "start_unix": 1796985486.4744883,
+      "end_unix": 1796985497.5382018,
+      "exit_code": 0,
+      "source_sha256": "590fb9c095441a653a6c3959f2c36d1c32fed7ae93ef68e07ca2842467f35a9e",
+      "log": "logs/c2_fullproof_server_interfaces_20261211_r1/strict_changed/39c15fbc01e36b4c6f8eb5a6a570ca11a9b7d7779ab1ac7b0b14ed2e5ebb992b.log",
+      "lean_path": "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/interface_validation_c2_fullproof_server_interfaces_20261211_r1/proof_bearing:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/Cli/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/batteries/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/Qq/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/aesop/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/importGraph/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/plausible/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/mathlib/.lake/build/lib/lean"
+    },
+    {
+      "key": "Solutions.Sol_SingularityLab_Geometry_LorentzSpacetimeC2_tidalA_eq_zero_null_avg",
+      "argv": [
+        "lean",
+        "-DautoImplicit=false",
+        "--root=/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/interface_validation_c2_fullproof_server_interfaces_20261211_r1/proof_bearing",
+        "-o",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/interface_validation_c2_fullproof_server_interfaces_20261211_r1/proof_bearing/Solutions/Sol_SingularityLab_Geometry_LorentzSpacetimeC2_tidalA_eq_zero_null_avg.olean",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/interface_validation_c2_fullproof_server_interfaces_20261211_r1/proof_bearing/Solutions/Sol_SingularityLab_Geometry_LorentzSpacetimeC2_tidalA_eq_zero_null_avg.lean"
+      ],
+      "phase": "strict_changed",
+      "wrapper_pid": 3376560,
+      "parent_pid": 3376502,
+      "pid": 3376575,
+      "start_unix": 1796985486.4740741,
+      "end_unix": 1796985497.6760006,
+      "exit_code": 0,
+      "source_sha256": "2e2ad8f7c19f316f66850556b21e9c2609619f9df229129042b1d0e499b287c2",
+      "log": "logs/c2_fullproof_server_interfaces_20261211_r1/strict_changed/35e02fbbaf3b18d40ba938feac74e3eef28ae20ec7aec35b032884afca21a25e.log",
+      "lean_path": "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/interface_validation_c2_fullproof_server_interfaces_20261211_r1/proof_bearing:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/Cli/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/batteries/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/Qq/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/aesop/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/importGraph/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/plausible/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/mathlib/.lake/build/lib/lean"
+    }
+  ]
+}

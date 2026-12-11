@@ -1,0 +1,41 @@
+import SingularityLab
+
+set_option autoImplicit false
+open SingularityLab.Geometry SingularityLab.Geometry.LorentzSpacetimeC2
+
+-- Intrinsic actual post-focal Chron, same-carrier horismos/frontier exit and uniform
+-- fixed-affine normal-ray consumption. Full generator coverage, compact horismos and
+-- faithful HP core remain open; this is not final isolated/fresh V acceptance.
+#check c2_surface_three_block_primitive
+#check c2_finite_canonical_families
+#check c2_finite_canonical_junction_values
+#check c2_finite_canonical_centers_future
+#check c2_finite_corrected_mismatch_isLittleO
+#check c2_final_canonical_node_eq
+#check c2Chron_of_finite_canonical_repairs
+#check C2FocalTimeCertificate.chron_after_specified_b
+#check C2FocalTimeCertificate.mem_ifut_after_specified_b
+#check C2FocalTimeCertificate.not_mem_efut_after_specified_b
+#check C2FocalTimeCertificate.not_mem_frontier_jfut_after_specified_b
+#check C2EmbeddedFutureTrappedSurface.uniform_fixedScale_exit_or_finite_end
+#check C2EmbeddedFutureTrappedSurface.uniform_fixedScale_horismos_parameter_bound
+#check C2EmbeddedFutureTrappedSurface.uniform_fixedScale_frontier_parameter_bound
+#check C2EmbeddedFutureTrappedSurface.uniform_fixedScale_exit_of_complete
+
+example : P07PlusSpec.P07PlusGoalWitness := BounceWindow.actual_goalWitness
+
+#print axioms c2_surface_three_block_primitive
+#print axioms c2_finite_canonical_families
+#print axioms c2_finite_canonical_junction_values
+#print axioms c2_finite_canonical_centers_future
+#print axioms c2_finite_corrected_mismatch_isLittleO
+#print axioms c2_final_canonical_node_eq
+#print axioms c2Chron_of_finite_canonical_repairs
+#print axioms C2FocalTimeCertificate.chron_after_specified_b
+#print axioms C2FocalTimeCertificate.mem_ifut_after_specified_b
+#print axioms C2FocalTimeCertificate.not_mem_efut_after_specified_b
+#print axioms C2FocalTimeCertificate.not_mem_frontier_jfut_after_specified_b
+#print axioms C2EmbeddedFutureTrappedSurface.uniform_fixedScale_exit_or_finite_end
+#print axioms C2EmbeddedFutureTrappedSurface.uniform_fixedScale_horismos_parameter_bound
+#print axioms C2EmbeddedFutureTrappedSurface.uniform_fixedScale_frontier_parameter_bound
+#print axioms C2EmbeddedFutureTrappedSurface.uniform_fixedScale_exit_of_complete

@@ -1,0 +1,72 @@
+{
+  "allow_publication": true,
+  "manifest_sha256": "2d7d965be4a123467734a2675876852cbfb594d1b98188c3b331f5af1a662d64",
+  "all_types_match": true,
+  "proofs_standard_three_axioms_only": true,
+  "solutions_sorry_free": true,
+  "no_own_target_imports": true,
+  "original_project_imports_absent": true,
+  "status": "complete-proof-gate-with-explicit-server-statement-interface-repair",
+  "single_fresh_run_claimed": false,
+  "definitions_source_types": 1154,
+  "definitions_source_values": 644,
+  "actual_definition_module_constants_std3": 1894,
+  "new_definition_bundles": 121,
+  "support_nodes": 451,
+  "existing_target_nodes": 9,
+  "complete_solutions_checked": 460,
+  "statements_checked": 460,
+  "proof_bearing_mirrors_checked": 460,
+  "original_production_sources_matching": 820,
+  "validation_runs": {
+    "definitions_fresh": "c2_fullproof_validation_20261211_r3",
+    "mirrors_originals": [
+      "c2_fullproof_validation_20261211_r3",
+      "c2_fullproof_validation_20261211_r4"
+    ],
+    "solutions_fresh": "c2_fullproof_validation_20261211_r5",
+    "statements_fresh": "c2_fullproof_validation_20261211_r8"
+  },
+  "bound_receipts": {
+    "logs/c2_fullproof_validation_20261211_r3/definitions/RESULTS.json": "a4982d48c8cb4d637d904a9c939564b5ee186584c21e9aecbe75b0d58fc7d36e",
+    "logs/c2_fullproof_validation_20261211_r5/definition_values/RESULTS.json": "0be2506f4503675ef85220e8e935254a396f1c37306897185359be5d9d035844",
+    "logs/c2_fullproof_validation_20261211_r5/solutions/RESULTS.json": "60c1e60ec151e1c94c99081854650d2b9454aef1f0042fdfffeaca2b5f0defd7",
+    "logs/c2_fullproof_validation_20261211_r8/statements/RESULTS.json": "b892244c5afe4a31f14b53dacce8af9c057da790f48413e2c7b3655355b61c53",
+    "release/c2_fullproof_20261211/GENERATED_PROOF_MANIFEST_r11.json": "f6dc96ee614fd230fed3a27b5c043e32a871d2359ca37d1d66aab0db5fbcb18b",
+    "release/c2_fullproof_20261211/TRANSPORT_MANIFEST_r11.json": "44065df23d0daf6c470f0d11be4d8ece11b03b36fe39e2afbcab140945e8cbd6",
+    "release/c2_fullproof_20261211/PAYLOAD_LEXICAL_AUDIT_r11.json": "bfce6c6df8f2769039baf2384070346bb4bdb0b6ccbc3650814d9f58fc54b6bc",
+    "logs/c2_fullproof_validation_20261211_r8.integrity.json": "74dc36a408fe8d3cbe65a4acd8082d7f3607a5d786f55f3d0a8a0231d15b28fc",
+    "release/c2_fullproof_20261211/INDEPENDENT_V5_CACHE_AND_SOLUTIONS_LINEAGE.json": "73c39e0d00441f7bea7d7c1df730cd9286ed69cb16e9f26ce1d9c3a8604a0f5f"
+  },
+  "mission_structures_to_preserve": true,
+  "server_acceptance_not_yet_claimed": true,
+  "parent_gate_sha256": "ca8ad884a5e9951272105e1f8d076d1b25abcf71a5db1cf3974c93a8b2d8a49f",
+  "parent_gate": "release/c2_fullproof_20261211/FINAL_LOCAL_PUBLICATION_GATE_r11.json",
+  "proof_manifest_sha256": "ad4ddb8cfa80e943d4a3d4d343f4dd460429a06a3cc2600a58b38172860a9399",
+  "unchanged_public_statements": 460,
+  "unchanged_existing_target_ids_and_hypotheses": 9,
+  "unchanged_prior_solutions": 458,
+  "changed_strict_std3_solutions": [
+    "SingularityLab.Geometry.LorentzSpacetimeC2.tidalA_eq_zero_null_avg",
+    "SingularityLab.Geometry.LorentzSpacetimeC2.tidalA_eq_zero_timelike_avg"
+  ],
+  "server_statement_interface_remaining_solutions_checked": 92,
+  "server_interface_axiom_scope": "Only imported platform statement stubs may contribute expected sorryAx; own complete payloads have no sorry; strict actual proof-bearing std3 checked independently",
+  "already_platform_proved_exact_proofs_preserved": 368,
+  "new_proof_attempts_required_only_for": [
+    "SingularityLab.Geometry.LorentzSpacetimeC2.tidalA_eq_zero_null_avg",
+    "SingularityLab.Geometry.LorentzSpacetimeC2.tidalA_eq_zero_timelike_avg"
+  ],
+  "bound_repair_receipts": {
+    "release/c2_fullproof_20261211/GENERATED_PROOF_MANIFEST_r12.json": "ad4ddb8cfa80e943d4a3d4d343f4dd460429a06a3cc2600a58b38172860a9399",
+    "release/c2_fullproof_20261211/TRANSPORT_MANIFEST_r12.json": "2d7d965be4a123467734a2675876852cbfb594d1b98188c3b331f5af1a662d64",
+    "release/c2_fullproof_20261211/PAYLOAD_LEXICAL_AUDIT_r12.json": "617325e4ef7bc8b8eb4f3bf7a0bc359f00c2e5ce5546267b6c5249f4d708c52a",
+    "logs/c2_fullproof_server_interfaces_20261211_r1.integrity.json": "0462307fac459af0a454289bae6aa4054fb06ef31cd4d11767481248321eb74d",
+    "release/c2_fullproof_20261211/interface_validation_c2_fullproof_server_interfaces_20261211_r1/INTERFACE_STAGE.json": "1b33e4f902668b7f0f32346750fff5677855c421ad0803e17f5369e9399b5b6f",
+    "logs/c2_fullproof_server_interfaces_20261211_r1/server_interfaces/RESULTS.json": "2151d37e964ee405f987a9dae7d0180a7a1ceca1a5bd1f8b26ff13eaa6101118",
+    "logs/c2_fullproof_server_interfaces_20261211_r1/strict_changed/RESULTS.json": "7565b175920e57f6fbf52a80f7737a380db7c177e9a46579e782304fd3599393",
+    "release/c2_fullproof_20261211/SOLUTION_OWN_SIMP_REPAIR_RECEIPT_r12.json": "5e42ea30cbbd624f52bce75dd5ff60001419f2b3cb0988d2db550dd81cb67061",
+    "release/c2_fullproof_20261211/INDEPENDENT_R12_MINIMAL_REPAIR_DIFF.json": "58552c82e9c202e33ec8a39014ea5f15a936f4c25e97f10f2e37b64689844d10"
+  },
+  "server_acceptance_of_repaired_solutions_not_yet_claimed": true
+}

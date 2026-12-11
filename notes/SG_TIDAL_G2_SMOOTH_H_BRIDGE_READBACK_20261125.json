@@ -1,0 +1,30 @@
+{
+  "status": "SEALED_MATHEMATICAL_DRAFT_NOTCOMPILED_SAME_S_SMOOTH_H_FIXED",
+  "readback_at": "2026-11-25T15:41:27.492321+08:00",
+  "source_actual_readback": {
+    "path": "notes/SG_TIDAL_G2_SMOOTH_H_BRIDGE_20261125.lean.txt",
+    "sha256": "17db6ccdb613bbbd6fd77530c2d33b2a22cc162fa0236e4b7b735b5901e130d3",
+    "lines": 290,
+    "final_intended_export": "theorem gateSpacetime_HFixed (ε : ℝ) : P07PlusSpec.HFixed (gateSpacetime ε)"
+  },
+  "api_actual_readback": {
+    "path": "notes/SG_TIDAL_G2_SMOOTH_H_BRIDGE_API_20261125.md",
+    "sha256": "bb6621c310add0f12a0259364b35940ef00d88758a0f7c67e3acca2aaf3cb232",
+    "first_paragraph": "**NOTCOMPILED / NOT ROOTED / NO NEW LEAN RECEIPT。** 2026-11-25 +08。290行、23个拟公开声明及1个private anchor Nonempty helper；全稿给出具体证明体，无未证占位。下列是拟交付数学接口，不能当作已经通过的 actual Lean types。候选源码 `notes/SG_TIDAL_G2_SMOOTH_H_BRIDGE_20261125.lean.txt`，SHA `17db6ccdb613bbbd6fd77530c2d33b2a22cc162fa0236e4b7b735b5901e130d3`。"
+  },
+  "seal_actual_readback": {
+    "path": "notes/SG_TIDAL_G2_SMOOTH_H_BRIDGE_SHA_20261125.json",
+    "sha256": "01dd5e6fabec5034c0d935bf24e6645cb0f7d6d4a9ddc97ad972380fb3ed1969",
+    "intended_public_count": 23,
+    "status": "SEALED_MATHEMATICAL_DRAFT_NOTCOMPILED_SAME_S_SMOOTH_H_FIXED"
+  },
+  "dependencies_unchanged_at_readback": true,
+  "files_created": [
+    "notes/SG_TIDAL_G2_SMOOTH_H_BRIDGE_20261125.lean.txt",
+    "notes/SG_TIDAL_G2_SMOOTH_H_BRIDGE_API_20261125.md",
+    "notes/SG_TIDAL_G2_SMOOTH_H_BRIDGE_SHA_20261125.json",
+    "notes/SG_TIDAL_G2_SMOOTH_H_BRIDGE_READBACK_20261125.json"
+  ],
+  "NOTCOMPILED": true,
+  "ALLN_and_strict_G2_and_new_finalV_OPEN": true
+}

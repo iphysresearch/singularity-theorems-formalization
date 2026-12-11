@@ -1,0 +1,70 @@
+{
+  "pass": true,
+  "scope": "Readonly source-pin/loaded-module ownership audit; untracked historical drafts preserved and not loaded as project modules",
+  "packages": [
+    {
+      "package": "mathlib",
+      "revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "loaded_module_count": 8312,
+      "tracked_lean_source_clean": true,
+      "all_loaded_modules_have_tracked_sources": true
+    },
+    {
+      "package": "plausible",
+      "revision": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "loaded_module_count": 13,
+      "tracked_lean_source_clean": true,
+      "all_loaded_modules_have_tracked_sources": true
+    },
+    {
+      "package": "LeanSearchClient",
+      "revision": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "loaded_module_count": 4,
+      "tracked_lean_source_clean": true,
+      "all_loaded_modules_have_tracked_sources": true
+    },
+    {
+      "package": "importGraph",
+      "revision": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "loaded_module_count": 10,
+      "tracked_lean_source_clean": true,
+      "all_loaded_modules_have_tracked_sources": true
+    },
+    {
+      "package": "proofwidgets",
+      "revision": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "loaded_module_count": 13,
+      "tracked_lean_source_clean": true,
+      "all_loaded_modules_have_tracked_sources": true
+    },
+    {
+      "package": "aesop",
+      "revision": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "loaded_module_count": 132,
+      "tracked_lean_source_clean": true,
+      "all_loaded_modules_have_tracked_sources": true
+    },
+    {
+      "package": "Qq",
+      "revision": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "loaded_module_count": 14,
+      "tracked_lean_source_clean": true,
+      "all_loaded_modules_have_tracked_sources": true
+    },
+    {
+      "package": "batteries",
+      "revision": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "loaded_module_count": 192,
+      "tracked_lean_source_clean": true,
+      "all_loaded_modules_have_tracked_sources": true
+    },
+    {
+      "package": "Cli",
+      "revision": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "loaded_module_count": 0,
+      "tracked_lean_source_clean": true,
+      "all_loaded_modules_have_tracked_sources": true
+    }
+  ],
+  "project_modules_owned_by_project": 820
+}

@@ -1,0 +1,32 @@
+{
+  "sourceCommit": "71bfd054da07a745863f0e1afdb08415dc7d9966",
+  "proofs": [
+    {
+      "theorem_name": "SingularityLab.Scalar.deriv_neg_of_pos",
+      "theorem_id": "fad13857-29a8-54d1-87da-98703ec18b55",
+      "submission_id": "8895a5f1-3a11-494b-805e-d9b81fdb86ca",
+      "status": "Proved",
+      "returned_proof_sha256": "1bfa56c7f433b783e687f5ba1fca2cf0e88d53bd3648f92f7f8ea657cc1ff854",
+      "exact_uploaded_bytes_match": true,
+      "source_mirror_pending": true
+    },
+    {
+      "theorem_name": "SingularityLab.Scalar.budget_focusing",
+      "theorem_id": "d372306d-9dc2-5122-8955-64a8cd85a233",
+      "submission_id": "358d7f25-b2d4-46d9-bc88-c3f226c27749",
+      "status": "Proved",
+      "returned_proof_sha256": "3bfd6879fa78b15179792ee78bec0548f0bb8db7caaa79440a8299ad9cbcc39d",
+      "exact_uploaded_bytes_match": true,
+      "source_mirror_pending": true
+    },
+    {
+      "theorem_name": "SingularityLab.Scalar.classical_focusing",
+      "theorem_id": "4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+      "submission_id": "d87faf67-6cb2-4601-b45c-93a6dc43be28",
+      "status": "Proved",
+      "returned_proof_sha256": "d0780914f01e7ea4784a38da2c62a5ebc9a07b508bcb1d9c000b8a167fc373fc",
+      "exact_uploaded_bytes_match": true,
+      "source_mirror_pending": true
+    }
+  ]
+}

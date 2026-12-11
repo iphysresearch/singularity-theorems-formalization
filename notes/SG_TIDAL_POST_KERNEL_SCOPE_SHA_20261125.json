@@ -1,0 +1,14 @@
+{
+  "scope": "unbound notes-only scope ledger; not a Lean theorem or V receipt",
+  "source_V_running_as_reported_by_root": "2bc142b2f79eeaf37c9e21a325e07910a14e0e03",
+  "run_status_at_authoring_as_reported_by_root": "COLD_BUILD_NOT_FINISHED",
+  "ledger": "notes/SG_TIDAL_POST_KERNEL_SCOPE_20261125.md",
+  "ledger_sha256": "5de42843fdcc27f70f0ff3d8388f8175c578e896a9caed2224a0039ca506f050",
+  "ledger_bytes": 4388,
+  "Borde_primary": "UNKNOWN/PRIMARY_ACCESS_OPEN",
+  "sources_read": {
+    "notes/SG_TIDAL_STAGE44_REPORT_20261125.md": "000e7923922fd80bd6de57e6724d4d009f3094bdd681f67771c91d9cce98b5c3",
+    "notes/SG_TIDAL_G123_MATH_CLOSEOUT_20261125.md": "e37d13cc57d9bd1f0a7ad82f94b326a9f6e3b1b0cc84227c1e5d98a6d450cfa8",
+    "notes/SG_TIDAL_STAGE45_REPORT_20261125.md": "1a5a43123878fb059f8fcf720ef148123be6ef0340e5bb179fc292de524f9527"
+  }
+}

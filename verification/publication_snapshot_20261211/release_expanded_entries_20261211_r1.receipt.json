@@ -1,0 +1,13 @@
+{
+  "scope": "additional entry checks and lexical gate; no clean/fresh claim",
+  "real_rc0_steps": 16,
+  "new_valid_entry_checks": 14,
+  "production_scan": "$ python3 scripts/sg_abv_source_scan.py \n# started 2026-12-11T01:15:52+08:00\nABV-SOURCE-SCAN: 820 production/audit files, 0 findings; explicit autoImplicit=false allowed; negative fixtures excluded\n# exit=0 expected=0 finished 2026-12-11T01:15:55+08:00\n",
+  "staged_solution_scan": "$ python3 scripts/lean_source_scan.py release/publish_20261211/staged/solutions/Solutions/Sol_SingularityLab_Scalar_deriv_neg_of_pos.lean release/publish_20261211/staged/verified/Theorems/Thm_SingularityLab_Scalar_deriv_neg_of_pos.lean release/publish_20261211/staged/solutions/Solutions/Sol_SingularityLab_Scalar_budget_focusing.lean release/publish_20261211/staged/verified/Theorems/Thm_SingularityLab_Scalar_budget_focusing.lean release/publish_20261211/staged/solutions/Solutions/Sol_SingularityLab_Scalar_classical_focusing.lean release/publish_20261211/staged/verified/Theorems/Thm_SingularityLab_Scalar_classical_focusing.lean \n# started 2026-12-11T01:15:55+08:00\nscanned 6 files; 0 findings\n# exit=0 expected=0 finished 2026-12-11T01:15:55+08:00\n",
+  "combined_entry_coverage": {
+    "CINF": 20,
+    "C2": 25
+  },
+  "old_invalid_entry_failure_retained": "release_entrycheck_20261211_r1/CINF_Geodesic.log",
+  "all_current_entries_pass": true
+}

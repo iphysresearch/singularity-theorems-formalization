@@ -1,0 +1,89 @@
+import SingularityLab.Geometry.RadialWarpNormalizedClocks
+import Mathlib.Analysis.Calculus.MeanValue
+
+/-!
+NOTCOMPILED, 2026-11-25. Candidate RadialWarpNormalizedClockStability.
+Signed real-line integral estimate and actual inverse-clock stability,
+using the proved density error and actual derivative bound.
+-/
+set_option autoImplicit false
+set_option maxSynthPendingDepth 2
+namespace SingularityLab.Geometry.RadialWarp
+open Set MeasureTheory
+
+variable {a : ℝ → ℝ} (ha : ContDiff ℝ (⊤ : ℕ∞) a)
+  (hlower : ∀ t, 1 ≤ a t) (hupper : ∀ t, a t ≤ Real.sqrt 2)
+
+theorem normalizedAffineClock_abs_sub_zero_parameter (q t : ℝ) :
+    |normalizedAffineClock a q ha hlower hupper t -
+      normalizedAffineClock a 0 ha hlower hupper t| ≤ q ^ 2 * |t| := by
+  have hq := (normalizedClockDensity_contDiff ha q).continuous.intervalIntegrable (μ := volume) 0 t
+  have h0 := (normalizedClockDensity_contDiff ha 0).continuous.intervalIntegrable (μ := volume) 0 t
+  change |(∫ u in (0 : ℝ)..t, normalizedClockDensity a q u) -
+    ∫ u in (0 : ℝ)..t, normalizedClockDensity a 0 u| ≤ q ^ 2 * |t|
+  rw [← intervalIntegral.integral_sub hq h0]
+  have hb : ∀ u ∈ Ι (0 : ℝ) t,
+      ‖normalizedClockDensity a q u - normalizedClockDensity a 0 u‖ ≤ q ^ 2 := by
+    intro u _
+    rw [normalizedClockDensity_zero_parameter, Real.norm_eq_abs, abs_sub_comm,
+      abs_of_nonneg (normalizedClockDensity_error hlower hupper q u).1]
+    exact (normalizedClockDensity_error hlower hupper q u).2
+  simpa only [Real.norm_eq_abs, sub_zero] using
+    intervalIntegral.norm_integral_le_of_norm_le_const hb
+
+theorem normalizedTime_deriv_norm_le_one (q s : ℝ) :
+    ‖deriv (normalizedTime a q ha hlower hupper) s‖ ≤ 1 := by
+  rw [(normalizedTime_hasDerivAt ha hlower hupper q s).deriv, Real.norm_eq_abs,
+    abs_of_nonneg (inv_nonneg.mpr (normalizedClockDensity_pos hlower hupper q _).le)]
+  have hh := one_div_le_one_div_of_le zero_lt_one
+    (normalizedClockDensity_lower hlower hupper q (normalizedTime a q ha hlower hupper s))
+  simpa only [one_div, inv_one] using hh
+
+theorem normalizedTime_abs_sub_le (q x y : ℝ) :
+    |normalizedTime a q ha hlower hupper x - normalizedTime a q ha hlower hupper y| ≤ |x - y| := by
+  have hm := Convex.norm_image_sub_le_of_norm_deriv_le
+    (f := normalizedTime a q ha hlower hupper) (s := (univ : Set ℝ)) (C := 1)
+    (fun u _ => (normalizedTime_hasDerivAt ha hlower hupper q u).differentiableAt)
+    (fun u _ => normalizedTime_deriv_norm_le_one ha hlower hupper q u)
+    convex_univ (mem_univ y) (mem_univ x)
+  simpa only [Real.norm_eq_abs, one_mul] using hm
+
+theorem normalizedTime_abs_le (q s : ℝ) :
+    |normalizedTime a q ha hlower hupper s| ≤ |s| := by
+  simpa only [normalizedTime_zero, sub_zero] using
+    normalizedTime_abs_sub_le ha hlower hupper q s 0
+
+theorem normalizedTime_abs_sub_zero_parameter (q s : ℝ) :
+    |normalizedTime a q ha hlower hupper s - normalizedTime a 0 ha hlower hupper s| ≤
+      q ^ 2 * |s| := by
+  let u := normalizedTime a 0 ha hlower hupper s
+  have hL := normalizedTime_abs_sub_le ha hlower hupper q s
+    (normalizedAffineClock a q ha hlower hupper u)
+  have hInv : normalizedTime a q ha hlower hupper
+      (normalizedAffineClock a q ha hlower hupper u) = u :=
+    (normalizedAffineClock a q ha hlower hupper).symm_apply_apply u
+  rw [hInv] at hL
+  have h0 : normalizedAffineClock a 0 ha hlower hupper u = s :=
+    (normalizedAffineClock a 0 ha hlower hupper).apply_symm_apply s
+  calc
+    |normalizedTime a q ha hlower hupper s - normalizedTime a 0 ha hlower hupper s| ≤
+        |s - normalizedAffineClock a q ha hlower hupper u| := hL
+    _ = |normalizedAffineClock a q ha hlower hupper u -
+        normalizedAffineClock a 0 ha hlower hupper u| := by
+      rw [h0]
+      exact abs_sub_comm _ _
+    _ ≤ q ^ 2 * |u| := normalizedAffineClock_abs_sub_zero_parameter ha hlower hupper q u
+    _ ≤ q ^ 2 * |s| := mul_le_mul_of_nonneg_left
+      (normalizedTime_abs_le ha hlower hupper 0 s) (sq_nonneg q)
+
+theorem normalizedAffineClock_abs_sub_null (q t : ℝ) :
+    |normalizedAffineClock a q ha hlower hupper t - nullAffineClock a ha hlower t| ≤ q ^ 2 * |t| := by
+  rw [← normalizedAffineClock_zero_parameter ha hlower hupper]
+  exact normalizedAffineClock_abs_sub_zero_parameter ha hlower hupper q t
+
+theorem normalizedTime_abs_sub_null (q s : ℝ) :
+    |normalizedTime a q ha hlower hupper s - nullTime a ha hlower s| ≤ q ^ 2 * |s| := by
+  rw [← normalizedTime_zero_parameter ha hlower hupper]
+  exact normalizedTime_abs_sub_zero_parameter ha hlower hupper q s
+
+end SingularityLab.Geometry.RadialWarp

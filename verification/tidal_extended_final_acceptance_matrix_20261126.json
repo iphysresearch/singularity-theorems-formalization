@@ -1,0 +1,564 @@
+{
+  "status": "ACCEPTED_ALL_ORIGINAL_AND_EXTENDED_CONJUNCTS_WITH_NEW_FINAL_V",
+  "source_V": "071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7",
+  "run": "tidal_extended_final_20261126_r1",
+  "goal_state": "COMPLETE",
+  "must_not_mark_complete": false,
+  "rows": [
+    {
+      "id": "A",
+      "mathematical_result": "Original HP primary-curve p538 causal core, no compact disconnection, p544 branches/duals and actual endpoint",
+      "accepted_evidence": "notes/SG_ABV_FINAL_CLOSEOUT_20261124.md",
+      "new_V_audits": [
+        "audit/C2HP1970PrimaryCheck.lean",
+        "audit/C2HP1970PrimaryDependencyCheck.lean"
+      ],
+      "math_status": "ACCEPTED_AS_RECORDED_IN_FROZEN_READINESS",
+      "extended_final_replay_status": "PASS_AT_SOURCE_V",
+      "actual_new_rc": 0,
+      "final_disposition": "ACCEPTED_IN_STATED_SCOPE"
+    },
+    {
+      "id": "B",
+      "mathematical_result": "BounceWindow.actual_goalWitness, H/New/notOld and positive weakening with actual nonempty tests/compensation",
+      "accepted_evidence": "notes/P07PLUS_BOUNCE_GOAL_REPORT_20261124.md",
+      "new_V_audits": [
+        "audit/BounceWindowGoalCheck.lean",
+        "audit/P07PlusGoalWitnessCheck.lean"
+      ],
+      "math_status": "ACCEPTED_AS_RECORDED_IN_FROZEN_READINESS",
+      "extended_final_replay_status": "PASS_AT_SOURCE_V",
+      "actual_new_rc": 0,
+      "final_disposition": "ACCEPTED_IN_STATED_SCOPE"
+    },
+    {
+      "id": "V_ABV",
+      "mathematical_result": "Historical29-step source53eac5fa70a546c9e3fce3d862a55fcb0cbbe4e7; preserve and do not replace newV",
+      "accepted_evidence": "notes/SG_ABV_FINAL_CLOSEOUT_20261124.md",
+      "new_V_audits": [],
+      "math_status": "ACCEPTED_AS_RECORDED_IN_FROZEN_READINESS",
+      "extended_final_replay_status": "HISTORICAL_PROTOCOL_RETAINED_CURRENT_GOALS_RECHECKED_BY_NEW44",
+      "actual_new_rc": null,
+      "final_disposition": "ACCEPTED_IN_STATED_SCOPE",
+      "actual_current_44_rc": 0,
+      "historical_protocol_rerun": false
+    },
+    {
+      "id": "G1",
+      "mathematical_result": "Actual quotient-screen/Riemann/Jacobi/preset6M/conjugacy/invariance and separate physical pulse-wave line",
+      "accepted_evidence": "notes/SG_TIDAL_G1_MATH_CLOSEOUT_20261125.md",
+      "new_V_audits": [
+        "audit/TidalFinalGoalCheck.lean",
+        "audit/TidalFinalDependencies.lean"
+      ],
+      "math_status": "ACCEPTED_AS_RECORDED_IN_FROZEN_READINESS",
+      "extended_final_replay_status": "PASS_AT_SOURCE_V",
+      "actual_new_rc": 0,
+      "final_disposition": "ACCEPTED_IN_STATED_SCOPE"
+    },
+    {
+      "id": "G2",
+      "mathematical_result": "Actual same G2Strict S/I, allH/frozenN, nonempty complete TL/NL and same negative NL L1/negativeM/conjugacy/notNew",
+      "accepted_evidence": "notes/SG_TIDAL_G123_MATH_CLOSEOUT_20261125.md",
+      "new_V_audits": [
+        "audit/TidalFinalGoalCheck.lean",
+        "audit/TidalFinalDependencies.lean"
+      ],
+      "math_status": "ACCEPTED_AS_RECORDED_IN_FROZEN_READINESS",
+      "extended_final_replay_status": "PASS_AT_SOURCE_V",
+      "actual_new_rc": 0,
+      "final_disposition": "ACCEPTED_IN_STATED_SCOPE"
+    },
+    {
+      "id": "G3",
+      "mathematical_result": "Common H/S/I NewFixed implies N; reverse fails; original3branches/duals and general actual affine endpoint",
+      "accepted_evidence": "notes/SG_TIDAL_STAGE45_REPORT_20261125.md",
+      "new_V_audits": [
+        "audit/TidalFinalGoalCheck.lean",
+        "audit/TidalFinalDependencies.lean"
+      ],
+      "math_status": "ACCEPTED_AS_RECORDED_IN_FROZEN_READINESS",
+      "extended_final_replay_status": "PASS_AT_SOURCE_V",
+      "actual_new_rc": 0,
+      "final_disposition": "ACCEPTED_IN_STATED_SCOPE"
+    },
+    {
+      "id": "V_G123",
+      "mathematical_result": "Historical31-step source2bc142b2f79eeaf37c9e21a325e07910a14e0e03; preserve, not newV",
+      "accepted_evidence": "notes/SG_TIDAL_FINAL_V_REPORT_20261125.md",
+      "new_V_audits": [],
+      "math_status": "ACCEPTED_AS_RECORDED_IN_FROZEN_READINESS",
+      "extended_final_replay_status": "HISTORICAL_PROTOCOL_RETAINED_CURRENT_GOALS_RECHECKED_BY_NEW44",
+      "actual_new_rc": null,
+      "final_disposition": "ACCEPTED_IN_STATED_SCOPE",
+      "actual_current_44_rc": 0,
+      "historical_protocol_rerun": false
+    },
+    {
+      "id": "D1",
+      "mathematical_result": "Ordinary C2 HP manuscript,70-item map, original-page/regularity/endpoint explanation and resolved project-AI review",
+      "accepted_evidence": "notes/SG_HP_C2_D1_CLOSEOUT_20261126.md",
+      "new_V_audits": [
+        "audit/C2HP1970PrimaryCheck.lean",
+        "audit/TidalFinalGoalCheck.lean"
+      ],
+      "math_status": "ACCEPTED_AS_RECORDED_IN_FROZEN_READINESS",
+      "extended_final_replay_status": "PASS_AT_SOURCE_V",
+      "actual_new_rc": 0,
+      "final_disposition": "ACCEPTED_IN_STATED_SCOPE"
+    },
+    {
+      "id": "D2",
+      "mathematical_result": "Same-object frozen23 matrix, original quantifiers, Borde/KR/normal/Cauchy/FK/HE judgments and object/state boundaries",
+      "accepted_evidence": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "new_V_audits": [
+        "audit/Borde1987Check.lean",
+        "audit/KRCauchyCheck.lean",
+        "audit/NormalLiteratureCheck.lean",
+        "audit/HEEnvelopeCheck.lean",
+        "audit/TidalExtendedRootDependencies.lean"
+      ],
+      "math_status": "ACCEPTED_AS_RECORDED_IN_FROZEN_READINESS",
+      "extended_final_replay_status": "PASS_AT_SOURCE_V",
+      "actual_new_rc": 0,
+      "final_disposition": "ACCEPTED_IN_STATED_SCOPE"
+    },
+    {
+      "id": "D3",
+      "mathematical_result": "Fixed J=(-1,1), actual nonconstant homothety family, all H/N/test families and separate general-endpoint consumer",
+      "accepted_evidence": "notes/SG_TIDAL_HOMOTHETY_STAGE47_20261126.md",
+      "new_V_audits": [
+        "audit/HomothetyFamilyCheck.lean",
+        "audit/HomothetyDependencies.lean"
+      ],
+      "math_status": "ACCEPTED_AS_RECORDED_IN_FROZEN_READINESS",
+      "extended_final_replay_status": "PASS_AT_SOURCE_V",
+      "actual_new_rc": 0,
+      "final_disposition": "ACCEPTED_IN_STATED_SCOPE"
+    },
+    {
+      "id": "V_EXTENDED",
+      "source_V": "071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7",
+      "run": "tidal_extended_final_20261126_r1",
+      "status": "PASS",
+      "required_protocol_steps": 44,
+      "actual_step_count": 44,
+      "actual_all_rc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cold_build_real_rc": 0,
+      "fresh_real_rc": 0,
+      "root_object_pre_post_current_equal": true,
+      "external_integrity_pass": true,
+      "final_disposition": "ACCEPTED"
+    }
+  ],
+  "frozen_D2_ID_order": [
+    "B-F1",
+    "B-F2",
+    "B-F3a",
+    "B-F3b",
+    "B-Sing",
+    "T4",
+    "CE25",
+    "KR33",
+    "GS-P2",
+    "GS-T2",
+    "GS-T3",
+    "FG51",
+    "FG51-R",
+    "FG52",
+    "FK31",
+    "FK32",
+    "FK42",
+    "FK44",
+    "FK46",
+    "FK48",
+    "FK21v1",
+    "QEI-TL",
+    "QEI-NL"
+  ],
+  "D2_rows": [
+    {
+      "id": "B-F1",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "original prefix integral necessary premise fails on the stated same complete line, all starts/nonzero affine scales"
+    },
+    {
+      "id": "B-F2",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "original repeated independent-end interval premise fails; same line still has actual negative matrix and conjugate pair"
+    },
+    {
+      "id": "B-F3a",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "initial nonnegative-integral necessary premise fails"
+    },
+    {
+      "id": "B-F3b",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "positive initial threshold necessary premise fails"
+    },
+    {
+      "id": "B-Sing",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "actual null Ricci convergence necessary input fails; other global premises not guessed"
+    },
+    {
+      "id": "T4",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "actual null Ricci convergence necessary input fails"
+    },
+    {
+      "id": "CE25",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "one genuine complete-maximal causal line refutes the original all-inextendible necessary condition"
+    },
+    {
+      "id": "KR33",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "all stated arbitrary finite-segment parallel unit fields on the specified actual line fail the original trigger, including equality"
+    },
+    {
+      "id": "GS-P2",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "same actual unit normal/full3 screen/mean0 gives failed true improper EReal trigger"
+    },
+    {
+      "id": "GS-T2",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "noncompact standard Cauchy global necessary input fails; local compact-horismos-or-incomplete alternative retained"
+    },
+    {
+      "id": "GS-T3",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "actual timelike Ricci violates a geometric necessary SEC premise"
+    },
+    {
+      "id": "FG51",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "same actual normal fails every damping c>=0"
+    },
+    {
+      "id": "FG51-R",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "literal ambient ray qualification proved by source-class sandwich; corresponding necessary curvature trigger fails; original acausality/global scopes retained"
+    },
+    {
+      "id": "FG52",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "noncompact standard Cauchy global necessary input fails; codim2 local object remains separate"
+    },
+    {
+      "id": "FK31",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "same actual timelike normal fails original ramp/damp negative threshold for every c"
+    },
+    {
+      "id": "FK32",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "global noncompact-Cauchy necessary input fails; Hhat-normalized local null problem is a separate object"
+    },
+    {
+      "id": "FK42",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "same actual normal initial rho(0)=12 refutes nonpositive initial upper bound"
+    },
+    {
+      "id": "FK44",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "same actual G/D joint smooth-QEI+legal-past-lower+threshold premise fails; standalone QEI not refuted"
+    },
+    {
+      "id": "FK46",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "global noncompact-Cauchy input fails; conditional actual-null squared-reference initial bound also fails without inventing a codim2 witness"
+    },
+    {
+      "id": "FK48",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "global noncompact-Cauchy input fails; local null density/past/threshold problem not replaced by timelike FK44"
+    },
+    {
+      "id": "FK21v1",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "shared geometric initial upper bound fails independently of quantum-state existence; physical inputs not falsely refuted"
+    },
+    {
+      "id": "QEI-TL",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "standalone estimate not refuted; actual trial bridge/shared variational method and joint-trigger comparison retained"
+    },
+    {
+      "id": "QEI-NL",
+      "accepted_judgment_pointer": "notes/SG_TIDAL_D2_FINAL_COMPARISON_MATRIX_20261126.md",
+      "actual_type_source_map": "notes/SG_TIDAL_D2_FINAL_COMPARISON_ACCEPTED_SOURCE_MAP_20261126.json",
+      "new_final_replay_status": "ACTUAL_PROVED_COMPARISON_LEMMAS_AND_SOURCE_REPLAY_PASS",
+      "actual_new_rc": 0,
+      "comparison_disposition": "standalone null density estimate not refuted; exact different initial object/normalization and shared-method scope retained"
+    }
+  ],
+  "expected_step_names": [
+    "source_binding_pre",
+    "toolchain_pre",
+    "lexical_scan",
+    "iso_clone",
+    "iso_packages",
+    "iso_binding_pre",
+    "iso_nobuild_mathlib",
+    "iso_cold_state",
+    "iso_lake_build",
+    "iso_build_facts",
+    "iso_primary_check",
+    "iso_primary_dependencies",
+    "iso_a3_repair",
+    "iso_goal_witness",
+    "iso_bounce_goal",
+    "iso_tidal_consumer",
+    "iso_tidal_dependencies",
+    "iso_borde_consumer",
+    "iso_homothety_consumer",
+    "iso_homothety_dependencies",
+    "iso_normal_consumer",
+    "iso_normal_dependencies",
+    "iso_kr_cauchy_consumer",
+    "iso_kr_cauchy_dependencies",
+    "iso_normal_literature_consumer",
+    "iso_normal_literature_dependencies",
+    "iso_he_envelope_consumer",
+    "iso_he_envelope_dependencies",
+    "iso_extended_root_dependencies",
+    "iso_extended_root_dependencies_facts",
+    "iso_global_audit",
+    "iso_global_audit_facts",
+    "neg_null_chord",
+    "neg_weighted",
+    "neg_false_dep",
+    "neg_sorry_axiom",
+    "neg_kernel_build",
+    "neg_kernel_check",
+    "iso_leanchecker_fresh",
+    "iso_tree_clean",
+    "source_binding_end",
+    "iso_binding_end",
+    "dependencies_end",
+    "toolchain_end"
+  ],
+  "only_root_FINAL_CONSUMERS": [
+    "audit/TidalFinalGoalCheck.lean",
+    "audit/TidalFinalDependencies.lean",
+    "audit/Borde1987Check.lean",
+    "audit/HomothetyFamilyCheck.lean",
+    "audit/HomothetyDependencies.lean",
+    "audit/NormalRayCheck.lean",
+    "audit/NormalRayDependencies.lean",
+    "audit/KRCauchyCheck.lean",
+    "audit/KRCauchyDependencies.lean",
+    "audit/NormalLiteratureCheck.lean",
+    "audit/NormalLiteratureDependencies.lean",
+    "audit/HEEnvelopeCheck.lean",
+    "audit/HEEnvelopeDependencies.lean",
+    "audit/TidalExtendedRootDependencies.lean"
+  ],
+  "positive_audits": [
+    "audit/C2HP1970PrimaryCheck.lean",
+    "audit/C2HP1970PrimaryDependencyCheck.lean",
+    "audit/C2A3RepairCheck.lean",
+    "audit/P07PlusGoalWitnessCheck.lean",
+    "audit/BounceWindowGoalCheck.lean",
+    "audit/SingularityLabAudit.lean",
+    "audit/TidalFinalGoalCheck.lean",
+    "audit/TidalFinalDependencies.lean",
+    "audit/Borde1987Check.lean",
+    "audit/HomothetyFamilyCheck.lean",
+    "audit/HomothetyDependencies.lean",
+    "audit/NormalRayCheck.lean",
+    "audit/NormalRayDependencies.lean",
+    "audit/KRCauchyCheck.lean",
+    "audit/KRCauchyDependencies.lean",
+    "audit/NormalLiteratureCheck.lean",
+    "audit/NormalLiteratureDependencies.lean",
+    "audit/HEEnvelopeCheck.lean",
+    "audit/HEEnvelopeDependencies.lean",
+    "audit/TidalExtendedRootDependencies.lean"
+  ],
+  "endpoint": {
+    "domain": "same actual maximal D retained; no D=R premise",
+    "velocity": "nonzero future causal at every legal t",
+    "finite_T": "(IsLUB D T and forall t in D t<T) OR (IsGLB D T and forall t in D T<t)",
+    "direction_or_TL_NL_not_chosen": true,
+    "complete_negative_test_line_has_separate_binder": true
+  },
+  "model_partition": [
+    "BounceWindow H/New/notOld",
+    "G1 independent pulse-wave line; null genericity failure",
+    "G2Strict H/N/notNew global S/I",
+    "G2Homothety family, fixed interval before all lines"
+  ],
+  "not_claimed": [
+    "SCC",
+    "WCCC",
+    "Einstein-matter/state existence",
+    "MGHD inextendibility",
+    "curvature blow-up",
+    "general C0-to-Lipschitz or arbitrary-envelope equivalence"
+  ],
+  "no_frozen_file_modified": true,
+  "historical_live_snapshot_NOT_current_state": {
+    "completed_step_names_only": [
+      "source_binding_pre",
+      "toolchain_pre",
+      "lexical_scan",
+      "iso_clone",
+      "iso_packages",
+      "iso_binding_pre",
+      "iso_nobuild_mathlib",
+      "iso_cold_state"
+    ],
+    "FINISHED_exists": false,
+    "FINAL_VERDICT_exists": false
+  },
+  "final_formal_run": "actual complete 44-step isolated run, not this receipt-reading operation",
+  "final_report": "notes/SG_TIDAL_EXTENDED_FINAL_V_REPORT_20261126.md",
+  "final_report_sha256": "c2360daaeeec4c5b2612badb7282f71dcf1b57ac46096e9c1d1dc468d29e0d49",
+  "integrity_report": "logs/tidal_extended_final_20261126_r1.integrity.json",
+  "integrity_report_sha256": "d826bf1aa04e20ac3328e9f51a30b45fc324a47e47df340bc2198e2694e6bce3",
+  "actual_new_wrapper_rc": 0,
+  "final_actual_values": {
+    "source_count": 1519,
+    "source_manifest_sha256": "75c81ff37c8390c321ee1ef135eaf1848a3c90898560f702ac535b2cd8129af7",
+    "actual_cold_root_module_count": 820,
+    "mathlib_built": 0,
+    "global_audit_rows": 12999,
+    "global_unique_names_if_reported": "NOT_ASSERTED_PRINTED_ROWS_ARE_NOT_UNIQUE_NAMES",
+    "actual_import_modules": 11833,
+    "actual_import_edges": 57394,
+    "bound_object_parts": 56705,
+    "fresh_start_end_and_rc": {
+      "start": "2026-11-26T03:27:39+08:00",
+      "end": "2026-11-26T04:09:42+08:00",
+      "seconds": 2523,
+      "actual_rc": 0
+    },
+    "step_manifest_sha256": "f1bc7b0d1fe0abf9946d9abfad7ed6a78b9aa0c501eb23cca3e51d7ef1e73f01",
+    "external_integrity_sha256": "d826bf1aa04e20ac3328e9f51a30b45fc324a47e47df340bc2198e2694e6bce3",
+    "final_verdict": {
+      "steps_fail": 0,
+      "structure_check_exit": 0,
+      "final_rc": 0
+    },
+    "conjunctive_acceptance": true
+  },
+  "new_formal_verification_run_completed": true,
+  "goal_completion_receipt": "logs/tidal_extended_goal_complete_20261126.json",
+  "goal_completion_receipt_sha256": "531dec6cd96937b765545ebfd625fe275617d3f4de0aea6adc8253558cf1ea7d"
+}

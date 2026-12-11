@@ -1,0 +1,64 @@
+import SingularityLab
+
+set_option autoImplicit false
+open SingularityLab.Geometry
+
+-- Public actual finite-chart repair and causal-core helpers. These are intermediate results.
+-- The intrinsic focal certificate to specified endpoint Chron/horismos theorem and HP core
+-- remain open; no final A or isolated/fresh V acceptance is asserted here.
+#check c2_uniform_lipschitz_image_strip
+#check LorentzMetricC2.exists_uniform_chartPhaseEnergy_lipschitz
+#check LorentzMetricC2.chartPhaseEnergy_negative_after_small_shift
+#check c2ChartSpliceError_small
+#check c2LinearRepair_left
+#check c2LinearRepair_right
+#check c2LinearRepair_density
+#check c2LinearRepair_tlPiece_eventually
+#check c2_exists_strict_atlas_subdivision
+#check c2_nullFrame_chart_partner_extension
+#check c2_chart_extensions_transition
+#check LorentzSpacetimeC2.c2Chron_of_finite_eventual_tlPieces
+#check c2_radial_cell_profile_margin
+#check c2_head_profile_margin
+#check c2_chartCorr_phase_box
+#check c2_junctionMismatch_continuousOn_shrink
+#check c2_raw_chartCorr_junction_isLittleO
+#check c2_surface_negative_coefficient_primitive
+#check c2_normal_future_small_head
+#check c2_finiteRepairedCell_endpoints
+#check c2_ifut_of_embedded_varying_chron
+#check LorentzSpacetimeC2.c2JBar_saturate
+#check LorentzSpacetimeC2.C2PastCausalRay.tendsto_cocompact
+#check LorentzSpacetimeC2.C2AllCausalGeodesicsConjugate.no_achronal_maximal_causal
+#check LorentzSpacetimeC2.C2AllCausalGeodesicsConjugate.no_lengthMax_maximal_causal
+#check LorentzSpacetimeC2.no_past_interior_conjugate_on_boundary
+
+-- Preserve the fully inhabited general B target from the preceding checkpoint.
+example : P07PlusSpec.P07PlusGoalWitness := BounceWindow.actual_goalWitness
+
+#print axioms c2_uniform_lipschitz_image_strip
+#print axioms LorentzMetricC2.exists_uniform_chartPhaseEnergy_lipschitz
+#print axioms LorentzMetricC2.chartPhaseEnergy_negative_after_small_shift
+#print axioms c2ChartSpliceError_small
+#print axioms c2LinearRepair_left
+#print axioms c2LinearRepair_right
+#print axioms c2LinearRepair_density
+#print axioms c2LinearRepair_tlPiece_eventually
+#print axioms c2_exists_strict_atlas_subdivision
+#print axioms c2_nullFrame_chart_partner_extension
+#print axioms c2_chart_extensions_transition
+#print axioms LorentzSpacetimeC2.c2Chron_of_finite_eventual_tlPieces
+#print axioms c2_radial_cell_profile_margin
+#print axioms c2_head_profile_margin
+#print axioms c2_chartCorr_phase_box
+#print axioms c2_junctionMismatch_continuousOn_shrink
+#print axioms c2_raw_chartCorr_junction_isLittleO
+#print axioms c2_surface_negative_coefficient_primitive
+#print axioms c2_normal_future_small_head
+#print axioms c2_finiteRepairedCell_endpoints
+#print axioms c2_ifut_of_embedded_varying_chron
+#print axioms LorentzSpacetimeC2.c2JBar_saturate
+#print axioms LorentzSpacetimeC2.C2PastCausalRay.tendsto_cocompact
+#print axioms LorentzSpacetimeC2.C2AllCausalGeodesicsConjugate.no_achronal_maximal_causal
+#print axioms LorentzSpacetimeC2.C2AllCausalGeodesicsConjugate.no_lengthMax_maximal_causal
+#print axioms LorentzSpacetimeC2.no_past_interior_conjugate_on_boundary

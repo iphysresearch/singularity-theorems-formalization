@@ -1,0 +1,23 @@
+{
+  "theorem_id": "53cb1f5d-d0d9-5553-a379-a66be42fb952",
+  "theorem_name": "SingularityLab.MatrixODE.integral_eq_of_support",
+  "theorem_title": "integral eq of support",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.MatrixODE.integral_eq_of_support {g : ℝ → ℝ} (hg : Continuous g) {t₀ R : ℝ} (hR : 1 ≤ R)\n    (hzero : ∀ t, 1 ≤ |t - t₀| → g t = 0) :\n    ∫ t in (t₀ - 2 * R)..(t₀ + 2 * R), g t = ∫ t in (t₀ - 1)..(t₀ + 1), g t := by sorry",
+  "natural_language_statement": "A continuous function vanishing outside `[t₀ − 1, t₀ + 1]` has the same integral over any\nlarger symmetric interval.\n\nThis supporting theorem retains the frozen source's complete quantified statement and all of its hypotheses. It is a proof dependency of the C² singularity-theorem development, rather than an additional mission assumption.\n\nExact quantified source type:\n```lean\n∀ {g : ℝ → ℝ},\n  Continuous g →\n    ∀ {t₀ R : ℝ},\n      1 ≤ R →\n        (∀ (t : ℝ), 1 ≤ |t - t₀| → g t = 0) →\n          ∫ (t : ℝ) in t₀ - 2 * R..t₀ + 2 * R, g t = ∫ (t : ℝ) in t₀ - 1..t₀ + 1, g t\n```",
+  "created_at": "2026-12-11T09:22:53.680117+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\nimport Definitions.Def_SingularityLab_C2Context_MatrixODE_Riccati\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Amplitude\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Calculus\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_IndexForm\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Riccati\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_TidalVanish\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.MatrixODE\nend SingularityLab.MatrixODE\nnamespace SingularityLab.Scalar\nend SingularityLab.Scalar\nnamespace SingularityLab.MatrixODE.HasMDerivAt\nend SingularityLab.MatrixODE.HasMDerivAt\nnamespace SingularityLab.MatrixODE.HasVDerivAt\nend SingularityLab.MatrixODE.HasVDerivAt\nset_option linter.unusedSectionVars false\nnamespace SingularityLab.MatrixODE\nend SingularityLab.MatrixODE\nopen SingularityLab\nopen SingularityLab.MatrixODE\nopen Matrix Finset Filter Topology Set MeasureTheory intervalIntegral\nvariable {d : ℕ}\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/MatrixODE/TidalVanish.lean, SingularityLab.MatrixODE.integral_eq_of_support, lines 162–180. The exact source statement and its genuine source proof are transferred without adding hypotheses. Intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/MatrixODE/TidalVanish.lean#L162-L180. GitHub mirror push has not been confirmed and is tracked separately.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

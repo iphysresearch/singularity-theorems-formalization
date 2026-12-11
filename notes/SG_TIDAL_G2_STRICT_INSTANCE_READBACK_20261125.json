@@ -1,0 +1,23 @@
+{
+  "status": "NOTES_ONLY_ACTUAL_BYTE_READBACK_NOT_PROOF_RECEIPT",
+  "files": [
+    {
+      "path": "notes/SG_TIDAL_G2_STRICT_INSTANCE_20261125.lean.txt",
+      "bytes": 9987,
+      "sha256": "689b408fdf6ec81f244246e0fb89992510fd398ad08c5d0e36938464714d2dea",
+      "first_paragraph": "/-!\nNOT COMPILED. Concrete same-spacetime strictness packaging. The upstream existence\nlemma is DERIVED by the actual ALL-line gate/flow construction; it is not an\nexternal argument or a witness field in any declaration below. No Lean/validator\nwas run. The original frozen N and NewFixed definitions are unchanged.\n-/\nimport SingularityLab.Geometry.RadialWarpGateWholeLineMix\nimport SingularityLab.Geometry.RadialWarpSmoothHBridge\nimport SingularityLab.Geometry.RadialWarpTimelikeGateHits\nimport SingularityLab.Geometry.C2TidalHPBranchTotal"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_STRICT_INSTANCE_API_20261125.md",
+      "bytes": 9216,
+      "sha256": "bf354b3e4e34648943940e87956e060a2e5297f2ada8f4f196d0e505364ada9e",
+      "first_paragraph": "# Fixed actual G2 strictness instance and original-domain consumers"
+    },
+    {
+      "path": "notes/SG_TIDAL_G2_STRICT_INSTANCE_SHA_20261125.json",
+      "bytes": 1768,
+      "sha256": "661c177e204e25d790f593e99c74eee98ce5f12563fa1520b31731ccecc4aa11",
+      "first_paragraph": "{\n  \"status\": \"NOTCOMPILED_NOT_ROOTED_NO_NEW_LEAN_RECEIPT\",\n  \"source\": \"notes/SG_TIDAL_G2_STRICT_INSTANCE_20261125.lean.txt\",\n  \"source_sha256\": \"689b408fdf6ec81f244246e0fb89992510fd398ad08c5d0e36938464714d2dea\",\n  \"source_lines\": 195,\n  \"syntactic_public_count\": 34,\n  \"syntactic_public_names\": [\n    \"radius\",\n    \"radius_pos\",\n    \"Carrier\",\n    \"spacetime\",\n    \"cutoff\",\n    \"frequency\",\n    \"carrier_connected\",\n    \"carrier_nonempty\",\n    \"initial\",\n    \"same_initial_carrier\",\n    \"same_initial_smooth_compact_hypersurface\",\n    \"original_H\",\n    \"primary_chronological\",\n    \"all_maximal_HP_generic\",\n    \"wholeLineMix\",\n    \"curvature_N\",\n    \"actual_complete_timelike_family\",\n    \"actual_complete_null_family\",\n    \"negativeNullLine\",\n    \"negativeNullLine_test\",\n    \"negativeNullLine_maximal\",\n    \"negativeNullLine_ricci_integrable\",\n    \"negativeNullLine_totalRicci_negative\",\n    \"negativeNullLine_sixMatrix_negative\",\n    \"negativeNullLine_actual_conjugate_pair\",\n    \"negativeNullLine_fails_twoSidedHalfAverage\",\n    \"not_NewFixed\",\n    \"not_OldFixed\",\n    \"actual_global_strict_instance\",\n    \"baseline_implies_same_N\",\n    \"reverse_implication_fails\",\n    \"no_reverse_rule_on_common_H\",\n    \"finite_actual_affine_endpoint\",\n    \"finite_actual_affine_endpoint_smooth\"\n  ],\n  \"api\": \"notes/SG_TIDAL_G2_STRICT_INSTANCE_API_20261125.md\",\n  \"api_sha256\": \"bf354b3e4e34648943940e87956e060a2e5297f2ada8f4f196d0e505364ada9e\",\n  \"operations\": [\n    \"read local actual source and sealed API notes\",\n    \"write only new own notes candidate/API/manifest/readback\"\n  ],\n  \"not_performed\": [\n    \"Lean\",\n    \"lake\",\n    \"compiler\",\n    \"validator\",\n    \"source scanner\",\n    \"production/root/audit/scripts edits\",\n    \"HEAD/git/global-status/goal edits\"\n  ]\n}\n"
+    }
+  ]
+}

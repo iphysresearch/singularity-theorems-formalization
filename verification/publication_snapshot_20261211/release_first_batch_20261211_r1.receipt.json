@@ -1,0 +1,56 @@
+{
+  "scope": "exact publication stubs and sorry-free solutions, production graph type comparison, proved dependency mirrors; not a clean/fresh kernel receipt",
+  "checks": [
+    {
+      "theorem_name": "SingularityLab.Scalar.deriv_neg_of_pos",
+      "original_type_equals_staged_type": true,
+      "normalization_applied": "none; byte-identical pretty-printed types",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "own_target_import": false,
+      "solution_sorry_free": true,
+      "dependencies": [],
+      "solution_sha256": "1bfa56c7f433b783e687f5ba1fca2cf0e88d53bd3648f92f7f8ea657cc1ff854",
+      "statement_sha256": "3f0527d5bae8aa56d03cbb5f7cbede5adc12694bf8bf89e6c5d33f0775bc3aac"
+    },
+    {
+      "theorem_name": "SingularityLab.Scalar.budget_focusing",
+      "original_type_equals_staged_type": true,
+      "normalization_applied": "none; byte-identical pretty-printed types",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "own_target_import": false,
+      "solution_sorry_free": true,
+      "dependencies": [
+        "SingularityLab.Scalar.deriv_neg_of_pos"
+      ],
+      "solution_sha256": "3bfd6879fa78b15179792ee78bec0548f0bb8db7caaa79440a8299ad9cbcc39d",
+      "statement_sha256": "fd724651ea375977f1aaa5ca5ab3a8f54b14f79fb3a75e103212f946b1d6bcaa"
+    },
+    {
+      "theorem_name": "SingularityLab.Scalar.classical_focusing",
+      "original_type_equals_staged_type": true,
+      "normalization_applied": "none; byte-identical pretty-printed types",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "own_target_import": false,
+      "solution_sorry_free": true,
+      "dependencies": [
+        "SingularityLab.Scalar.budget_focusing"
+      ],
+      "solution_sha256": "d0780914f01e7ea4784a38da2c62a5ebc9a07b508bcb1d9c000b8a167fc373fc",
+      "statement_sha256": "50bb678fa67b418d43bad1212cd1af2a7d2e211393fa96e67c61c2791a421c45"
+    }
+  ],
+  "real_rc0_steps": 12,
+  "source_url_status": "SOURCE_COMMIT_PENDING; parent must set before platform publish"
+}

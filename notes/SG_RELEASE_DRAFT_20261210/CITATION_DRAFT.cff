@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Release candidate metadata. Cite the verified released version and its Zenodo DOI when available."
+title: "Singularity Theorems Formalization: Smooth Focusing and C² Causal Geometry"
+type: software
+version: 0.1.0
+abstract: >-
+  Lean formalization of smooth Lorentzian focusing geometry and C² actual causal geometry,
+  including Jacobi, Raychaudhuri, Riccati, index, conjugate and focal interfaces,
+  compact trapped-carrier interfaces, two-sided maximal affine geodesics, causal disconnection,
+  and typed Hawking–Penrose endpoint consumers.
+authors:
+  - family-names: Wang
+    given-names: He
+    affiliation: "International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China"
+    orcid: "https://orcid.org/0000-0002-1353-391X"
+    email: "hewang@ucas.ac.cn"
+repository-code: https://github.com/iphysresearch/singularity-theorems-formalization
+url: https://github.com/iphysresearch/singularity-theorems-formalization
+keywords:
+  - Lean
+  - formalized mathematics
+  - Lorentzian geometry
+  - Jacobi fields
+  - causal geometry
+  - Hawking–Penrose
+license: Apache-2.0

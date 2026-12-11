@@ -1,0 +1,13 @@
+# SG-23 自动保存索引（每行由 scripts/sg23_autosave.py 在快照前追加；快照含本行，结论见对应 receipt.json）
+
+- `20261104_212617` event=`sg23_start_check` semantic_gate=PASS files=5: notes/SG_HANDOFF.md, notes/SG_PROGRESS.md, notes/CROSS_PROJECT_LOG.md, notes/SG23_DIGEST.md, notes/SG23_AUTOSAVE.md
+- `20261104_220247` event=`m1_radial_family` semantic_gate=PASS files=6: notes/SG_HANDOFF.md, notes/SG_PROGRESS.md, notes/CROSS_PROJECT_LOG.md, notes/SG23_DIGEST.md, notes/SG23_AUTOSAVE.md, notes/SG23_C1.md
+- `20261104_222003` event=`m3_general_roots` semantic_gate=PASS files=6: notes/SG_HANDOFF.md, notes/SG_PROGRESS.md, notes/CROSS_PROJECT_LOG.md, notes/SG23_DIGEST.md, notes/SG23_AUTOSAVE.md, notes/SG23_C1.md
+- `20261104_223742` event=`m_math_complete` semantic_gate=PASS files=6: notes/SG_HANDOFF.md, notes/SG_PROGRESS.md, notes/CROSS_PROJECT_LOG.md, notes/SG23_DIGEST.md, notes/SG23_AUTOSAVE.md, notes/SG23_C1.md
+- `20261104_225924` event=`pre_V_run` semantic_gate=PASS files=7: notes/SG_HANDOFF.md, notes/SG_PROGRESS.md, notes/CROSS_PROJECT_LOG.md, notes/SG23_DIGEST.md, notes/SG23_AUTOSAVE.md, notes/SG23_C1.md, notes/SG_23_REVIEW_PACKET.md
+- `20261105_002033` event=`run1_fail_V2` semantic_gate=PASS files=7: notes/SG_HANDOFF.md, notes/SG_PROGRESS.md, notes/CROSS_PROJECT_LOG.md, notes/SG23_DIGEST.md, notes/SG23_AUTOSAVE.md, notes/SG23_C1.md, notes/SG_23_REVIEW_PACKET.md
+- `20261105_005829` event=`run2_incomplete_run3_start` semantic_gate=PASS files=7: notes/SG_HANDOFF.md, notes/SG_PROGRESS.md, notes/CROSS_PROJECT_LOG.md, notes/SG23_DIGEST.md, notes/SG23_AUTOSAVE.md, notes/SG23_C1.md, notes/SG_23_REVIEW_PACKET.md
+- `20261105_021726` event=`N_doc_freeze` semantic_gate=PASS files=9: notes/SG_HANDOFF.md, notes/SG_PROGRESS.md, notes/CROSS_PROJECT_LOG.md, notes/SG23_DIGEST.md, notes/SG23_AUTOSAVE.md, notes/SG23_C1.md, notes/SG_23_REVIEW_PACKET.md, notes/GAP_LEDGER.md, notes/CONCEPT_INDEX.csv
+- `20261105_023115` event=`core_r1_withheld_V3` semantic_gate=PASS files=9: notes/SG_HANDOFF.md, notes/SG_PROGRESS.md, notes/CROSS_PROJECT_LOG.md, notes/SG23_DIGEST.md, notes/SG23_AUTOSAVE.md, notes/SG23_C1.md, notes/SG_23_REVIEW_PACKET.md, notes/GAP_LEDGER.md, notes/CONCEPT_INDEX.csv
+- `20261105_035122` event=`N2_doc_freeze` semantic_gate=PASS files=10: notes/SG_HANDOFF.md, notes/SG_PROGRESS.md, notes/CROSS_PROJECT_LOG.md, notes/SG23_DIGEST.md, notes/SG23_AUTOSAVE.md, notes/SG23_C1.md, notes/SG_23_REVIEW_PACKET.md, notes/GAP_LEDGER.md, notes/CONCEPT_INDEX.csv, notes/SG_23_TYPES.md
+- `20261105_035804` event=`post_seal` semantic_gate=PASS files=9: notes/SG_HANDOFF.md, notes/SG_PROGRESS.md, notes/CROSS_PROJECT_LOG.md, notes/SG23_DIGEST.md, notes/SG23_AUTOSAVE.md, notes/SG23_C1.md, notes/SG_23_REVIEW_PACKET.md, notes/GAP_LEDGER.md, notes/CONCEPT_INDEX.csv

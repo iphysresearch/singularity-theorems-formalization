@@ -1,0 +1,44 @@
+{
+  "status": "INDEPENDENT_R1_PATH_DIAGNOSIS_AND_ABSOLUTE_ARG_FIX_SUPPORTED",
+  "checked_at": "2026-12-11T11:05:11.380146+00:00",
+  "no_Lean_API_publisher_credentials_or_partial_r2_artifact_access": true,
+  "r1_failed_as_recorded": true,
+  "r1_platform_readback_failures": [],
+  "r1_original_record_changes": [],
+  "canonical_original5013_pre_equals_current": true,
+  "pure_pathlib_bug_reproduced": true,
+  "absolute_records_and_output_compare_correctly": true,
+  "active_r2_absolute_command_seen": true,
+  "active_commands": [
+    {
+      "pid": 3441994,
+      "records": "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/remote",
+      "output": "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/remote/final_parallel_r2",
+      "argv": [
+        "python3",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/verification_tools/readback_parallel_r2.py",
+        "--manifest",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/TRANSPORT_MANIFEST_r12.json",
+        "--gate",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/FINAL_LOCAL_PUBLICATION_GATE_r12.json",
+        "--baseline",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/baseline",
+        "--records",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/remote",
+        "--output",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/remote/final_parallel_r2",
+        "--workers",
+        "8"
+      ]
+    }
+  ],
+  "fix_scope": "Invoke the unchanged frozen reader with absolute --records and --output; its child Paths then share one representation, so self-generated output is correctly excluded. Repeat fresh full readback in a new exclusive directory.",
+  "r2_result_not_yet_claimed": true,
+  "old_failure_files_unchanged": true,
+  "bound_sha256": {
+    "release/c2_fullproof_20261211/FINAL_READER_R1_PATH_DIAGNOSIS.json": "ab4d6292ad44ec896c793504976d2db4feba209813c210ab0cacc5f8aaf9780a",
+    "release/c2_fullproof_20261211/remote/final_parallel_r1/FAILED.json": "0d986c26116a8fb384fe380dd7c458aa656b9337a87363a517435945918c39c5",
+    "release/c2_fullproof_20261211/remote/final_parallel_r1/ORIGINAL_FILES_PRE.json": "ffb55aed348fe88c5297edf7c196b09012f162bd89be7beb7cfb44522278392a",
+    "release/c2_fullproof_20261211/verification_tools/readback_parallel_r2.py": "26cee4de589b66666e551ff3ef1d5347f2ba98a1a57641247b4b85cef916eed3"
+  }
+}

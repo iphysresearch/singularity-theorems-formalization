@@ -1,0 +1,36 @@
+{
+  "scope": "notes-only final-V candidates NOT EXECUTED; AST parsing of Python text only, no Lean/build/validator/fresh/scan invoked",
+  "legacy_input_sha256": {
+    "scripts/sg_abv_final_verify.sh": "072dcb8bdc07d79cb36e7135ab6deafa60304abd90d587ba8e0cb992db6228f2",
+    "scripts/sg_abv_final_support.py": "861c5674d705c8aeefe460161b2df11574ebf82ec93a60ca43ba5e285347d78f",
+    "scripts/sg_abv_final_integrity.py": "8dac16982a89ed37e23453f33305b4e2e1a2a7f1f8d2a3a71201a3aec2c770ec",
+    "scripts/sg08r_harness.sh": "e7a63acfedf4d03c0a2978403edf50b8c4a16359ff25f5922f71847c4a6ffbe5"
+  },
+  "proposed_script_destinations": {
+    "notes/SG_TIDAL_FINAL_V_VERIFY_20261125.sh.txt": "scripts/sg_tidal_final_verify.sh",
+    "notes/SG_TIDAL_FINAL_V_SUPPORT_20261125.py.txt": "scripts/sg_tidal_final_support.py",
+    "notes/SG_TIDAL_FINAL_V_INTEGRITY_20261125.py.txt": "scripts/sg_tidal_final_integrity.py"
+  },
+  "candidate_sha256": {
+    "notes/SG_TIDAL_FINAL_V_VERIFY_20261125.sh.txt": "81159f5fc2d9135f029b66b31bb4943e6dbea0c91170b5432bf5eb9fbabe5ce8",
+    "notes/SG_TIDAL_FINAL_V_SUPPORT_20261125.py.txt": "18d8468c24304cf96cbc78098b09fb3675167541ec09828fae0d14f3f25b19dd",
+    "notes/SG_TIDAL_FINAL_V_INTEGRITY_20261125.py.txt": "530c30f33c02f68ddac2deb29db097e02b0f760ec61483644e60cc9467ef7c7c"
+  },
+  "step_count": 31,
+  "frozen_N_sha256": "19fb471820acd4152e79c5ec107388a525738cd956606df1173806ec2e06996f",
+  "readiness_report": "notes/SG_TIDAL_FINAL_READINESS_20261125.md",
+  "readiness_artifacts": [
+    "notes/SG_TIDAL_STAGE44_REPORT_20261125.md",
+    "logs/tidal_stage44_public_declarations_20261125.json",
+    "notes/SG_TIDAL_N_FROZEN_C2_20261125.md",
+    "notes/SG_TIDAL_G1_MATH_CLOSEOUT_20261125.md",
+    "notes/SG_TIDAL_LITERATURE_MATRIX_20261124.md"
+  ],
+  "final_consumers": [
+    "audit/TidalFinalGoalCheck.lean",
+    "audit/TidalFinalDependencies.lean"
+  ],
+  "new_run_required": true,
+  "legacy_receipt_scope": "immutable original ABV only; not new V",
+  "literature_Borde_status": "PRIMARY_ACCESS_OPEN; no goal completion inferred"
+}

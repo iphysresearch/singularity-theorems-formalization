@@ -1,0 +1,23 @@
+{
+  "theorem_id": "e5d1c879-fe0e-5183-a601-295fab44c08c",
+  "theorem_name": "SingularityLab.Analysis.exists_flow_mem_closedBall",
+  "theorem_title": "exists flow mem closedBall",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.Analysis.exists_flow_mem_closedBall (hf : IsPicardLindelof f t₀ x₀ a r L K) :\n    ∃ α : E → ℝ → E, (∀ x ∈ closedBall x₀ r, α x t₀ = x ∧\n      ∀ t ∈ Icc tmin tmax, HasDerivWithinAt (α x) (f t (α x t)) (Icc tmin tmax) t ∧\n        α x t ∈ closedBall x₀ a) ∧\n      ∃ L' : ℝ≥0, ∀ t ∈ Icc tmin tmax, LipschitzOnWith L' (α · t) (closedBall x₀ r) := by sorry",
+  "natural_language_statement": "Mathlib's local flow, recording also that the values stay in `closedBall x₀ a`.\n\nThis supporting theorem retains the frozen source's complete quantified statement and all of its hypotheses. It is a proof dependency of the C² singularity-theorem development, rather than an additional mission assumption.\n\nExact quantified source type:\n```lean\n∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [CompleteSpace E] {f : ℝ → E → E}\n  {tmin tmax : ℝ} {t₀ : ↑(Set.Icc tmin tmax)} {x₀ : E} {a r L K : NNReal},\n  IsPicardLindelof f t₀ x₀ a r L K →\n    ∃ α,\n      (∀ x ∈ Metric.closedBall x₀ ↑r,\n          α x ↑t₀ = x ∧\n            ∀ t ∈ Set.Icc tmin tmax,\n              HasDerivWithinAt (α x) (f t (α x t)) (Set.Icc tmin tmax) t ∧ α x t ∈ Metric.closedBall x₀ ↑a) ∧\n        ∃ L', ∀ t ∈ Set.Icc tmin tmax, LipschitzOnWith L' (fun x => α x t) (Metric.closedBall x₀ ↑r)\n```",
+  "created_at": "2026-12-11T09:18:03.573909+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.Analysis\nend SingularityLab.Analysis\nnamespace SingularityLab.Analysis\nend SingularityLab.Analysis\nopen SingularityLab\nopen SingularityLab.Analysis\nopen Set Metric Filter Topology Function intervalIntegral MeasureTheory\nopen scoped NNReal\nopen ODE\nvariable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E]\n  {f : ℝ → E → E} {tmin tmax : ℝ} {t₀ : Icc tmin tmax} {x₀ : E} {a r L K : ℝ≥0}\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Analysis/C1FlowLocal.lean, SingularityLab.Analysis.exists_flow_mem_closedBall, lines 31–67. The exact source statement and its genuine source proof are transferred without adding hypotheses. Intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Analysis/C1FlowLocal.lean#L31-L67. GitHub mirror push has not been confirmed and is tracked separately.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

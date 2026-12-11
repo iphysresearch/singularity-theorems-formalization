@@ -1,0 +1,15 @@
+{
+  "V": "071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7",
+  "actual_constants": 16860,
+  "actual_full_root_bound_object_parts": 56705,
+  "actual_full_root_import_modules": 11833,
+  "actual_public_constants": 12999,
+  "failures": [],
+  "pass": true,
+  "root_import_dag_log_sha256": "6f8f47ac20d3d295d1144d6740f3be4f5500d2f91f0878cc7aa350fdacda98df",
+  "run_id": "20261125T185249Z-2448066-tidal_extended_final_20261126_r1",
+  "scope": "new G1/G2/G3/D1/D2/D3 formal structure/current byte identity only; actual isolated/fresh commands are new recorded steps; literature readiness is not inferred",
+  "source_count": 1519,
+  "source_manifest_sha256": "75c81ff37c8390c321ee1ef135eaf1848a3c90898560f702ac535b2cd8129af7",
+  "step_count": 44
+}

@@ -1,0 +1,19 @@
+{
+  "phase": "readback-passed",
+  "proposal_id": "8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+  "old_name": "Smooth Lorentzian Geometry and Focusing",
+  "new_name": "Singularity Theorems I: C∞ Lorentzian Geometry and Focusing",
+  "old_confirmed_count": 0,
+  "original_item_ids": [
+    "d159890a-4a6b-434d-af4c-e64fbb014b60",
+    "0c185ad5-5627-4f13-8e16-7806d246802c",
+    "f40ddc74-91e5-4789-93c6-6b0a1d7ce9a2",
+    "ec41219a-1798-49ce-a6b1-50dda278a47b",
+    "3431fff2-d31e-4cd2-a573-e75bb423896d",
+    "75600c67-939d-4046-9867-212a4ebbb002",
+    "af856323-0ca2-4205-a39b-38a44fa8556b"
+  ],
+  "item_payloads_unchanged": true,
+  "confirmed_count_unchanged": true,
+  "description_sha256": "9d59ca730acb9ad2152db8c045cd182c57b13654e58cace799eb00030fa77053"
+}

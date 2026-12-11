@@ -1,0 +1,58 @@
+-- D2 notes-only topology leaf, NOT COMPILED.
+-- These theorems DO NOT prove geometric Cauchy projection existence/locality.
+-- They close the compact/open/connected argument once those independently
+-- constructed maps are proved to have their actual topological properties.
+import Mathlib.Topology.IsLocalHomeomorph
+import Mathlib.Topology.Connected.Clopen
+import Mathlib.Topology.Compactness.Compact
+
+set_option autoImplicit false
+namespace SingularityLab.Topology
+open Set
+
+variable {A B X : Type*} [TopologicalSpace A] [TopologicalSpace B] [TopologicalSpace X]
+
+theorem surjective_of_compact_nonempty_openMap
+    [CompactSpace A] [Nonempty A] [T2Space B] [PreconnectedSpace B]
+    (f : A → B) (hf : Continuous f) (ho : IsOpenMap f) : Function.Surjective f := by
+  have hc : IsCompact (range f) := isCompact_range hf
+  have hop : IsOpen (range f) := by
+    simpa only [image_univ] using ho univ isOpen_univ
+  have hfull : range f=univ :=
+    (show IsClopen (range f) from ⟨hc.isClosed,hop⟩).eq_univ (range_nonempty f)
+  exact range_eq_univ.mp hfull
+
+theorem compactSpace_of_compact_nonempty_openMap
+    [CompactSpace A] [Nonempty A] [T2Space B] [PreconnectedSpace B]
+    (f : A → B) (hf : Continuous f) (ho : IsOpenMap f) : CompactSpace B := by
+  have hsurj := surjective_of_compact_nonempty_openMap f hf ho
+  exact isCompact_univ_iff.mp (by simpa only [hsurj.range_eq] using isCompact_range hf)
+
+theorem compactSpace_of_compact_nonempty_localHomeomorph
+    [CompactSpace A] [Nonempty A] [T2Space B] [PreconnectedSpace B]
+    (f : A → B) (hf : IsLocalHomeomorph f) : CompactSpace B :=
+  compactSpace_of_compact_nonempty_openMap f hf.continuous hf.isOpenMap
+
+/-- Surjectivity is DERIVED from the actual retraction identity. -/
+theorem surjective_of_retraction (Sigma : Set X) (P : X → Sigma)
+    (hfix : ∀ y : Sigma,P (y:X)=y) : Function.Surjective P :=
+  fun y => ⟨(y:X),hfix y⟩
+
+theorem connectedSpace_of_continuous_retraction [ConnectedSpace X]
+    (Sigma : Set X) (P : X → Sigma) (hP : Continuous P)
+    (hfix : ∀ y : Sigma,P (y:X)=y) : ConnectedSpace Sigma :=
+  (surjective_of_retraction Sigma P hfix).connectedSpace hP
+
+/-- Independent topology consumer: no Cauchy or geometry is assumed/claimed.
+The local-homeomorphism premise remains a geometric proof obligation. -/
+theorem compact_section_of_local_projection [ConnectedSpace X] [T2Space X]
+    (I Sigma : Set X) (hI : IsCompact I) (hIn : I.Nonempty)
+    (P : X → Sigma) (hP : Continuous P) (hfix : ∀ y : Sigma,P (y:X)=y)
+    (hlocal : IsLocalHomeomorph (fun x : I => P (x:X))) : IsCompact Sigma := by
+  letI : CompactSpace I := isCompact_iff_compactSpace.mp hI
+  letI : Nonempty I := ⟨⟨hIn.choose,hIn.choose_spec⟩⟩
+  letI : ConnectedSpace Sigma := connectedSpace_of_continuous_retraction Sigma P hP hfix
+  letI : CompactSpace Sigma := compactSpace_of_compact_nonempty_localHomeomorph _ hlocal
+  exact isCompact_iff_compactSpace.mpr inferInstance
+
+end SingularityLab.Topology

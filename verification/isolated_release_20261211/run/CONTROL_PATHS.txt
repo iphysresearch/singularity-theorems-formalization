@@ -1,0 +1,5 @@
+scripts/sg08r_harness.sh
+scripts/sg_tidal_extended_final_support.py
+notes/SG_RELEASE_DRAFT_20261210/ExtractReleaseInventory.lean
+release/publish_20261211/tools/release_isolated_verify_support.py
+logs/release_isolated_20261211_r1.runner.sh
