@@ -1,0 +1,23 @@
+{
+  "theorem_id": "2f73f1d6-aada-5c62-8fcd-37eb00799263",
+  "theorem_name": "SingularityLab.Geometry.LorentzMetricC2.continuousOn_riem",
+  "theorem_title": "continuousOn riem",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.Geometry.LorentzMetricC2.continuousOn_riem :\n    ContinuousOn (fun p : E × E × E × E => M.riem p.1 p.2.1 p.2.2.1 p.2.2.2) (M.U ×ˢ univ) := by sorry",
+  "natural_language_statement": "**Joint continuity of the Riemann tensor** on `U × E × E × E`.\n\nThis supporting theorem retains the frozen source's complete quantified statement and all of its hypotheses. It is a proof dependency of the C² singularity-theorem development, rather than an additional mission assumption.\n\nExact quantified source type:\n```lean\n∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [FiniteDimensional ℝ E]\n  (M : SingularityLab.Geometry.LorentzMetricC2 E),\n  ContinuousOn (fun p => M.riem p.1 p.2.1 p.2.2.1 p.2.2.2) (M.U ×ˢ Set.univ)\n```",
+  "created_at": "2026-12-11T09:20:23.01527+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2Defs\nimport Definitions.Def_SingularityLab_C2Context_Geometry_C2Metric\nimport Definitions.Def_SingularityLab_C2Context_Geometry_LeviCivita\nimport Definitions.Def_SingularityLab_C2Context_Geometry_Lorentz\nimport Definitions.Def_SingularityLab_C2ProofContext_Geometry_LeviCivita\nimport Definitions.Def_SingularityLab_C2ProofContext_Geometry_Lorentz\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.Geometry\nend SingularityLab.Geometry\nnamespace SingularityLab.Geometry.IsLorentzian\nend SingularityLab.Geometry.IsLorentzian\nnamespace SingularityLab.Geometry.LorentzMetric\nend SingularityLab.Geometry.LorentzMetric\nnamespace SingularityLab.Geometry.LorentzMetricC2\nend SingularityLab.Geometry.LorentzMetricC2\nnamespace SingularityLab.Geometry.LorentzMetric.mk\nend SingularityLab.Geometry.LorentzMetric.mk\nnamespace SingularityLab.Geometry.LorentzMetricC2.IsGeodesic\nend SingularityLab.Geometry.LorentzMetricC2.IsGeodesic\nnamespace SingularityLab.Geometry.LorentzMetricC2.mk\nend SingularityLab.Geometry.LorentzMetricC2.mk\nset_option maxSynthPendingDepth 2\nset_option linter.unusedSectionVars false\nnamespace SingularityLab.Geometry\nend SingularityLab.Geometry\nopen SingularityLab\nopen SingularityLab.Geometry\nopen ContinuousLinearMap Filter Topology Set\nvariable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\nnamespace SingularityLab.Geometry.LorentzMetricC2\nend SingularityLab.Geometry.LorentzMetricC2\nopen SingularityLab\nopen SingularityLab.Geometry\nopen SingularityLab.Geometry.LorentzMetricC2\nvariable (M : LorentzMetricC2 E) {x : E}\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/C2Curvature.lean, SingularityLab.Geometry.LorentzMetricC2.continuousOn_riem, lines 68–84. The exact source statement and its genuine source proof are transferred without adding hypotheses. Intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/C2Curvature.lean#L68-L84. GitHub mirror push has not been confirmed and is tracked separately.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

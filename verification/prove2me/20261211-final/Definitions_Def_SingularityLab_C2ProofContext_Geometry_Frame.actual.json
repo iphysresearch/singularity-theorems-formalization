@@ -1,0 +1,22 @@
+{
+  "definition_id": "99a39aa9-2135-59c0-9d39-21dad26dc420",
+  "definition_name": "SingularityLab_C2ProofContext_Geometry_Frame",
+  "definition_title": "Singularity Theorems II: Frame construction context",
+  "natural_language_statement": "This supplementary bundle retains the actual source definitions and the genuinely proved construction helpers from `SingularityLab.Geometry.Frame`. It extends the already published definition context of Singularity Theorems II, preserving every source hypothesis, binder scope, domain and normalization in the accompanying Lean declarations. Construction helpers have their real proofs here; no theorem stub or global causal-core assumption is used. The nine mission headline proofs remain separate theorem nodes.\n\nThe retained source declaration catalogue is: `SingularityLab.Geometry.dualBasis`, `SingularityLab.Geometry.dual_linearIndependent`.",
+  "created_at": "2026-12-11T09:20:36.342595+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "definition-context",
+    "full-proof-transfer",
+    "singularity-theorems-formalization"
+  ],
+  "definition": "import Mathlib\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Riccati\nimport Definitions.Def_SingularityLab_C2ProofContext_Geometry_Curve\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.Analysis\nend SingularityLab.Analysis\nnamespace SingularityLab.Geometry\nend SingularityLab.Geometry\nnamespace SingularityLab.MatrixODE\nend SingularityLab.MatrixODE\nnamespace SingularityLab.Geometry.IsLorentzian\nend SingularityLab.Geometry.IsLorentzian\nnamespace SingularityLab.Geometry.LorentzMetric\nend SingularityLab.Geometry.LorentzMetric\nnamespace SingularityLab.MatrixODE.HasMDerivAt\nend SingularityLab.MatrixODE.HasMDerivAt\nnamespace SingularityLab.Geometry.LorentzMetric.IsGeodesic\nend SingularityLab.Geometry.LorentzMetric.IsGeodesic\nnamespace SingularityLab.Geometry.LorentzMetric.IsGeodesicVariation\nend SingularityLab.Geometry.LorentzMetric.IsGeodesicVariation\nnamespace SingularityLab.Geometry.LorentzMetric.mk\nend SingularityLab.Geometry.LorentzMetric.mk\n\n\n\n\nset_option maxSynthPendingDepth 2\nset_option linter.unusedSectionVars false\n\nnamespace SingularityLab.Geometry\n\nopen ContinuousLinearMap Filter Topology Set Matrix\n\nvariable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]\n\nsection DualFrame\n\nvariable {B : E →L[ℝ] E →L[ℝ] ℝ} {m : ℕ} {b b' : Fin (m + 1) → E}\n\ntheorem dual_linearIndependent (hdual : ∀ a c, B (b' a) (b c) = if a = c then 1 else 0) :\n    LinearIndependent ℝ b := by\n  rw [Fintype.linearIndependent_iff]\n  intro c hc a\n  have h := congrArg (B (b' a)) hc\n  simp only [map_sum, map_smul, smul_eq_mul, hdual, map_zero, mul_ite, mul_one, mul_zero,\n    Finset.sum_ite_eq, Finset.mem_univ, if_true] at h\n  exact h\n\n/-- The basis given by a frame with a dual frame. -/\nnoncomputable def dualBasis (hdual : ∀ a c, B (b' a) (b c) = if a = c then 1 else 0)\n    (hdim : Module.finrank ℝ E = m + 1) : Module.Basis (Fin (m + 1)) ℝ E :=\n  basisOfLinearIndependentOfCardEqFinrank (dual_linearIndependent hdual) (by simp [hdim])\n\n\n\n\n\n\n\n\n\nend DualFrame\n\nnamespace LorentzMetric\n\nvariable (M : LorentzMetric E) {d : ℕ}\n\nsection Pointwise\n\nvariable {x T k l : E} {e : Fin d → E}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nend Pointwise\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nend LorentzMetric\n\nend SingularityLab.Geometry\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Geometry/Frame.lean, retained whole commands within lines 38–50. Intended publication-snapshot source link: https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Geometry/Frame.lean#L38-L50. The GitHub mirror push is a separate publication operation.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

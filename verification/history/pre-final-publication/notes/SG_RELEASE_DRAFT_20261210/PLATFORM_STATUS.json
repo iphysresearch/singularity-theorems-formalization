@@ -1,0 +1,145 @@
+{
+  "production_source_commit": "071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7",
+  "mathematically_verified_publication_snapshot": "71bfd054da07a745863f0e1afdb08415dc7d9966",
+  "metadata_amendment_commit": "2b7e9ac1c41bf5989f4ef302529cfa3a1761c0d8",
+  "default_for_unlisted_declarations": "not-yet-transferred; source-level Lean verification is separate from server acceptance",
+  "public_proved_nodes": [
+    {
+      "name": "SingularityLab.Scalar.deriv_neg_of_pos",
+      "theorem_id": "fad13857-29a8-54d1-87da-98703ec18b55",
+      "submission_id": "8895a5f1-3a11-494b-805e-d9b81fdb86ca",
+      "url": "https://prove2.me/theorems/fad13857-29a8-54d1-87da-98703ec18b55",
+      "readback": "Proved",
+      "solution_sha256": "1bfa56c7f433b783e687f5ba1fca2cf0e88d53bd3648f92f7f8ea657cc1ff854"
+    },
+    {
+      "name": "SingularityLab.Scalar.budget_focusing",
+      "theorem_id": "d372306d-9dc2-5122-8955-64a8cd85a233",
+      "submission_id": "358d7f25-b2d4-46d9-bc88-c3f226c27749",
+      "url": "https://prove2.me/theorems/d372306d-9dc2-5122-8955-64a8cd85a233",
+      "readback": "Proved",
+      "solution_sha256": "3bfd6879fa78b15179792ee78bec0548f0bb8db7caaa79440a8299ad9cbcc39d"
+    },
+    {
+      "name": "SingularityLab.Scalar.classical_focusing",
+      "theorem_id": "4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+      "submission_id": "d87faf67-6cb2-4601-b45c-93a6dc43be28",
+      "url": "https://prove2.me/theorems/4b0eb8f7-6da0-5e4b-8189-2517b1ccda4d",
+      "readback": "Proved",
+      "solution_sha256": "d0780914f01e7ea4784a38da2c62a5ebc9a07b508bcb1d9c000b8a167fc373fc"
+    },
+    {
+      "name": "SingularityLab.Scalar.budget_focusing_first_zero",
+      "theorem_id": "01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+      "submission_id": "e90d52d7-3181-4261-8d05-e3dbc34e2647",
+      "url": "https://prove2.me/theorems/01a51fd5-865e-56aa-bf3a-51977ba4f9bf",
+      "readback": "Proved",
+      "solution_sha256": "61aff1facfb9334be5833e4b946dbc47835e991747bb89abd16cc843cd9be312"
+    },
+    {
+      "name": "SingularityLab.Scalar.scalar_raychaudhuri_iff",
+      "theorem_id": "39aa5952-a278-5aa5-aca7-5438850eeda0",
+      "submission_id": "f4a24b92-35cb-4c65-aff1-45330b56e0c3",
+      "url": "https://prove2.me/theorems/39aa5952-a278-5aa5-aca7-5438850eeda0",
+      "readback": "Proved",
+      "solution_sha256": "7a388ef027768679389e01a215848466e25a40f62996b08bcaa0128c8172c704"
+    },
+    {
+      "name": "SingularityLab.Scalar.budget_focusing_theta_blowup",
+      "theorem_id": "0c6506cd-0c03-5269-bba5-249e515c1877",
+      "submission_id": "48762c67-2770-4950-a428-8737a36272aa",
+      "url": "https://prove2.me/theorems/0c6506cd-0c03-5269-bba5-249e515c1877",
+      "readback": "Proved",
+      "solution_sha256": "9778b504adf1cd6057fe8e56258cede04c7b343bb2d9cf64c5e45f52fe54935e"
+    }
+  ],
+  "public_definitions": [
+    {
+      "name": "SingularityLab_Scalar_ThetaExpansion",
+      "write_pending": false,
+      "job_id": "1eab8680-0762-4a46-86a4-c146396438d5",
+      "publish_job": {
+        "id": "1eab8680-0762-4a46-86a4-c146396438d5",
+        "kind": "definition",
+        "theorem_name": "SingularityLab_Scalar_ThetaExpansion",
+        "theorem_title": "Scalar expansion associated with an amplitude",
+        "formal_statement": "",
+        "natural_language_statement": "For real $d$ and functions $W,W':\\mathbb R\\to\\mathbb R$, define the scalar expansion by\n$$\\operatorname{expansion}(d,W,W')(t)=\\frac{d\\,W'(t)}{W(t)}.$$\nThis is a total real-valued Lean definition using real division. Statements that use it as a logarithmic derivative separately impose $W(t)\\ne0$ (or positivity) and genuine derivative assumptions; the definition itself imposes no geometric interpretation.",
+        "definitions": "import Mathlib\n\n\n/-!\n# SG-01 §2.3: scalar θ/W bridge\n\nOn the region `W > 0` put `θ = d W' / W` (`d > 0`; in the geometric reading `d = n - 1` for a\ntimelike and `d = n - 2` for a null congruence in `n` spacetime dimensions).  From genuine\nsecond-order differentiability we prove the Riccati identity\n\n`θ' + θ² / d = d W'' / W`.\n\nWith the frozen focusing convention `θ' = -θ²/d - ‖σ‖² - ℛ` (`ℛ` a Ricci focusing coefficient,\n`‖σ‖² ≥ 0` the shear square) this is equivalent to `W'' = -((ℛ + ‖σ‖²)/d) W`.\n\n**Status of the geometric bridge.**  Everything in this file is an identity / implication between\n*scalar* equations.  The Raychaudhuri equation enters only as an explicit hypothesis on real\nfunctions `σsq`, `R`; it is *not* derived here from a connection, a geodesic congruence or a\ncurvature tensor (no such objects exist in this project yet, see `notes/SG_00_ENV.md`).\nStatus: \"scalar identity proved; geometric bridge pending\" (SG-02).\n\nThe blow-up `θ → -∞` at the first zero of `W` proved here is a statement about scalar functions.\nOnly after a bridge identifying `W` with the geometric Jacobi/volume amplitude of a congruence, with\nthe appropriate boundary conditions, may it be read as a caustic or focal point.  Even then it is\n**not** geodesic incompleteness: an individual geodesic can be continued through a caustic.\n-/\n\nnamespace SingularityLab.Scalar\n\nopen Set Filter Topology intervalIntegral\n\n/-- The expansion `θ = d W' / W` associated with a Jacobi-type amplitude `W`. -/\nnoncomputable def expansion (d : ℝ) (W W' : ℝ → ℝ) (t : ℝ) : ℝ := d * W' t / W t\n\nsection Bridge\n\nvariable {d : ℝ} {W W' W'' : ℝ → ℝ} {t : ℝ}\n\n\n\n\n\n\n\n\n\n\n\nend Bridge\n\nsection Focusing\n\nvariable {d T κ : ℝ} {W W' W'' a σsq R : ℝ → ℝ}\n\n\n\n\n\nend Focusing\n\nend SingularityLab.Scalar\n",
+        "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.expansion, lines 31–32. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L31-L32. GitHub mirror push is pending authentication. The exact Lean statement and proof are supplied to Prove2Me.",
+        "tags": [
+          "singularity-theorems-formalization",
+          "cinf-focusing",
+          "scalar-focusing",
+          "differential-equations"
+        ],
+        "visibility": "public",
+        "status": "PUBLISHED",
+        "error_message": "",
+        "theorem_id": "0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+        "created_at": "2026-12-10T18:42:46.317333+00:00",
+        "updated_at": "2026-12-10T18:42:55.54382+00:00"
+      },
+      "definition_id": "0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+      "readback": "public",
+      "url": "https://prove2.me/definitions/0a5c08d5-7e49-56c1-a36b-c1a119e91222",
+      "definition_sha256": "fbd59fa492cf1cb6a5ff247d78ce0104d7eda90643dbf1ccf466d38b10c9bf26"
+    }
+  ],
+  "proof_byte_readbacks": [
+    "prove2me_proof_readback.json",
+    "prove2me_second_batch_readback.json"
+  ],
+  "projects": [
+    {
+      "phase": "readback-passed",
+      "name": "Singularity Theorems I: C∞ Lorentzian Geometry and Focusing",
+      "payload_sha256": "8d963208b7ef866d4fc0c1fc4f297317e05b5a1e91bd16468f526062cd8b326d",
+      "id": "8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+      "status": "Draft",
+      "visibility": "public",
+      "env": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "url": "https://prove2.me/mission-proposals/8fbb11a7-cf7c-4367-a069-a153bd6228d1",
+      "item_count": 7,
+      "public_launch_completed": false,
+      "item_order": [
+        "d159890a-4a6b-434d-af4c-e64fbb014b60",
+        "0c185ad5-5627-4f13-8e16-7806d246802c",
+        "f40ddc74-91e5-4789-93c6-6b0a1d7ce9a2",
+        "ec41219a-1798-49ce-a6b1-50dda278a47b",
+        "3431fff2-d31e-4cd2-a573-e75bb423896d",
+        "75600c67-939d-4046-9867-212a4ebbb002",
+        "af856323-0ca2-4205-a39b-38a44fa8556b"
+      ],
+      "goal_item_ids": [
+        "f40ddc74-91e5-4789-93c6-6b0a1d7ce9a2",
+        "ec41219a-1798-49ce-a6b1-50dda278a47b",
+        "3431fff2-d31e-4cd2-a573-e75bb423896d",
+        "75600c67-939d-4046-9867-212a4ebbb002",
+        "af856323-0ca2-4205-a39b-38a44fa8556b"
+      ],
+      "item_status": "one public definition and six public Proved theorem references; complete Project transfer and public launch pending",
+      "current_description_sha256": "9d59ca730acb9ad2152db8c045cd182c57b13654e58cace799eb00030fa77053",
+      "confirmed_count": 0
+    },
+    {
+      "phase": "readback-passed",
+      "name": "Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces",
+      "payload_sha256": "1a41c81b0a9bb6a3970c1be53e4e596f556d89796d8d2bffdb322eb5e80d324f",
+      "id": "3450cbfe-32ff-4344-839c-c60e7b56ffde",
+      "status": "Draft",
+      "visibility": "public",
+      "env": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "url": "https://prove2.me/mission-proposals/3450cbfe-32ff-4344-839c-c60e7b56ffde",
+      "item_count": 0,
+      "public_launch_completed": false,
+      "goal_item_ids": [],
+      "item_status": "C2 causal-core/endpoint transplant pending; no scalar-node substitution for headline dependencies",
+      "current_description_sha256": "7a1ab0af491e55dd89bae4d0b66e137971d7cca1715258170f4c9836fafdb4dc",
+      "confirmed_count": 0
+    }
+  ],
+  "github_push_succeeded": false,
+  "zenodo_deposited": false,
+  "final_release_tag_created": false
+}

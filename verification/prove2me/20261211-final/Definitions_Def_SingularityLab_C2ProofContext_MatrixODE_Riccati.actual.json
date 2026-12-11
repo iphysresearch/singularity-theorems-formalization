@@ -1,0 +1,22 @@
+{
+  "definition_id": "e158e86d-2b7c-5e25-bf41-63a0d97af340",
+  "definition_name": "SingularityLab_C2ProofContext_MatrixODE_Riccati",
+  "definition_title": "Singularity Theorems II: Riccati construction context",
+  "natural_language_statement": "This supplementary bundle retains the actual source definitions and the genuinely proved construction helpers from `SingularityLab.MatrixODE.Riccati`. It extends the already published definition context of Singularity Theorems II, preserving every source hypothesis, binder scope, domain and normalization in the accompanying Lean declarations. Construction helpers have their real proofs here; no theorem stub or global causal-core assumption is used. The nine mission headline proofs remain separate theorem nodes.\n\nThe retained source declaration catalogue is: `SingularityLab.MatrixODE.frobSq`, `SingularityLab.MatrixODE.shear`, `SingularityLab.MatrixODE.wronskian`.",
+  "created_at": "2026-12-11T09:18:29.783033+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "definition-context",
+    "full-proof-transfer",
+    "singularity-theorems-formalization"
+  ],
+  "definition": "import Mathlib\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Calculus\nimport Definitions.Def_SingularityLab_C2Context_MatrixODE_Riccati\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.MatrixODE\nend SingularityLab.MatrixODE\nnamespace SingularityLab.MatrixODE.HasMDerivAt\nend SingularityLab.MatrixODE.HasMDerivAt\n\n\n\n\nset_option linter.unusedSectionVars false\n\nnamespace SingularityLab.MatrixODE\n\nopen Matrix Finset Filter Topology\n\nvariable {d : ℕ}\n\n\n\n\n\n/-- Shear `Σ = B − (θ/d) I`. -/\nnoncomputable def shear (A P : Matrix (Fin d) (Fin d) ℝ) : Matrix (Fin d) (Fin d) ℝ :=\n  expTensor A P - (theta A P / d) • (1 : Matrix (Fin d) (Fin d) ℝ)\n\n/-- Squared Frobenius norm. -/\ndef frobSq (S : Matrix (Fin d) (Fin d) ℝ) : ℝ := ∑ i, ∑ j, S i j ^ 2\n\n\n\n/-- Wronskian `Aᵀ P − Pᵀ A`. -/\ndef wronskian (A P : Matrix (Fin d) (Fin d) ℝ) : Matrix (Fin d) (Fin d) ℝ := Aᵀ * P - Pᵀ * A\n\nvariable {A P K : ℝ → Matrix (Fin d) (Fin d) ℝ} {t : ℝ}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nend SingularityLab.MatrixODE\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/MatrixODE/Riccati.lean, retained whole commands within lines 35–46. Intended publication-snapshot source link: https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/MatrixODE/Riccati.lean#L35-L46. The GitHub mirror push is a separate publication operation.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

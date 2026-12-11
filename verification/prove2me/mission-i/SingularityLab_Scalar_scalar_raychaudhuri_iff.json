@@ -1,0 +1,43 @@
+{
+  "name": "SingularityLab.Scalar.scalar_raychaudhuri_iff",
+  "publish_write_pending": false,
+  "job_id": "6515c8d0-c9a3-40a9-8fe9-e3d4ad16085b",
+  "publish_job": {
+    "id": "6515c8d0-c9a3-40a9-8fe9-e3d4ad16085b",
+    "kind": "problem",
+    "theorem_name": "SingularityLab.Scalar.scalar_raychaudhuri_iff",
+    "theorem_title": "Scalar Raychaudhuri equation and amplitude equation are equivalent",
+    "formal_statement": "theorem SingularityLab.Scalar.scalar_raychaudhuri_iff (hd : d ≠ 0)\n    (hW : HasDerivAt W (W' t) t) (hW' : HasDerivAt W' (W'' t) t) (hWt : W t ≠ 0)\n    (σsq R : ℝ) :\n    deriv (expansion d W W') t = -(expansion d W W' t ^ 2 / d) - σsq - R ↔\n      W'' t = -((R + σsq) / d) * W t := by sorry",
+    "natural_language_statement": "Let $d\\ne0$, let $W,W',W'':\\mathbb R\\to\\mathbb R$, and fix $t\\in\\mathbb R$. Assume that $W$ has derivative $W'(t)$ at $t$, that $W'$ has derivative $W''(t)$ at $t$, and that $W(t)\\ne0$. Define $\\theta(s)=dW'(s)/W(s)$ and let $\\sigma^2,R\\in\\mathbb R$ be arbitrary real numbers. Then\n$$\\theta'(t)=-\\frac{\\theta(t)^2}{d}-\\sigma^2-R\\quad\\Longleftrightarrow\\quad W''(t)=-\\frac{R+\\sigma^2}{d}W(t).$$\nHere $\\sigma^2$ is a variable name, not an implicit nonnegativity hypothesis. The result is an equivalence of scalar equations; it does not derive Raychaudhuri's equation from a spacetime connection or curvature tensor.",
+    "definitions": "import Mathlib\nimport Definitions.Def_SingularityLab_Scalar_ThetaExpansion\n\n\n/-!\n# SG-01 §2.3: scalar θ/W bridge\n\nOn the region `W > 0` put `θ = d W' / W` (`d > 0`; in the geometric reading `d = n - 1` for a\ntimelike and `d = n - 2` for a null congruence in `n` spacetime dimensions).  From genuine\nsecond-order differentiability we prove the Riccati identity\n\n`θ' + θ² / d = d W'' / W`.\n\nWith the frozen focusing convention `θ' = -θ²/d - ‖σ‖² - ℛ` (`ℛ` a Ricci focusing coefficient,\n`‖σ‖² ≥ 0` the shear square) this is equivalent to `W'' = -((ℛ + ‖σ‖²)/d) W`.\n\n**Status of the geometric bridge.**  Everything in this file is an identity / implication between\n*scalar* equations.  The Raychaudhuri equation enters only as an explicit hypothesis on real\nfunctions `σsq`, `R`; it is *not* derived here from a connection, a geodesic congruence or a\ncurvature tensor (no such objects exist in this project yet, see `notes/SG_00_ENV.md`).\nStatus: \"scalar identity proved; geometric bridge pending\" (SG-02).\n\nThe blow-up `θ → -∞` at the first zero of `W` proved here is a statement about scalar functions.\nOnly after a bridge identifying `W` with the geometric Jacobi/volume amplitude of a congruence, with\nthe appropriate boundary conditions, may it be read as a caustic or focal point.  Even then it is\n**not** geodesic incompleteness: an individual geodesic can be continued through a caustic.\n-/\n\nnamespace SingularityLab.Scalar\n\nopen Set Filter Topology intervalIntegral\n\n\n\nsection Bridge\n\nvariable {d : ℝ} {W W' W'' : ℝ → ℝ} {t : ℝ}\n\n\n\n\n\n\n\n\n\n\n\nend Bridge\n\nsection Focusing\n\nvariable {d T κ : ℝ} {W W' W'' a σsq R : ℝ → ℝ}\n\n\n\n\n\nend Focusing\n\nend SingularityLab.Scalar\n\nopen Set Filter Topology MeasureTheory intervalIntegral\nopen SingularityLab.Scalar\nvariable {d : ℝ} {W W' W'' : ℝ → ℝ} {t : ℝ}\n",
+    "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/ThetaBridge.lean, SingularityLab.Scalar.scalar_raychaudhuri_iff, lines 54–71. Publication snapshot 71bfd054da07a745863f0e1afdb08415dc7d9966; intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/ThetaBridge.lean#L54-L71. GitHub mirror push is pending authentication. The exact Lean statement and proof are supplied to Prove2Me.",
+    "tags": [
+      "singularity-theorems-formalization",
+      "cinf-focusing",
+      "scalar-focusing",
+      "differential-equations"
+    ],
+    "visibility": "public",
+    "status": "PUBLISHED",
+    "error_message": "",
+    "theorem_id": "39aa5952-a278-5aa5-aca7-5438850eeda0",
+    "created_at": "2026-12-10T18:44:09.727904+00:00",
+    "updated_at": "2026-12-10T18:44:31.386254+00:00"
+  },
+  "theorem_id": "39aa5952-a278-5aa5-aca7-5438850eeda0",
+  "proof_write_pending": false,
+  "submission_id": "f4a24b92-35cb-4c65-aff1-45330b56e0c3",
+  "solution_sha256": "7a388ef027768679389e01a215848466e25a40f62996b08bcaa0128c8172c704",
+  "verification": {
+    "id": "f4a24b92-35cb-4c65-aff1-45330b56e0c3",
+    "theorem_id": "39aa5952-a278-5aa5-aca7-5438850eeda0",
+    "user_id": "ee0666cd-bad6-413b-97b4-eb8ea58d507b",
+    "status": "ACCEPTED",
+    "error_message": "",
+    "file_path": "39aa5952-a278-5aa5-aca7-5438850eeda0/ee0666cd-bad6-413b-97b4-eb8ea58d507b/f4a24b92-35cb-4c65-aff1-45330b56e0c3.lean",
+    "created_at": "2026-12-10T18:44:34.370292+00:00",
+    "updated_at": "2026-12-10T18:45:18.550094+00:00"
+  },
+  "readback": "Proved",
+  "url": "https://prove2.me/theorems/39aa5952-a278-5aa5-aca7-5438850eeda0"
+}

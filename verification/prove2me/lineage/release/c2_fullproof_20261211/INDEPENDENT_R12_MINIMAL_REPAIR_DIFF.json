@@ -1,0 +1,36 @@
+{
+  "status": "INDEPENDENT_R12_MINIMAL_REPAIR_DIFF_SUPPORTED",
+  "checked_at": "2026-12-11T10:36:58.185337+00:00",
+  "no_Lean_or_API_execution": true,
+  "local_stub_compatibility_and_strict_kernel_checks_still_required": true,
+  "published_statements_and_hypotheses_unchanged": true,
+  "all_460_mirrors_unchanged": true,
+  "other_458_complete_solutions_unchanged": true,
+  "changed_solutions": [
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.tidalA_eq_zero_null_avg",
+      "old_solution_sha256": "4cd512f7640f8044a16b4ace3bcc7fba54c50c40ecdfc3f56fd648b2028e953a",
+      "new_solution_sha256": "44ad318aba1d624bcd535c17a0ffd0fc31727eed526a879cad36109354054390",
+      "original_bytes_deleted": 0,
+      "inserted_bytes": 492,
+      "only_added_private_source_rfl_simp_section": true
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.tidalA_eq_zero_timelike_avg",
+      "old_solution_sha256": "34b6b4de60c5c539dd7310d1b2910c6a3ad38c06ffcd543320d7f5cbb8401011",
+      "new_solution_sha256": "e422bb58b97e0a738dab3b8c80da05b995126ceda90263e062c26fa13d53aef4",
+      "original_bytes_deleted": 0,
+      "inserted_bytes": 492,
+      "only_added_private_source_rfl_simp_section": true
+    }
+  ],
+  "new_axioms_or_external_assumptions": false,
+  "old_CE_submission_receipts_preserved": true,
+  "bound_sha256": {
+    "release/c2_fullproof_20261211/GENERATED_PROOF_MANIFEST_r11.json": "f6dc96ee614fd230fed3a27b5c043e32a871d2359ca37d1d66aab0db5fbcb18b",
+    "release/c2_fullproof_20261211/GENERATED_PROOF_MANIFEST_r12.json": "ad4ddb8cfa80e943d4a3d4d343f4dd460429a06a3cc2600a58b38172860a9399",
+    "release/c2_fullproof_20261211/SOLUTION_OWN_SIMP_REPAIR_RECEIPT_r12.json": "5e42ea30cbbd624f52bce75dd5ff60001419f2b3cb0988d2db550dd81cb67061",
+    "release/c2_fullproof_20261211/INDEPENDENT_SERVER_STUB_INTERFACE_DIAGNOSIS.json": "759538fa564f938132d6633c63a1418c166073753957376fd3c35161f27f2344"
+  },
+  "failures": []
+}

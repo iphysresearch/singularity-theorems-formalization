@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-11T19:03:58.574965+08:00",
+  "status": "DIAGNOSED_PATH_COMPARISON_HARNESS_FAILURE_NOT_A_PLATFORM_FAILURE",
+  "failed_run": "remote/final_parallel_r1",
+  "failed_error": "ValueError: Original publisher receipt file set changed during audit",
+  "platform_readback_failures": [],
+  "cause": "snapshot_files receives relative records but absolute output exclusion; Path.is_relative_to does not normalize, so final current falsely includes its own newly created output directory",
+  "original_file_count": 5013,
+  "canonical_pre_equals_current_excluding_audit_output": true,
+  "original_files_changed": 0,
+  "original_files_added_or_removed": 0,
+  "original_pre_sha256": "ffb55aed348fe88c5297edf7c196b09012f162bd89be7beb7cfb44522278392a",
+  "failed_receipt_sha256": "0d986c26116a8fb384fe380dd7c458aa656b9337a87363a517435945918c39c5",
+  "correction": "same unmodified frozen reader invoked with absolute --records; fresh exclusive output final_parallel_r2; repeat full fresh GET readback",
+  "reader_source_changed": false,
+  "publisher_source_changed": false,
+  "platform_writes": 0,
+  "old_failed_run_modified": false
+}

@@ -1,0 +1,23 @@
+{
+  "theorem_id": "eca6ab44-7b56-5d8c-b015-a032d57efbf5",
+  "theorem_name": "SingularityLab.MatrixODE.trace_sq_eq",
+  "theorem_title": "trace sq eq",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.MatrixODE.trace_sq_eq (hd : (d : ℝ) ≠ 0) {A₀ P₀ : Matrix (Fin d) (Fin d) ℝ}\n    (hB : (expTensor A₀ P₀)ᵀ = expTensor A₀ P₀) :\n    (expTensor A₀ P₀ * expTensor A₀ P₀).trace =\n      theta A₀ P₀ ^ 2 / d + frobSq (shear A₀ P₀) := by sorry",
+  "natural_language_statement": "**Shear decomposition** `tr(B²) = θ²/d + ‖Σ‖²_F` for symmetric `B`.\n\nThis supporting theorem retains the frozen source's complete quantified statement and all of its hypotheses. It is a proof dependency of the C² singularity-theorem development, rather than an additional mission assumption.\n\nExact quantified source type:\n```lean\n∀ {d : ℕ},\n  ↑d ≠ 0 →\n    ∀ {A₀ P₀ : Matrix (Fin d) (Fin d) ℝ},\n      (SingularityLab.MatrixODE.expTensor A₀ P₀).transpose = SingularityLab.MatrixODE.expTensor A₀ P₀ →\n        (SingularityLab.MatrixODE.expTensor A₀ P₀ * SingularityLab.MatrixODE.expTensor A₀ P₀).trace =\n          SingularityLab.MatrixODE.theta A₀ P₀ ^ 2 / ↑d +\n            SingularityLab.MatrixODE.frobSq (SingularityLab.MatrixODE.shear A₀ P₀)\n```",
+  "created_at": "2026-12-11T10:29:40.028275+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\nimport Definitions.Def_SingularityLab_C2Context_MatrixODE_Riccati\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Calculus\nimport Definitions.Def_SingularityLab_C2ProofContext_MatrixODE_Riccati\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.MatrixODE\nend SingularityLab.MatrixODE\nnamespace SingularityLab.MatrixODE.HasMDerivAt\nend SingularityLab.MatrixODE.HasMDerivAt\nset_option linter.unusedSectionVars false\nnamespace SingularityLab.MatrixODE\nend SingularityLab.MatrixODE\nopen SingularityLab\nopen SingularityLab.MatrixODE\nopen Matrix Finset Filter Topology\nvariable {d : ℕ}\nvariable {A P K : ℝ → Matrix (Fin d) (Fin d) ℝ} {t : ℝ}\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/MatrixODE/Riccati.lean, SingularityLab.MatrixODE.trace_sq_eq, lines 109–137. The exact source statement and its genuine source proof are transferred without adding hypotheses. Intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/MatrixODE/Riccati.lean#L109-L137. GitHub mirror push has not been confirmed and is tracked separately.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

@@ -1,0 +1,556 @@
+{
+  "status": "source-proved-private-simp-context-repair-awaiting-real-public-stub-and-strict-kernel-validation",
+  "changed_solutions": [
+    "SingularityLab.Geometry.LorentzSpacetimeC2.tidalA_eq_zero_null_avg",
+    "SingularityLab.Geometry.LorentzSpacetimeC2.tidalA_eq_zero_timelike_avg"
+  ],
+  "changed_solution_count": 2,
+  "changed_other_solutions": 0,
+  "changed_mirrors": 0,
+  "changed_formal_statements": 0,
+  "changed_public_payloads": 0,
+  "changed_definitions": 0,
+  "new_axioms_or_assumptions": 0,
+  "support_evidence": {
+    "support": "SingularityLab.Geometry.LorentzMetricC2.riemOp_apply",
+    "source_module": "SingularityLab.Geometry.C2Defs",
+    "source_path": "SingularityLab/Geometry/C2Defs.lean",
+    "source_sha256": "ddade82725a958bc8de799161e138ad91bfa17c439b573528bbfd902ffac5d15",
+    "oracle_path": "release/c2_fullproof_20261211/oracles/SingularityLab_Geometry_C2Defs.jsonl",
+    "oracle_sha256": "269715da70b24e60c34521b30972613565df2d4a61f36f67f6daba63bc9ab912",
+    "original_declaration": {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "endLine": 70,
+      "isInstance": false,
+      "isPrivate": false,
+      "kind": "theorem",
+      "module": "SingularityLab.Geometry.C2Defs",
+      "name": "SingularityLab.Geometry.LorentzMetricC2.riemOp_apply",
+      "startLine": 70,
+      "type": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [FiniteDimensional ℝ E]\n  (M : SingularityLab.Geometry.LorentzMetricC2 E) (x v w u : E), (M.riemOp x v w) u = M.riem x u v w",
+      "typeDeps": [
+        "SingularityLab.Geometry.LorentzMetricC2.riemOp",
+        "SingularityLab.Geometry.LorentzMetricC2",
+        "SingularityLab.Geometry.LorentzMetricC2.riem"
+      ],
+      "userName": "SingularityLab.Geometry.LorentzMetricC2.riemOp_apply",
+      "valueDeps": [
+        "SingularityLab.Geometry.LorentzMetricC2.riemOp",
+        "SingularityLab.Geometry.LorentzMetricC2"
+      ]
+    },
+    "declaration_fact": {
+      "bindingRange": {
+        "end": {
+          "col": 28,
+          "line": 70,
+          "offset": 3104
+        },
+        "start": {
+          "col": 16,
+          "line": 70,
+          "offset": 3092
+        }
+      },
+      "declEnd": {
+        "col": 85,
+        "line": 70,
+        "offset": 3161
+      },
+      "declStart": {
+        "col": 0,
+        "line": 70,
+        "offset": 3076
+      },
+      "docstring": null,
+      "keywordRange": {
+        "end": {
+          "col": 15,
+          "line": 70,
+          "offset": 3091
+        },
+        "start": {
+          "col": 8,
+          "line": 70,
+          "offset": 3084
+        }
+      },
+      "kind": "decl",
+      "nameText": "riemOp_apply",
+      "privateTok": null,
+      "protectedTok": null,
+      "valKind": "simple",
+      "valStart": {
+        "col": 79,
+        "line": 70,
+        "offset": 3155
+      }
+    },
+    "command_fact": {
+      "atomTokens": [
+        {
+          "range": {
+            "end": {
+              "col": 2,
+              "line": 70,
+              "offset": 3078
+            },
+            "start": {
+              "col": 0,
+              "line": 70,
+              "offset": 3076
+            }
+          },
+          "text": "@["
+        },
+        {
+          "range": {
+            "end": {
+              "col": 6,
+              "line": 70,
+              "offset": 3082
+            },
+            "start": {
+              "col": 2,
+              "line": 70,
+              "offset": 3078
+            }
+          },
+          "text": "simp"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 7,
+              "line": 70,
+              "offset": 3083
+            },
+            "start": {
+              "col": 6,
+              "line": 70,
+              "offset": 3082
+            }
+          },
+          "text": "]"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 15,
+              "line": 70,
+              "offset": 3091
+            },
+            "start": {
+              "col": 8,
+              "line": 70,
+              "offset": 3084
+            }
+          },
+          "text": "theorem"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 30,
+              "line": 70,
+              "offset": 3106
+            },
+            "start": {
+              "col": 29,
+              "line": 70,
+              "offset": 3105
+            }
+          },
+          "text": "("
+        },
+        {
+          "range": {
+            "end": {
+              "col": 39,
+              "line": 70,
+              "offset": 3115
+            },
+            "start": {
+              "col": 38,
+              "line": 70,
+              "offset": 3114
+            }
+          },
+          "text": ":"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 42,
+              "line": 70,
+              "offset": 3118
+            },
+            "start": {
+              "col": 41,
+              "line": 70,
+              "offset": 3117
+            }
+          },
+          "text": ")"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 44,
+              "line": 70,
+              "offset": 3120
+            },
+            "start": {
+              "col": 43,
+              "line": 70,
+              "offset": 3119
+            }
+          },
+          "text": ":"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 63,
+              "line": 70,
+              "offset": 3139
+            },
+            "start": {
+              "col": 62,
+              "line": 70,
+              "offset": 3138
+            }
+          },
+          "text": "="
+        },
+        {
+          "range": {
+            "end": {
+              "col": 81,
+              "line": 70,
+              "offset": 3157
+            },
+            "start": {
+              "col": 79,
+              "line": 70,
+              "offset": 3155
+            }
+          },
+          "text": ":="
+        }
+      ],
+      "end": {
+        "col": 85,
+        "line": 70,
+        "offset": 3161
+      },
+      "identTokens": [
+        {
+          "range": {
+            "end": {
+              "col": 28,
+              "line": 70,
+              "offset": 3104
+            },
+            "start": {
+              "col": 16,
+              "line": 70,
+              "offset": 3092
+            }
+          },
+          "text": "riemOp_apply"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 31,
+              "line": 70,
+              "offset": 3107
+            },
+            "start": {
+              "col": 30,
+              "line": 70,
+              "offset": 3106
+            }
+          },
+          "text": "x"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 33,
+              "line": 70,
+              "offset": 3109
+            },
+            "start": {
+              "col": 32,
+              "line": 70,
+              "offset": 3108
+            }
+          },
+          "text": "v"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 35,
+              "line": 70,
+              "offset": 3111
+            },
+            "start": {
+              "col": 34,
+              "line": 70,
+              "offset": 3110
+            }
+          },
+          "text": "w"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 37,
+              "line": 70,
+              "offset": 3113
+            },
+            "start": {
+              "col": 36,
+              "line": 70,
+              "offset": 3112
+            }
+          },
+          "text": "u"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 41,
+              "line": 70,
+              "offset": 3117
+            },
+            "start": {
+              "col": 40,
+              "line": 70,
+              "offset": 3116
+            }
+          },
+          "text": "E"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 53,
+              "line": 70,
+              "offset": 3129
+            },
+            "start": {
+              "col": 45,
+              "line": 70,
+              "offset": 3121
+            }
+          },
+          "text": "M.riemOp"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 55,
+              "line": 70,
+              "offset": 3131
+            },
+            "start": {
+              "col": 54,
+              "line": 70,
+              "offset": 3130
+            }
+          },
+          "text": "x"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 57,
+              "line": 70,
+              "offset": 3133
+            },
+            "start": {
+              "col": 56,
+              "line": 70,
+              "offset": 3132
+            }
+          },
+          "text": "v"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 59,
+              "line": 70,
+              "offset": 3135
+            },
+            "start": {
+              "col": 58,
+              "line": 70,
+              "offset": 3134
+            }
+          },
+          "text": "w"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 61,
+              "line": 70,
+              "offset": 3137
+            },
+            "start": {
+              "col": 60,
+              "line": 70,
+              "offset": 3136
+            }
+          },
+          "text": "u"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 70,
+              "line": 70,
+              "offset": 3146
+            },
+            "start": {
+              "col": 64,
+              "line": 70,
+              "offset": 3140
+            }
+          },
+          "text": "M.riem"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 72,
+              "line": 70,
+              "offset": 3148
+            },
+            "start": {
+              "col": 71,
+              "line": 70,
+              "offset": 3147
+            }
+          },
+          "text": "x"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 74,
+              "line": 70,
+              "offset": 3150
+            },
+            "start": {
+              "col": 73,
+              "line": 70,
+              "offset": 3149
+            }
+          },
+          "text": "u"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 76,
+              "line": 70,
+              "offset": 3152
+            },
+            "start": {
+              "col": 75,
+              "line": 70,
+              "offset": 3151
+            }
+          },
+          "text": "v"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 78,
+              "line": 70,
+              "offset": 3154
+            },
+            "start": {
+              "col": 77,
+              "line": 70,
+              "offset": 3153
+            }
+          },
+          "text": "w"
+        },
+        {
+          "range": {
+            "end": {
+              "col": 85,
+              "line": 70,
+              "offset": 3161
+            },
+            "start": {
+              "col": 82,
+              "line": 70,
+              "offset": 3158
+            }
+          },
+          "text": "rfl"
+        }
+      ],
+      "kind": "command",
+      "start": {
+        "col": 0,
+        "line": 70,
+        "offset": 3076
+      },
+      "syntaxKind": "Lean.Parser.Command.declaration"
+    },
+    "original_simp_attribute_token": {
+      "range": {
+        "end": {
+          "col": 6,
+          "line": 70,
+          "offset": 3082
+        },
+        "start": {
+          "col": 2,
+          "line": 70,
+          "offset": 3078
+        }
+      },
+      "text": "simp"
+    },
+    "retained_source_command_sha256": "547dedbcd8eda0e6e495b60b653d747d2f544339a7195980b82b2e7f05211dc1",
+    "source_body_unchanged": true,
+    "only_declaration_modifier_edit": "private before original theorem keyword",
+    "helper_block_sha256": "3dcead8504a04bc5f9f52656e1bc6a02121f35fa2eb6f758d3ca8e212deb02df",
+    "helper_block_bytes": 492
+  },
+  "original_platform_CE_receipts": {
+    "SingularityLab.Geometry.LorentzSpacetimeC2.tidalA_eq_zero_null_avg": {
+      "state_path": "release/c2_fullproof_20261211/remote/Theorems_Thm_SingularityLab_Geometry_LorentzSpacetimeC2_tidalA_eq_zero_null_avg.json",
+      "state_sha256": "5163c9f9db099c4a05e28f980d244ef422c36513ca3ea9426af3d6ddbeff41fc",
+      "theorem_id": "0ccb0332-c159-546b-a9c0-e525074ea414",
+      "submission_id": "b7d09744-939d-4c3f-86a7-75647d7fe2a1",
+      "status": "CE",
+      "error_message": "Compile error in your proof:\nline 501: unsolved goals\nE : Type u_1\ninst✝² : NormedAddCommGroup E\ninst✝¹ : NormedSpace ℝ E\ninst✝ : FiniteDimensional ℝ E\nM : LorentzMetricC2 E\nd : ℕ\nx k l : E\ne : Fin d → E\nhx : x ∈ M.U\nhk : ((M.g x) k) k = 0\nhl : ((M.g x) l) l = 0\nhkl : ((M.g x) k) l = -1\nhke : ∀ (i : Fin d), ((M.g x) k) (e i) = 0\nhle : ∀ (i : Fin d), ((M.g x) l) (e i) = 0\nhee : ∀ (i j : Fin d), ((M.g x) (e i)) (e j) = if i = j then 1 else 0\nhdim : Module.finrank ℝ E = d + 1 + 1\n⊢ -((M.g x) l) ((M.riemOp x k k) k) +\n      (-((M.g x) k) ((M.riemOp x k k) l) + ∑ x_1, ((M.g x) (e x_1)) ((M.riemOp x k k) (e x_1))) =\n    ∑ i, ((M.g x) (e i)) (M.riem x (e i) k k)"
+    },
+    "SingularityLab.Geometry.LorentzSpacetimeC2.tidalA_eq_zero_timelike_avg": {
+      "state_path": "release/c2_fullproof_20261211/remote/Theorems_Thm_SingularityLab_Geometry_LorentzSpacetimeC2_tidalA_eq_zero_timelike_avg.json",
+      "state_sha256": "d012360e73bcfb0569a926a477208d4c7e7136a3f0926e474e16571789eab7f3",
+      "theorem_id": "5206ebc2-dcfd-5742-9085-70f510ccb444",
+      "submission_id": "2576e189-b6a0-41f2-bd6d-6e158b3257dd",
+      "status": "CE",
+      "error_message": "Compile error in your proof:\nline 507: unsolved goals\nE : Type u_1\ninst✝² : NormedAddCommGroup E\ninst✝¹ : NormedSpace ℝ E\ninst✝ : FiniteDimensional ℝ E\nM : LorentzMetricC2 E\nd : ℕ\nx T : E\ne : Fin d → E\nhx : x ∈ M.U\nhT : ((M.g x) T) T = -1\nhTe : ∀ (i : Fin d), ((M.g x) T) (e i) = 0\nhee : ∀ (i j : Fin d), ((M.g x) (e i)) (e j) = if i = j then 1 else 0\nhdim : Module.finrank ℝ E = d + 1\n⊢ -((M.g x) T) ((M.riemOp x T T) T) + ∑ x_1, ((M.g x) (e x_1)) ((M.riemOp x T T) (e x_1)) =\n    ∑ i, ((M.g x) (e i)) (M.riem x (e i) T T)"
+    }
+  },
+  "reason": "Private simp lemmas in imported proof-bearing local mirrors are absent from the platform's statement-only theorem import modules; each corrected solution carries its own actual source lemma"
+}

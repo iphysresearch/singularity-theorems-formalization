@@ -1,0 +1,23 @@
+{
+  "theorem_id": "7b221624-98bb-56e1-9c4b-b8af5328fd0c",
+  "theorem_name": "SingularityLab.Analysis.exists_local_setup",
+  "theorem_title": "exists local setup",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.Analysis.exists_local_setup {f : F → F} {W : Set F} (hW : IsOpen W) (hf : ContDiffOn ℝ 1 f W)\n    {x₀ : F} (hx₀ : x₀ ∈ W) (t₀ : ℝ) :\n    ∃ R > (0 : ℝ), ∃ r > (0 : ℝ), ∃ T > (0 : ℝ), ∃ C ≥ (0 : ℝ),\n      closedBall x₀ R ⊆ W ∧ r < R ∧ (∀ y ∈ closedBall x₀ R, ‖fderiv ℝ f y‖ ≤ C) ∧\n      ∃ α : F → ℝ → F, (∀ x ∈ closedBall x₀ r, α x t₀ = x ∧\n        ∀ t ∈ Icc (t₀ - T) (t₀ + T),\n          HasDerivWithinAt (α x) (f (α x t)) (Icc (t₀ - T) (t₀ + T)) t ∧\n            α x t ∈ closedBall x₀ R) ∧\n        ∃ L' : ℝ≥0, ∀ t ∈ Icc (t₀ - T) (t₀ + T), LipschitzOnWith L' (α · t) (closedBall x₀ r) := by sorry",
+  "natural_language_statement": "**Common local flow** of a `C¹` field: common ball `closedBall x₀ r` of initial points, common\ninterval `[t₀−T, t₀+T]`, values in `closedBall x₀ R ⊆ W`, `‖Df‖ ≤ C` there, Lipschitz dependence\non the initial point.\n\nThis supporting theorem retains the frozen source's complete quantified statement and all of its hypotheses. It is a proof dependency of the C² singularity-theorem development, rather than an additional mission assumption.\n\nExact quantified source type:\n```lean\n∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℝ F] [FiniteDimensional ℝ F] {f : F → F}\n  {W : Set F},\n  IsOpen W →\n    ContDiffOn ℝ 1 f W →\n      ∀ {x₀ : F},\n        x₀ ∈ W →\n          ∀ (t₀ : ℝ),\n            ∃ R > 0,\n              ∃ r > 0,\n                ∃ T > 0,\n                  ∃ C ≥ 0,\n                    Metric.closedBall x₀ R ⊆ W ∧\n                      r < R ∧\n                        (∀ y ∈ Metric.closedBall x₀ R, ‖fderiv ℝ f y‖ ≤ C) ∧\n                          ∃ α,\n                            (∀ x ∈ Metric.closedBall x₀ r,\n                                α x t₀ = x ∧\n                                  ∀ t ∈ Set.Icc (t₀ - T) (t₀ + T),\n                                    HasDerivWithinAt (α x) (f (α x t)) (Set.Icc (t₀ - T) (t₀ + T)) t ∧\n                                      α x t ∈ Metric.closedBall x₀ R) ∧\n                              ∃ L',\n                                ∀ t ∈ Set.Icc (t₀ - T) (t₀ + T),\n                                  LipschitzOnWith L' (fun x => α x t) (Metric.closedBall x₀ r)\n```",
+  "created_at": "2026-12-11T09:18:03.604408+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.Analysis\nend SingularityLab.Analysis\nnamespace SingularityLab.Analysis\nend SingularityLab.Analysis\nopen SingularityLab\nopen SingularityLab.Analysis\nopen Set Metric Filter Topology Function intervalIntegral MeasureTheory\nopen scoped NNReal\nvariable {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F]\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Analysis/C1FlowLocal.lean, SingularityLab.Analysis.exists_local_setup, lines 73–128. The exact source statement and its genuine source proof are transferred without adding hypotheses. Intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Analysis/C1FlowLocal.lean#L73-L128. GitHub mirror push has not been confirmed and is tracked separately.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

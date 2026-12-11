@@ -1,39 +1,45 @@
 # Singularity Theorems Formalization
 
-A Lean formalization of Lorentzian focusing and causal geometry, by **He Wang**.
+Lean formalizations of Lorentzian focusing and causal geometry, by **He Wang**. Version **0.1.0**.
 
-| Project | Scope |
-|---|---|
-| Smooth Lorentzian Geometry and Focusing | Scalar and matrix focusing, Jacobi and index geometry, smooth spacetime interfaces, averaged criteria and explicit witnesses |
-| C² Actual Causal Geometry and Hawking–Penrose Interfaces | Actual maximal affine domains, trapped carriers, post-focal causal exits, causal contradiction and typed finite affine endpoints |
+| Related project | Platform references | Final live status |
+| --- | --- | --- |
+| [Singularity Theorems I: C∞ Lorentzian Geometry and Focusing](projects/mission-i/README.md) | 6 proved theorems + 1 definition | Proved; 5 goals and 1 milestone complete |
+| [Singularity Theorems II: C² Causal Geometry and Hawking–Penrose Interfaces](projects/mission-ii/README.md) | 9 proved theorems + 8 definitions | Proved; 2 goals and 7 milestones complete |
 
-The two Projects share one library and overlapping dependencies. Each declaration retains all its hypotheses. The source inventory distinguishes theorem-kind accessors from independent mathematical results; its row counts are not a novelty claim.
+Mission II also has 451 separately listed proved dependency nodes. These supporting results do not add mission assumptions or visible mission items. Each declaration retains its complete quantified hypotheses. The broader source inventories include accessors, local results, controls and conditional results; their counts are not a novelty claim.
 
 ## Build
 
-Pinned to Lean 4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`.
+Pinned to Lean **4.33.1**, Mathlib **`0df444a360eaa60ab8c11dca51a86af692955474`**, and `autoImplicit = false`.
 
 ```sh
 lake exe cache get
 lake build SingularityLab
-# A single-file check must pass the option explicitly:
 lake env lean -DautoImplicit=false SingularityLab/Scalar/BudgetFocusing.lean
 ```
 
-## Inventories and verification
+## Theorems, exact platform proofs and evidence
 
-See [the release plan](notes/SG_RELEASE_DRAFT_20261210/RELEASE_PLAN_DRAFT.md), [C∞ theorem manifest](notes/SG_RELEASE_DRAFT_20261210/CINF_THEOREM_MANIFEST.tsv), [C² theorem manifest](notes/SG_RELEASE_DRAFT_20261210/C2_THEOREM_MANIFEST.tsv), [inventory method](notes/SG_RELEASE_DRAFT_20261210/MANIFEST_METHOD.md), and [pre-release checklist](notes/SG_RELEASE_DRAFT_20261210/RELEASE_VERIFICATION_CHECKLIST.md). The machine-readable declaration inventory includes exact qualified names, printed types, axiom closures, source spans, and statement/proof dependency edges. See also [selected theorem highlights](notes/SG_RELEASE_DRAFT_20261210/THEOREM_HIGHLIGHTS.md), [platform transfer status](notes/SG_RELEASE_DRAFT_20261210/PLATFORM_STATUS.json), and [metadata amendment scope](notes/SG_RELEASE_DRAFT_20261210/METADATA_AMENDMENT_STATUS_20261211.md). Current receipts are in [verification/](verification/); [SOURCE_BASELINE.md](SOURCE_BASELINE.md) states their precise scope. Version 0.1.0 remains a release candidate. The original export commit `71bfd054da07a745863f0e1afdb08415dc7d9966` passed the independent 22-step cold-build/full-root-fresh run; see [the portable report](verification/isolated_release_20261211/ISOLATED_VALIDATION_REPORT_20261211.md). Later metadata-only commits retain exactly the same 820 production source files. The fresh receipt continues to bind original 71bfd, while each later archive has separate content/checksum checks. No DOI or public-project approval is claimed.
+- [Current mission manifests](projects/README.md) preserve the original 7/17 reference structures, with theorem IDs, actual submissions, complete accepted solution hashes and dependency edges.
+- [Platform source layout](platform/README.md): 167 definition modules, 466 proof-bearing mirrors and 466 accepted solutions. The 466 problem templates are isolated statement interfaces and contain explicit placeholders; they are never production imports or complete proofs.
+- [Final server acceptance](verification/prove2me/README.md): all 460 C² submissions were `ACCEPTED`, all original nine targets were `Proved`, and both live missions and their goals/milestones were `Proved` in the final 2026-12-11 readback.
+- [Full production source inventory](notes/SG_RELEASE_DRAFT_20261210/PRODUCTION_SOURCES.json) and [declaration inventory](notes/SG_RELEASE_DRAFT_20261210/DECLARATIONS.jsonl) bind all 820 production modules, printed types, axiom closures and source spans.
+- [Source provenance and verification scope](SOURCE_BASELINE.md) distinguish the original 22-step isolated cold build/full-root fresh replay from later metadata and exact proof-transplant validation.
+- [Repository checksums](SOURCE_SHA256SUMS) and [license file map](LICENSE_FILE_CLASS_MAP.json) cover this publication snapshot.
 
-This work does not assert an Einstein–matter existence theorem, arbitrary initial-data result, MGHD, SCC or WCCC. A local focusing result is not by itself a global singularity theorem. Control models and distinct same-spacetime witnesses remain separate.
+Historical notes, Chinese manuscript sources and earlier status records are appendices. Earlier pending/Open descriptions are preserved as history; current platform status is in `projects/` and the final server receipts. Original platform citation URLs and commit IDs are retained in frozen receipts. The published tree contains byte-identical production files and explicit provenance; older local commit IDs are not asserted to be reachable on GitHub.
 
-## Author
+## Mathematical scope
 
-He Wang — International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. [ORCID 0000-0002-1353-391X](https://orcid.org/0000-0002-1353-391X); hewang@ucas.ac.cn.
+The library separates actual maximal affine domains, local focusing, focal and conjugate-point arguments, causal continuation, and Hawking–Penrose endpoint consumers. Read the full Lean types and their hypotheses. This release makes no claim about Einstein–matter initial-data existence, arbitrary initial data, MGHD, SCC or WCCC. Control models and distinct same-spacetime witnesses remain separate results.
 
-## Acknowledgments
+## Author and acknowledgment
 
-The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences.
+**He Wang** — International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China. [ORCID 0000-0002-1353-391X](https://orcid.org/0000-0002-1353-391X); hewang@ucas.ac.cn.
+
+The author thanks **Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences**.
 
 ## License
 
-Project-owned code, documentation and historical Markdown/plain-text manuscript sources: [Apache-2.0](LICENSE). Only separately enumerated author-owned PDF appendices use [CC BY 4.0](LICENSES/CC-BY-4.0.txt); this software candidate contains no PDF. Third-party materials retain their own licenses; see [LICENSING.md](LICENSING.md).
+Project-owned code, manifests, verification records, documentation and historical Markdown/plain-text manuscript sources: [Apache-2.0](LICENSE). Only separately enumerated author-owned PDF appendices use [CC BY 4.0](LICENSES/CC-BY-4.0.txt); this software version includes no PDF. Third-party materials retain their own rights. See [LICENSING.md](LICENSING.md).

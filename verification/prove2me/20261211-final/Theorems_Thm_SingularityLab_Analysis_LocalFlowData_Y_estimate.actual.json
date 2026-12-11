@@ -1,0 +1,23 @@
+{
+  "theorem_id": "3fcf83b7-0733-5539-a619-9b65d9bd3551",
+  "theorem_name": "SingularityLab.Analysis.LocalFlowData.Y_estimate",
+  "theorem_title": "Y estimate",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.Analysis.LocalFlowData.Y_estimate (D : LocalFlowData f W x₀ t₀ R r T C α L' Y) {θ : ℝ} (hθ : 0 < θ) :\n    ∃ δ > (0 : ℝ), ∀ x ∈ closedBall x₀ r, ∀ y ∈ closedBall x₀ r, ‖y - x‖ < δ →\n      ∀ t ∈ Icc (t₀ - T) (t₀ + T), ‖Y y t - Y x t‖ ≤ θ := by sorry",
+  "natural_language_statement": "**Continuity of `Y` in the initial point**, uniform in time.\n\nThis supporting theorem retains the frozen source's complete quantified statement and all of its hypotheses. It is a proof dependency of the C² singularity-theorem development, rather than an additional mission assumption.\n\nExact quantified source type:\n```lean\n∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℝ F] [FiniteDimensional ℝ F] {f : F → F}\n  {W : Set F} {x₀ : F} {t₀ R r T C : ℝ} {α : F → ℝ → F} {L' : NNReal} {Y : F → ℝ → F →L[ℝ] F},\n  SingularityLab.Analysis.LocalFlowData f W x₀ t₀ R r T C α L' Y →\n    ∀ {θ : ℝ},\n      0 < θ →\n        ∃ δ > 0,\n          ∀ x ∈ Metric.closedBall x₀ r,\n            ∀ y ∈ Metric.closedBall x₀ r, ‖y - x‖ < δ → ∀ t ∈ Set.Icc (t₀ - T) (t₀ + T), ‖Y y t - Y x t‖ ≤ θ\n```",
+  "created_at": "2026-12-11T09:18:30.797018+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\nimport Definitions.Def_SingularityLab_C2ProofContext_Analysis_C1FlowVar\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.Analysis\nend SingularityLab.Analysis\nset_option linter.unusedSectionVars false\nnamespace SingularityLab.Analysis\nend SingularityLab.Analysis\nopen SingularityLab\nopen SingularityLab.Analysis\nopen Set Metric Filter Topology\nopen scoped NNReal\nvariable {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F]\nnamespace SingularityLab.Analysis.LocalFlowData\nend SingularityLab.Analysis.LocalFlowData\nopen SingularityLab\nopen SingularityLab.Analysis\nopen SingularityLab.Analysis.LocalFlowData\nvariable {f : F → F} {W : Set F} {x₀ : F} {t₀ R r T C : ℝ} {α : F → ℝ → F} {L' : ℝ≥0}\n  {Y : F → ℝ → F →L[ℝ] F}\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Analysis/C1FlowVar.lean, SingularityLab.Analysis.LocalFlowData.Y_estimate, lines 199–251. The exact source statement and its genuine source proof are transferred without adding hypotheses. Intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Analysis/C1FlowVar.lean#L199-L251. GitHub mirror push has not been confirmed and is tracked separately.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

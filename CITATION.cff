@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "Release candidate metadata. Cite the verified released version and its Zenodo DOI when available."
+message: "Please cite this software version using its Zenodo DOI."
 title: "Singularity Theorems Formalization: Smooth Focusing and C² Causal Geometry"
 type: software
 version: 0.1.0
+date-released: 2026-12-11
 abstract: >-
   Lean formalization of smooth Lorentzian focusing geometry and C² actual causal geometry,
   including Jacobi, Raychaudhuri, Riccati, index, conjugate and focal interfaces,
@@ -24,3 +25,4 @@ keywords:
   - causal geometry
   - Hawking–Penrose
 license: Apache-2.0
+doi: "10.5281/zenodo.25089525"

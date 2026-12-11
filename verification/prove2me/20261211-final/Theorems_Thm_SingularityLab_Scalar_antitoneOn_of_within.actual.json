@@ -1,0 +1,23 @@
+{
+  "theorem_id": "7d1da3d9-fa13-532f-b09c-0e6fe6f4b0c2",
+  "theorem_name": "SingularityLab.Scalar.antitoneOn_of_within",
+  "theorem_title": "antitoneOn of within",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.Scalar.antitoneOn_of_within {τ : ℝ} (hτ : τ ≤ t₁)\n    (hW : ∀ t ∈ Icc t₀ t₁, HasDerivWithinAt W (W' t) (Icc t₀ t₁) t)\n    (hneg : ∀ t ∈ Ioo t₀ τ, W' t ≤ 0) : AntitoneOn W (Icc t₀ τ) := by sorry",
+  "natural_language_statement": "`W` is antitone on `[t₀, τ] ⊆ [t₀,t₁]` if `W' ≤ 0` on the open interval `(t₀, τ)`.\n\nThis supporting theorem retains the frozen source's complete quantified statement and all of its hypotheses. It is a proof dependency of the C² singularity-theorem development, rather than an additional mission assumption.\n\nExact quantified source type:\n```lean\n∀ {W W' : ℝ → ℝ} {t₀ t₁ τ : ℝ},\n  τ ≤ t₁ →\n    (∀ t ∈ Set.Icc t₀ t₁, HasDerivWithinAt W (W' t) (Set.Icc t₀ t₁) t) →\n      (∀ t ∈ Set.Ioo t₀ τ, W' t ≤ 0) → AntitoneOn W (Set.Icc t₀ τ)\n```",
+  "created_at": "2026-12-11T10:30:03.579188+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.Scalar\nend SingularityLab.Scalar\nnamespace SingularityLab.Scalar\nend SingularityLab.Scalar\nopen SingularityLab\nopen SingularityLab.Scalar\nopen Set Filter Topology MeasureTheory intervalIntegral\nvariable {W W' W'' a : ℝ → ℝ} {t₀ t₁ κ : ℝ}\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Scalar/LocalBudget.lean, SingularityLab.Scalar.antitoneOn_of_within, lines 41–56. The exact source statement and its genuine source proof are transferred without adding hypotheses. Intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Scalar/LocalBudget.lean#L41-L56. GitHub mirror push has not been confirmed and is tracked separately.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

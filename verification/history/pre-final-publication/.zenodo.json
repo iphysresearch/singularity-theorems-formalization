@@ -1,0 +1,39 @@
+{
+  "title": "Singularity Theorems Formalization: Smooth Focusing and C² Causal Geometry",
+  "upload_type": "software",
+  "publication_date": "2026-12-11",
+  "version": "0.1.0",
+  "description": "A Lean formalization project for smooth Lorentzian focusing geometry and C² actual causal geometry. The source includes Jacobi, Raychaudhuri, Riccati, index, conjugate and focal interfaces, compact trapped-carrier interfaces, two-sided maximal affine geodesics, causal disconnection consumers, and typed Hawking–Penrose endpoint results. The release preserves theorem assumptions and separates proved, conditional, controlled, local, and open research results. It does not claim a complete Einstein–matter initial-data theorem, MGHD theorem, SCC, WCCC, or unrestricted Hawking–Penrose theorem.",
+  "creators": [
+    {
+      "name": "Wang, He",
+      "orcid": "0000-0002-1353-391X",
+      "affiliation": "International Centre for Theoretical Physics Asia-Pacific (ICTP-AP), University of Chinese Academy of Sciences (UCAS), Beijing, China"
+    }
+  ],
+  "keywords": [
+    "Lean",
+    "formalized mathematics",
+    "Lorentzian geometry",
+    "Jacobi fields",
+    "conjugate points",
+    "focal points",
+    "causal geometry",
+    "Hawking–Penrose"
+  ],
+  "license": "apache-2.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/iphysresearch/singularity-theorems-formalization",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Software release candidate 0.1.0; set publication_date to the actual publication date at deposition. Author: He Wang; contact: hewang@ucas.ac.cn. The author thanks Li Li (李理), Institute of Theoretical Physics, Chinese Academy of Sciences. Project-owned code, scripts, manifests, verification records, documentation, and historical Markdown/plain-text manuscript sources use Apache-2.0. Only separately enumerated author-owned PDF appendices use CC BY 4.0; this software deposit contains no PDF. A future PDF will use a separate linked CC BY 4.0 publication/supplement record. Third-party works retain original rights. No Zenodo community is designated. Isolated cold-build/full-root-fresh validation passed for original export commit 71bfd054da07a745863f0e1afdb08415dc7d9966; later metadata-only snapshots retain identical 820 production source files without relabeling that receipt as a replay of changed archive bytes. External deposition and final publication remain pending.",
+  "references": [
+    "Lean 4.33.1",
+    "Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474",
+    "S. W. Hawking and R. Penrose (1970), The singularities of gravitational collapse and cosmology, Proceedings of the Royal Society A 314, 529–548. DOI: 10.1098/rspa.1970.0021."
+  ],
+  "access_right": "open"
+}

@@ -1,0 +1,23 @@
+{
+  "theorem_id": "3ccbe636-6432-5554-a1ea-aa8e82f1c2dd",
+  "theorem_name": "SingularityLab.Analysis.hasDerivWithinAt_glue",
+  "theorem_title": "hasDerivWithinAt glue",
+  "status": "Proved",
+  "formal_statement": "theorem SingularityLab.Analysis.hasDerivWithinAt_glue {f : ℝ → F → F} {α β : ℝ → F} {p c q : ℝ} (hpc : p ≤ c)\n    (hcq : c ≤ q)\n    (hα : ∀ t ∈ Icc p c, HasDerivWithinAt α (f t (α t)) (Icc p c) t)\n    (hβ : ∀ t ∈ Icc c q, HasDerivWithinAt β (f t (β t)) (Icc c q) t) (hαβ : α c = β c) :\n    ∀ t ∈ Icc p q, HasDerivWithinAt (fun s => if s ≤ c then α s else β s)\n      (f t (if t ≤ c then α t else β t)) (Icc p q) t := by sorry",
+  "natural_language_statement": "Gluing two solutions on adjacent closed intervals.\n\nThis supporting theorem retains the frozen source's complete quantified statement and all of its hypotheses. It is a proof dependency of the C² singularity-theorem development, rather than an additional mission assumption.\n\nExact quantified source type:\n```lean\n∀ {F : Type u_1} [inst : NormedAddCommGroup F] [inst_1 : NormedSpace ℝ F] {f : ℝ → F → F} {α β : ℝ → F} {p c q : ℝ},\n  p ≤ c →\n    c ≤ q →\n      (∀ t ∈ Set.Icc p c, HasDerivWithinAt α (f t (α t)) (Set.Icc p c) t) →\n        (∀ t ∈ Set.Icc c q, HasDerivWithinAt β (f t (β t)) (Set.Icc c q) t) →\n          α c = β c →\n            ∀ t ∈ Set.Icc p q,\n              HasDerivWithinAt (fun s => if s ≤ c then α s else β s) (f t (if t ≤ c then α t else β t)) (Set.Icc p q) t\n```",
+  "created_at": "2026-12-11T09:18:18.099184+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "hawking-penrose",
+    "singularity-theorems-formalization"
+  ],
+  "preamble": "import Mathlib\n\nnamespace SingularityLab.Analysis\nend SingularityLab.Analysis\nopen SingularityLab\nopen SingularityLab.Analysis\nopen Set Metric NNReal Filter Topology\nvariable {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F]\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen development commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Analysis/LinearODE.lean, SingularityLab.Analysis.hasDerivWithinAt_glue, lines 21–50. The exact source statement and its genuine source proof are transferred without adding hypotheses. Intended source link https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Analysis/LinearODE.lean#L21-L50. GitHub mirror push has not been confirmed and is tracked separately.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

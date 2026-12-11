@@ -1,0 +1,33 @@
+READ-ONLY FINAL AUDIT 25 / 581 failures 0
+READ-ONLY FINAL AUDIT 50 / 581 failures 0
+READ-ONLY FINAL AUDIT 75 / 581 failures 0
+READ-ONLY FINAL AUDIT 100 / 581 failures 0
+READ-ONLY FINAL AUDIT 125 / 581 failures 0
+READ-ONLY FINAL AUDIT 150 / 581 failures 0
+READ-ONLY FINAL AUDIT 175 / 581 failures 0
+READ-ONLY FINAL AUDIT 200 / 581 failures 0
+READ-ONLY FINAL AUDIT 225 / 581 failures 0
+READ-ONLY FINAL AUDIT 250 / 581 failures 0
+READ-ONLY FINAL AUDIT 275 / 581 failures 0
+READ-ONLY FINAL AUDIT 300 / 581 failures 0
+READ-ONLY RETRY /submissions/bc3708cd-d676-42e6-9edd-1de620bd2d47/solution attempt 1 reason URLError
+READ-ONLY FINAL AUDIT 325 / 581 failures 0
+READ-ONLY FINAL AUDIT 350 / 581 failures 0
+READ-ONLY FINAL AUDIT 375 / 581 failures 0
+READ-ONLY FINAL AUDIT 400 / 581 failures 0
+READ-ONLY FINAL AUDIT 425 / 581 failures 0
+READ-ONLY FINAL AUDIT 450 / 581 failures 0
+READ-ONLY FINAL AUDIT 475 / 581 failures 0
+READ-ONLY FINAL AUDIT 500 / 581 failures 0
+READ-ONLY FINAL AUDIT 525 / 581 failures 0
+READ-ONLY FINAL AUDIT 550 / 581 failures 0
+READ-ONLY FINAL AUDIT 575 / 581 failures 0
+READ-ONLY RETRY /submissions/ca6f7b4a-8089-4893-840c-7477fed9bd64/solution attempt 1 reason URLError
+Traceback (most recent call last):
+  File "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/verification_tools/readback_parallel_r2.py", line 293, in <module>
+    main()
+  File "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/verification_tools/readback_parallel_r2.py", line 289, in main
+    run_parallel(transport,args.output,args.workers)
+  File "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/verification_tools/readback_parallel_r2.py", line 250, in run_parallel
+    raise ValueError("Original publisher receipt file set changed during audit")
+ValueError: Original publisher receipt file set changed during audit

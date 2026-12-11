@@ -1,0 +1,22 @@
+{
+  "definition_id": "f421d7e6-9ff3-5531-9826-55a91a7522ab",
+  "definition_name": "SingularityLab_C2ProofContext_Analysis_C1FlowVar",
+  "definition_title": "Singularity Theorems II: C1FlowVar construction context",
+  "natural_language_statement": "This supplementary bundle retains the actual source definitions and the genuinely proved construction helpers from `SingularityLab.Analysis.C1FlowVar`. It extends the already published definition context of Singularity Theorems II, preserving every source hypothesis, binder scope, domain and normalization in the accompanying Lean declarations. Construction helpers have their real proofs here; no theorem stub or global causal-core assumption is used. The nine mission headline proofs remain separate theorem nodes.\n\nThe retained source declaration catalogue is: `SingularityLab.Analysis.LocalFlowData`, `SingularityLab.Analysis.LocalFlowData.Yderiv`, `SingularityLab.Analysis.LocalFlowData.Yinit`, `SingularityLab.Analysis.LocalFlowData.c1`, `SingularityLab.Analysis.LocalFlowData.casesOn`, `SingularityLab.Analysis.LocalFlowData.deriv`, `SingularityLab.Analysis.LocalFlowData.hC`, `SingularityLab.Analysis.LocalFlowData.hCb`, `SingularityLab.Analysis.LocalFlowData.hR`, `SingularityLab.Analysis.LocalFlowData.hRW`, `SingularityLab.Analysis.LocalFlowData.hT`, `SingularityLab.Analysis.LocalFlowData.hr`, `SingularityLab.Analysis.LocalFlowData.hrR`, `SingularityLab.Analysis.LocalFlowData.init`, `SingularityLab.Analysis.LocalFlowData.isOpen`, `SingularityLab.Analysis.LocalFlowData.lip`, `SingularityLab.Analysis.LocalFlowData.mem`, `SingularityLab.Analysis.LocalFlowData.mk`, `SingularityLab.Analysis.LocalFlowData.rec`, `SingularityLab.Analysis.LocalFlowData.recOn`.",
+  "created_at": "2026-12-11T09:18:03.527072+00:00",
+  "vote_count": 0,
+  "tags": [
+    "c2-causal-geometry",
+    "definition-context",
+    "full-proof-transfer",
+    "singularity-theorems-formalization"
+  ],
+  "definition": "import Mathlib\n\nnamespace SingularityLab\nend SingularityLab\nnamespace SingularityLab.Analysis\nend SingularityLab.Analysis\n\n\n\n\nset_option linter.unusedSectionVars false\n\nnamespace SingularityLab.Analysis\n\nopen Set Metric Filter Topology\nopen scoped NNReal\n\nvariable {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F]\n\n/-- Internal hypothesis bundle: common local flow `α` and its linearization `Y` along `α`. -/\nstructure LocalFlowData (f : F → F) (W : Set F) (x₀ : F) (t₀ R r T C : ℝ) (α : F → ℝ → F)\n    (L' : ℝ≥0) (Y : F → ℝ → F →L[ℝ] F) : Prop where\n  isOpen : IsOpen W\n  c1 : ContDiffOn ℝ 1 f W\n  hR : 0 < R\n  hr : 0 < r\n  hT : 0 < T\n  hC : 0 ≤ C\n  hRW : closedBall x₀ R ⊆ W\n  hrR : r < R\n  hCb : ∀ y ∈ closedBall x₀ R, ‖fderiv ℝ f y‖ ≤ C\n  init : ∀ x ∈ closedBall x₀ r, α x t₀ = x\n  deriv : ∀ x ∈ closedBall x₀ r, ∀ t ∈ Icc (t₀ - T) (t₀ + T),\n    HasDerivWithinAt (α x) (f (α x t)) (Icc (t₀ - T) (t₀ + T)) t\n  mem : ∀ x ∈ closedBall x₀ r, ∀ t ∈ Icc (t₀ - T) (t₀ + T), α x t ∈ closedBall x₀ R\n  lip : ∀ t ∈ Icc (t₀ - T) (t₀ + T), LipschitzOnWith L' (α · t) (closedBall x₀ r)\n  Yinit : ∀ x ∈ closedBall x₀ r, Y x t₀ = ContinuousLinearMap.id ℝ F\n  Yderiv : ∀ x ∈ closedBall x₀ r, ∀ t ∈ Icc (t₀ - T) (t₀ + T),\n    HasDerivWithinAt (Y x) ((fderiv ℝ f (α x t)).comp (Y x t)) (Icc (t₀ - T) (t₀ + T)) t\n\n\n\nnamespace LocalFlowData\n\nvariable {f : F → F} {W : Set F} {x₀ : F} {t₀ R r T C : ℝ} {α : F → ℝ → F} {L' : ℝ≥0}\n  {Y : F → ℝ → F →L[ℝ] F}\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nend LocalFlowData\n\nend SingularityLab.Analysis\n",
+  "source": "He Wang, Singularity Theorems Formalization, frozen source commit 071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7; SingularityLab/Analysis/C1FlowVar.lean, retained whole commands within lines 31–50. Intended publication-snapshot source link: https://github.com/iphysresearch/singularity-theorems-formalization/blob/71bfd054da07a745863f0e1afdb08415dc7d9966/SingularityLab/Analysis/C1FlowVar.lean#L31-L50. The GitHub mirror push is a separate publication operation.",
+  "deprecated_at": null,
+  "deprecated_by": null,
+  "visibility": "public",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "audits": [],
+  "readback": null
+}

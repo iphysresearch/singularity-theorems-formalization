@@ -1,0 +1,129 @@
+{
+  "status": "MISSION_II_ALL_NINE_ORIGINAL_THEOREMS_PROVED_AND_INDEPENDENTLY_ACCEPTED",
+  "created_at": "2026-12-11T19:09:25.662536+08:00",
+  "server_checked_at_shanghai": "2026-12-11T19:07:35.066512+08:00",
+  "target_proofs": [
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2HP1970AreaInitial_iff",
+      "id": "b0583485-81b9-5d19-b079-21424aa15cda",
+      "status": "Proved",
+      "submission_id": "aca8ce8d-9cf6-4900-9734-8fe05f402829",
+      "actual_submission_status": "ACCEPTED",
+      "solution_sha256": "cb38e33e94b45d713e22fd6a0417380f25b2825563ba68d5e2961233671907fa"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore",
+      "id": "2421a7ce-5364-5e36-aaa1-c18ac58244b7",
+      "status": "Proved",
+      "submission_id": "b997c91a-8333-4cc4-b47c-b2518636b0a4",
+      "actual_submission_status": "ACCEPTED",
+      "solution_sha256": "346fe8c8daf68b7d05d3806a68a626da13be4ea79d67d2bef2851f7a29dc3175"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_causalCore_primaryCurves",
+      "id": "e604a9fd-5e65-5f64-ac0e-dd9b9adf7743",
+      "status": "Proved",
+      "submission_id": "9cdf4637-3d79-4776-817c-30957f85849a",
+      "actual_submission_status": "ACCEPTED",
+      "solution_sha256": "857e7912e2c4365bb8dafce3ec26a3e7d2944aa23e5e767a6633b3db3bf67b14"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_closedTrappedSurface_primaryCurves",
+      "id": "9f357f90-975b-5935-8ad2-9b5ef54ef07d",
+      "status": "Proved",
+      "submission_id": "1b633e35-3a0c-4f12-bf0f-bc4505e5d95a",
+      "actual_submission_status": "ACCEPTED",
+      "solution_sha256": "a978edc36ce52a6f0715b3a20828295cce7b4e8a8b4318de233a7b751bbcd971"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_compactSpacelikeHypersurface_primaryCurves",
+      "id": "b3bb1226-dfa0-5f19-aeef-344afd693ac4",
+      "status": "Proved",
+      "submission_id": "36b39ca7-b8b7-4b72-8ab4-b963ef749d0d",
+      "actual_submission_status": "ACCEPTED",
+      "solution_sha256": "9553363e6a57957ffd8ba48392c925708d744f2d6475e7b64cb41008c0997b10"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_geometric_primaryCurves",
+      "id": "485605f4-9cac-5597-83f1-d2bce671e2f3",
+      "status": "Proved",
+      "submission_id": "d7f9b327-3de2-4b63-816d-e22bd5de9570",
+      "actual_submission_status": "ACCEPTED",
+      "solution_sha256": "186fc1264a03872a29b6d426cea45928bf1072f9c9d11742bce18e9af9fc1831"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_pastCone_primaryCurves",
+      "id": "1f337633-eec3-5195-b535-08af58358fbe",
+      "status": "Proved",
+      "submission_id": "7b4c74f9-5996-4db2-80c7-87fdeb3d29ae",
+      "actual_submission_status": "ACCEPTED",
+      "solution_sha256": "8ce032292e7006bf77ce10fd249f0e9385ecda091dbbed0cc6abc5ca6c0f89ed"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_hp1970_ricci",
+      "id": "e1f65353-f77b-53e7-815f-5e991a934658",
+      "status": "Proved",
+      "submission_id": "e9359745-613b-41d0-a8be-f611adb3e57e",
+      "actual_submission_status": "ACCEPTED",
+      "solution_sha256": "2854b22e578ccf2c08d88e2cef54865028531e7dd5024380bd3d34c9123146fa"
+    },
+    {
+      "name": "SingularityLab.Geometry.LorentzSpacetimeC2.c2_noCompactCausalDisconnection_of_HP",
+      "id": "e4253de0-85bc-517b-b72d-3f86a3f760d9",
+      "status": "Proved",
+      "submission_id": "f9853af9-6e81-4341-9163-10921533633b",
+      "actual_submission_status": "ACCEPTED",
+      "solution_sha256": "b6201eaf8a72558b334fe4622009b250c4dd5c3e5624ca703947e34a4c83c814"
+    }
+  ],
+  "definitions_exact": 121,
+  "complete_proofs_exact": 460,
+  "fresh_submission_status_counts": {
+    "ACCEPTED": 460,
+    "SKETCH_ACCEPTED": 0
+  },
+  "live_missions": [
+    {
+      "label": "I",
+      "mission_id": "17332fdb-654e-43e7-9b1f-e11b0c8f01fd",
+      "status": "Proved",
+      "goals": 5,
+      "all_goals_proved": true,
+      "milestones": 1,
+      "all_milestones_completed_and_proved": true,
+      "static_goal_and_milestone_structure_unchanged": true
+    },
+    {
+      "label": "II",
+      "mission_id": "abbb63f4-088c-4f77-bbf3-c1f53956315d",
+      "status": "Proved",
+      "goals": 2,
+      "all_goals_proved": true,
+      "milestones": 7,
+      "all_milestones_completed_and_proved": true,
+      "static_goal_and_milestone_structure_unchanged": true
+    }
+  ],
+  "both_mission_structures_unchanged": true,
+  "nine_statement_and_hypothesis_bytes_unchanged": true,
+  "production_source_files_unchanged": 820,
+  "original_server_receipt_files_unchanged": 6989,
+  "head": "071b0d4aa4cc20b1bb6f24ee28eb852815b1e4a7",
+  "branch": "singularity-lab",
+  "publisher_r6_exit_code": 0,
+  "final_reader_r2_exit_code": 0,
+  "independent_review_failures": [],
+  "single_new_local_fresh_build_claimed": false,
+  "mission_writes_performed_this_task": 0,
+  "GitHub_push_claimed": false,
+  "Zenodo_publication_claimed": false,
+  "references_sha256": {
+    "release/c2_fullproof_20261211/remote/final_parallel_r2/FINAL_READBACK.json": "d59e7907a26e3288adf4ed8cc4a4dbb79ec52a92d3faa848c37b992a2237bdf5",
+    "release/c2_fullproof_20261211/INDEPENDENT_FINAL_SERVER_ACCEPTANCE_REVIEW.json": "f6976443d9454d28d66bc2c1e50e84ad1a0db1a63367a5cdb8e13303bfc4c5bc",
+    "release/c2_fullproof_20261211/INDEPENDENT_FINAL_LIVE_MISSION_STATUS_ADDENDUM.json": "df157303c7a41008881c43a9e8e5733792865b168be289885230aa65ed229555",
+    "release/c2_fullproof_20261211/FINAL_LOCAL_PUBLICATION_GATE_r12.json": "4d96578f06e2cc8efb0ce9af6f05607e39759a5a2ad08fb2106b68f8579f2a85",
+    "release/c2_fullproof_20261211/TRANSPORT_MANIFEST_r12.json": "2d7d965be4a123467734a2675876852cbfb594d1b98188c3b331f5af1a662d64",
+    "release/c2_fullproof_20261211/FINAL_SOURCE_PRESERVATION_20261211.json": "345d564a3f15bf46c7e25a61f6af9d9f07415441242f7b23fb275e15edb7afdc",
+    "release/c2_fullproof_20261211/README.md": "68ffa4f08d1bd50984c1d26cfe19a6b611be8e04f24e0765384d610229e46529"
+  }
+}

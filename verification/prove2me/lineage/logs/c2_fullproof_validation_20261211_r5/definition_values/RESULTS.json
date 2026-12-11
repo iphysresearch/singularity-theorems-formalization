@@ -1,0 +1,35 @@
+{
+  "pass": true,
+  "task_plan": "release/c2_fullproof_20261211/validation_c2_fullproof_validation_20261211_r5/definition_values.json",
+  "task_plan_sha256": "45c80ca409b79f01af1295a832c8d9198deaea0047f63d14f437a969b3d244c4",
+  "phase": "definition_values",
+  "root": "release/c2_fullproof_20261211/validation_c2_fullproof_validation_20261211_r5/verified",
+  "worker_count": 16,
+  "driver_pid": 3017549,
+  "parent_pid": 3017459,
+  "finished": 1,
+  "pending": [],
+  "results": [
+    {
+      "key": "AuditDefinitionValues",
+      "argv": [
+        "lean",
+        "-DautoImplicit=false",
+        "--root=/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/validation_c2_fullproof_validation_20261211_r5/verified",
+        "-o",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/validation_c2_fullproof_validation_20261211_r5/verified/AuditDefinitionValues.olean",
+        "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/validation_c2_fullproof_validation_20261211_r5/verified/AuditDefinitionValues.lean"
+      ],
+      "phase": "definition_values",
+      "wrapper_pid": 3017549,
+      "parent_pid": 3017459,
+      "pid": 3017553,
+      "start_unix": 1796970856.4220703,
+      "end_unix": 1796970891.9620519,
+      "exit_code": 0,
+      "source_sha256": "cb9691cbbfe0e8bbd08adaa24facce337cc65db559909238c2e3efedfdc36910",
+      "log": "logs/c2_fullproof_validation_20261211_r5/definition_values/8b0bc0d6eb190391555769182e61c6beedbbb7eaeba12eb96fa26ea93de066b8.log",
+      "lean_path": "/home/disk/lean-work/Prove2Me-SingularityLab/release/c2_fullproof_20261211/validation_c2_fullproof_validation_20261211_r5/verified:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/Cli/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/batteries/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/Qq/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/aesop/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/importGraph/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/plausible/.lake/build/lib/lean:/home/disk/lean-work/Prove2Me-SingularityLab/.lake/packages/mathlib/.lake/build/lib/lean"
+    }
+  ]
+}
