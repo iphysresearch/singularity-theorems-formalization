@@ -1,5 +1,9 @@
 # Singularity Theorems Formalization
 
+[![Conceptual illustration of geodesic focusing on a spacetime surface beside a formal proof structure](docs/media/singularity-theorems-cover.png)](https://iphysresearch.github.io/blog/project/singularity-theorems-formalization/)
+
+*Conceptual illustration of Lorentzian focusing and formal proof structure. [Project overview](https://iphysresearch.github.io/blog/project/singularity-theorems-formalization/).*
+
 Lean formalizations of Lorentzian focusing and causal geometry, by **He Wang**. Version **0.1.0**.
 
 Published as [v0.1.0](https://github.com/iphysresearch/singularity-theorems-formalization/tree/v0.1.0) and archived at [Zenodo DOI 10.5281/zenodo.25089525](https://doi.org/10.5281/zenodo.25089525). [Final publication receipts](releases/v0.1.0/README.md) record the exact source/tag, GitHub tree, public record and verification scope. The version tag and archive preserve the original 5896-file source snapshot; later main-branch changes are limited to publication records and repository documentation.
